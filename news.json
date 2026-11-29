@@ -1,6 +1,55 @@
 {
-  "updated": "2026-11-29T19:39:38.738762+00:00",
+  "updated": "2026-11-29T20:34:32.909789+00:00",
   "articles": [
+    {
+      "title": "Wilde Schlussphase: Remis zwischen FCI und Regensburg",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242659/fc-ingolstadt-04_jahn-regensburg/liveticker",
+      "text": "Regensburg hat an diesem Wochenende einen vergleichsweise kurzen Anfahrtsweg. Es geht zum bayerischen Rivalen nach Ingolstadt.",
+      "date": "Sun, 29 Nov 2026 21:30:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
+      "uri": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
+      "text": "Die Wahllokale in Spanien sind geschlossen. Verlässliche Prognosen wie in Deutschland gibt es dort nicht. Umfragen deuten aber auf einen Machtwechsel hin. Die konservative PP könnte demnach regieren - wenn sie mit einem rechten Partner koaliert.",
+      "date": "Sun, 29 Nov 2026 21:29:30 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Beherztes Leverkusen zieht dem BVB den Stecker",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-beherztes-leverkusen-zieht-dem-bvb-den-stecker-100.html",
+      "text": "Mit einem beherzten Auftritt hat Bayer Leverkusen nach frühem Rückstand Borussia Dortmund die erste Liga-Niederlage zugefügt und die Euphoriebremse getreten.",
+      "date": "Sun, 29 Nov 2026 21:27:23 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Aicher furios, Shiffrin enttäuscht erneut",
+      "uri": "https://www.sportschau.de/regional/br/br-slalom-killington-aicher-furios-shiffrin-enttaeuscht-erneut-104.html",
+      "text": "Mikaela Shiffrin muss beim Slalom in Killington erneut anderen den Vortritt lassen. Emma Aicher überzeugt mit einer Aufholjagd im zweiten Lauf, während Lena Dürr weit zurückfällt.",
+      "date": "Sun, 29 Nov 2026 21:21:54 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ski Alpin: Aicher mit starkem Slalom-Finale",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sun, 29 Nov 2026 21:06:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live: Riesenslalom der Männer 2. Lauf",
+      "uri": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC85YTI1MTQyNC05YTZkLTQ1MWYtYmM3Yi05YWQwMWY1MTY4MjA",
+      "text": "Riesenslalom der Männer in Copper Mountain live im BR. Es kommentiert Tobias Barnerssoi.",
+      "date": "Sun, 29 Nov 2026 21:04:56 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Audio-Livestream: Argentinien gegen Deutschland",
+      "uri": "https://www.sportschau.de/fussball/frauen-nationalmannschaft/argentinien-gegen-deutschland,audiostream-argentinien-deutschland-100.html",
+      "text": "Die DFB-Frauen spielen im Testspiel gegen Argentinien. Anpfiff in Buenos Aires ist um 00.15 Uhr deutscher Zeit.",
+      "date": "Sun, 29 Nov 2026 20:45:55 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Fußball-Bundesliga: 1899 Hoffenheim erlebt schwarzen Tag gegen Augsburg",
       "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-erlebt-schwarzen-tag-gegen-augsburg,spielbericht-tsg-hoffenheim-fc-augsburg-106.html",
@@ -100,13 +149,6 @@
       "category": "Sport"
     },
     {
-      "title": "Ski Alpin: Aicher und Dürr mit reichlich Rückstand",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 29 Nov 2026 18:44:15 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Österrreich verbietet Smart Glasses in Schulen",
       "uri": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Österreichs Bildungsminister verbannt Smart Glasses aus Schulen. Dort machen sie Probleme.",
@@ -153,13 +195,6 @@
       "uri": "https://www.sportschau.de/regional/swr/swr-stuttgarts-handballer-liefern-flensburg-einen-packenden-fight-100.html",
       "text": "Am 14. Spieltag der Handball-Bundesliga hat der TVB Stuttgart eine Überraschung gegen die SG Flensburg-Handewitt nur knapp verpasst.",
       "date": "Sun, 29 Nov 2026 17:27:12 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Nmecha trifft erneut, Dortmund jubelt",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193876/borussia-dortmund_bayer-leverkusen/liveticker",
-      "text": "Tabellenführer Borussia Dortmund führt zur Pause gegen Bayer Leverkusen, einmal mehr traf Felix Nmecha.",
-      "date": "Sun, 29 Nov 2026 17:17:47 +0100",
       "category": "Sport"
     },
     {
@@ -308,13 +343,6 @@
       "text": "Laut internen Regierungsdokumenten will Deutschland rasch eine neue Teilstreitkraft für Drohnen aufbauen – inklusive Marschflugkörpern mit hoher Reichweite.",
       "date": "2026-11-29T13:17:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Jetzt live - Ingolstadt empfängt Regensburg",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242659/fc-ingolstadt-04_jahn-regensburg/liveticker",
-      "text": "Regensburg hat an diesem Wochenende einen vergleichsweise kurzen Anfahrtsweg. Es geht zum bayerischen Rivalen nach Ingolstadt.",
-      "date": "Sun, 29 Nov 2026 13:11:57 +0100",
-      "category": "Sport"
     },
     {
       "title": "heise-Angebot: Requirements Engineering in Zeiten von KI: Online-Konferenz KI meets RE 2027",
@@ -517,7 +545,7 @@
       "uri": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-102.html",
       "text": "Das BSW will mit der AfD zusammenarbeiten. Ein Antrag, sich stärker abzugrenzen, fand auf dem Bundesparteitag keine Mehrheit. Daraufhin traten 30 Mitglieder aus der Partei aus - darunter Mitgründer Ernst.",
       "date": "Sat, 28 Nov 2026 17:10:05 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Zusammenstöße bei Großdemo in Albaniens Hauptstadt Tirana",
@@ -639,16 +667,16 @@
       "category": "Welt"
     },
     {
-      "title": "NYT verbannt Photoshop, Australien lockert Copyright – Fotonews der Woche 48/26",
-      "uri": "https://www.heise.de/news/NYT-verbannt-Photoshop-Australien-lockert-Copyright-Fotonews-der-Woche-48-26-11541028.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "New York Times verbannt Photoshop, australische Fotografen wehren sich gegen KI-freundliche Copyright-Pläne, und die Royal Photographic Society kürt die Besten.",
+      "title": "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
+      "uri": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11526179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.",
       "date": "2026-11-28T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
-      "uri": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11526179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.",
+      "title": "NYT verbannt Photoshop, Australien lockert Copyright – Fotonews der Woche 48/26",
+      "uri": "https://www.heise.de/news/NYT-verbannt-Photoshop-Australien-lockert-Copyright-Fotonews-der-Woche-48-26-11541028.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "New York Times verbannt Photoshop, australische Fotografen wehren sich gegen KI-freundliche Copyright-Pläne, und die Royal Photographic Society kürt die Besten.",
       "date": "2026-11-28T10:00:00+01:00",
       "category": "Technik"
     },
@@ -933,13 +961,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Bosnien und Herzogowina: Dodik hebt Sohn auf den Thron",
-      "uri": "https://www.tagesschau.de/ausland/europa/dodik-bosnien-sohn-100.html",
-      "text": "Milorad Dodik war über mehr als 20 Jahre der mächtige Mann in der serbisch dominierten Republika Srpska. 2025 musste er nach internationalem Druck zurücktreten. Nun macht er seinen Sohn zum Regierungschef. Von Oliver Soos.",
-      "date": "Fri, 27 Nov 2026 02:29:29 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Merz verkündet vorzeitiges Ende des EU-Sondergipfels",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-haushalt-vorzeitig-beendet-100.html",
       "text": "Die Vorstellungen unter den 27 Staats- und Regierungschefs lagen weit auseinander. So weit, dass sie laut Merz den zweiten angesetzten Tag des Gipfels ausfallen lassen. Es geht um viele Milliarden für den EU-Haushalt.",
@@ -1199,6 +1220,13 @@
       "category": "Welt"
     },
     {
+      "title": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUp3T3JQQkxiZm9NZllwZk1SMm1JZHlpS2pmZnlMVC00Zm5vVEtjMlZjMkZwTzVaWU41RWt2YzdUUGc2OVpOVmVPT1l2RzlpWnZiOXkzaEV1bjE3NlhLaUtiZ3BjM3VkT2s5cUl1VHRaTWdFc1gyTmY3elZqN2lQNkR5aXB5N01WT3ZuZml4a19kQnh6ejNJZi1SYW5QWnNCdFROQ1hrNEJGQzdudlBkbk5B?oc=5",
+      "text": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
+      "date": "Mon, 23 Nov 2026 23:54:20 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Wie der Klimawandel den Winterschlaf der Tiere verändert",
       "uri": "https://www.tagesschau.de/wissen/winterschlaf-klimawandel-tiere-100.html",
       "text": "Ungewöhnlich warme Winter, trockene Sommer - das hat auch Folgen für den Winterschlaf der Tiere. Igel, Siebenschläfer und Fledermäuse entwickeln dabei ganz unterschiedliche Strategien. Von Stefanie Peyk.",
@@ -1304,13 +1332,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Historisches Mehrfamilienhaus in Remscheid - Ihre Investition in die Zukunft - Wohnglück",
-      "uri": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tSVA5WFdnYmN4OUc4cmlTNTY3cXpSOEVzUmtDeklTd1BKaGE4cmVuZXgyd01Wa0N5NmpWX0ZueU1FYlhhN0xuWVNFRXh0WVk?oc=5",
-      "text": "Historisches Mehrfamilienhaus in Remscheid - Ihre Investition in die Zukunft  Wohnglück",
-      "date": "Mon, 16 Nov 2026 13:37:46 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "WHO warnt vor wachsenden Antibiotika-Resistenzen",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/who-antibiotika-resistenzen-100.html",
       "text": "Die Experten der WHO warnen vor einem gefährlichen Trend: Immer mehr Medikamente verlieren aufgrund von Resistenzen ihre Wirkkraft. Zudem sieht die Weltgesundheitsorganisation Nachholbedarf beim Infektionsschutz.",
@@ -1325,32 +1346,11 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Live ab 21 Uhr: Riesenslalom der Männer 2. Lauf",
-      "uri": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC85YTI1MTQyNC05YTZkLTQ1MWYtYmM3Yi05YWQwMWY1MTY4MjA",
-      "text": "Riesenslalom der Männer in Copper Mountain live im BR. Es kommentiert Tobias Barnerssoi.",
-      "date": "Thu, 12 Nov 2026 11:02:24 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Slalom der Frauen 2. Lauf",
-      "uri": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8wNWJlMTJjNi00MTBlLTRiZGItYmI2Yy0wZmM5MzY1NGFiM2I",
-      "text": "Slalom der Frauen in Killington. Es kommentiert Tobias Barnerssoi.",
-      "date": "Thu, 12 Nov 2026 11:01:58 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Stadt Remscheid verpasst Kauf von Schrottimmobilie - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTJ5U0hYbFJBbFZTVEdmbHRXRW5YUzAzUDduVWtjWFNmTk9Gd1BNZDFFMjg5WHFGRFBYcHVkbDYyaFdqcWJ1ZGo5dHZ2NE5oWXZHVWxFVzFsY191TmVxd1B5R1VMN01QSDZXS0hrQl9pZTRmZjBnT2FRdnRBeWxJOWJlNlE1d0tJNTRvUFVJSjlyWmNv?oc=5",
       "text": "Stadt Remscheid verpasst Kauf von Schrottimmobilie  Radio RSG",
       "date": "Wed, 11 Nov 2026 15:43:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Audio-Livestream: Argentinien gegen Deutschland",
-      "uri": "https://www.sportschau.de/fussball/frauen-nationalmannschaft/argentinien-gegen-deutschland,audiostream-argentinien-deutschland-100.html",
-      "text": "Die DFB-Frauen spielen im Testspiel gegen Argentinien. Anpfiff in Buenos Aires ist um 00.15 Uhr deutscher Zeit.",
-      "date": "Wed, 11 Nov 2026 09:40:01 +0100",
-      "category": "Sport"
     },
     {
       "title": "Start der Saisonvorbereitung für den Amboss Remscheid - rs1.tv",
