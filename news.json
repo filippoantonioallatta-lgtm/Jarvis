@@ -1,19 +1,54 @@
 {
-  "updated": "2026-11-29T11:09:32.451657+00:00",
+  "updated": "2026-11-29T12:06:00.279128+00:00",
   "articles": [
+    {
+      "title": "Rodeln der Teamstaffeln",
+      "uri": "https://www.sportschau.de/wintersport/rodeln-der-frauen,livestream-wintersport-rodeln-winterberg-sonntag-100.html",
+      "text": "In Winterberg rodeln die Teamstaffeln. Es kommentiert Thomas Kunze.",
+      "date": "Sun, 29 Nov 2026 13:04:30 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Rodeln: Taubitz bei Weltpremiere Zweite",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sun, 29 Nov 2026 12:53:14 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
+      "text": "Arbeitsminister Schweitzer ist mit seinem Vorschlag zur Rentenreform bei der Union auf viel Kritik gestoßen. Sein Vizekanzler und Parteikollege Klingbeil stellt sich hinter den Entwurf. Der Vorschlag sei ein \"kluger Kompromiss\", sagte er.",
+      "date": "Sun, 29 Nov 2026 12:49:46 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Der Parallel-Riesenslalom Team in Snow Ruyi - die Zusammenfassung",
+      "uri": "https://www.sportschau.de/wintersport/snowboard/der-parallel-riesenslalom-in-snow-ruyi-die-zusammenfassung,video-wintersport-snowboard-parallel-slalom-team-zusammenfassung-100.html",
+      "text": "Der Parallel-Riesenslalom Team im chinesischen Snow Ruyi in der Zusammenfassung. Erreicht das deutsche Mixed-Team um Melanie Hochreiter und Stefan Baumeister eine Topplatzierung?",
+      "date": "Sun, 29 Nov 2026 12:19:24 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Bidirektionales Laden: VW-Tochter Elli startet Rückspeise-Angebot",
+      "uri": "https://www.heise.de/news/Bidirektionales-Laden-VW-Tochter-Elli-startet-Rueckspeise-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
+      "date": "2026-11-29T12:19:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Kliniken schränken zunehmend smarte Kamerabrillen ein",
+      "uri": "https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Immer mehr Kliniken und Praxen untersagen smarte Kamerabrillen wie die Ray-Ban Meta aus Datenschutzgründen – mit Ausnahmen.",
+      "date": "2026-11-29T12:07:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "EU verschiebt strengere CO2-Regeln für Plug-in-Hybride",
       "uri": "https://www.heise.de/news/EU-verschiebt-strengere-CO2-Regeln-fuer-Plug-in-Hybride-11541756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Kurz bevor strengere Vorgaben zur CO2-Berechnung bei bestimmten Hybrid-Autos greifen, bremst die Europäische Kommission.",
       "date": "2026-11-29T11:59:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Kombinierer kämpfen um Olympia-Zukunft - Rodlerinnen auf Podestkurs",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 29 Nov 2026 11:58:26 +0100",
-      "category": "Sport"
     },
     {
       "title": "Erst verpokert, dann auf dem Podest: Reisch jubelt in Hinzenbach",
@@ -121,13 +156,6 @@
       "category": "Sport"
     },
     {
-      "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenreform-entwurf-schweitzer-klingbeil-100.html",
-      "text": "Arbeitsminister Schweitzer ist mit seinem Vorschlag zur Rentenreform bei der Union auf viel Kritik gestoßen. Sein Vizekanzler und Parteikollege Klingbeil stellt sich hinter den Entwurf. Der Vorschlag sei ein \"kluger Kompromiss\", sagte er.",
-      "date": "Sun, 29 Nov 2026 09:08:24 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Beach-Boys-Mitgründer Mike Love ist tot",
       "uri": "https://www.tagesschau.de/kultur/beach-boys-mike-love-gestorben-100.html",
       "text": "Mit dem Sound von Sommer, Strand und guter Laune sind die Beach Boys von der US-Westküste in den 1960er-Jahren berühmt geworden. Nun ist der Mitgründer der Band, Mike Love, im Alter von 85 Jahren gestorben.",
@@ -226,10 +254,17 @@
       "category": "Allgemein"
     },
     {
-      "title": "Live ab 13 Uhr: Sprint der Männer in Kontiolahti",
+      "title": "Jetzt live: Sprint der Männer in Kontiolahti",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co1211/kontiolahti/ma11978501/liveticker-list",
       "text": "Für die Biathletinnen geht das erste Weltcup-Wochenende mit einem Sprint zu Ende. Gelingt den DSV-Athleten um Justus Strelow ein gelungener Abschluss in Kontiolahti?",
       "date": "Sat, 28 Nov 2026 21:03:29 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Das erste große Wintersport-Wochenende steht an. Nach den Skirennfahrern und den Skispringern steigen auch die Biathleten, Langläufer und Kombinierer ins Weltcup-Geschehen ein.",
+      "date": "Sat, 28 Nov 2026 20:33:23 +0100",
       "category": "Sport"
     },
     {
@@ -245,13 +280,6 @@
       "text": "Mini-PCs sind kompakt, sparsam und leistungsstark – ideal für Office bis Gaming. Wir zeigen die besten Modelle aller Preisklassen aus über 80 Tests.",
       "date": "2026-11-28T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "\"No-Name\" Jana Fritz sorgt bei Alice Robinsons Sieg für Furore",
-      "uri": "https://www.sportschau.de/regional/br/br-no-name-jana-fritz-sorgt-bei-alice-robinsons-sieg-fuer-furore-102.html",
-      "text": "Riesenüberraschung beim Weltcup-Riesenslalom in Killington/USA: Die bisher kaum in Erscheinung getretene Jana Fritz belegt einen starken sechsten Platz und lässt beim Sieg von Alice Robinson nicht nur Emma Aicher und Lena Dürr hinter sich.",
-      "date": "Sat, 28 Nov 2026 19:42:29 +0100",
-      "category": "Sport"
     },
     {
       "title": "Schalke 04 ist ein Gesamt-Kunstwerk des Scheiterns",
@@ -660,20 +688,6 @@
       "category": "Technik"
     },
     {
-      "title": "Hacker brechen angeblich in Cloud-Plattform der US Air Force ein",
-      "uri": "https://www.heise.de/news/Hacker-brechen-angeblich-in-Cloud-Plattform-der-US-Air-Force-ein-11541212.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Laut Reuters sollen Angreifer in die Cloud-Plattform Cloud One der US Air Force eingedrungen sein. Updates sind blockiert, der Umfang des Einbruchs ist unklar.",
-      "date": "2026-11-27T16:26:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Europas IT-Ausgaben: Server werden teurer, mehr Geld fließt in KI-Agenten",
-      "uri": "https://www.heise.de/news/Prognose-Europas-IT-Ausgaben-knacken-Marke-von-1-5-Billionen-US-Dollar-11541182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Laut jüngster Prognose von Gartner steigen Europas IT-Ausgaben 2027 um knapp zehn Prozent. Das Geschäft mit RZ-Equipment bleibt wachstumsstärkstes Segment.",
-      "date": "2026-11-27T16:02:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Zentralrat der Juden reagiert scharf auf Kritik von AfD-Chefin Weidel",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/zentralrat-der-juden-kritik-afd-100.html",
       "text": "Der Zentralrat der Juden positioniert sich seit Langem klar gegen die AfD. Parteichefin Weidel warf der Organisation nun vor, sie sei von der CDU \"fremdgesteuert\". Der Präsident des Zentralrats reagierte mit deutlichen Worten.",
@@ -989,13 +1003,6 @@
       "category": "Welt"
     },
     {
-      "title": "Remscheid: Verkehrspläne für Outlet - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbzdFVGpUM2ZlY3l0c1NiTDc2VGlxd0pHRU0xdjl4enZHcW95OGRTVi1Ga3BNcEJaaFFhelJHMll5UXo2U0xtblRBZ0ZrRS0zejBEdUdDNEQ3bEpIWmlHNXVIUTdaLThvLUtCUHljU3NKMk5ERXBzOThZV0x6bVV0OE1n?oc=5",
-      "text": "Remscheid: Verkehrspläne für Outlet  Radio RSG",
-      "date": "Thu, 26 Nov 2026 11:02:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Reallöhne sind im Sommer langsamer gewachsen",
       "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/loehne-wachstum-inflation-100.html",
       "text": "Beschäftigte in Deutschland haben im Schnitt etwas mehr Geld zur Verfügung: Im Sommer sind die Reallöhne weiter gestiegen. Abzüglich der Inflation bleibt ein Plus von 1,3 Prozent - das ist allerdings so wenig wie zuletzt Anfang 2025.",
@@ -1129,13 +1136,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Kirmes in Lüttringhausen kommt im Sommer 2027 zurück - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVWZGYm5TZjlDTWduYXh3UWNRTF9xdTlGcU5FZ2RjSFJZRnVIV1RpUmFYdWF1aU1RX3YzZ3ZoX3haT0k3QjJUdDRhQnotMDNsR3lQM2pkOUFESkl6MXZPdE9vRWpXUzlETC0wQ2YzS0JNZ0t0dXJWYkdsbzRLbE9kb3lOTktrT2s4YUZlYTE2dVhoTU9PMEZBaG5n?oc=5",
-      "text": "Kirmes in Lüttringhausen kommt im Sommer 2027 zurück  Radio RSG",
-      "date": "Wed, 25 Nov 2026 11:44:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Viele offene Fragen bei Chipkonzern Nvidia",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-offene-fragen-100.html",
       "text": "Jensen Huang steht wieder an der Spitze von Nvidia - und die Tech-Welt scheint wieder in Ordnung. Aber das kurzlebige Ausscheiden des Mitgründers hat Fragen aufgeworfen - und viele davon bleiben erst mal offen. Von Antje Sieb.",
@@ -1161,13 +1161,6 @@
       "uri": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlRXM1p0Z1JDcWdvRUNIZG5RTlFqRXktaFg2Z0J1LVZoX1hhVm5udWt2NDJRY3ZnOXRnbkZ2cVJ1YzBMTUpkNzlOQUpybEF6aHNSbVUzdjFZZnhCVEJ0bktCZ25xc0Utc1czd3cxdDJaZnYzSm1Nc1JzWmNGWlhScUdVNjd5amc?oc=5",
       "text": "BHC verpasst vorzeitigen Play-off-Einzug  Radio RSG",
       "date": "Wed, 25 Nov 2026 06:01:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Hackenberg wieder warm - Hasenberg weiter mit Problemen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ1RLSVQzLVUyYzdweV9lejY1aWdwbS1Fb1JnSEgxeXUzb0lSZEJ1enZQeFlpMVA4S2x0eVlBZW1MX2U2Rm55TkdNS2s0Uzl5Tkc1bXM1LURDakpSa19ROVhIYmhDSlYycWQyaXNLc0o5djQ4YjJ1TUNjQkFGYkliR2VaZDZmOXYwZG1RWG1rZTZiZFNSSXlmVQ?oc=5",
-      "text": "Hackenberg wieder warm - Hasenberg weiter mit Problemen  Radio RSG",
-      "date": "Wed, 25 Nov 2026 05:49:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1245,13 +1238,6 @@
       "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTG83YWJYWG9vTGZhMGo4OEJXeVRscFR6VGlLM2w2VlBVNUhyejRXR2hnRG51OG43eWJnaUhpYkN2Z0JyMUgwTWpfNmpYOUE5UmplZkM5cW91ZXhsOXJNdEEyZHBfbWVzRHFLbjQwbEpvN1dzdHprcTQ4dmRibEdNd3RrS3pxRjZVZndObUUtWUk2X1ZyRDVPOGYyMVJkODNic21feFJWcEhUcXhwUXh3UkNhNkpLb3FtTkoxTw?oc=5",
       "text": "Korruptionsprozess in Wuppertal: Top-Manager von Vaillant soll Schmiergeld aus China kassiert haben  RP Online",
       "date": "Mon, 23 Nov 2026 13:06:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Immer noch kein Stadtbaumkonzept in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWc3UVRTUS1jRDR6OWpPMEpIZFkzS2NFT1h4RjVudGIxNDhIZEtNRUhlUmtfYVFDY3QzcTdwTUMyZVRaWDhTd2ZseDEyaFhBX2JFeEhiRC1ySHhPa3pGU09HVzBLVTc5TG83V2diSzJ0UXBzM0ZBRE9uUXpldHA2bndiLVYyXzB3dGxVbEd3?oc=5",
-      "text": "Immer noch kein Stadtbaumkonzept in Remscheid  Radio RSG",
-      "date": "Mon, 23 Nov 2026 11:27:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1353,13 +1339,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Ab 18 Uhr, Riesenslalom der Männer",
-      "uri": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC85YTI1MTQyNC05YTZkLTQ1MWYtYmM3Yi05YWQwMWY1MTY4MjA",
-      "text": "Riesenslalom der Männer in Copper Mountain live im BR. Es kommentiert Tobias Barnerssoi.",
-      "date": "Thu, 12 Nov 2026 11:02:24 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Ab 16.30 Uhr, Slalom der Frauen",
       "uri": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8wNWJlMTJjNi00MTBlLTRiZGItYmI2Yy0wZmM5MzY1NGFiM2I",
       "text": "Slalom der Frauen in Killington. Es kommentiert Tobias Barnerssoi.",
@@ -1371,13 +1350,6 @@
       "uri": "https://www.sportschau.de/wintersport/zweierbob-der-frauen-und-viererbob-der-maenner,livestream-wintersport-bob-110.html",
       "text": "Die Läufe im Zweierbob der Frauen sowie im Viererbob der Männer aus Altenberg. Es kommentiert Eik Galley.",
       "date": "Thu, 12 Nov 2026 11:01:25 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Langlauf der Frauen",
-      "uri": "https://www.sportschau.de/wintersport/langlauf-der-maenner,livestream-langlauf-maenner-102.html",
-      "text": "Langlauf der Frauen in Ruka. Es kommentiert Jens Jörg Rieck.",
-      "date": "Thu, 12 Nov 2026 11:00:51 +0100",
       "category": "Sport"
     },
     {
@@ -1416,6 +1388,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Pendlerfrust bei der S7: Jeder zweite Triebwagen defekt. - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEFHeE5KM3NmMUFOT2Vldk5DaWM2bUtEbXdyTXoyRENDQkFTZmxKeEZSQWxIOGRKWnAxNVJ6dWxwUGxlc0FVaDY4d3dTcUlVdDg5Rkx5V0lsWko3Rk9RN1lPcHpPaXJPWFlOZmZKa3Y2WUZjOGYxX3Y2UkZHX3B6cnROSl9TNnI1YjNpM0htZVl3VGthcGww?oc=5",
+      "text": "Pendlerfrust bei der S7: Jeder zweite Triebwagen defekt.  WDR",
+      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
       "uri": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-kagan-soai-100.html",
       "text": "Die Forscher Henri Kagan und Kenso Soai haben ein grundlegendes Konzept der organischen Chemie entdeckt. Ihre Ergebnisse sind auch für die Entwicklung von Medikamenten wichtig. Von Veronika Simon.",
@@ -1444,11 +1423,32 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkVoUFdjTWdpT1JHQ1kzNjdLV1RlVUlOd0NMZ3kwNDV4X3psV2Q5NEg1YTJ4YUhHbGF5Q1djNFZBVEg5Ny1VZW1QZ2lnOU1ic0RxOUdwWEg5RXBXM2sxd3BGNGctcVR3N2p4cG85ODY1MUJGVnlHNDF5Q3RZR2Y1ZlVLLXBMX2F6YWc?oc=5",
+      "text": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen  WDR",
+      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Weitere Nachrichten zu Gesundheit und Medizin",
       "uri": "https://www.tagesschau.de/wissen/gesundheit",
       "text": "Tagesaktuelle Nachrichten zu Medizin, Gesundheit und Corona. Neue Studien, Experten-Meinungen und Hintergründe zu aktuellen Wissens-Themen.",
       "date": "Fri, 11 Sep 2026 11:08:28 +0200",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
+      "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Uwe Janssens, Deutsche Vereinigung für Intensiv- und Notfallmedizin, zu Investitionen in den Hitzeschutz",
