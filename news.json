@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-29T05:41:12.274991+00:00",
+  "updated": "2026-11-29T06:40:03.122167+00:00",
   "articles": [
+    {
+      "title": "Kommunalwahlen in Taiwan: Regierungspartei gewinnt dazu - scheitert aber in Taipeh",
+      "uri": "https://www.tagesschau.de/ausland/asien/taiwan-wahlen-122.html",
+      "text": "Zugewinne für die Regierungspartei - doch der größte Erfolg blieb ihr verwehrt. Bei den Kommunalwahlen in Taiwan konnte sie den Bürgermeisterposten in Taipeh nicht zurückgewinnen. Genau beobachtet wurde die Wahl in Peking. Von C. Kober.",
+      "date": "Sun, 29 Nov 2026 07:12:08 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Was die Wahl in Spanien entscheiden könnte",
+      "uri": "https://www.tagesschau.de/ausland/europa/spanien-parlamentswahl-116.html",
+      "text": "Die Parlamentswahl in Spanien scheint ein knappes Rennen zu werden. Wirtschaftswachstum, Wohnungsnot, Zugunglücke und Migration: Vier Themen, die die Wahl heute entscheiden könnten. Von Sebastian Kisters.",
+      "date": "Sun, 29 Nov 2026 07:04:05 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/colonia-dignidad-csu-bayern-100.html",
@@ -517,7 +531,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
       "text": "Dank starker US-Börsen am Black Friday kann auch der DAX seine Erholung fortsetzen. Nach einer tiefroten Vorwoche geht er am Ende versöhnlich ins Wochenende. Vor allem Technologie-Werte steigen.",
       "date": "Fri, 27 Nov 2026 18:30:38 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Signal blockiert Screenshots: Widerstand gegen KI-Überwachung im Betriebssystem",
@@ -553,13 +567,6 @@
       "text": "Samsung wagt einen neuen Anlauf bei Bildschirmen mit Mikro-LEDs. Zusammen mit Ams-Osram aus Österreich sollen die Kosten sinken.",
       "date": "2026-11-27T17:28:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Kommentar zu Schweitzers Rentenplänen: Die politische Irrfahrt geht weiter",
-      "uri": "https://www.tagesschau.de/kommentar/rentenplaene-schweitzer-100.html",
-      "text": "Die \"Rente mit 63\" ist eine Umverteilung von unten nach oben, meint Dagmar Pepping. Arbeitsminister Schweitzer hätte ihr ein Ende setzen müssen. Stattdessen geht die Irrfahrt weiter - und der Streit in der Koalition wohl ebenso.",
-      "date": "Fri, 27 Nov 2026 17:26:55 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Bundesnetzagentur plant Rumpfnetz für Krisenfälle",
@@ -1206,13 +1213,6 @@
       "category": "Welt"
     },
     {
-      "title": "WHO: Lebenserwartung in Kuba erstmals seit Beginn der Aufzeichnungen gesunken",
-      "uri": "https://www.tagesschau.de/ausland/amerika/kuba-lebenserwartungen-who-100.html",
-      "text": "Die Lebenserwartung in Kuba ist laut der WHO erstmals in der Geschichte gesunken, die Säuglingssterblichkeit hat sich mehr als verdoppelt. WHO-Chef Tedros macht dafür auch US-Sanktionen verantwortlich - und fordert deren sofortiges Ende.",
-      "date": "Wed, 25 Nov 2026 01:06:58 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Verhandlung in Remscheid: Schmiergeld-Prozess: Angeklagter sitzt seit März in Haft - RP Online",
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkRpOEdjSGY2NEl6TmtIeTFnX1diWlR3R2JITzJhakFYN3VFNkQ4UTgzSjB0dS1walJDS2N5NjBpcVQ0UlNlUDZZOGwtcUljX1ZuTk9ZaVJHWXc2ZWZ0NFZDdl9CZFJvREdwU0ZzVWdkLWhveGthRGEyazJUakVicDBDYkE2bG5TVWI2UFprVUtUV2ZzcGFKa0JFT0xKbHpJTEQxbF9Ic2swSkd5OEZvSWNDOA?oc=5",
       "text": "Verhandlung in Remscheid: Schmiergeld-Prozess: Angeklagter sitzt seit März in Haft  RP Online",
@@ -1253,13 +1253,6 @@
       "text": "Ungewöhnlich warme Winter, trockene Sommer - das hat auch Folgen für den Winterschlaf der Tiere. Igel, Siebenschläfer und Fledermäuse entwickeln dabei ganz unterschiedliche Strategien. Von Stefanie Peyk.",
       "date": "Mon, 23 Nov 2026 20:07:13 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Angriffe auf russische Schiffe: \"Das kann brandgefährlich für uns alle werden\"",
-      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-ostsee-libyen-100.html",
-      "text": "Die Angriffe auf russische Schiffe sind für die Ukraine ein Erfolg, sagt der Sicherheitsexperte Joachim Weber. Aber sie stellten auch eine Eskalation dar, die Russland zu Gegenmaßnahmen provozieren könnte. Ein Kalkül von Kiew?",
-      "date": "Mon, 23 Nov 2026 18:59:22 +0100",
-      "category": "Welt"
     },
     {
       "title": "KI-Pioniere streiten über die Risiken",
