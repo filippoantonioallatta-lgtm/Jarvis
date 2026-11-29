@@ -1,18 +1,81 @@
 {
-  "updated": "2026-11-29T16:29:06.471383+00:00",
+  "updated": "2026-11-29T17:29:26.807858+00:00",
   "articles": [
     {
-      "title": "Ab 19.30 Uhr live - NRW-Duell beim BVB",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193876/borussia-dortmund_bayer-leverkusen/liveticker",
-      "text": "Zum Abschluss des elften Spieltags empfängt Borussia Dortmund die Werkself aus Leverkusen.",
-      "date": "Sun, 29 Nov 2026 17:17:47 +0100",
+      "title": "Jetzt live: Havertz kontert Haaland - Arsenal trifft zum 1:1",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153478/arsenal-fc_manchester-city/liveticker",
+      "text": "Kann Arsenal davonziehen oder schließt Manchester City auf? In England treffen die beiden Top-Teams zum Titelduell aufeinander.",
+      "date": "Sun, 29 Nov 2026 18:11:21 +0100",
       "category": "Sport"
     },
     {
-      "title": "Ab 17.30 Uhr live - Hoffenheim empfängt den FC Augsburg",
+      "title": "Österrreich verbietet Smart Glasses in Schulen",
+      "uri": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Österreichs Bildungsminister verbannt Smart Glasses aus Schulen. Dort machen sie Probleme.",
+      "date": "2026-11-29T17:59:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Schuster bleibt Präsident des Zentralrats der Juden",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
+      "text": "Seit zwölf Jahren steht Josef Schuster an der Spitze des Zentralrats der Juden. Nun ist er für eine vierte Amtszeit wiedergewählt worden. Während der Antisemitismus zunimmt, wolle er bleiben - und nicht gehen, wenn es schwierig wird.",
+      "date": "Sun, 29 Nov 2026 17:56:34 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "E-Auto als Stromspeicher: VW-Tochter startet V2G-Angebot",
+      "uri": "https://www.heise.de/news/E-Auto-als-Stromspeicher-VW-Tochter-startet-V2G-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
+      "date": "2026-11-29T17:56:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Christoph Baumgartner schießt SC Freiburg von der Bundesliga-Spitze",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
+      "text": "Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
+      "date": "Sun, 29 Nov 2026 17:53:46 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
+      "uri": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
+      "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
+      "date": "Sun, 29 Nov 2026 17:41:03 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jetzt live - Augsburg führt, Hoffenheim nur noch zu zehnt",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193894/tsg-hoffenheim_fc-augsburg/liveticker",
-      "text": "In der Bundesliga trifft Hoffenheim auf Augsburg. Beide Teams befinden sich punktgleich im Tabellenmittelfeld.",
-      "date": "Sun, 29 Nov 2026 17:16:33 +0100",
+      "text": "Das geht sehr mäßig los für Hoffenheim: Augsburg führt mit 2:0, zudem kassierten die Gastgeber bereits einen Platzverweis. Tendenz: wird schwer.",
+      "date": "Sun, 29 Nov 2026 17:29:14 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Viererbob: Deutsche Dreifachführung zur Halbzeit",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sun, 29 Nov 2026 17:28:39 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Öberg siegt auch im Sprint - DSV-Frauen verpassen Top 10",
+      "uri": "https://www.sportschau.de/wintersport/biathlon/oeberg-siegt-auch-im-sprint-dsv-frauen-verpassen-top-10,sprint-frauen-kontiolahti-100.html",
+      "text": "Die deutschen Biathletinnen haben zum Abschluss des ersten Weltcup-Wochenendes eine Top-Platzierung klar verpasst.",
+      "date": "Sun, 29 Nov 2026 17:28:29 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Stuttgarts Handballer liefern Flensburg einen packenden Fight",
+      "uri": "https://www.sportschau.de/regional/swr/swr-stuttgarts-handballer-liefern-flensburg-einen-packenden-fight-100.html",
+      "text": "Am 14. Spieltag der Handball-Bundesliga hat der TVB Stuttgart eine Überraschung gegen die SG Flensburg-Handewitt nur knapp verpasst.",
+      "date": "Sun, 29 Nov 2026 17:27:12 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 19.30 Uhr live - Dortmund empfängt Leverkusen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193876/borussia-dortmund_bayer-leverkusen/liveticker",
+      "text": "Zum Abschluss des elften Spieltags empfängt Borussia Dortmund die Werkself aus Leverkusen.",
+      "date": "Sun, 29 Nov 2026 17:17:47 +0100",
       "category": "Sport"
     },
     {
@@ -37,18 +100,25 @@
       "category": "Sport"
     },
     {
-      "title": "Kölner Haie verlieren Rekord-Heimspiel",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-koelner-haie-verlieren-rekord-heimspiel-102.html",
-      "text": "Die Kölner Haie haben ihre kleine Siegesserie im dritten Heimspiel in Folge nicht fortführen können.",
-      "date": "Sun, 29 Nov 2026 17:04:26 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "X führt Jugendschutzfunktionen ein",
       "uri": "https://www.heise.de/news/X-fuehrt-Jugendschutzfunktionen-ein-11541830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "X versteht sich selbst zwar nicht als Ort für Teenager. Trotzdem will es sie auf der Plattform besser schützen.",
       "date": "2026-11-29T16:58:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Kölner Haie verlieren Rekord-Heimspiel",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-koelner-haie-verlieren-rekord-heimspiel-102.html",
+      "text": "Die Kölner Haie haben ihre kleine Siegesserie im dritten Heimspiel in Folge nicht fortführen können.",
+      "date": "Sun, 29 Nov 2026 16:56:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 0.15 Uhr live - DFB-Frauen in Argentinien zu Gast",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/fifa-freundschaft-frauen/ma12618224/argentinien_deutschland/liveticker",
+      "text": "Die Mannschaft von Christian Wück ist in der Nacht im argentinischen La Plata gefordert. Die DFB-Frauen beginnen in Südamerika die Vorbereitung auf die WM in Brasilien.",
+      "date": "Sun, 29 Nov 2026 16:53:15 +0100",
+      "category": "Sport"
     },
     {
       "title": "Magdeburgs Atik nicht zu halten - Cottbus unterliegt im Ostduell",
@@ -79,23 +149,9 @@
       "category": "Sport"
     },
     {
-      "title": "Schweizer beschließen per Volksabstimmung Böllerverbot",
-      "uri": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
-      "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
-      "date": "Sun, 29 Nov 2026 16:28:51 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Viererbob: Deutsche Dreifachführung zur Halbzeit",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 29 Nov 2026 16:26:01 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Jetzt live: Barcelona in A Coruna gefordert",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188188/deportivo-a-coruna_fc-barcelona/liveticker",
-      "text": "Nach Real Madrids Patzer könnte der FC Barcelona in Spanien weiter davonziehen. Voraussetzung: Ein Sieg im äußersten Nordwesten des Landes.",
+      "text": "Nach Real Madrids Patzer hatte der FC Barcelona die Chance in La Liga weiter davonziehen - und nutzt die Gelegenheit eindrucksvoll.",
       "date": "Sun, 29 Nov 2026 16:20:10 +0100",
       "category": "Sport"
     },
@@ -135,13 +191,6 @@
       "category": "Technik"
     },
     {
-      "title": "Leipzig trifft spät, Freiburg verpasst Tabellenführung",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193903/sc-freiburg_rb-leipzig/liveticker",
-      "text": "Der SC Freiburg kassiert gegen Leipzig den späten Ausgleich und verpasst die Tabellenführung.",
-      "date": "Sun, 29 Nov 2026 15:25:33 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Eigentor kostet Liverpool Sieg im Derby",
       "uri": "https://www.sportschau.de/fussball/premier-league/eigentor-kostet-liverpool-sieg-im-derby,spielbericht-everton-liverpool-100.html",
       "text": "Rückschlag für Florian Wirtz und den FC Liverpool: Nach zuvor drei Pflichtspielsiegen in Folge kamen die \"Reds\" beim FC Everton nur zu einem Remis.",
@@ -167,13 +216,6 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga2/fuerth-und-bielefeld-neutralisieren-sich,spielbericht-greuther-fuerth-arminia-bielefeld-114.html",
       "text": "Vom Zweitligaspiel Fürth gegen Bielefeld wird wenig in Erinnerung bleiben - außer vielleicht einer Choreographie.",
       "date": "Sun, 29 Nov 2026 15:20:31 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Biathlon: Nawrath und Strelow glänzen zum Abschluss",
-      "uri": "https://www.sportschau.de/wintersport/biathlon/nawrath-und-strelow-glaenzen-zum-abschluss,biathlon-sprint-maenner-108.html",
-      "text": "Deutschlands Biathleten haben im frostigen Kontiolahti auch im abschließenden Sprint über zehn Kilometer für sportliche Glanzlichter gesorgt. Philipp Nawrath und Justus Strelow liefen nur knapp am Siegerpodest vorbei.",
-      "date": "Sun, 29 Nov 2026 14:12:44 +0100",
       "category": "Sport"
     },
     {
@@ -212,9 +254,16 @@
       "category": "Technik"
     },
     {
-      "title": "Jetzt live - Wehen Wiesbaden führt gegen Meppen",
+      "title": "Jetzt live - Meppen gleicht aus bei Wehen Wiesbaden",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242641/sv-wehen-wiesbaden_sv-meppen/liveticker",
       "text": "In der 3. Liga tritt Meppen bei Wehen Wiesbaden an.",
+      "date": "Sun, 29 Nov 2026 13:11:57 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 19.30 Uhr live - Regensburg im Bayern-Duell gegen Ingolstadt",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242659/fc-ingolstadt-04_jahn-regensburg/liveticker",
+      "text": "Regensburg hat an diesem Wochenende einen vergleichsweise kurzen Anfahrtsweg. Es geht zum bayerischen Rivalen nach Ingolstadt.",
       "date": "Sun, 29 Nov 2026 13:11:57 +0100",
       "category": "Sport"
     },
@@ -233,13 +282,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Bidirektionales Laden: VW-Tochter Elli startet Rückspeise-Angebot",
-      "uri": "https://www.heise.de/news/Bidirektionales-Laden-VW-Tochter-Elli-startet-Rueckspeise-Angebot-11541776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Für knapp 2000 Euro verkauft Elli künftig eine DC-Wallbox für VW, Cupra und Škoda. Ein Ansteckbonus von bis zu 720 Euro im Jahr soll die Stromkosten senken.",
-      "date": "2026-11-29T12:19:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Kliniken schränken zunehmend smarte Kamerabrillen ein",
       "uri": "https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Immer mehr Kliniken und Praxen untersagen smarte Kamerabrillen wie die Ray-Ban Meta aus Datenschutzgründen – mit Ausnahmen.",
@@ -254,17 +296,17 @@
       "category": "Technik"
     },
     {
-      "title": "17 Uhr Formel 1 live: Russell will Prestigesieg in Katar",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/motorsport/formel-1/co7103/katar-grand-prix/ma11135877/liveticker-list",
-      "text": "Im vorletzten Rennen der Saison startet George Russell in Katar von der Pole Position. Der Brite hat allerdings Antioneli und Co. im Nacken.",
-      "date": "Sun, 29 Nov 2026 11:44:36 +0100",
+      "title": "18 Uhr Handball live: Magdeburg empfängt Eisenach",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12190783/sc-magdeburg_thsv-eisenach/liveticker",
+      "text": "Mehr Favoritenstatus geht kaum: Der SC Magdeburg empfängt in der Handball-Bundesliga den ThSV Eisenach. Den Gastgebern winkt der Sprung an die Tabellenspitze.",
+      "date": "Sun, 29 Nov 2026 11:49:23 +0100",
       "category": "Sport"
     },
     {
-      "title": "17.30 Uhr live: Showdown zwischen Arsenal und City",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153478/arsenal-fc_manchester-city/liveticker",
-      "text": "Kann Arsenal davonziehen oder schließt Manchester City auf? In England treffen die beiden Top-Teams zum ultimativen Titelduell aufeinander.",
-      "date": "Sun, 29 Nov 2026 11:43:27 +0100",
+      "title": "17 Uhr Formel 1 live: Russell will Prestigesieg in Katar",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/motorsport/formel-1/co7103/katar-grand-prix/ma11135877/liveticker-list",
+      "text": "Im vorletzten Rennen der Saison startet George Russell in Katar von der Pole Position. Der Brite hat allerdings Antonelli und Co. im Nacken.",
+      "date": "Sun, 29 Nov 2026 11:44:36 +0100",
       "category": "Sport"
     },
     {
@@ -380,13 +422,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Böse von Alavès überrascht: Real Madrid diesmal für Teilzeitarbeit bestraft",
-      "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/real-madrid-diesmal-fuer-teilzeitarbeit-bestraft,spielbericht-real-madrid-cd-alaves-100.html",
-      "text": "Nach zehn Pflichtspielsiegen in Serie hat Real Madrid im Titelkampf von La Liga einen herben Rückschlag kassiert. Gegen Alavés wurden die Teilzeitarbeiter bestraft.",
-      "date": "Sat, 28 Nov 2026 23:53:05 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "New York feiert 100. Thanksgiving-Parade nach",
       "uri": "https://www.tagesschau.de/ausland/thanksgiving-parade-new-york-100.html",
       "text": "Die Thanksgiving-Parade in New York gehört zum US-Fest wie der Truthahn. Doch ausgerechnet beim 100-Jahr-Jubiläum konnten die berühmten Ballonfiguren wegen eines Sturms nicht aufsteigen - nun wurde der Umzug nachgeholt.",
@@ -485,6 +520,13 @@
       "category": "Technik"
     },
     {
+      "title": "\"Gut, dass wir das erleben\" - DFB-Frauen in Argentinien gefordert",
+      "uri": "https://www.sportschau.de/regional/ndr/gut-dass-wir-erleben-dfb-frauen-in-argentinien-gefordert,dfb-frauen-358.html",
+      "text": "Nach einigen Trainingseinheiten in Brasilien tritt das Team von Bundestrainer Christian Wück in der Nacht zu Montag gegen Argentinien an.",
+      "date": "Sat, 28 Nov 2026 16:31:12 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Google Fitbit Edge im Test: Fitness-Tracker mit EKG und Google Maps",
       "uri": "https://www.heise.de/bestenlisten/testbericht/google-fitbit-edge-im-test-fitness-tracker-mit-ekg-und-google-maps/3jds70d?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Kompakt, leicht und mit EKG: Mit dem Fitbit Edge bringt Google endlich den Nachfolger des Charge 6 – für alle, die ein Display wollen.",
@@ -531,7 +573,7 @@
       "uri": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
       "text": "Das BSW berät in Dresden an diesem Wochenende über seinen künftigen Kurs. Der Streit um den Umgang mit der AfD droht die Partei zu entzweien. BSW-Chef de Masi wirbt für mehr Spielraum bei der Zusammenarbeit.",
       "date": "Sat, 28 Nov 2026 13:20:29 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Datenleak zeigt Ausmaß russischer Verluste im Krieg gegen die Ukraine",
@@ -653,13 +695,6 @@
       "category": "Technik"
     },
     {
-      "title": "c't 3003 baut Fernseher mit KI-Agent um: Tizen wird zu „Apple TV“",
-      "uri": "https://www.heise.de/news/c-t-3003-baut-Fernseher-mit-KI-Agent-um-Tizen-wird-zu-Apple-TV-11541121.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Schnell und einfach: Wir haben mit einem KI-Agenten die komplette Bedienoberfläche eines Samsung-TVs umgebaut – und Werbung und Tracker entfernt.",
-      "date": "2026-11-27T19:02:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Marktbericht: Schnäppchenjagd an der Börse",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-176.html",
       "text": "Dank starker US-Börsen am Black Friday kann auch der DAX seine Erholung fortsetzen. Nach einer tiefroten Vorwoche geht er am Ende versöhnlich ins Wochenende. Vor allem Technologie-Werte steigen.",
@@ -728,6 +763,13 @@
       "text": "Der KI-Konzern Anthropic ging mit großen Erwartungen an die Börse. Der Start der Aktie in New York verlief spektakulär. Doch nach einer Woche fällt die Bilanz alles andere als rosig aus.",
       "date": "Fri, 27 Nov 2026 14:44:03 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Tages-Update am Freitag",
+      "uri": "https://www.sportschau.de/podcasts/sportschau-update/tages-update-am-freitag,audio-tages-update-am-freitag-244.html",
+      "text": "Deutscher Doppelsieg im Monobob, aber durchwachsene Ergebnisse im Langlauf +++ Hase und Volodin sichern sich mit sechs Punkten Vorsprung den ersten Platz im Eiskunstlauf +++ Bitteres Davis-Cup-Aus: Deutschland scheitert mit Zverev im Viertelfinale an Großbritannien.",
+      "date": "Fri, 27 Nov 2026 14:42:17 +0100",
+      "category": "Sport"
     },
     {
       "title": "Serbiens Studenten nominieren Professor als Staatsoberhaupt",
@@ -905,13 +947,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Wenig Tore, viele Punkte: FC Arsenal ist Weltmeister in der Effizienz",
-      "uri": "https://www.sportschau.de/fussball/premier-league/fc-arsenal-weltmeister-in-der-effizienz,premier-league-vorbericht-fc-arsenal-100.html",
-      "text": "Erling Halaand hat allein so viele Saisontore wie die drei besten Schützen des FC Arsenal zusammen. Trotzdem sind die Gunners vor dem Duell mit Manchester City schon weit enteilt.",
-      "date": "Thu, 26 Nov 2026 21:31:42 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wirtschaft vor acht vom 26.11.2026",
       "uri": "https://www.tagesschau.de/video/video-1690646.html",
       "text": "Wirtschaft vor acht vom 26.11.2026",
@@ -1022,13 +1057,6 @@
       "text": "Frostwarnung gilt für die Stadt Düsseldorf, die Stadt Remscheid und weitere Gebiete  tixio - Nachrichten",
       "date": "Thu, 26 Nov 2026 10:45:37 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "SPD reagiert verhalten auf CDU-Vorstoß zur Rente",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/rente-diskussion-104.html",
-      "text": "Überzeugt der neue Vorschlag zur \"Rente mit 63\" aus der Union die SPD? Erste Reaktionen von den Sozialdemokraten deuten nicht auf eine Einigung hin. Die Union fordert dagegen, \"die ausgestreckte Hand zu ergreifen\".",
-      "date": "Thu, 26 Nov 2026 11:41:10 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Terrorverdacht - zwei Iraker in Köln und Heidelberg festgenommen",
@@ -1164,27 +1192,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Öberg auch im Sprint nicht zu schlagen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co1212/kontiolahti/ma11978510/liveticker-list",
-      "text": "Für die Biathletinnen geht das erste Weltcup-Wochenende mit einem Sprint zu Ende. Gelingt den DSV-Athletinnen ein gelungener Abschluss in Kontiolahti?",
-      "date": "Tue, 24 Nov 2026 16:48:19 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Slalom der Frauen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co3813/killington/ma12539430/liveticker-list",
-      "text": "Am Sonntag steht das nächste Slalom-Rennen an. Emma Aicher und Co. sind in Killington gefragt.",
-      "date": "Tue, 24 Nov 2026 16:48:19 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 18 Uhr: Riesenslalom der Männer",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co2471/copper-mountain/ma12539436/liveticker-list",
-      "text": "Der zweite Riesenslalom der Saison findet in Copper Mountain statt. Können das DSV-Team rund um Fabian Gratz wieder aufzeigen?",
-      "date": "Tue, 24 Nov 2026 16:48:19 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
       "uri": "https://www.tagesschau.de/wissen/weltraum/drei-supermonde-hintereinander-100.html",
       "text": "Heute geht es los: Bei drei Vollmonden - im November, Dezember und Januar - wird der Mond der Erde besonders nahe sein. Das macht sie zu sogenannten Supermonden. Was genau steckt dahinter? Von Heike Westram.",
@@ -1318,13 +1325,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Livestream: Wintersport im Ersten",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-108.html",
-      "text": "Der Wintersport im Ersten unter anderem mit Biathlon, Skispringen und Ski Alpin.",
-      "date": "Mon, 16 Nov 2026 11:45:51 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Illegale Drogen in Vapes - \"Baller-Liquids\" gefährden Jugendliche",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html",
       "text": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft. Doch ihr schneller Rausch kann lebensbedrohlich sein. Von Jenny Witt.",
@@ -1332,14 +1332,14 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Ab 18 Uhr: Riesenslalom der Männer",
+      "title": "Jetzt live: Riesenslalom der Männer",
       "uri": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC85YTI1MTQyNC05YTZkLTQ1MWYtYmM3Yi05YWQwMWY1MTY4MjA",
       "text": "Riesenslalom der Männer in Copper Mountain live im BR. Es kommentiert Tobias Barnerssoi.",
       "date": "Thu, 12 Nov 2026 11:02:24 +0100",
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Slalom der Frauen",
+      "title": "Live ab 19.55 Uhr - Slalom der Frauen 2. Lauf",
       "uri": "https://www.ardmediathek.de/video/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8wNWJlMTJjNi00MTBlLTRiZGItYmI2Yy0wZmM5MzY1NGFiM2I",
       "text": "Slalom der Frauen in Killington. Es kommentiert Tobias Barnerssoi.",
       "date": "Thu, 12 Nov 2026 11:01:58 +0100",
