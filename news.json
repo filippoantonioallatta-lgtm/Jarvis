@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-29T00:27:13.289635+00:00",
+  "updated": "2026-11-29T01:57:55.437187+00:00",
   "articles": [
+    {
+      "title": "Israel: Netanjahu verhandelt mit Eisenkot über Koalition",
+      "uri": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html",
+      "text": "In Israel wird um eine Regierung gerungen. Nun hat Ministerpräsident Netanjahu seinem Rivalen Eisenkot angeboten, dass er bei einer Rotation als Erster das Amt des Regierungschefs übernehmen könne. Heute wollen sich die beiden Politiker treffen.",
+      "date": "Sun, 29 Nov 2026 02:43:27 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Erdbeben verursacht Schäden im Großraum Los Angeles",
+      "uri": "https://www.tagesschau.de/ausland/amerika/kalifornien-erdbeben-102.html",
+      "text": "Verzögerungen am Flughafen, zerbrochene Scheiben: Ein Erdbeben der Stärke 5.0 hat Kalifornien erschüttert. Die Behörden verzeichneten Dutzende kleine Nachbeben.",
+      "date": "Sun, 29 Nov 2026 02:42:59 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Handtuch fliegt früh - Kabayel verteidigt WM-Titel im Schwergewicht",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-handtuch-fliegt-frueh-kabayel-verteidigt-wm-titel-im-schwergewicht-100.html",
@@ -307,7 +321,7 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/ski-saison-deutschland-100.html",
       "text": "Es ist ausreichend Schnee gefallen, es ist kalt genug und das Wetter spielt auch mit: In Deutschland hat Ski-Saison begonnen - in Bayern, im Sauerland und im Schwarzwald. Wintersportler müssen allerdings wieder tiefer in die Tasche greifen.",
       "date": "Sat, 28 Nov 2026 13:48:02 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
@@ -615,7 +629,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/zentralrat-der-juden-kritik-afd-100.html",
       "text": "Der Zentralrat der Juden positioniert sich seit Langem klar gegen die AfD. Parteichefin Weidel warf der Organisation nun vor, sie sei von der CDU \"fremdgesteuert\". Der Präsident des Zentralrats reagierte mit deutlichen Worten.",
       "date": "Fri, 27 Nov 2026 15:13:55 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "KI-Update kompakt: Anthropic Siren, AMPEL, Mathe-Beweise, Skizzenbuch",
@@ -1042,7 +1056,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/eu-haushalt-digitalsteuer-100.html",
       "text": "Die Staats- und Regierungschefs der 27 EU-Länder beraten bei einem Sondergipfel in Brüssel über den langfristigen EU-Haushalt. Dabei geht es auch um mögliche neue Einnahmequellen wie etwa eine Digitalsteuer. Von C. Feld.",
       "date": "Thu, 26 Nov 2026 05:00:53 +0100",
-      "category": "Welt"
+      "category": "Wirtschaft"
     },
     {
       "title": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
@@ -1192,6 +1206,13 @@
       "category": "Welt"
     },
     {
+      "title": "Verhandlung in Remscheid: Schmiergeld-Prozess: Angeklagter sitzt seit März in Haft - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkRpOEdjSGY2NEl6TmtIeTFnX1diWlR3R2JITzJhakFYN3VFNkQ4UTgzSjB0dS1walJDS2N5NjBpcVQ0UlNlUDZZOGwtcUljX1ZuTk9ZaVJHWXc2ZWZ0NFZDdl9CZFJvREdwU0ZzVWdkLWhveGthRGEyazJUakVicDBDYkE2bG5TVWI2UFprVUtUV2ZzcGFKa0JFT0xKbHpJTEQxbF9Ic2swSkd5OEZvSWNDOA?oc=5",
+      "text": "Verhandlung in Remscheid: Schmiergeld-Prozess: Angeklagter sitzt seit März in Haft  RP Online",
+      "date": "Tue, 24 Nov 2026 16:59:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Steuerzahlerbund kritisiert Remscheider Bewohnerparkausweise - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFhDekItNUlNTDZDUHF6T2JXWjhJS0poZ3BYdktmdWRrX3NEQWpJdmt6em5xYmt1U0EzWVVZc201Qm5WWXYtbDAwMWx3NjVVZkh4bkNOX2R0YlVWcEoyTFVndVN6bTJBZ2szYmdvQlJvME5kYk1wdnFTbnNJZWNwVlMtNWpvLUhVNFJrbXpMYUpNamJFMzJ0Yko2QTZ5YzNGa0E?oc=5",
       "text": "Steuerzahlerbund kritisiert Remscheider Bewohnerparkausweise  Radio RSG",
@@ -1290,13 +1311,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Krieg gegen die Ukraine: Tote nach Angriff auf Mehrfamilienhaus",
-      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-wohnhaeuser-104.html",
-      "text": "Das russische Militär geht weiter unvermindert gegen die Zivilbevölkerung in der Ukraine vor. Mindestens zehn Menschen wurden getötet, als in der Nacht zu Sonntag ein Wohnhaus in der Region Kiew angegriffen wurde.",
-      "date": "Mon, 23 Nov 2026 05:43:07 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Sonde \"BepiColombo\" erreicht Merkur-Umlaufbahn",
       "uri": "https://www.tagesschau.de/wissen/weltraum/merkur-sonde-esa-100.html",
       "text": "Zehn Milliarden Kilometer hat \"BepiColombo\" zurückgelegt und ist endlich am Ziel angekommen: dem Merkur. Jetzt beginnt die eigentliche Arbeit der 1,7 Milliarden Euro teuren europäisch-japanischen Weltraummission.",
@@ -1308,13 +1322,6 @@
       "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWx1R0hPWVBHbTdlVUdfMlYxUDZRNklqWnpIVElwTmVFd2JxRG1CLUlrZUtnQm1TUVBxUGxFUHF1QVNWMGNMaGJxdVVqeFREN1VKbXBlZEJfM3hZb2pWSFFyWUhnUHlOWHF6M2pvWTF4SEdPZHVKcnFvYjlzU1VMYWFySTBFc3laTzdaWmxCYVJPODlGaTlIZlJ3ZUNxNWJVenBzcmJZLV9oeWhjbnNSeU9RcDRnbWN5VXZzZkVwbWUwZw?oc=5",
       "text": "Weihnachtsbasar: Wenn plötzlich alle in den Knast wollen  RGA",
       "date": "Sat, 21 Nov 2026 11:47:12 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Sport am Wochenende - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyVmZ2VmZWSTI1S0lfT3dKWTlRMFllY2lERXVQU0RkREt5clFINDZTdEdwTTJlVzJ2WW1oRDZlUWhZVWd0Y3NsUmMwVkxBbkY0YWpaTl9mVS02WDZQQWFzY2p6Wm9lMDY0UFU4?oc=5",
-      "text": "Sport am Wochenende  Radio RSG",
-      "date": "Fri, 20 Nov 2026 16:27:00 GMT",
       "category": "Remscheid"
     },
     {
