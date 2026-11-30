@@ -25,58 +25,42 @@ jobs:
 
         run: |
           python3 - <<'PY'
-          import os
-          import csv
-          import json
-          import math
-          import time
-          import io
-          import zipfile
-          import urllib.request
-          import urllib.error
-          import subprocess
-
-          account = os.environ["CF_ACCOUNT"]
-          database = os.environ["CF_DATABASE"]
-          token = os.environ["CF_TOKEN"]
+          import os, csv, io, json, math, time, zipfile, subprocess
+          import urllib.request, urllib.error
+          from datetime import datetime, timezone
 
           api = (
-              f"https://api.cloudflare.com/client/v4/"
-              f"accounts/{account}/d1/database/{database}/query"
+              'https://api.cloudflare.com/client/v4/accounts/'
+              + os.environ['CF_ACCOUNT']
+              + '/d1/database/'
+              + os.environ['CF_DATABASE']
+              + '/query'
           )
 
           def query(sql):
-              request = urllib.request.Request(
-                  api,
-                  data=json.dumps({"sql": sql}).encode(),
+              req = urllib.request.Request(
+                  api, method='POST',
+                  data=json.dumps({'sql': sql}).encode(),
                   headers={
-                      "Authorization": f"Bearer {token}",
-                      "Content-Type": "application/json"
-                  },
-                  method="POST"
+                      'Authorization': 'Bearer ' + os.environ['CF_TOKEN'],
+                      'Content-Type': 'application/json'
+                  }
               )
 
               for attempt in range(5):
                   try:
-                      with urllib.request.urlopen(
-                          request, timeout=60
-                      ) as response:
-                          result = json.load(response)
+                      with urllib.request.urlopen(req, timeout=60) as response:
+                          data = json.load(response)
 
-                      if not result.get("success"):
-                          raise RuntimeError(result)
+                      if not data['success'] or not all(
+                          r['success'] for r in data['result']
+                      ):
+                          raise RuntimeError(data)
 
-                      for item in result.get("result", []):
-                          if not item.get("success"):
-                              raise RuntimeError(item)
-
-                      return result
+                      return data['result'][0]['results']
 
                   except urllib.error.HTTPError as error:
-                      print(
-                          error.read().decode(),
-                          flush=True
-                      )
+                      print(error.read().decode(), flush=True)
 
                       if error.code not in (
                           429, 500, 502, 503, 504
@@ -85,131 +69,155 @@ jobs:
 
                       time.sleep(2 ** attempt)
 
-          query("""
-              CREATE TABLE IF NOT EXISTS trading_history (
-                  timestamp INTEGER PRIMARY KEY,
-                  open REAL NOT NULL,
-                  high REAL NOT NULL,
-                  low REAL NOT NULL,
-                  close REAL NOT NULL,
-                  volume REAL NOT NULL,
-                  trades INTEGER NOT NULL
-              )
-          """)
-
-          for quarter in ["2026Q1", "2026Q2", "2026Q3"]:
-
-              filename = f"Kraken_OHLCVT_{quarter}.zip"
-
-              url = (
-                  "https://assets.kraken.com/"
-                  "marketing/institutions/" + filename
+          def epoch(value):
+              return int(
+                  datetime.fromisoformat(value)
+                  .replace(tzinfo=timezone.utc)
+                  .timestamp()
               )
 
-              print(f"Download: {quarter}", flush=True)
+          def main():
+              query('''
+                  CREATE TABLE IF NOT EXISTS kraken_btc_eur_5m (
+                      timestamp INTEGER PRIMARY KEY,
+                      open REAL NOT NULL,
+                      high REAL NOT NULL,
+                      low REAL NOT NULL,
+                      close REAL NOT NULL,
+                      volume REAL NOT NULL,
+                      trades INTEGER NOT NULL
+                  )
+              ''')
 
-              subprocess.run([
-                  "curl", "--fail", "--location",
-                  "--retry", "5",
-                  "--output", filename, url
-              ], check=True)
+              expected = [
+                  'timestamp', 'open', 'high',
+                  'low', 'close', 'volume', 'trades'
+              ]
 
-              with zipfile.ZipFile(filename) as archive:
+              schema = query(
+                  'PRAGMA table_info(kraken_btc_eur_5m)'
+              )
 
-                  matches = [
-                      name for name in archive.namelist()
-                      if os.path.basename(name).upper()
-                      == "XBTEUR_5.CSV"
-                  ]
+              if [r['name'] for r in schema] != expected or schema[0]['pk'] != 1:
+                  raise RuntimeError('Unerwartete Tabellenstruktur')
 
-                  if len(matches) != 1:
-                      raise RuntimeError(
-                          f"CSV nicht eindeutig: {matches}"
-                      )
+              print('Tabellenstruktur korrekt', flush=True)
 
-                  print(f"Datei: {matches[0]}", flush=True)
+              prefix = (
+                  'INSERT OR IGNORE INTO kraken_btc_eur_5m VALUES '
+              )
+
+              for quarter, start, end in [
+                  ('2026Q1', '2026-01-01', '2026-04-01'),
+                  ('2026Q2', '2026-04-01', '2026-07-01'),
+                  ('2026Q3', '2026-07-01', '2026-10-01')
+              ]:
+
+                  filename = f'Kraken_OHLCVT_{quarter}.zip'
+
+                  url = (
+                      'https://assets.kraken.com/'
+                      'marketing/institutions/' + filename
+                  )
+
+                  print(f'Download: {quarter}', flush=True)
+
+                  subprocess.run([
+                      'curl', '-fsSL',
+                      '--retry', '5',
+                      '-o', filename, url
+                  ], check=True)
 
                   rows = []
                   total = 0
 
-                  def save_batch():
-                      if not rows:
-                          return
+                  with zipfile.ZipFile(filename) as archive:
 
-                      sql = (
-                          "INSERT OR IGNORE INTO trading_history "
-                          "(timestamp, open, high, low, close, "
-                          "volume, trades) VALUES "
-                          + ",".join(rows)
-                      )
+                      matches = [
+                          n for n in archive.namelist()
+                          if os.path.basename(n).upper()
+                          == 'XBTEUR_5.CSV'
+                      ]
 
-                      query(sql)
-                      rows.clear()
-
-                  with archive.open(matches[0]) as source:
-                      reader = csv.reader(
-                          io.TextIOWrapper(
-                              source, encoding="utf-8-sig"
-                          )
-                      )
-
-                      for row in reader:
-                          if not row:
-                              continue
-
-                          if len(row) != 7:
-                              raise ValueError(
-                                  "Ungueltige CSV-Zeile"
-                              )
-
-                          timestamp = int(row[0]) * 1000
-                          prices = [
-                              float(x) for x in row[1:6]
-                          ]
-                          trades = int(row[6])
-
-                          if not all(
-                              math.isfinite(x) for x in prices
-                          ):
-                              raise ValueError(
-                                  "Ungueltige Kursdaten"
-                              )
-
-                          values = [
-                              timestamp, *prices, trades
-                          ]
-
-                          rows.append(
-                              "(" + ",".join(map(str, values)) + ")"
+                      if len(matches) != 1:
+                          raise RuntimeError(
+                              f'CSV nicht eindeutig: {matches}'
                           )
 
-                          total += 1
+                      with archive.open(matches[0]) as source:
+                          reader = csv.reader(
+                              io.TextIOWrapper(
+                                  source, encoding='utf-8-sig'
+                              )
+                          )
 
-                          if len(rows) >= 50:
-                              save_batch()
+                          for row in reader:
+                              if not row:
+                                  continue
 
-                          if total % 1000 == 0:
-                              print(
-                                  f"{total} Datensaetze verarbeitet",
-                                  flush=True
+                              ts = int(row[0])
+
+                              if not epoch(start) <= ts < epoch(end):
+                                  continue
+
+                              prices = [
+                                  float(x) for x in row[1:6]
+                              ]
+
+                              if len(row) != 7 or not all(
+                                  math.isfinite(x) for x in prices
+                              ):
+                                  raise ValueError('Ungueltige CSV-Zeile')
+
+                              values = [
+                                  ts * 1000,
+                                  *prices,
+                                  int(row[6])
+                              ]
+
+                              rows.append(
+                                  '(' + ','.join(map(str, values)) + ')'
                               )
 
-                      save_batch()
+                              total += 1
+
+                              if len(rows) == 100:
+                                  query(prefix + ','.join(rows))
+                                  rows.clear()
+
+                              if total % 1000 == 0:
+                                  print(
+                                      quarter, total,
+                                      'Datensaetze verarbeitet',
+                                      flush=True
+                                  )
+
+                          if rows:
+                              query(prefix + ','.join(rows))
+
+                  os.remove(filename)
+
+                  if total == 0:
+                      raise RuntimeError(
+                          f'Keine Daten fuer {quarter}'
+                      )
 
                   print(
-                      f"{quarter}: {total} Datensaetze",
+                      quarter, total,
+                      'Datensaetze verarbeitet',
                       flush=True
                   )
 
-              os.remove(filename)
+              result = query('''
+                  SELECT COUNT(*) AS anzahl,
+                  MIN(timestamp) AS erster,
+                  MAX(timestamp) AS letzter
+                  FROM kraken_btc_eur_5m
+              ''')
 
-          result = query("""
-              SELECT COUNT(*) AS anzahl,
-              MIN(timestamp) AS erster,
-              MAX(timestamp) AS letzter
-              FROM trading_history
-          """)
+              print(result, flush=True)
+              print('IMPORT ABGESCHLOSSEN', flush=True)
 
-          print(json.dumps(result, indent=2))
-          print("IMPORT ABGESCHLOSSEN")
+          if __name__ == '__main__':
+              main()
           PY
