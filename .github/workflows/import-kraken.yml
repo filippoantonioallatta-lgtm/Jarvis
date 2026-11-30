@@ -1,8 +1,9 @@
-
 name: JARVIS Kraken Datenimport
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
 
 permissions:
   contents: read
@@ -17,7 +18,7 @@ jobs:
     timeout-minutes: 90
 
     steps:
-      - name: Historische Kursdaten importieren
+      - name: Alle EUR-Kursdaten importieren
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -25,9 +26,13 @@ jobs:
 
         run: |
           python3 - <<'PY'
-          import os, csv, io, json, math, time, zipfile, subprocess
+          import os, csv, io, json, math, time
+          import zipfile, subprocess, re
           import urllib.request, urllib.error
           from datetime import datetime, timezone
+
+          DAILY_LIMIT = 20000
+          BATCH_SIZE = 100
 
           api = (
               'https://api.cloudflare.com/client/v4/accounts/'
@@ -36,6 +41,9 @@ jobs:
               + os.environ['CF_DATABASE']
               + '/query'
           )
+
+          def quote(value):
+              return "'" + str(value).replace("'", "''") + "'"
 
           def query(sql):
               req = urllib.request.Request(
@@ -57,7 +65,7 @@ jobs:
                       ):
                           raise RuntimeError(data)
 
-                      return data['result'][0]['results']
+                      return data['result'][0].get('results', [])
 
                   except urllib.error.HTTPError as error:
                       print(error.read().decode(), flush=True)
@@ -69,6 +77,11 @@ jobs:
 
                       time.sleep(2 ** attempt)
 
+                  except urllib.error.URLError:
+                      if attempt == 4:
+                          raise
+                      time.sleep(2 ** attempt)
+
           def epoch(value):
               return int(
                   datetime.fromisoformat(value)
@@ -76,42 +89,96 @@ jobs:
                   .timestamp()
               )
 
+          def today():
+              return datetime.now(timezone.utc).date().isoformat()
+
+          def checkpoint(key, line, done):
+              query(
+                  'INSERT INTO kraken_import_progress '
+                  '(file, line, done) VALUES ('
+                  + quote(key) + ','
+                  + str(line) + ','
+                  + str(done) + ') '
+                  'ON CONFLICT(file) DO UPDATE SET '
+                  'line=excluded.line, done=excluded.done'
+              )
+
+          def save(rows, key, line):
+              query(
+                  'INSERT OR IGNORE INTO trading_candles '
+                  '(pair,timeframe,timestamp,open,high,low,'
+                  'close,volume,trades) VALUES '
+                  + ','.join(rows)
+              )
+              checkpoint(key, line, 0)
+
           def main():
+
               query('''
-                  CREATE TABLE IF NOT EXISTS kraken_btc_eur_5m (
-                      timestamp INTEGER PRIMARY KEY,
+                  CREATE TABLE IF NOT EXISTS trading_candles (
+                      pair TEXT NOT NULL,
+                      timeframe INTEGER NOT NULL,
+                      timestamp INTEGER NOT NULL,
                       open REAL NOT NULL,
                       high REAL NOT NULL,
                       low REAL NOT NULL,
                       close REAL NOT NULL,
                       volume REAL NOT NULL,
-                      trades INTEGER NOT NULL
+                      trades INTEGER,
+                      PRIMARY KEY (pair, timeframe, timestamp)
                   )
               ''')
 
-              expected = [
-                  'timestamp', 'open', 'high',
-                  'low', 'close', 'volume', 'trades'
-              ]
+              query('''
+                  CREATE TABLE IF NOT EXISTS kraken_import_progress (
+                      file TEXT PRIMARY KEY,
+                      line INTEGER NOT NULL DEFAULT 0,
+                      done INTEGER NOT NULL DEFAULT 0
+                  )
+              ''')
 
-              schema = query(
-                  'PRAGMA table_info(kraken_btc_eur_5m)'
+              query('''
+                  CREATE TABLE IF NOT EXISTS kraken_import_days (
+                      day TEXT PRIMARY KEY
+                  )
+              ''')
+
+              day = today()
+
+              claim = query(
+                  'INSERT OR IGNORE INTO kraken_import_days '
+                  '(day) VALUES (' + quote(day) + ') RETURNING day'
               )
 
-              if [r['name'] for r in schema] != expected or schema[0]['pk'] != 1:
-                  raise RuntimeError('Unerwartete Tabellenstruktur')
+              if not claim:
+                  print('Tagesimport bereits gestartet.', flush=True)
+                  return
 
-              print('Tabellenstruktur korrekt', flush=True)
+              progress = {
+                  r['file']: r
+                  for r in query(
+                      'SELECT file,line,done FROM kraken_import_progress'
+                  )
+              }
 
-              prefix = (
-                  'INSERT OR IGNORE INTO kraken_btc_eur_5m VALUES '
-              )
+              remaining = DAILY_LIMIT
 
-              for quarter, start, end in [
+              quarters = [
                   ('2026Q1', '2026-01-01', '2026-04-01'),
                   ('2026Q2', '2026-04-01', '2026-07-01'),
                   ('2026Q3', '2026-07-01', '2026-10-01')
-              ]:
+              ]
+
+              priority = [
+                  'ETH', 'SOL', 'XRP', 'ADA',
+                  'DOGE', 'DOT', 'LINK', 'AVAX',
+                  'LTC', 'BNB'
+              ]
+
+              for quarter, start, end in quarters:
+
+                  if progress.get(quarter, {}).get('done'):
+                      continue
 
                   filename = f'Kraken_OHLCVT_{quarter}.zip'
 
@@ -120,7 +187,7 @@ jobs:
                       'marketing/institutions/' + filename
                   )
 
-                  print(f'Download: {quarter}', flush=True)
+                  print('Download:', quarter, flush=True)
 
                   subprocess.run([
                       'curl', '-fsSL',
@@ -128,95 +195,145 @@ jobs:
                       '-o', filename, url
                   ], check=True)
 
-                  rows = []
-                  total = 0
-
                   with zipfile.ZipFile(filename) as archive:
 
-                      matches = [
-                          n for n in archive.namelist()
-                          if os.path.basename(n).upper()
-                          == 'XBTEUR_5.CSV'
-                      ]
+                      files = []
 
-                      if len(matches) != 1:
-                          raise RuntimeError(
-                              f'CSV nicht eindeutig: {matches}'
+                      for name in archive.namelist():
+                          base = os.path.basename(name).upper()
+
+                          match = re.fullmatch(
+                              r'([A-Z0-9]+)EUR_5\.CSV', base
                           )
 
-                      with archive.open(matches[0]) as source:
-                          reader = csv.reader(
-                              io.TextIOWrapper(
-                                  source, encoding='utf-8-sig'
-                              )
+                          if not match:
+                              continue
+
+                          coin = match.group(1)
+
+                          if coin in ('XBT', 'BTC'):
+                              continue
+
+                          if coin == 'XDG':
+                              coin = 'DOGE'
+
+                          files.append((coin, name))
+
+                      if not files:
+                          raise RuntimeError('Keine EUR-Dateien gefunden')
+
+                      files.sort(
+                          key=lambda item: (
+                              priority.index(item[0])
+                              if item[0] in priority
+                              else len(priority),
+                              item[0]
                           )
-
-                          for row in reader:
-                              if not row:
-                                  continue
-
-                              ts = int(row[0])
-
-                              if not epoch(start) <= ts < epoch(end):
-                                  continue
-
-                              prices = [
-                                  float(x) for x in row[1:6]
-                              ]
-
-                              if len(row) != 7 or not all(
-                                  math.isfinite(x) for x in prices
-                              ):
-                                  raise ValueError('Ungueltige CSV-Zeile')
-
-                              values = [
-                                  ts * 1000,
-                                  *prices,
-                                  int(row[6])
-                              ]
-
-                              rows.append(
-                                  '(' + ','.join(map(str, values)) + ')'
-                              )
-
-                              total += 1
-
-                              if len(rows) == 100:
-                                  query(prefix + ','.join(rows))
-                                  rows.clear()
-
-                              if total % 1000 == 0:
-                                  print(
-                                      quarter, total,
-                                      'Datensaetze verarbeitet',
-                                      flush=True
-                                  )
-
-                          if rows:
-                              query(prefix + ','.join(rows))
-
-                  os.remove(filename)
-
-                  if total == 0:
-                      raise RuntimeError(
-                          f'Keine Daten fuer {quarter}'
                       )
 
-                  print(
-                      quarter, total,
-                      'Datensaetze verarbeitet',
-                      flush=True
-                  )
+                      print(
+                          'EUR-Dateien gefunden:', len(files),
+                          flush=True
+                      )
 
-              result = query('''
-                  SELECT COUNT(*) AS anzahl,
-                  MIN(timestamp) AS erster,
-                  MAX(timestamp) AS letzter
-                  FROM kraken_btc_eur_5m
-              ''')
+                      for coin, name in files:
 
-              print(result, flush=True)
-              print('IMPORT ABGESCHLOSSEN', flush=True)
+                          key = quarter + ':' + name
+                          state = progress.get(key, {})
+
+                          if state.get('done'):
+                              continue
+
+                          offset = state.get('line', 0)
+                          pair = coin + '/EUR'
+
+                          print(
+                              'Import:', pair,
+                              'Fortsetzung ab Zeile:', offset,
+                              flush=True
+                          )
+
+                          rows = []
+                          last_line = offset
+
+                          with archive.open(name) as source:
+
+                              reader = csv.reader(
+                                  io.TextIOWrapper(
+                                      source, encoding='utf-8-sig'
+                                  )
+                              )
+
+                              for number, row in enumerate(reader, 1):
+
+                                  if number <= offset or not row:
+                                      continue
+
+                                  if len(row) != 7:
+                                      raise ValueError('Ungueltige CSV-Zeile')
+
+                                  ts = int(row[0])
+
+                                  if not epoch(start) <= ts < epoch(end):
+                                      continue
+
+                                  prices = [float(x) for x in row[1:6]]
+                                  trades = int(row[6])
+
+                                  if not all(math.isfinite(x) for x in prices):
+                                      raise ValueError('Ungueltige Kursdaten')
+
+                                  values = [
+                                      quote(pair),
+                                      '5',
+                                      str(ts * 1000),
+                                      *map(str, prices),
+                                      str(trades)
+                                  ]
+
+                                  rows.append(
+                                      '(' + ','.join(values) + ')'
+                                  )
+
+                                  last_line = number
+
+                                  if len(rows) >= min(BATCH_SIZE, remaining):
+
+                                      if today() != day:
+                                          print('UTC-Tageswechsel', flush=True)
+                                          return
+
+                                      save(rows, key, last_line)
+                                      remaining -= len(rows)
+                                      rows.clear()
+
+                                      if remaining <= 0:
+                                          print(
+                                              'TAGESLIMIT ERREICHT',
+                                              flush=True
+                                          )
+                                          return
+
+                              if rows:
+
+                                  if today() != day:
+                                      return
+
+                                  save(rows, key, last_line)
+                                  remaining -= len(rows)
+
+                          checkpoint(key, last_line, 1)
+
+                          print(
+                              pair, 'abgeschlossen.',
+                              'Restbudget:', remaining,
+                              flush=True
+                          )
+
+                  checkpoint(quarter, 0, 1)
+                  os.remove(filename)
+
+              print('IMPORT VOLLSTAENDIG ABGESCHLOSSEN', flush=True)
 
           if __name__ == '__main__':
               main()
