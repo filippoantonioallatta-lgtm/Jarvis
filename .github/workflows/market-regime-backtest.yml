@@ -1,0 +1,253 @@
+
+name: JARVIS Marktphasen Backtest
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kraken-backtest
+  cancel-in-progress: false
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Marktphasen testen
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, time, textwrap
+          from pathlib import Path
+
+          source = Path('.github/workflows/historical-backtest-v3.yml').read_text()
+          lines = source.splitlines()
+          start = next(i for i,s in enumerate(lines) if s.strip()=="python3 - <<'PYCODE'")
+          end = next(i for i in range(start+1,len(lines)) if lines[i].strip()=='PYCODE')
+          base = {'__name__':'backtest_library'}
+          exec(compile(textwrap.dedent('\n'.join(lines[start+1:end])),'backtest_v3','exec'),base)
+
+          STEP = 300000
+          H = 3600000
+          D = 24*H
+
+          def signals(bars,kind):
+              out = [None]*len(bars)
+              daily = []
+              hourly = []
+              regime = 'unknown'
+              previous_day = None
+              previous_hour = None
+
+              for i,b in enumerate(bars):
+                  t = b['timestamp']
+                  c = b['close']
+                  end = t+STEP
+
+                  if end%D == 0:
+                      day = t//D
+
+                      if previous_day is not None and day!=previous_day+1:
+                          daily = []
+
+                      previous_day = day
+                      daily.append(c)
+                      regime = 'unknown'
+
+                      if len(daily)>=21:
+                          ma = sum(daily[-20:])/20
+                          old = sum(daily[-21:-1])/20
+
+                          if c>ma*1.01 and ma>=old:
+                              regime = 'bull'
+                          elif c<ma*.99 or (c<ma and ma<old):
+                              regime = 'bear'
+                          else:
+                              regime = 'side'
+
+                  if end%H:
+                      continue
+
+                  hour = t//H
+
+                  if previous_hour is not None and hour!=previous_hour+1:
+                      hourly = []
+
+                  previous_hour = hour
+                  hourly.append(c)
+
+                  if len(hourly)<21 or regime=='unknown':
+                      continue
+
+                  ma = sum(hourly[-20:])/20
+                  old = sum(hourly[-21:-1])/20
+
+                  def rsi(xs):
+                      ds = [y-x for x,y in zip(xs,xs[1:])]
+                      g = sum(max(d,0) for d in ds)
+                      l = sum(max(-d,0) for d in ds)
+                      return 100*g/(g+l) if g+l else 50
+
+                  r = rsi(hourly[-15:])
+                  pr = rsi(hourly[-16:-1])
+
+                  if regime=='bear':
+                      out[i]='sell'
+
+                  elif kind=='trend':
+                      out[i]='buy' if regime=='bull' else 'sell'
+
+                  elif kind=='pullback':
+                      if regime!='bull' or (c<ma and r>=65):
+                          out[i]='sell'
+                      elif hourly[-2]<=old and c>ma:
+                          out[i]='buy'
+
+                  elif kind=='hybrid':
+                      if regime=='bull':
+                          out[i]='buy'
+                      elif r>=60:
+                          out[i]='sell'
+                      elif pr<=30<r:
+                          out[i]='buy'
+
+              return out
+
+          def benchmark(bars,a,b,cfg):
+              budget = cfg['orderEUR']
+              fee = base['FEE']
+              slip = base['SLIP']
+              entry = bars[a]['open']
+              exit_price = bars[b-1]['close']
+              qty = budget/((1+fee)*entry*(1+slip))
+              net = qty*exit_price*(1-slip)*(1-fee)
+              return round(net-budget,2)
+
+          def passes(r):
+              return (
+                  r['pnl']>0
+                  and r['trades']>=10
+                  and r['winrate']>50
+              )
+
+          def main():
+              query = base['query']
+
+              state = json.loads(query(
+                  'SELECT data FROM trading_state WHERE id=1'
+              )[0]['data'])
+
+              cfg = {
+                  k:float(state['config'][k])
+                  for k in (
+                      'orderEUR','dayLoss','weekLoss',
+                      'stopPct','takePct'
+                  )
+              }
+
+              limits = {
+                  'orderEUR':(10,100),
+                  'dayLoss':(1,20),
+                  'weekLoss':(1,50),
+                  'stopPct':(.5,2),
+                  'takePct':(1,10)
+              }
+
+              for k,(lo,hi) in limits.items():
+                  if not lo<=cfg[k]<=hi:
+                      raise ValueError('Ungueltige Risikogrenze: '+k)
+
+              bars = base['get_bars']()
+              sim = base['simulate']
+
+              v = next(i for i,b in enumerate(bars)
+                  if b['timestamp']>=base['VALID'])
+
+              t = next(i for i,b in enumerate(bars)
+                  if b['timestamp']>=base['SPLIT'])
+
+              rows = []
+              all_signals = {}
+
+              for name,kind in [
+                  ('Marktphasen Trend','trend'),
+                  ('Marktphasen Pullback','pullback'),
+                  ('Marktphasen Hybrid','hybrid')
+              ]:
+                  sig = signals(bars,kind)
+                  all_signals[name] = sig
+                  a = sim(bars,sig,0,v,cfg)
+                  b = sim(bars,sig,v,t,cfg)
+
+                  rows.append({
+                      'name':name,
+                      'training':a,
+                      'validation':b
+                  })
+
+              eligible = [
+                  r for r in rows
+                  if passes(r['training'])
+                  and passes(r['validation'])
+              ]
+
+              best = max(
+                  eligible,
+                  key=lambda r:r['training']['pnl']
+              ) if eligible else None
+
+              test = sim(
+                  bars,all_signals[best['name']],
+                  t,len(bars),cfg
+              ) if best else None
+
+              result = {
+                  'config':cfg,
+                  'bars':len(bars),
+                  'selection':rows,
+                  'buy_and_hold':{
+                      'training':benchmark(bars,0,v,cfg),
+                      'validation':benchmark(bars,v,t,cfg),
+                      'test':benchmark(bars,t,len(bars),cfg)
+                  },
+                  'selectedStrategy':best['name'] if best else 'Kein Handel',
+                  'test':test,
+                  'passed':bool(test and passes(test))
+              }
+
+              query(
+                  'CREATE TABLE IF NOT EXISTS kraken_regime_v1 '
+                  '(id INTEGER PRIMARY KEY, '
+                  'created_at INTEGER NOT NULL, '
+                  'result TEXT NOT NULL)'
+              )
+
+              query(
+                  'INSERT INTO kraken_regime_v1 '
+                  '(created_at,result) VALUES (?,?)',
+                  (int(time.time()*1000),
+                  json.dumps(result,allow_nan=False))
+              )
+
+              for r in rows:
+                  print(
+                      r['name'],
+                      'Training:',r['training']['pnl'],
+                      'Validierung:',r['validation']['pnl'],
+                      'Gewinnquote:',r['validation']['winrate'],
+                      'Trades:',r['validation']['trades'],
+                      flush=True
+                  )
+
+              print('Kaufen und Halten:',result['buy_and_hold'])
+              print('Auswahl:',result['selectedStrategy'])
+              print('Test:',result['test'])
+              print('Bestanden:',result['passed'])
+              print('BACKTEST ABGESCHLOSSEN')
+
+          if __name__=='__main__':
+              main()
+          PYCODE
