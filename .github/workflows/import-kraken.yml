@@ -30,10 +30,10 @@ jobs:
           import json
           import math
           import time
-          import re
           import io
           import zipfile
           import urllib.request
+          import urllib.error
           import subprocess
 
           account = os.environ["CF_ACCOUNT"]
@@ -72,7 +72,12 @@ jobs:
 
                       return result
 
-                  print(error.read().decode(), flush=True)
+                  except urllib.error.HTTPError as error:
+                      print(
+                          error.read().decode(),
+                          flush=True
+                      )
+
                       if error.code not in (
                           429, 500, 502, 503, 504
                       ) or attempt == 4:
@@ -113,17 +118,13 @@ jobs:
 
                   matches = [
                       name for name in archive.namelist()
-                      if re.fullmatch(
-                          r"(?:XBT|BTC|XXBTZ)EUR_5"
-                          r"(?:[_-]2026Q[123])?\.csv",
-                          os.path.basename(name),
-                          re.IGNORECASE
-                      )
+                      if os.path.basename(name).upper()
+                      == "XBTEUR_5.CSV"
                   ]
 
                   if len(matches) != 1:
                       raise RuntimeError(
-                          f"BTC/EUR CSV nicht eindeutig: {matches}"
+                          f"CSV nicht eindeutig: {matches}"
                       )
 
                   print(f"Datei: {matches[0]}", flush=True)
@@ -147,7 +148,9 @@ jobs:
 
                   with archive.open(matches[0]) as source:
                       reader = csv.reader(
-                          io.TextIOWrapper(source, encoding="utf-8-sig")
+                          io.TextIOWrapper(
+                              source, encoding="utf-8-sig"
+                          )
                       )
 
                       for row in reader:
@@ -155,16 +158,22 @@ jobs:
                               continue
 
                           if len(row) != 7:
-                              raise ValueError("Ungueltige CSV-Zeile")
+                              raise ValueError(
+                                  "Ungueltige CSV-Zeile"
+                              )
 
                           timestamp = int(row[0]) * 1000
-                          prices = [float(x) for x in row[1:6]]
+                          prices = [
+                              float(x) for x in row[1:6]
+                          ]
                           trades = int(row[6])
 
                           if not all(
                               math.isfinite(x) for x in prices
                           ):
-                              raise ValueError("Ungueltige Kursdaten")
+                              raise ValueError(
+                                  "Ungueltige Kursdaten"
+                              )
 
                           values = [
                               timestamp, *prices, trades
@@ -179,10 +188,16 @@ jobs:
                           if len(rows) >= 50:
                               save_batch()
 
+                          if total % 1000 == 0:
+                              print(
+                                  f"{total} Datensaetze verarbeitet",
+                                  flush=True
+                              )
+
                       save_batch()
 
                   print(
-                      f"{quarter}: {total} Datensaetze verarbeitet",
+                      f"{quarter}: {total} Datensaetze",
                       flush=True
                   )
 
