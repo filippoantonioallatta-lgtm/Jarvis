@@ -1,0 +1,115 @@
+
+name: JARVIS Strategieoptimierung
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kraken-backtest
+  cancel-in-progress: false
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Strategien testen
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, math, time, textwrap
+          from pathlib import Path
+          from itertools import product
+
+          source = Path('.github/workflows/historical-backtest-v3.yml').read_text()
+          lines = source.splitlines()
+          start = next(i for i,s in enumerate(lines) if s.strip() == "python3 - <<'PYCODE'")
+          end = next(i for i in range(start+1,len(lines)) if lines[i].strip() == 'PYCODE')
+          base = {'__name__':'backtest_library'}
+          exec(compile(textwrap.dedent('\n'.join(lines[start+1:end])), 'backtest_v3', 'exec'), base)
+
+          def signals(bars, hours, kind, param, trend_filter):
+              out = [None] * len(bars)
+              width = hours * 3600000
+              step = base['STEP']
+              closes = []
+              last = None
+              for i,b in enumerate(bars):
+                  t = b['timestamp']
+                  if (t+step)%width: continue
+                  bucket = t//width
+                  if last is not None and bucket != last+1:
+                      closes = []
+                  last = bucket
+                  c = b['close']
+                  closes.append(c)
+                  if len(closes)<51: continue
+                  old = closes[-21:-1]
+                  new = closes[-20:]
+                  avg = sum(new)/20
+                  prev = sum(old)/20
+                  trend = c > sum(closes[-50:])/50
+                  if kind == 'RSI':
+                      def rsi(xs):
+                          ds = [y-x for x,y in zip(xs,xs[1:])]
+                          gain = sum(max(d,0) for d in ds)
+                          loss = sum(max(-d,0) for d in ds)
+                          return 100*gain/(gain+loss) if gain+loss else 50
+                      r = rsi(closes[-15:])
+                      pr = rsi(closes[-16:-1])
+                      buy = pr <= param < r
+                      sell = r >= 65
+                  elif kind == 'Bollinger':
+                      sd = math.sqrt(sum((x-avg)**2 for x in new)/20)
+                      ps = math.sqrt(sum((x-prev)**2 for x in old)/20)
+                      buy = closes[-2] < prev-param*ps and c >= avg-param*sd
+                      sell = c >= avg+sd
+                  else:
+                      buy = c > max(closes[-param-1:-1])
+                      sell = c < min(closes[-11:-1])
+                  if sell: out[i] = 'sell'
+                  elif buy and (trend or not trend_filter): out[i] = 'buy'
+              return out
+
+          def passes(r):
+              return r['pnl']>0 and r['trades']>=10 and r['winrate']>50
+
+          def optimize(bars,cfg):
+              v = next(i for i,b in enumerate(bars) if b['timestamp']>=base['VALID'])
+              t = next(i for i,b in enumerate(bars) if b['timestamp']>=base['SPLIT'])
+              sim = base['simulate']
+              rows = []
+              for hours in (1,4):
+                  for kind,params in [('RSI',(25,30,35)),('Bollinger',(1.5,2,2.5)),('Breakout',(10,20,40))]:
+                      for param,trend in product(params,(False,True)):
+                          sig = signals(bars,hours,kind,param,trend)
+                          a = sim(bars,sig,0,v,cfg)
+                          b = sim(bars,sig,v,t,cfg)
+                          rows.append(dict(name=f'{kind} {hours}h {param} Trend={trend}', hours=hours,kind=kind,param=param,trend=trend,training=a,validation=b))
+              rows.sort(key=lambda r:r['validation']['pnl'],reverse=True)
+              for r in rows:
+                  print(r['name'], 'Training:',r['training']['pnl'], 'Validierung:',r['validation']['pnl'], 'Quote:',r['validation']['winrate'], 'Trades:',r['validation']['trades'],flush=True)
+              eligible = [r for r in rows if passes(r['training']) and passes(r['validation'])]
+              best = max(eligible,key=lambda r:r['training']['pnl']) if eligible else None
+              test = None
+              if best:
+                  sig = signals(bars,best['hours'],best['kind'],best['param'],best['trend'])
+                  test = sim(bars,sig,t,len(bars),cfg)
+              return dict(config=cfg,bars=len(bars),selection=rows,selectedStrategy=best['name'] if best else 'Kein Handel',test=test,passed=bool(test and passes(test)))
+
+          def main():
+              query = base['query']
+              state = json.loads(query('SELECT data FROM trading_state WHERE id=1')[0]['data'])
+              cfg = {k:float(state['config'][k]) for k in ('orderEUR','dayLoss','weekLoss','stopPct','takePct')}
+              for k,(lo,hi) in {'orderEUR':(10,100),'dayLoss':(1,20),'weekLoss':(1,50),'stopPct':(.5,2),'takePct':(1,10)}.items():
+                  if not lo<=cfg[k]<=hi: raise ValueError('Risikokonfiguration ungueltig: '+k)
+              result = optimize(base['get_bars'](),cfg)
+              query('CREATE TABLE IF NOT EXISTS kraken_optimizer_v1 (id INTEGER PRIMARY KEY, created_at INTEGER NOT NULL, result TEXT NOT NULL)')
+              query('INSERT INTO kraken_optimizer_v1 (created_at,result) VALUES (?,?)',(int(time.time()*1000),json.dumps(result,allow_nan=False)))
+              print('Auswahl:',result['selectedStrategy'],'Test:',result['test'],'Bestanden:',result['passed'],flush=True)
+
+          if __name__=='__main__': main()
+          PYCODE
