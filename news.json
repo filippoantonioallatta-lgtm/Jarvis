@@ -1,6 +1,153 @@
 {
-  "updated": "2026-11-30T12:45:44.528133+00:00",
+  "updated": "2026-11-30T14:13:09.601819+00:00",
   "articles": [
+    {
+      "title": "Darum könnte Hertha die Bayern tatsächlich schlagen",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-vor-pokalspiel-darum-koennte-hertha-die-bayern-tatsaechlich-schlagen-100.html",
+      "text": "Hertha reist mit einer außergewöhnlichen Erfolgsserie nach München, während beim FC Bayern Verletzungen, interne Konflikte und eine Ergebnis-Flaute für Unruhe sorgen. Vier Gründe, warum Hertha die Sensation gelingen kann.",
+      "date": "Mon, 30 Nov 2026 15:10:21 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wück: \"So ein Spiel beschäftigt mich natürlich\"",
+      "uri": "https://www.sportschau.de/video/trainer-christian-wueck-im-interview,christian-wueck-argentinien-100.html",
+      "text": "Bundestrainer Christian Wück hat die Niederlage gegen Argentinien analysiert. Vor dem Spiel gegen Peru will er mit der DFB-Elf an den Fehlern arbeiten.",
+      "date": "Mon, 30 Nov 2026 15:04:41 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Neuer Shootingstar am DSV-Himmel? Das ist Jana Fritz",
+      "uri": "https://www.sportschau.de/wintersport/ski-alpin/jana-fritz-neuer-shootingstar-am-dsv-himmel,jana-fritz-portraet-100.html",
+      "text": "Jana Fritz fährt beim Riesenslalom in Killington überraschend in die Top 10. Wird sie die neue DSV-Hoffnung im Riesenslalom?",
+      "date": "Mon, 30 Nov 2026 15:03:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Amazon Alexa Tablet 12 Pro im Test: Ein leiser Hauch von High-End",
+      "uri": "https://www.heise.de/tests/Amazon-Alexa-Tablet-12-Pro-im-Test-Ein-leiser-Hauch-von-High-End-11534015.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Amazon stattet sein neues Tablet mit Metallgehäuse, mattem Display und stärkerem Prozessor aus. Entscheidend sind aber die Veränderungen an der Software.",
+      "date": "2026-11-30T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "AWS baut eigene Office-Apps für KI-Agenten",
+      "uri": "https://www.heise.de/news/AWS-baut-eigene-Office-Apps-fuer-KI-Agenten-11542936.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "AWS erweitert Quick um Docs, Sheets und Slides. KI-Agenten arbeiten künftig direkt in Dokumenten mit und reagieren auf Datenänderungen.",
+      "date": "2026-11-30T14:46:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
+      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
+      "text": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
+      "date": "Mon, 30 Nov 2026 14:43:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kurskapriolen im November: Von Höhenflügen und Abstürzen",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-rueckblick-november-100.html",
+      "text": "Mit dem November geht heute ein besonders wilder Börsenmonat zuende. Die Anleger erlebten eine wahre Achterbahnfahrt mit Kursrekorden und tiefen Abstürzen. Von Detlev Landmesser.",
+      "date": "Mon, 30 Nov 2026 14:38:25 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/lehrkraeftepreis-ehrung-100.html",
+      "text": "Lehrkräfte, die ihre Schülerinnen und Schüler stärken, Schulleitungen, die ihr Kollegium mit Weitblick motivieren. Mit dem Deutschen Lehrkräftepreis sind heute Lehrerinnen und Lehrer ausgezeichnet worden, die Schule voranbringen.",
+      "date": "Mon, 30 Nov 2026 14:26:40 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Hinweis auf Gefährdungslage: Polizei schließt Weihnachtsmarkt in Trier",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/polizeieinsatz-trier-weihnachtsmarkt-100.html",
+      "text": "Der Weihnachtsmarkt in Trier ist geräumt worden. Die Polizei empfiehlt, die Innenstadt und größere Menschenansammlungen vorerst zu meiden. Es gebe Hinweise auf eine Gefährdungslage.",
+      "date": "Mon, 30 Nov 2026 14:25:05 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "USA melden Zerstörung von iranischer Seedrohne",
+      "uri": "https://www.tagesschau.de/ausland/asien/hormus-seeminen-drohne-zerstoert-100.html",
+      "text": "Die Straße von Hormus ist im Iran-Krieg zum zentralen Konfliktpunkt zwischen Iran und den USA geworden. Jetzt meldet das US-Militär einen Erfolg im Kampf gegen iranische Seeminen.",
+      "date": "Mon, 30 Nov 2026 14:22:46 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Banking-Apps: Störungen bei Sparkasse, ING und weiteren Banken",
+      "uri": "https://www.heise.de/news/Stoerungen-bei-zahlreichen-Banking-Apps-11542992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "In den Apps vieler deutscher Banken und Sparkassen lassen sich derzeit Umsätze nicht abrufen und Transaktionen nicht durchführen.",
+      "date": "2026-11-30T14:21:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Nach Pleite gegen Argentinien: DFB-Frauen hoffen gegen Peru auf Lerneffekt",
+      "uri": "https://www.sportschau.de/regional/ndr/dfb-frauen-deutschland-argentinien-peru-analyse,dfbfrauen-206.html",
+      "text": "Die Pleite gegen den Weltranglisten-30. Argentinien sorgt bei Deutschlands Fußballerinnen für Frust. Bundestrainer Christian Wück hofft im zweiten Spiel der Südamerika-Reise auf eine Reaktion.",
+      "date": "Mon, 30 Nov 2026 14:20:32 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Metaverse-Plattform Somnium plant Launcher für PC-VR-Mods und neue VR-Brille",
+      "uri": "https://www.heise.de/news/Metaverse-Plattform-Somnium-plant-Launcher-fuer-PC-VR-Mods-und-neue-VR-Brille-11542948.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Social-VR-App Somnium Space bietet künftig PC-VR-Mods an und arbeitet an einem Nachfolger der VR-Brille VR1.",
+      "date": "2026-11-30T14:18:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
+      "uri": "https://www.tagesschau.de/wirtschaft/digitales/instagram-facebook-aenderungen-strafe-eu-100.html",
+      "text": "Auf Instagram und Facebook soll es künftig leichter werden, Beiträge wie Morddrohungen oder Fälschungen zu melden. Statt zwanzig Klicks sollen bald nur noch zwei nötig sein, wie Meta ankündigte.",
+      "date": "Mon, 30 Nov 2026 14:03:31 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Israelische Siedler greifen Journalisten im Westjordanland an",
+      "uri": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html",
+      "text": "Erneut sind Journalisten im Westjordanland angegriffen worden. Zwei von ihnen arbeiten für deutsche Medien. Die Polizei hat Ermittlungen aufgenommen, doch der Auslandspresseverband befürchtet, dass die Täter davonkommen.",
+      "date": "Mon, 30 Nov 2026 14:03:20 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: ISO 27001 als Admin im Unternehmen praktisch umsetzen",
+      "uri": "https://www.heise.de/news/iX-Workshop-ISO-27001-als-Admin-im-Unternehmen-praktisch-umsetzen-11533316.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Administratoren und IT-Verantwortliche lernen ihre Rolle im ISMS kennen und trainieren, wie sie Maßnahmen der ISO 27001 technisch und organisatorisch umsetzen.",
+      "date": "2026-11-30T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Prozess in Den Haag: Duterte plädiert auf nicht schuldig",
+      "uri": "https://www.tagesschau.de/ausland/asien/istgh-duterte-100.html",
+      "text": "Der philippinische Ex-Präsident Duterte muss sich in Den Haag wegen seines \"Kriegs gegen Drogen\" verantworten. Ihm werden Verbrechen gegen die Menschlichkeit vorgeworfen. Zum Prozessauftakt plädierte er auf nicht schuldig.",
+      "date": "Mon, 30 Nov 2026 13:51:07 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Wohl wegen KI: Japan leidet unter Flut an erfolgreichen Cyberangriffen",
+      "uri": "https://www.heise.de/news/Wohl-wegen-KI-Japan-leidet-unter-Flut-an-erfolgreichen-Cyberangriffen-11542420.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Leistungsfähige KI-Modelle helfen Kriminellen bei Cyberattacken und davon gab es in Japan zuletzt eine Flut. Das Land ist strukturell schlecht vorbereitet.",
+      "date": "2026-11-30T13:51:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Ökonomen kritisieren Schweitzers Rentenkonzept",
+      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-rentenkonzept-schweitzer-kritik-oekonomen-100.html",
+      "text": "In der vergangenen Woche hat Bundesarbeitsminister Alexander Schweitzer ein Rentenkonzept vorgestellt. In der Bewertung dessen sind sich viele Ökonomen einig: Die Reformen gehen nicht weit genug.",
+      "date": "Mon, 30 Nov 2026 13:49:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Flucht über das Meer: Migranten steuern wieder vermehrt die Kanaren an",
+      "uri": "https://www.tagesschau.de/ausland/afrika/migranten-afrika-europa-100.html",
+      "text": "Der Seeweg von Afrika auf die Kanaren ist gefährlich. Trotzdem wagen ihn wieder mehr Migranten, oft in nicht hochseetauglichen Booten. Nicht alle erreichen ihr Ziel: Mauretaniens Küstenwache fing zuletzt 3.000 Menschen auf dem Wasser ab.",
+      "date": "Mon, 30 Nov 2026 13:48:06 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Zinshaus / Renditenobjekt | WGL-2123751 - Wohnglück",
+      "uri": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1obU9nM0ZzRXVFTzJIWWVsZkJJWlFPRnlVaS1iRjFiT29LYTl0S3M4Qk95UnQzN09qeUQtRC1jVmVKdEdXWlhqc0tqSmxsQTA?oc=5",
+      "text": "Zinshaus / Renditenobjekt | WGL-2123751  Wohnglück",
+      "date": "Mon, 30 Nov 2026 12:42:02 GMT",
+      "category": "Remscheid"
+    },
     {
       "title": "heise+ | Wie KI-Agenten die Entwicklungsumgebung neu verteilen",
       "uri": "https://www.heise.de/hintergrund/Wie-KI-Agenten-die-Entwicklungsumgebung-neu-verteilen-11538811.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
@@ -72,13 +219,6 @@
       "category": "Technik"
     },
     {
-      "title": "Ampel zwischen Solingen und Wuppertal zerstört - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHU0Sk4xaGs3SzdmeHBuVG8xa09ZRzdqajI3OURKamFLY2g0dGZkcDlfZW5CaDFOOUh6Wl9wSHlpd05JUGVpeGpqOW1HNktWV1dmSGlXMnJOekhvNm1YZEx5akgtU2xhdVlIaWh2bU9ncVROSnd1X1VYS2t0UmhPRmIxQktsV0pKMDJkOU91aDU?oc=5",
-      "text": "Ampel zwischen Solingen und Wuppertal zerstört  Radio RSG",
-      "date": "Mon, 30 Nov 2026 11:43:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "ETH Zürich: Roboterhund wandert nahezu autonom durch Schweizer Alpen",
       "uri": "https://www.heise.de/news/ETH-Zuerich-Roboterhund-wandert-nahezu-autonom-durch-Schweizer-Alpen-11542461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Der Roboterhund ANYmal D soll autonome Wanderungen durchführen können. Dabei muss er selbst entscheiden, wo er lang geht.",
@@ -86,23 +226,16 @@
       "category": "Technik"
     },
     {
-      "title": "Israelische Siedler greifen Journalisten im Westjordanland an",
-      "uri": "https://www.tagesschau.de/ausland/asien/angriffe-journalisten-westjordanland-100.html",
-      "text": "Erneut sind Journalisten im Westjordanland angegriffen worden. Zwei von ihnen arbeiten für deutsche Medien. Die Polizei hat Ermittlungen aufgenommen, doch der Auslandspresseverband befürchtet, dass die Täter davonkommen.",
-      "date": "Mon, 30 Nov 2026 12:34:15 +0100",
-      "category": "Allgemein"
+      "title": "Mail ohne Exchange: Wie Stalwart 1.2.0 Microsoft frontal angreift",
+      "uri": "https://www.heise.de/hintergrund/Mail-ohne-Exchange-Wie-Stalwart-1-2-0-Microsoft-frontal-angreift-11537413.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der quelloffene Mailserver positioniert sich als Alternative für veraltete Exchange-Instanzen und unterstützt nun alle relevanten Microsoft-Protokolle.",
+      "date": "2026-11-30T12:31:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Studie: Strom senkt Energiekosten stark, eine Stromsteuersenkung ein bisschen",
       "uri": "https://www.heise.de/news/Studie-Strom-senkt-Energiekosten-stark-eine-Stromsteuersenkung-ein-bisschen-11542180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Deutschland will die Stromsteuer 2027 aufs EU-Minimum senken – im Vergleich zum Preis für fossile Energien nur ein kleiner Vorteil für Wärmepumpen und E-Autos.",
-      "date": "2026-11-30T12:31:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Mail ohne Exchange: Wie Stalwart 1.2.0 Microsoft frontal angreift",
-      "uri": "https://www.heise.de/hintergrund/Mail-ohne-Exchange-Wie-Stalwart-1-2-0-Microsoft-frontal-angreift-11537413.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der quelloffene Mailserver positioniert sich als Alternative für veraltete Exchange-Instanzen und unterstützt nun alle relevanten Microsoft-Protokolle.",
       "date": "2026-11-30T12:31:00+01:00",
       "category": "Technik"
     },
@@ -119,6 +252,20 @@
       "text": "HomePod-Besitzer kennen die lahmen Antwortzeiten der alten Siri. Auf den neuen HomePod-mini-Modellen geht es deutlich schneller. Grund ist offenbar der S10.",
       "date": "2026-11-30T12:11:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "FCB-Personallage dramatisch: Kompany sieht nun Zeit für Talente",
+      "uri": "https://www.sportschau.de/regional/br/br-fcb-personallage-dramatisch-kompany-sieht-nun-zeit-fuer-talente-102.html",
+      "text": "Die Personallage beim FC Bayern wird immer angespannter. Trainer Vincent Kompany will die schwierige Situation allerdings auch als Chance begreifen – und nimmt die jungen Spieler in die Pflicht.",
+      "date": "Mon, 30 Nov 2026 12:08:36 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Heimrecht für Zweitligisten!",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-vor-herthas-pokalspiel-in-muenchen-heimrecht-fuer-zweitligisten-100.html",
+      "text": "Vor dem Auswärtsspiel von Hertha BSC bei Bayern München fällt der Blick auf ein bewährtes Gesetz: Pokal-Märchen leben vom Heimvorteil. Dieser sollte Zweitliga-Klubs im Duell mit Bundesligisten automatisch zustehen.",
+      "date": "Mon, 30 Nov 2026 12:07:58 +0100",
+      "category": "Sport"
     },
     {
       "title": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
@@ -317,25 +464,11 @@
       "category": "Technik"
     },
     {
-      "title": "1:2! DFB-Frauen verlieren überraschend in Argentinien",
-      "uri": "https://www.sportschau.de/regional/ndr/12-dfb-frauen-verlieren-ueberraschend-in-argentinien,dfb-frauen-362.html",
-      "text": "Die Südamerika-Reise beginnt mit einem Dämpfer: Gegen kämpferische und diszplinierte Gastgeberinnen fand die Elf von Bundestrainer Wück im Testspiel kaum ein Mittel.",
-      "date": "Mon, 30 Nov 2026 08:53:29 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Digitalminister hält Altersprüfung auch bei KI für denkbar",
       "uri": "https://www.heise.de/news/Digitalminister-haelt-Alterspruefung-auch-bei-KI-fuer-denkbar-11542044.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Vor vier Jahren begann mit ChatGPT der KI-Hype. Chatbots gehören längst auch zum Alltag bei Kindern und Jugendlichen. Braucht es da ebenfalls Altersgrenzen?",
       "date": "2026-11-30T08:47:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/ice-berlin-paris-direktverbindung-faehrt-wieder-100.html",
-      "text": "Die direkte Zugverbindung zwischen Berlin und Paris kommt zurück. Ab dem 13. Dezember fährt wieder täglich ein ICE ohne Umstieg von Berlin in die französische Hauptstadt.",
-      "date": "Mon, 30 Nov 2026 08:26:15 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Tennis: Italien triumphiert gegen Spanien erneut im Davis Cup",
@@ -350,41 +483,6 @@
       "text": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
       "date": "Mon, 30 Nov 2026 08:04:34 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise-Angebot: iX-Workshop: Microsoft Purview – Daten klassifizieren und schützen",
-      "uri": "https://www.heise.de/news/iX-Workshop-Microsoft-Purview-Daten-klassifizieren-und-schuetzen-11533306.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie, sensible Daten in Microsoft 365 zu klassifizieren, zu schützen und Datenabflüsse zu verhindern.",
-      "date": "2026-11-30T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Kryptowährung der Trump-Familie: $WLFI verliert noch einmal die Hälfte an Wert",
-      "uri": "https://www.heise.de/news/Kryptowaehrung-der-Trump-Familie-WLFI-verliert-noch-einmal-die-Haelfte-an-Wert-11541968.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Seit gut einem Jahr kann man $WLFI kaufen, die Kryptowährung hat seitdem enorm an Wert verloren. Am Wochenende ging es noch einmal stärker nach unten.",
-      "date": "2026-11-30T07:41:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | Vier smarte Thermostate im Test: Sparen klappt, die Bedienung hakt",
-      "uri": "https://www.heise.de/tests/Vier-smarte-Thermostate-im-Test-Sparen-klappt-die-Bedienung-hakt-11485869.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Smarte Thermostate funken oft auf mehreren Wegen. Welcher welche Sparfunktion bietet, erklären Hersteller kaum. Der Test zeigt, wo Sparen bequem gelingt.",
-      "date": "2026-11-30T07:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Musk „außer sich vor Wut“: Iran soll mit Starlink US-Soldaten angegriffen haben",
-      "uri": "https://www.heise.de/news/Irans-Militaer-hat-angeblich-Starlink-fuer-Angriffe-auf-US-Truppen-benutzt-11541964.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach dem Angriff der USA und Israels auf den Iran hat die Islamische Republik laut einem Zeitungsbericht auch mithilfe von Starlink zurückgeschlagen.",
-      "date": "2026-11-30T07:03:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | E-Auto Toyota bZ4X Touring Lounge im Test: Beinahe ein Kombi",
-      "uri": "https://www.heise.de/tests/E-Auto-Toyota-bZ4X-Touring-Lounge-im-Test-Beinahe-ein-Kombi-11510113.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Der Toyota bZ4X Touring vereint Kombi-Kofferraum und SUV-Optik. Was taugt diese Mischung, die in der Allrad-Version immerhin 280 kW mitbringt, im Alltag?",
-      "date": "2026-11-30T07:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
@@ -408,13 +506,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
-      "uri": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Samsungs Haushaltsroboter zur CES + VW-Wallbox für bidirektionales Laden + Kritik an der ePA + Nvidia-GPUs in China + Abfluss von Kreditkartendaten mit WebRTC",
-      "date": "2026-11-30T06:15:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Spaniens Konservative scheuen rechten Rand nicht",
       "uri": "https://www.tagesschau.de/ausland/europa/spanien-steht-nach-wahl-vor-regierungswechsel-100.html",
       "text": "Die konservative Volkspartei ist bei der Wahl in Spanien stärkste Kraft geworden. Doch die rechtsnationale VOX konnte am meisten hinzugewinnen. Scheu vor deren Positionen scheinen die Konservativen aber nicht zu haben. Von Julia Macher.",
@@ -436,13 +527,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Hofmann-Tor ebnet Bochum den Weg zum Sieg",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/hofmann-tor-ebnet-bochum-weg-zum-sieg,video-zweite-bundesliga-vfl-bochum-sv-darmstadt-98-zusammenfassung-102.html",
-      "text": "Der VfL Bochum hat einen wichtigen 2:0-Sieg gegen den SV Darmstadt eingefahren. In einer intensiven Partie sicherten sich die Hausherren durch einen späten Doppelschlag den Dreier.",
-      "date": "Mon, 30 Nov 2026 00:00:43 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Magdeburgs Atik nicht zu halten - Cottbus unterliegt im Ostduell",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/atik-nicht-zu-halten-magdeburg-bleibt-oben-dran,spielbericht-magdeburg-energie-cottbus-100.html",
       "text": "Der 1. FC Magdeburg bleibt in der 2. Liga auf Aufstiegskurs. Im Ostderby gegen Energie Cottbus konnte sich das Team auf seinen Spielmacher verlassen.",
@@ -450,24 +534,10 @@
       "category": "Sport"
     },
     {
-      "title": "Dresden lässt St. Pauli fassungslos zurück",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/dresden-laesst-st-pauli-fassungslos-zurueck,video-zweite-bundesliga-dynamo-dresden-fc-st-pauli-zusammenfassung-100.html",
-      "text": "Dynamo Dresden feiert einen irren Last-Minute-Heimsieg gegen den FC St. Pauli. Ein Elfmeter in der Nachspielzeit und ein Slapstick-Tor drehten die Partie mit dem Schlusspfiff.",
-      "date": "Mon, 30 Nov 2026 00:00:37 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Heidenheim schießt sich gegen Nürnberg aus der Krise",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/heidenheim-schiesst-sich-gegen-nuernberg-aus-der-krise,video-zweite-bundesliga-1-fc-heidenheim-1-fc-nuernberg-zusammenfassung-100.html",
       "text": "Der 1. FC Heidenheim hat zum ersten Mal seit über zwei Monaten ein Spiel in der 2. Bundesliga gewonnen. Im Duell gegen den 1. FC Nürnberg gewannen die Absteiger mit 3:1.",
       "date": "Mon, 30 Nov 2026 00:00:30 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Auch Karlsruhe gerät unter Herthas Räder",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/auch-karlsruhe-geraet-unter-herthas-raeder,video-zweite-bundesliga-hertha-bsc-berlin-karlsruher-sc-zusammenfassung-100.html",
-      "text": "Hertha BSC gewinnt hochverdient mit 4:0 gegen den Karlsruher SC. Während die Partie im ersten Abschnitt recht ausgeglichen war, drehten die Berliner nach dem Wiederanpfiff auf.",
-      "date": "Mon, 30 Nov 2026 00:00:28 +0100",
       "category": "Sport"
     },
     {
@@ -506,23 +576,9 @@
       "category": "Sport"
     },
     {
-      "title": "Kiel knackt Lauterns Abwehrbollwerk",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/kiel-knackt-lauterns-abwehrbollwerk,video-zweite-bundesliga-holstein-kiel-1-fc-kaiserslautern-zusammenfassung-100.html",
-      "text": "Holstein Kiel punktet nach drei Spielen wieder und schlägt den defensivstarken 1. FC Kaiserslautern mit 3:0. Unter dem neuen Trainer Mitch Kniat zeigen die \"Störche\" eine stark verbesserte Leistung.",
-      "date": "Mon, 30 Nov 2026 00:00:11 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Augsburg dominiert dezimierte Hoffenheimer",
       "uri": "https://www.sportschau.de/fussball/bundesliga/augsburg-dominiert-dezimierte-hoffenheimer,video-bundesliga-tsg-1899-hoffenheim-fc-augsburg-zusammenfassung-100.html",
       "text": "Der FC Augsburg feiert in der Bundesliga einen deutlichen Sieg gegen die TSG 1899 Hoffenheim. Die TSG war nach einer Notbremse schon ab der 20. Minute in Unterzahl.",
-      "date": "Mon, 30 Nov 2026 00:00:01 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Greuther Fürth und Arminia Bielefeld neutralisieren sich",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/fuerth-und-bielefeld-neutralisieren-sich,spielbericht-greuther-fuerth-arminia-bielefeld-114.html",
-      "text": "Vom Zweitligaspiel Fürth gegen Bielefeld wird wenig in Erinnerung bleiben - außer vielleicht einer Choreographie.",
       "date": "Mon, 30 Nov 2026 00:00:01 +0100",
       "category": "Sport"
     },
@@ -531,6 +587,13 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga/frankfurt-kommt-in-stuttgart-zweimal-zurueck,video-bundesliga-vfb-stuttgart-eintracht-frankfurt-zusammenfassung-102.html",
       "text": "Der VfB Stuttgart und Eintracht Frankfurt zeigen, warum sie Tabellennachbarn sind, und trennen sich mit einem leistungsgerechten 2:2-Unentschieden.",
       "date": "Mon, 30 Nov 2026 00:00:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Anton Grammel rast erstmals aufs Podest",
+      "uri": "https://www.sportschau.de/regional/br/br-riesenslalom-sensation-grammel-rast-erstmals-aufs-podest-102.html",
+      "text": "Anton Grammel sorgt beim Riesenslalom in Copper Mountain für eine Überraschung: Der 28-Jährige wird Dritter und feiert das beste Weltcup-Ergebnis seiner Karriere. Auch Alexander Schmid überzeugt.",
+      "date": "Sun, 29 Nov 2026 23:05:51 +0100",
       "category": "Sport"
     },
     {
@@ -552,7 +615,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html",
       "text": "Der Satellitendienst Starlink von SpaceEx-Chef Musk wird auch von Kriegsparteien genutzt. Nun berichtet die Washington Post, dass ausgerechnet Iran das Netz für Angriffe auf US-Truppen genutzt haben soll.",
       "date": "Sun, 29 Nov 2026 20:34:37 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Schiri Brooks nimmt Man City die Chance auf Sieg bei Arsenal",
@@ -587,7 +650,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/schweiz-volkabstimmung-feuerwerk-boeller-100.html",
       "text": "Privatpersonen dürfen in der Schweiz künftig keine Böller oder laute Feuerwerke mehr zünden. In einer Volksabstimmung sprach sich eine deutliche Mehrheit für ein Verbot aus. Begründet wird es in erster Linie mit dem Tierschutz.",
       "date": "Sun, 29 Nov 2026 17:41:03 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Experten kritisieren vorzeitige Rente",
@@ -601,21 +664,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-100.html",
       "text": "Als Deutschland Schweizer Munition an die Ukraine weitergeben wollte, verweigerte die Schweiz dies mit Hinweis auf die Neutralität. Eine Mehrheit der Schweizer hat sich jetzt dafür ausgesprochen, die Waffenexportregelungen zu lockern.",
       "date": "Sun, 29 Nov 2026 17:08:50 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Keine Einigung zwischen Netanjahu und Eisenkot über Regierungsbildung",
-      "uri": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-102.html",
-      "text": "In Israel stocken die Bemühungen um eine Einheitsregierung: Oppositionsführer Eisenkot und der geschäftsführende Premier Netanjahu haben ihre Gespräche ohne Einigung beendet. Ein geplantes weiteres Treffen wurde abgesagt.",
-      "date": "Sun, 29 Nov 2026 16:44:41 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Braunschweig punktet im letzten Moment gegen Wolfsburg",
-      "uri": "https://www.sportschau.de/regional/ndr/kein-sieger-im-niedersachsen-duell-braunschweig-punktet-gegen-wolfsburg,eintracht-braunschweig-vfl-wolfsburg-100.html",
-      "text": "In einer wilden Schlussphase des Niedersachsen-Duells gegen den VfL Wolfsburg rettete Robin Heußer Eintracht Braunschweig einen Punkt.",
-      "date": "Sun, 29 Nov 2026 16:31:28 +0100",
-      "category": "Sport"
+      "category": "Welt"
     },
     {
       "title": "Eigentor kostet Liverpool Sieg im Derby",
@@ -629,21 +678,21 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-russland-146.html",
       "text": "Russland hat erneut mehrere Regionen in der Ukraine angegriffen, mindestens drei Zivilisten wurden getötet. Die Ukraine griff laut Kreml mehrere Regionen in Russland mit Drohnen an - vor allem die um die Hauptstadt Moskau.",
       "date": "Sun, 29 Nov 2026 15:22:26 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Kirchliche Hilfswerke starten mit Weihnachtsaktionen",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/kirchen-adventszeit-spenden-100.html",
       "text": "Zum ersten Advent haben \"Brot für die Welt\" und \"Adveniat\" ihre Weihnachtsaktionen gestartet. Im Mittelpunkt der Spendenaufrufe stehen in diesem Jahr die Auswirkungen von Wasser- und Klimakrise und die Stärkung von Frauen.",
       "date": "Sun, 29 Nov 2026 13:41:44 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Wie der geplante Spritpreisdeckel aussehen soll",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/faq-spritpreisdeckel-100.html",
       "text": "Zu Silvester endet der \"Tankrabatt\". Er soll ab dem 4. Januar durch einen Spritpreisdeckel ersetzt werden, also eine Preis-Obergrenze an den Zapfsäulen. Allerdings begrenzt und mit Ausnahmen. Was ist konkret geplant?",
       "date": "Sun, 29 Nov 2026 13:27:10 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "\"Kluger Kompromiss\": Klingbeil verteidigt Rentenkonzept gegen Kritik",
@@ -693,13 +742,6 @@
       "text": "Der Arzt der Sekte Colonia Dignidad war Mitglied der CSU. Unklar ist, ob der in Chile rechtskräftig verurteilte Straftäter es auch heute noch ist. Sein Fall wirft ein Licht auf die Beziehung der CSU unter Strauß zu der Sekte. Von K. Becker und M. Ebert.",
       "date": "Sun, 29 Nov 2026 05:30:53 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Zehntausende demonstrieren in Georgien für EU-Annäherung",
-      "uri": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html",
-      "text": "Seit zwei Jahren steckt Georgien in einer politischen Krise. Nun sind nach AFP-Angaben Zehntausende Menschen auf die Straße gegangen. Die Regierung will mehrere pro-europäische Oppositionsparteien verbieten lassen.",
-      "date": "Sun, 29 Nov 2026 04:35:06 +0100",
-      "category": "Welt"
     },
     {
       "title": "Erdbeben in Kalifornien verursacht leichte Schäden",
@@ -926,13 +968,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "FAQ zur \"Rente mit 63\": Was wird gerade diskutiert?",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/abschlagsfreie-rente-100.html",
-      "text": "Die Debatte über die \"Rente mit 63\" wird zunehmend unübersichtlich: Welche Vorschläge werden aktuell diskutiert? Was deutet auf Bewegung innerhalb der Koalition hin? Und warum ist das Thema so umstritten? Ein Überblick.",
-      "date": "Fri, 27 Nov 2026 12:09:55 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "SAP erwägt offenbar Abbau von Tausenden Stellen",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/sap-stellenabbau-geplant-100.html",
       "text": "Der Software-Konzern SAP will Medienberichten zufolge Tausende Stellen streichen. Hintergrund soll auch die Automatisierung durch Künstliche Intelligenz sein.",
@@ -1021,7 +1056,7 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html",
       "text": "Menschen mit Schwerbehinderung bekommen die gesamtwirtschaftliche Lage besonders stark zu spüren. Die Arbeitslosenquote bei ihnen lag im Jahresdurchschnitt 2025 mit zwölf Prozent fast doppelt so hoch wie im gesamten Arbeitsmarkt.",
       "date": "Fri, 27 Nov 2026 05:13:07 +0100",
-      "category": "Deutschland"
+      "category": "Wirtschaft"
     },
     {
       "title": "Wirtschaft vor acht vom 26.11.2026",
@@ -1295,13 +1330,6 @@
       "text": "Bekannt wurde die RNA-Medizin vor allem während der Corona-Pandemie - durch die mRNA-Impfstoffe. Künftig könnten solche Therapien auch bei Herz-Kreislauf-Erkrankungen, seltenen Krankheiten oder Krebs zum Einsatz kommen.",
       "date": "Wed, 04 Nov 2026 14:21:52 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "\"Heizungshammer\" oder Vorteil? Wärmepumpe im 122 Jahre alten Haus - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREpYWDlXTjZ3U0pRN2R1SHplVV9ZX0VtUzNCaWVjTWdNd0k1V01KWllreFRVcHplZWh3TkJQX3pUS1UtVUFibUd1R0JDbERPdmtLS0UtRElxOUhXU18zeW5UWlhhdUhMTEpOSmQ4T0FoeFhYSWhIQ3k2aWVJOXBjOFkxX2M2bjdlb1U2aE5TbFdyVl8z?oc=5",
-      "text": "\"Heizungshammer\" oder Vorteil? Wärmepumpe im 122 Jahre alten Haus  WDR",
-      "date": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
