@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-30T00:32:38.862886+00:00",
+  "updated": "2026-11-30T02:08:31.436555+00:00",
   "articles": [
+    {
+      "title": "1:2! DFB-Frauen verlieren überraschend in Argentinien",
+      "uri": "https://www.sportschau.de/regional/ndr/12-dfb-frauen-verlieren-ueberraschend-in-argentinien,dfb-frauen-362.html",
+      "text": "Die Südamerika-Reise beginnt mit einem Dämpfer: Gegen kämpferische und diszplinierte Gastgeberinnen fand die Elf von Bundestrainer Wück im Testspiel kaum ein Mittel.",
+      "date": "Mon, 30 Nov 2026 03:00:57 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Sportschau Fußball-Podcast: Ist Schalke ein hoffnungsloser Fall?",
+      "uri": "https://www.sportschau.de/kane-verletzt-wirbel-um-musiala-ist-dortmunds-chance,bundesliga-update-rueckblick-spieltag-11-100.html",
+      "text": "Schalke blamiert sich in Paderborn bis auf die Knochen. Das Team des Bundesliga Update Podasts fragt sich: Wie soll Schalke so in der Bundesliga bleiben?",
+      "date": "Mon, 30 Nov 2026 02:21:36 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Rechtes Lager gewinnt bei Parlamentswahl in Spanien",
       "uri": "https://www.tagesschau.de/ausland/europa/eilmeldung-sanchez-wahlniederlage-parlamentswahl-spanien-100.html",
@@ -9,17 +23,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Argentinien gegen Deutschland",
-      "uri": "https://www.zdf.de/video/kurzfassungen/fussball-laenderspiele-frauen-live-livestream-highlights-100/frauenfussball-test-laenderspiel-argentinien-deutschland-30-november-2026-live-100",
-      "text": "Auf der Südamerika-Reise trifft das Team von Bundestrainer Christian Wück in La Plata auf Argentinien. Das Spiel im Livestream des ZDF.",
-      "date": "Mon, 30 Nov 2026 00:15:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - DFB-Frauen in Argentinien zu Gast",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/fifa-freundschaft-frauen/ma12618224/argentinien_deutschland/liveticker",
-      "text": "Die Mannschaft von Christian Wück ist in der Nacht im argentinischen La Plata gefordert. Die DFB-Frauen beginnen in Südamerika die Vorbereitung auf die WM in Brasilien.",
-      "date": "Mon, 30 Nov 2026 00:10:00 +0100",
+      "title": "Hofmann-Tor ebnet Bochum den Weg zum Sieg",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/hofmann-tor-ebnet-bochum-weg-zum-sieg,video-zweite-bundesliga-vfl-bochum-sv-darmstadt-98-zusammenfassung-102.html",
+      "text": "Der VfL Bochum hat einen wichtigen 2:0-Sieg gegen den SV Darmstadt eingefahren. In einer intensiven Partie sicherten sich die Hausherren durch einen späten Doppelschlag den Dreier.",
+      "date": "Mon, 30 Nov 2026 00:00:43 +0100",
       "category": "Sport"
     },
     {
@@ -34,6 +41,13 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga/903-baumgartner-schiesst-freiburg-von-der-spitze,spielbericht-sc-freiburg-rb-leipzig-114.html",
       "text": "Beinahe hätte der SC Freiburg Platz eins in der Bundesliga erobert - doch dann kam Christoph Baumgartner, der RB Leipzig einen Zähler bescherte und Borussia Dortmund half.",
       "date": "Mon, 30 Nov 2026 00:00:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Heidenheim schießt sich gegen Nürnberg aus der Krise",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/heidenheim-schiesst-sich-gegen-nuernberg-aus-der-krise,video-zweite-bundesliga-1-fc-heidenheim-1-fc-nuernberg-zusammenfassung-100.html",
+      "text": "Der 1. FC Heidenheim hat zum ersten Mal seit über zwei Monaten ein Spiel in der 2. Bundesliga gewonnen. Im Duell gegen den 1. FC Nürnberg gewannen die Absteiger mit 3:1.",
+      "date": "Mon, 30 Nov 2026 00:00:30 +0100",
       "category": "Sport"
     },
     {
@@ -139,13 +153,6 @@
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "date": "Sun, 29 Nov 2026 21:06:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Audio-Livestream: Argentinien gegen Deutschland",
-      "uri": "https://www.sportschau.de/fussball/frauen-nationalmannschaft/argentinien-gegen-deutschland,audiostream-argentinien-deutschland-100.html",
-      "text": "Die DFB-Frauen spielen im Testspiel gegen Argentinien. Anpfiff in Buenos Aires ist um 00.15 Uhr deutscher Zeit.",
-      "date": "Sun, 29 Nov 2026 20:45:55 +0100",
       "category": "Sport"
     },
     {
@@ -513,13 +520,6 @@
       "category": "Sport"
     },
     {
-      "title": "Schalke 04 ist ein Gesamt-Kunstwerk des Scheiterns",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-ist-ein-gesamt-kunstwerk-des-scheiterns-104.html",
-      "text": "Der FC Schalke blamiert sich beim Auftritt in Paderborn. Aber warum hat gar nichts funktioniert? Eine Analyse.",
-      "date": "Sat, 28 Nov 2026 19:32:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Krieg gegen die Ukraine: Mehrere Tote bei russischen Angriffen",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krieg-angriffe-110.html",
       "text": "Bei russischen Angriffen in der Ukraine sind mindestens acht Menschen getötet worden. Auch Russland meldet zwei Tote in den besetzten Gebieten - und mehr als 1.200 abgefangene ukrainische Drohnen.",
@@ -667,16 +667,16 @@
       "category": "Welt"
     },
     {
-      "title": "NYT verbannt Photoshop, Australien lockert Copyright – Fotonews der Woche 48/26",
-      "uri": "https://www.heise.de/news/NYT-verbannt-Photoshop-Australien-lockert-Copyright-Fotonews-der-Woche-48-26-11541028.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "New York Times verbannt Photoshop, australische Fotografen wehren sich gegen KI-freundliche Copyright-Pläne, und die Royal Photographic Society kürt die Besten.",
+      "title": "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
+      "uri": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11526179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.",
       "date": "2026-11-28T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: IT-Sicherheit: Systeme härten und Angriffe erkennen",
-      "uri": "https://www.heise.de/news/iX-Workshop-IT-Sicherheit-Systeme-haerten-und-Angriffe-erkennen-11526179.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie in einer praxisnahen Laborumgebung, wie Sie Schwachstellen in Ihrer IT-Infrastruktur finden und Ihre Systeme gegen Angriffe effektiv absichern können.",
+      "title": "NYT verbannt Photoshop, Australien lockert Copyright – Fotonews der Woche 48/26",
+      "uri": "https://www.heise.de/news/NYT-verbannt-Photoshop-Australien-lockert-Copyright-Fotonews-der-Woche-48-26-11541028.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "New York Times verbannt Photoshop, australische Fotografen wehren sich gegen KI-freundliche Copyright-Pläne, und die Royal Photographic Society kürt die Besten.",
       "date": "2026-11-28T10:00:00+01:00",
       "category": "Technik"
     },
@@ -933,25 +933,11 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Berufsorientierung in Hückeswagen und Remscheid: Montanusschule und Zukunftscampus starten Kooperation - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcVV0VElGZVF2ejh0N0hVRWtEMVVqQ1haWVlsZzViVFRJOVFreVhSLWpOOU1ZdWR0ZlhfSGpiNXBWSF9wazZ3X1kzbTg0MlljSVMtNlFnMWxpaTRvVkxsRWxxREdKWXhVX004TlVTQ2M3eDRsOUYwWW5pRWc1a3NjSTRHdUpEbWh6ZWloXzNUcTZBaFJqZS0zWUtNNHdaZHlId09HeUEyMmx2aDVIU1J2bWxWLTlZV1Y3NVZ0WXVqMG5odGxSMGhWV3RUQktyZ3FJUHc?oc=5",
-      "text": "Berufsorientierung in Hückeswagen und Remscheid: Montanusschule und Zukunftscampus starten Kooperation  RP Online",
-      "date": "Fri, 27 Nov 2026 06:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
       "uri": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
       "text": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
       "date": "Fri, 27 Nov 2026 06:43:42 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Winterwetter sorgt für gesperrte Sportplätze im RSG-Land - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSnBRWVVyVDJBY1piRFVqQ3VpSFl5bFVsR2pzZGVydTNWRW9HZjNPeG1fWmJvdFZVTGNhTzhRdTJ4MXU2MnpVNzZXMnl0T3RZNWhha2FPX0JVaGNTdmhCZjdSMEh3NU1nVkRCYnk0Y3ZUM0ZjVDBLYnhMQ0F0YVFqVmg3RnY0NVBDaGxETlUwUWQ0RTZmT0hjRUt3OVdUcEE?oc=5",
-      "text": "Winterwetter sorgt für gesperrte Sportplätze im RSG-Land  Radio RSG",
-      "date": "Fri, 27 Nov 2026 05:10:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Rekordhohe Arbeitslosigkeit bei Menschen mit Schwerbehinderung",
@@ -1185,10 +1171,10 @@
       "category": "Welt"
     },
     {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
+      "title": "Ex-Vaillant Manager bestreitet alles - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd1FEN2pjVm95ZmltWEx3Y1h1bTJTRHVQamJ0YWtENGptRUpqeUpLSkdSbXhJUi1neDY1bWxta2pZSDVQSnhxd240WTE3ZlZWdWVPeG5DTGRyQ0VjRTJ5ZzVkQ0p0T19PMGZYRGFTUHUyWV9USEgyQV9TYVFMRkg1WU41ZVdhWlVmTzZGV1BLZ1h3bjJFb3oxeWtDMEU2cXVXWXVsb043blJFWVRsZWQ1aWdLNDhod9IBtAFBVV95cUxQdlV4UktXQ3RjRkZOMHRSY1NSMkh3NnQ5dVo3UWlGOGN6NzNMN0l2T2ZucS1mNXExX3lRaW44QjZxOGVDZmFKY3IyM28yOWxiUndGTlNJWENrel9tR3IyQVR6bWpIZTI5bUh6cXBHcVpZbFB4VndSb0hBLTJ2a3pkREIyeFEzWFZyaXlDNTJoYjJ2MFVfVUJLQ2E5RXZGRFJaUmlMYXEwRTI4c25BRlNfVGFDQ3k?oc=5",
+      "text": "Ex-Vaillant Manager bestreitet alles  WDR",
+      "date": "Tue, 24 Nov 2026 19:10:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1199,10 +1185,10 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Wunschbaum | Aktion der Stadt Remscheid startet zur Adventszeit - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa0s1Y2w1LVZFRnFxcHN4dER4V0lDU1lsV0xGNzE2Y0RtNFhFUFNkdUlJdE1qLU9pMGJVd3RLa0lTNHZ4eEV6RS10VTdkdTVxc2JFSDJiN2JHV2J5MDVmVTNkOHhKVGstRHRDWnNrR1RjUTNXZEw0WG1MWmNzSTRNWlQxRnBZc0JWdm5UdmR2NTFyNjIwb2tYeGFLUQ?oc=5",
-      "text": "Wunschbaum | Aktion der Stadt Remscheid startet zur Adventszeit  Stadt Remscheid",
-      "date": "Tue, 24 Nov 2026 07:25:00 GMT",
+      "title": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUp3T3JQQkxiZm9NZllwZk1SMm1JZHlpS2pmZnlMVC00Zm5vVEtjMlZjMkZwTzVaWU41RWt2YzdUUGc2OVpOVmVPT1l2RzlpWnZiOXkzaEV1bjE3NlhLaUtiZ3BjM3VkT2s5cUl1VHRaTWdFc1gyTmY3elZqN2lQNkR5aXB5N01WT3ZuZml4a19kQnh6ejNJZi1SYW5QWnNCdFROQ1hrNEJGQzdudlBkbk5B?oc=5",
+      "text": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
+      "date": "Mon, 23 Nov 2026 23:54:20 GMT",
       "category": "Remscheid"
     },
     {
@@ -1227,13 +1213,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Falsche Polizisten in Remscheid und Wuppertal - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdU1vcFVMYjFmUF8taVhidHV1NDZVZ1puZjliYkdncFNUYlY5VlRzOXlnU3FvT0ZtdjVPenJhS3AxTVZWQ2hIdEtJRmpWOENQaFFvQlJPNzRoNks2OG5mQjZhbElWZFA4VDlGX0VMT3Y4UWkxS0hDczZMeDZDM1ZzekJFa0swbGJPcTN1cl93?oc=5",
-      "text": "Falsche Polizisten in Remscheid und Wuppertal  Radio RSG",
-      "date": "Mon, 23 Nov 2026 11:18:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
       "uri": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
@@ -1255,11 +1234,25 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Handelsverband hofft auf gutes Weihnachtsgeschäft - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbkV6NExCUVU2Z2dZekI2ZEVqR0pvb2lEMmNrc251ZGk4XzRqMm1BOUNYbUxZLWtPLXc4SEhHSGpabTRkS2hNYmVMR1BXOTRpU0c3Wi1BMmdiaENmY29wcEZNWWhwUHRGMmNTQnh5bWcxVmVkQllnby1Mbnh1NnR6ZTZsM1Q1SWJxRWVNQ09oQmVxTVpM?oc=5",
+      "text": "Handelsverband hofft auf gutes Weihnachtsgeschäft  Radio RSG",
+      "date": "Mon, 23 Nov 2026 05:05:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Sonde \"BepiColombo\" erreicht Merkur-Umlaufbahn",
       "uri": "https://www.tagesschau.de/wissen/weltraum/merkur-sonde-esa-100.html",
       "text": "Zehn Milliarden Kilometer hat \"BepiColombo\" zurückgelegt und ist endlich am Ziel angekommen: dem Merkur. Jetzt beginnt die eigentliche Arbeit der 1,7 Milliarden Euro teuren europäisch-japanischen Weltraummission.",
       "date": "Sun, 22 Nov 2026 08:53:29 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Sport am Wochenende - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyVmZ2VmZWSTI1S0lfT3dKWTlRMFllY2lERXVQU0RkREt5clFINDZTdEdwTTJlVzJ2WW1oRDZlUWhZVWd0Y3NsUmMwVkxBbkY0YWpaTl9mVS02WDZQQWFzY2p6Wm9lMDY0UFU4?oc=5",
+      "text": "Sport am Wochenende  Radio RSG",
+      "date": "Fri, 20 Nov 2026 16:27:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
@@ -1304,20 +1297,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVJZOG00Q3pkbnpGSG16dGo2bTFlQWNva3JNLUhFRTZhZUFxMEtFQ2ZCV1NELUVYWHg5WWI4NTR4WnYzZllLS2JJN21Ea2s2ZktUR0hMTndubWlsVDlXVEc0WE5qdDFCSG1xbnh6QWI2R25Sc3Z1Y0tFbk5VN0FUVHpVX2ZMakhYdEloUVhLcV9aVlhSZVJUTFl3?oc=5",
-      "text": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin  FuPa ⚽️",
-      "date": "Tue, 17 Nov 2026 11:13:23 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Historisches Mehrfamilienhaus in Remscheid - Ihre Investition in die Zukunft - Wohnglück",
-      "uri": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8tSVA5WFdnYmN4OUc4cmlTNTY3cXpSOEVzUmtDeklTd1BKaGE4cmVuZXgyd01Wa0N5NmpWX0ZueU1FYlhhN0xuWVNFRXh0WVk?oc=5",
-      "text": "Historisches Mehrfamilienhaus in Remscheid - Ihre Investition in die Zukunft  Wohnglück",
-      "date": "Mon, 16 Nov 2026 13:37:46 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "WHO warnt vor wachsenden Antibiotika-Resistenzen",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/who-antibiotika-resistenzen-100.html",
       "text": "Die Experten der WHO warnen vor einem gefährlichen Trend: Immer mehr Medikamente verlieren aufgrund von Resistenzen ihre Wirkkraft. Zudem sieht die Weltgesundheitsorganisation Nachholbedarf beim Infektionsschutz.",
@@ -1332,38 +1311,10 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Stadt Remscheid verpasst Kauf von Schrottimmobilie - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTJ5U0hYbFJBbFZTVEdmbHRXRW5YUzAzUDduVWtjWFNmTk9Gd1BNZDFFMjg5WHFGRFBYcHVkbDYyaFdqcWJ1ZGo5dHZ2NE5oWXZHVWxFVzFsY191TmVxd1B5R1VMN01QSDZXS0hrQl9pZTRmZjBnT2FRdnRBeWxJOWJlNlE1d0tJNTRvUFVJSjlyWmNv?oc=5",
-      "text": "Stadt Remscheid verpasst Kauf von Schrottimmobilie  Radio RSG",
-      "date": "Wed, 11 Nov 2026 15:43:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Start der Saisonvorbereitung für den Amboss Remscheid - rs1.tv",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbW9QQ2pkaUpnSEpOeVdVOXFEVXZGQktXRHNQV2NwcDlVMXU3UjNMUkxlQmozMEZQMVFIaUZNZWhwbWhDZlFMWTQ5RkVNUXN4QVdNV2xiLTdrSEhjZGFiTVZhbzU0REhsRDlDb2o3UkZKY01FdHgyY3lSUmVrRG13TEFiZTFQVDE5?oc=5",
-      "text": "Start der Saisonvorbereitung für den Amboss Remscheid  rs1.tv",
-      "date": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDBQZ3JtNTNfaTh0Q0NZZ2RxVWJuNEZBSXpZUmthOXZDYTluQVpUM0xmbk1LU0RlaERIaXQwdmR3NnNzUDZnNmwxNThlMldKQVVVS2ZxLXQ1M0M3QmU4cDJCb0l2TlhMaDVhQ3BoZF9rZ09vWXhCd2psb3NCWnFuQmp2ZDUwVmhZTnR1aU1n?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "\"Ausfälle bis zum geht nicht mehr\": Gespräche in Remscheid zur Problemlinie S7 - WDR",
       "uri": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS2hVUEtGM19NX0FfbTJyeEJGRUR5eVZ0c2tiZTd6UWV1N2tUQ1V5NlB5Zng3Uk1iT2RXaXdaSExFcUxfOHRob08zX2ROVVRhZG5CcnZMM29Db1NCZUxMa1JCY3Vleno1S1lBRmNyS2V6MmgtMkQtNVc3bEc1QzVEX2ZnRERXUWkyWEgzQW50dDdRdUU4TFFTQlZPNWxhNXRPcnVjaw?oc=5",
       "text": "\"Ausfälle bis zum geht nicht mehr\": Gespräche in Remscheid zur Problemlinie S7  WDR",
       "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Gedore schließt einen Standort in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZOTmpGT2IySlJqeVBCMFI1aXV2Z3FwM200VTYtRnYtMXZsSFBnZldhM2gzTFRaSXk4Z2MzbXZmWFdMSnpmNnQyV1ZsWWc2NzBERkt3Q1Y5NGlJYXdjclRnamhpeTRwQUVsRE81WGVRM2NsVk5vY2tibkhrSU1xQVdOSEtsdUdfX0pYUw?oc=5",
-      "text": "Gedore schließt einen Standort in Remscheid  Radio RSG",
-      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1395,11 +1346,25 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Nach Eskalation - Remscheid will durchgreifen - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQekE0aEhqMVMyeHY5RV93LUtJSVpUaG5HeTJHOVAwZEpOWF9Cdl9YVmlfbUFqcUdPdUt2Qkp1WTIzN2d6MGxfc3VjSEJFM1lFeHV4cjdaUldIRXdmWlZkVkRVWTRlRThLLXJScUEtaUs3M1BFRnd2N1hSbjl2XzJKdlk5MmTSAYMBQVVfeXFMTnpMX2h2Q2M0WG1oM2FacVVLdzgyXzVZOHFlUGRIVFlqcGxYUnhITU54SURjenpMUVNSODJKaDRuRko5YTN6WF9pQm1vS0hING1zQThqMWZLZVg2TjJJcjZIUnV5VmhVOWFob253U3B4RnJJV1NfeDJRbjl6ZFRnLTVIb2c?oc=5",
+      "text": "Nach Eskalation - Remscheid will durchgreifen  WDR",
+      "date": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Keine Engpässe bei Antibiotika und Grippemitteln zu befürchten",
       "uri": "https://www.tagesschau.de/video/video-1667176.html",
       "text": "Keine Engpässe bei Antibiotika und Grippemitteln zu befürchten",
       "date": "Fri, 16 Oct 2026 10:45:37 +0200",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Pendlerfrust bei der S7: Jeder zweite Triebwagen defekt. - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEFHeE5KM3NmMUFOT2Vldk5DaWM2bUtEbXdyTXoyRENDQkFTZmxKeEZSQWxIOGRKWnAxNVJ6dWxwUGxlc0FVaDY4d3dTcUlVdDg5Rkx5V0lsWko3Rk9RN1lPcHpPaXJPWFlOZmZKa3Y2WUZjOGYxX3Y2UkZHX3B6cnROSl9TNnI1YjNpM0htZVl3VGthcGww?oc=5",
+      "text": "Pendlerfrust bei der S7: Jeder zweite Triebwagen defekt.  WDR",
+      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
@@ -1430,11 +1395,46 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkVoUFdjTWdpT1JHQ1kzNjdLV1RlVUlOd0NMZ3kwNDV4X3psV2Q5NEg1YTJ4YUhHbGF5Q1djNFZBVEg5Ny1VZW1QZ2lnOU1ic0RxOUdwWEg5RXBXM2sxd3BGNGctcVR3N2p4cG85ODY1MUJGVnlHNDF5Q3RZR2Y1ZlVLLXBMX2F6YWc?oc=5",
+      "text": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen  WDR",
+      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Wetter Remscheid heute - aktuelle Wettervorhersage für Remscheid - wetter.com",
+      "uri": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hTDg1MEVLc2Z2Um1EYmZVeDQ3VTFOS1JMcnlIRHBZVmpUQ2czV2p4eG5TUnRHbXFJTlFQSWxBYnRCUGN2WXF6MmF5TE1wbGFGZFlCNGVDbS1RWEZ3OUgxS2FhRFJrVEtiOERV?oc=5",
+      "text": "Wetter Remscheid heute - aktuelle Wettervorhersage für Remscheid  wetter.com",
+      "date": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Weitere Nachrichten zu Gesundheit und Medizin",
       "uri": "https://www.tagesschau.de/wissen/gesundheit",
       "text": "Tagesaktuelle Nachrichten zu Medizin, Gesundheit und Corona. Neue Studien, Experten-Meinungen und Hintergründe zu aktuellen Wissens-Themen.",
       "date": "Fri, 11 Sep 2026 11:08:28 +0200",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
+      "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW9SMXM5YW1IY2FzUmxpTTlRSkY4MlUtWXBSZ0cxOVU4MkN0SjlRX0IzZmN0UW5oWVVNWWlURGVFcEc3VllpdnE3M18xRm5DV1Bpb0ROTnVqSUxCQmxheG5UMTd3Ti1YVXBYbFhzX05IaVViX3RmNU5RVTBCNnNqYkFaN0x6UmpTY3M4RnVQSThRdVnSAZIBQVVfeXFMTUgyYkk1a0NhNUw2VUplTlJZcnVoXzA3MUdoTFBBYktWdlBqOFdYTWlrcHFERmxFeUtueEphQXNOX3dEdWlBV21tY0lISFBBdVdTQXlvWElHSnpMVUhtbkwzQm9SdkRfWjA1U05TdThVV1NaV0Q0NkVjODdGTGsteWNzbTJVb2tSbXR6QkhId0pLaGc?oc=5",
+      "text": "Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Uwe Janssens, Deutsche Vereinigung für Intensiv- und Notfallmedizin, zu Investitionen in den Hitzeschutz",
