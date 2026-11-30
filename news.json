@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-30T02:08:31.436555+00:00",
+  "updated": "2026-11-30T03:25:00.904416+00:00",
   "articles": [
+    {
+      "title": "Israel billigt Entsendung einer Friedenstruppe nach Gaza",
+      "uri": "https://www.tagesschau.de/ausland/asien/israel-billigt-friedenstruppe-gazastreifen-100.html",
+      "text": "US-Präsident Trump und sein \"Friedensrat\" wollen mithilfe internationaler Truppen die Waffenruhe im Gazastreifen absichern. Nun hat Israel erstmals der Stationierung einer Stabilisierungstruppe zugestimmt.",
+      "date": "Mon, 30 Nov 2026 04:13:22 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "FDP-Vorstand kippt Brandmauer zur AfD bei Abstimmungen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/fdp-afd-brandmauer-abstimmungen-100.html",
+      "text": "Der FDP-Vorsitzende Kubicki nennt es \"die Beschlusslage der Wirklichkeit anzupassen\". Ab sofort dürfen Mandatsträger der Partei auch mit der AfD abstimmen. Ein alter Vorstandsbeschluss dazu wurde gekippt.",
+      "date": "Mon, 30 Nov 2026 04:05:42 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "1:2! DFB-Frauen verlieren überraschend in Argentinien",
       "uri": "https://www.sportschau.de/regional/ndr/12-dfb-frauen-verlieren-ueberraschend-in-argentinien,dfb-frauen-362.html",
@@ -538,7 +552,7 @@
       "uri": "https://www.tagesschau.de/inland/spd-jusos-heil-schwesig-tuermer-100.html",
       "text": "Die Jusos wollen eine Frau an der Spitze der SPD. Bislang kandidiert aber nur ein Mann: Hubertus Heil. Auf dem Juso-Bundeskongress warb er um Unterstützung. Aber auch eine hoch gehandelte SPD-Frau meldete sich zu Wort. Von N. Kohnert und C. Nagel.",
       "date": "Sat, 28 Nov 2026 18:15:17 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Nvidia-Affäre: Racks mit exportbeschränkten Blackwell-GPUs in Shanghai",
@@ -566,7 +580,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/streit-falklandinseln-100.html",
       "text": "Seit Jahrzehnten beanspruchen Briten und Argentinier die Kontrolle über die Falklandinseln im Südatlantik. Argentinien wollte nun ein britisches Ölprojekt vor der Küste der Inselgruppe gerichtlich stoppen - ohne Erfolg.",
       "date": "Sat, 28 Nov 2026 16:45:16 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "IT-Panne bei DB Infrago: Mit neuem Fahrplansystem droht Chaos im Bahnverkehr",
@@ -933,13 +947,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Parlamentswahl: Wie Spaniens Volkspartei die Ära Sánchez abwickeln will",
-      "uri": "https://www.tagesschau.de/ausland/europa/spanien-wahl-volkspartei-100.html",
-      "text": "Spaniens konservative Volkspartei PP hat gute Aussichten, bei der Parlamentswahl am Wochenende stärkste Kraft zu werden. Sie verspricht dem Land tiefgreifende Änderungen. Wo will sie umsteuern? Von F. Welz.",
-      "date": "Fri, 27 Nov 2026 06:43:42 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Rekordhohe Arbeitslosigkeit bei Menschen mit Schwerbehinderung",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/schwerbehinderung-arbeitslose-100.html",
       "text": "Menschen mit Schwerbehinderung bekommen die gesamtwirtschaftliche Lage besonders stark zu spüren. Die Arbeitslosenquote bei ihnen lag im Jahresdurchschnitt 2025 mit zwölf Prozent fast doppelt so hoch wie im gesamten Arbeitsmarkt.",
@@ -1008,13 +1015,6 @@
       "text": "Mieter haben einen Anspruch darauf, Solaranlagen an ihren Balkonen anzubringen. Vermieter können das nur in Ausnahmefällen verbieten. Dass die Hürden dafür hoch sind, hat der Bundesgerichtshof jetzt klargestellt. Von Antonetta Stephany.",
       "date": "Thu, 26 Nov 2026 14:29:47 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Zwei Mitglieder von früherer AfD-Jugend dürfen Waffen weiter besitzen",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-waffen-urteil-100.html",
-      "text": "Eine Organisation unter Extremismusverdacht - das reicht nicht, um Mitgliedern waffenrechtliche Erlaubnisse zu entziehen. Das hat das Bundesverwaltungsgericht entschieden. Geklagt hatten AfD-Politiker. Bei einem \"Reichsbürger\" sieht es anders aus.",
-      "date": "Thu, 26 Nov 2026 12:39:55 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
@@ -1262,13 +1262,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
-      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
-      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
       "uri": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
       "text": "Mit dem Deutschen Zukunftspreis des Bundespräsidenten soll besonders innovative Forschung ausgezeichnet werden. Dieses Jahr geht er an ein Forscher-Team, dessen Technik den Einsatz von lichtleitenden Mikrochips, die Daten schneller und energieeffizienter übertragen können, wesentlich einfacher macht.",
@@ -1434,6 +1427,13 @@
       "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW9SMXM5YW1IY2FzUmxpTTlRSkY4MlUtWXBSZ0cxOVU4MkN0SjlRX0IzZmN0UW5oWVVNWWlURGVFcEc3VllpdnE3M18xRm5DV1Bpb0ROTnVqSUxCQmxheG5UMTd3Ti1YVXBYbFhzX05IaVViX3RmNU5RVTBCNnNqYkFaN0x6UmpTY3M4RnVQSThRdVnSAZIBQVVfeXFMTUgyYkk1a0NhNUw2VUplTlJZcnVoXzA3MUdoTFBBYktWdlBqOFdYTWlrcHFERmxFeUtueEphQXNOX3dEdWlBV21tY0lISFBBdVdTQXlvWElHSnpMVUhtbkwzQm9SdkRfWjA1U05TdThVV1NaV0Q0NkVjODdGTGsteWNzbTJVb2tSbXR6QkhId0pLaGc?oc=5",
       "text": "Jetzt greift Remscheid durch  WDR",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Stadtteil abgeschnitten: Anwohnende sauer - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFJ2Z2c2WWNxakhRR0xrMlpFMVlsNy00SXBvT09LVWpiOUtrV3NKMEpUd3FYdll3d3plbmtnYUdHY1NxQ3NNY0p1bzZMS0NxTnMtT0NnaTlNbkR5bFpfQ2x2eVoxOE1pUnV1aHM1czVLb1FIOE1lZk9ISFo0ZFRZUURrNFZLZHVsRUFEa2tHVWZRVVhPQlNudXNja0h3SWVXWm9CSFdqVk1TR0xla1pGNDNGNXlPNzlIdEpIX2xVenNoTVFGcTc2ZlRXY9IBygFBVV95cUxQNkprdFA3WUlKQ2wzcUhzdU13d3E2dTE2WHJZMW8yM25lREJjaFJWcGFZN0NEcEdKUGhVZFVPLWFIN0F0ZVVpYWpUMzNfcWRiaDJ4MmsyUHA0RGVST1hVZVRpeFg0SFl6NE5RZVZoRko1bnpJYk1ta1BBbVRIZVVyQlZzczlkZWJmZkVqaW1IbWJTVTlray1yY3RQbGNfS21MRzJObk5UaC00TFR5OUtWcTJWYUtZeVBLQjJxRGFjczBTZ2o3MzFwb1pn?oc=5",
+      "text": "Remscheid: Stadtteil abgeschnitten: Anwohnende sauer  WDR",
+      "date": "Tue, 14 Jul 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
     {
