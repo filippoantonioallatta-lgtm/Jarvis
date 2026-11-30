@@ -1,0 +1,200 @@
+
+name: JARVIS Kraken Datenimport
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kraken-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Historische Kursdaten importieren
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 - <<'PY'
+          import os
+          import csv
+          import json
+          import math
+          import time
+          import re
+          import io
+          import zipfile
+          import urllib.request
+          import subprocess
+
+          account = os.environ["CF_ACCOUNT"]
+          database = os.environ["CF_DATABASE"]
+          token = os.environ["CF_TOKEN"]
+
+          api = (
+              f"https://api.cloudflare.com/client/v4/"
+              f"accounts/{account}/d1/database/{database}/query"
+          )
+
+          def query(sql):
+              request = urllib.request.Request(
+                  api,
+                  data=json.dumps({"sql": sql}).encode(),
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              for attempt in range(5):
+                  try:
+                      with urllib.request.urlopen(
+                          request, timeout=60
+                      ) as response:
+                          result = json.load(response)
+
+                      if not result.get("success"):
+                          raise RuntimeError(result)
+
+                      for item in result.get("result", []):
+                          if not item.get("success"):
+                              raise RuntimeError(item)
+
+                      return result
+
+                  except urllib.error.HTTPError as error:
+                      if error.code not in (
+                          429, 500, 502, 503, 504
+                      ) or attempt == 4:
+                          raise
+
+                      time.sleep(2 ** attempt)
+
+          query("""
+              CREATE TABLE IF NOT EXISTS trading_history (
+                  timestamp INTEGER PRIMARY KEY,
+                  open REAL NOT NULL,
+                  high REAL NOT NULL,
+                  low REAL NOT NULL,
+                  close REAL NOT NULL,
+                  volume REAL NOT NULL,
+                  trades INTEGER NOT NULL
+              )
+          """)
+
+          for quarter in ["2026Q1", "2026Q2", "2026Q3"]:
+
+              filename = f"Kraken_OHLCVT_{quarter}.zip"
+
+              url = (
+                  "https://assets.kraken.com/"
+                  "marketing/institutions/" + filename
+              )
+
+              print(f"Download: {quarter}", flush=True)
+
+              subprocess.run([
+                  "curl", "--fail", "--location",
+                  "--retry", "5",
+                  "--output", filename, url
+              ], check=True)
+
+              with zipfile.ZipFile(filename) as archive:
+
+                  matches = [
+                      name for name in archive.namelist()
+                      if re.fullmatch(
+                          r"(?:XBT|BTC|XXBTZ)EUR_5"
+                          r"(?:[_-]2026Q[123])?\.csv",
+                          os.path.basename(name),
+                          re.IGNORECASE
+                      )
+                  ]
+
+                  if len(matches) != 1:
+                      raise RuntimeError(
+                          f"BTC/EUR CSV nicht eindeutig: {matches}"
+                      )
+
+                  print(f"Datei: {matches[0]}", flush=True)
+
+                  rows = []
+                  total = 0
+
+                  def save_batch():
+                      if not rows:
+                          return
+
+                      sql = (
+                          "INSERT OR IGNORE INTO trading_history "
+                          "(timestamp, open, high, low, close, "
+                          "volume, trades) VALUES "
+                          + ",".join(rows)
+                      )
+
+                      query(sql)
+                      rows.clear()
+
+                  with archive.open(matches[0]) as source:
+                      reader = csv.reader(
+                          io.TextIOWrapper(source, encoding="utf-8-sig")
+                      )
+
+                      for row in reader:
+                          if not row:
+                              continue
+
+                          if len(row) != 7:
+                              raise ValueError("Ungueltige CSV-Zeile")
+
+                          timestamp = int(row[0]) * 1000
+                          prices = [float(x) for x in row[1:6]]
+                          trades = int(row[6])
+
+                          if not all(
+                              math.isfinite(x) for x in prices
+                          ):
+                              raise ValueError("Ungueltige Kursdaten")
+
+                          values = [
+                              timestamp, *prices, trades
+                          ]
+
+                          rows.append(
+                              "(" + ",".join(map(str, values)) + ")"
+                          )
+
+                          total += 1
+
+                          if len(rows) >= 250:
+                              save_batch()
+
+                      save_batch()
+
+                  print(
+                      f"{quarter}: {total} Datensaetze verarbeitet",
+                      flush=True
+                  )
+
+              os.remove(filename)
+
+          result = query("""
+              SELECT COUNT(*) AS anzahl,
+              MIN(timestamp) AS erster,
+              MAX(timestamp) AS letzter
+              FROM trading_history
+          """)
+
+          print(json.dumps(result, indent=2))
+          print("IMPORT ABGESCHLOSSEN")
+          PY
