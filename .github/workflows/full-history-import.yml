@@ -1,0 +1,245 @@
+name: JARVIS Vollstaendige Kurshistorie
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: kraken-full-history
+  cancel-in-progress: false
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Kursdatei aus Cache laden
+        id: cache
+        uses: actions/cache/restore@v5
+        with:
+          path: btc-eur-5m.csv.gz
+          key: kraken-btc-eur-5m-full-2026q3-v1
+
+      - name: Vollarchiv vorbereiten
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          python3 - <<'PY'
+          import os, csv, gzip, io, shutil, hashlib, subprocess, zipfile
+
+          url = 'https://assets.kraken.com/marketing/institutions/'
+          expected = 'bc273e9027470b07d790a7fa4df9bb43f0dfc527c20c6ecae48402e123e7b1c7'
+
+          with open('full.zip', 'wb') as target:
+              for i in range(5):
+                  name = f'Kraken_OHLCVT_Full.zip.part{i:02d}'
+                  print('Download', name, flush=True)
+
+                  subprocess.run([
+                      'curl','-fsSL','--retry','4',
+                      '-o',name,url+name
+                  ],check=True)
+
+                  with open(name,'rb') as part:
+                      shutil.copyfileobj(part,target)
+
+                  os.remove(name)
+
+          with open('full.zip','rb') as f:
+              if hashlib.file_digest(f,'sha256').hexdigest() != expected:
+                  raise RuntimeError('Archiv-Pruefsumme falsch')
+
+          with zipfile.ZipFile('full.zip') as archive:
+              matches = [
+                  n for n in archive.namelist()
+                  if os.path.basename(n).upper() == 'XBTEUR_5.CSV'
+              ]
+
+              if len(matches) != 1:
+                  raise RuntimeError(f'CSV nicht eindeutig: {matches}')
+
+              with archive.open(matches[0]) as source, gzip.open('btc-eur-5m.csv.gz','wt',newline='') as dest:
+                  reader = csv.reader(
+                      io.TextIOWrapper(source,encoding='utf-8-sig')
+                  )
+                  writer = csv.writer(dest)
+                  last = 0
+                  count = 0
+
+                  for row in reader:
+                      if not row:
+                          continue
+
+                      if len(row) != 7:
+                          raise ValueError('CSV-Format')
+
+                      ts = int(row[0])
+
+                      if ts <= last or ts % 300:
+                          raise ValueError('Zeitstempel')
+
+                      writer.writerow(row)
+                      last = ts
+                      count += 1
+
+                  if count == 0:
+                      raise ValueError('CSV leer')
+
+                  print('Archiv-Kerzen:', count, flush=True)
+
+          os.remove('full.zip')
+          PY
+
+      - name: Kursdatei im Cache sichern
+        if: steps.cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: btc-eur-5m.csv.gz
+          key: kraken-btc-eur-5m-full-2026q3-v1
+
+      - name: Historie in D1 erweitern
+        if: github.event_name == 'schedule'
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, csv, gzip, math, json, time
+          import urllib.request, urllib.error
+          from datetime import datetime, timezone
+
+          api = (
+              'https://api.cloudflare.com/client/v4/accounts/'
+              + os.environ['CF_ACCOUNT']
+              + '/d1/database/'
+              + os.environ['CF_DATABASE']
+              + '/query'
+          )
+
+          def query(sql):
+              req = urllib.request.Request(
+                  api,method='POST',
+                  data=json.dumps({'sql':sql}).encode(),
+                  headers={
+                      'Authorization':'Bearer '+os.environ['CF_TOKEN'],
+                      'Content-Type':'application/json'
+                  }
+              )
+
+              for attempt in range(5):
+                  try:
+                      with urllib.request.urlopen(req,timeout=60) as r:
+                          data=json.load(r)
+
+                      if not data['success'] or not all(
+                          x['success'] for x in data['result']
+                      ):
+                          raise RuntimeError(data)
+
+                      return data['result'][0]['results']
+
+                  except urllib.error.HTTPError as e:
+                      detail=e.read().decode(errors='replace')
+
+                      if e.code not in (429,500,502,503,504) or attempt==4:
+                          raise RuntimeError(detail) from None
+
+                      time.sleep(2**attempt)
+
+          query('''
+              CREATE TABLE IF NOT EXISTS kraken_full_import_progress (
+                  id INTEGER PRIMARY KEY,
+                  cursor INTEGER NOT NULL,
+                  day TEXT NOT NULL,
+                  done INTEGER NOT NULL
+              )
+          ''')
+
+          query(
+              "INSERT OR IGNORE INTO kraken_full_import_progress VALUES (1,0,'',0)"
+          )
+
+          state=query(
+              'SELECT * FROM kraken_full_import_progress WHERE id=1'
+          )[0]
+
+          today=datetime.now(timezone.utc).date().isoformat()
+
+          if state['done'] or state['day']==today:
+              print('Import fertig oder Tageslauf bereits gestartet')
+              raise SystemExit(0)
+
+          query(
+              f"UPDATE kraken_full_import_progress SET day='{today}' WHERE id=1"
+          )
+
+          cursor=state['cursor']
+          batch=[]
+          count=0
+
+          def save_batch():
+              if not batch:
+                  return
+
+              values=','.join(
+                  '('+','.join(map(str,row))+')'
+                  for row in batch
+              )
+
+              query(
+                  'INSERT OR IGNORE INTO kraken_btc_eur_5m '
+                  '(timestamp,open,high,low,close,volume,trades) VALUES '
+                  +values
+              )
+
+              query(
+                  f'UPDATE kraken_full_import_progress SET cursor={batch[-1][0]} WHERE id=1'
+              )
+
+              batch.clear()
+
+          with gzip.open('btc-eur-5m.csv.gz','rt',newline='') as f:
+              for row in csv.reader(f):
+                  ts=int(row[0])*1000
+
+                  if ts<=cursor:
+                      continue
+
+                  p=list(map(float,row[1:6]))
+                  n=int(row[6])
+
+                  if (
+                      not all(math.isfinite(x) for x in p)
+                      or min(p[:4])<=0
+                      or p[4]<0
+                      or n<0
+                      or not p[2]<=min(p[0],p[3])<=max(p[0],p[3])<=p[1]
+                  ):
+                      raise ValueError('Ungueltige OHLCVT-Zeile')
+
+                  batch.append([ts,*p,n])
+                  count+=1
+
+                  if len(batch)==100:
+                      save_batch()
+
+                  if count>=50000:
+                      break
+
+              else:
+                  save_batch()
+                  query('UPDATE kraken_full_import_progress SET done=1 WHERE id=1')
+
+          save_batch()
+
+          print('Heute verarbeitet:',count)
+
+          print(query('''
+              SELECT COUNT(*) AS anzahl,
+              MIN(timestamp) AS erster,
+              MAX(timestamp) AS letzter
+              FROM kraken_btc_eur_5m
+          '''))
+
+          print(query('SELECT * FROM kraken_full_import_progress'))
+          PY
