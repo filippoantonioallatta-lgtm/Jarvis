@@ -1,0 +1,171 @@
+
+name: JARVIS Langfristiger Backtest
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kraken-backtest
+  cancel-in-progress: false
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Backtest ausfuehren
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+        run: |
+          python3 - <<'PYCODE'
+          import os, json, math, time, urllib.request, urllib.error
+          from datetime import datetime, timezone
+
+          START, FEE, SLIP = 1000, 0.004, 0.001
+          STEP = 300000
+
+          def stamp(s):
+              return int(datetime.fromisoformat(s).replace(tzinfo=timezone.utc).timestamp()*1000)
+
+          BEGIN, VALID, SPLIT, END = map(stamp, ['2026-01-01','2026-05-01','2026-07-01','2026-10-01'])
+
+          def query(sql, params=()):
+              api = ('https://api.cloudflare.com/client/v4/accounts/' + os.environ['CF_ACCOUNT']
+                     + '/d1/database/' + os.environ['CF_DATABASE'] + '/query')
+              req = urllib.request.Request(api, method='POST',
+                  data=json.dumps({'sql':sql,'params':list(params)}).encode(),
+                  headers={'Authorization':'Bearer '+os.environ['CF_TOKEN'], 'Content-Type':'application/json'})
+              for attempt in range(5):
+                  try:
+                      with urllib.request.urlopen(req,timeout=60) as response:
+                          data=json.load(response)
+                      if not data['success'] or not all(r['success'] for r in data['result']):
+                          raise RuntimeError(data.get('errors',[]))
+                      return data['result'][0]['results']
+                  except urllib.error.HTTPError as error:
+                      detail=error.read().decode(errors='replace')
+                      if error.code not in (429,500,502,503,504) or attempt==4:
+                          raise RuntimeError('D1 HTTP '+str(error.code)+': '+detail) from None
+                      time.sleep(2**attempt)
+
+          def get_bars():
+              bars=[]
+              last=BEGIN-1
+              while True:
+                  page=query('SELECT timestamp,open,high,low,close,volume FROM kraken_btc_eur_5m WHERE timestamp > ? AND timestamp < ? ORDER BY timestamp LIMIT 2000',(last,END))
+                  if not page: break
+                  for b in page:
+                      t=b['timestamp']
+                      if t<=last or t%STEP or t<BEGIN: raise ValueError('Zeitstempel ungueltig')
+                      if not all(math.isfinite(b[k]) and b[k]>0 for k in ('open','high','low','close')): raise ValueError('Kurs ungueltig')
+                      if not b['low']<=min(b['open'],b['close'])<=max(b['open'],b['close'])<=b['high']: raise ValueError('OHLC ungueltig')
+                      if not math.isfinite(b['volume']) or b['volume']<0: raise ValueError('Volumen ungueltig')
+                      bars.append(b); last=t
+              if not bars or bars[0]['timestamp']!=BEGIN or last!=END-STEP: raise ValueError('Zeitraum unvollstaendig')
+              if len(bars)!=78614: raise ValueError('Erwartet 78614 Datensaetze; erhalten '+str(len(bars)))
+              return bars
+
+          STRATEGIES=[('Kein Handel','none',1,0,0)]
+          for hours in (1,4,24):
+              for kind, fast, slow in [('ma',5,20),('ma',10,30),('breakout',20,10),('breakout',40,20)]:
+                  STRATEGIES.append((f'{kind.upper()} {fast}/{slow} {hours}h',kind,hours,fast,slow))
+
+          def signals(bars, kind, hours, fast, slow):
+              out=[None]*len(bars)
+              if kind=='none': return out
+              width=hours*3600000
+              groups=[]
+              for i,b in enumerate(bars):
+                  bucket=b['timestamp']//width
+                  if groups and groups[-1][0]==bucket:
+                      groups[-1]=(bucket,i,b['close'])
+                  else:
+                      groups.append((bucket,i,b['close']))
+              closes=[]
+              for bucket,i,c in groups:
+                  if bars[i]['timestamp']+STEP!=(bucket+1)*width:
+                      closes=[]
+                      continue
+                  closes.append(c)
+                  n=max(fast,slow)
+                  if len(closes)<=n: continue
+                  if kind=='ma':
+                      a=sum(closes[-fast:])/fast; b=sum(closes[-slow:])/slow
+                      pa=sum(closes[-fast-1:-1])/fast; pb=sum(closes[-slow-1:-1])/slow
+                      if pa<=pb and a>b: out[i]='buy'
+                      elif pa>=pb and a<b: out[i]='sell'
+                  elif c<min(closes[-slow-1:-1]): out[i]='sell'
+                  elif c>max(closes[-fast-1:-1]): out[i]='buy'
+              return out
+
+          def simulate(bars, sig, start, end, cfg):
+              cash,qty,cost=START,0.0,0.0
+              fees=0.0; wins=losses=flat=buys=sells=0
+              gross_win=gross_loss=0.0
+              day=week=None; db=wb=START; dl=wl=False
+              peak=START; dd=0.0; last_exit=-10**15
+              def mark(p):
+                  nonlocal peak,dd
+                  eq=cash+qty*p
+                  peak=max(peak,eq); dd=max(dd,(peak-eq)/peak*100)
+                  return eq
+              def sell(p):
+                  nonlocal cash,qty,cost,fees,wins,losses,flat,sells,gross_win,gross_loss
+                  gross=qty*p*(1-SLIP); fee=gross*FEE; net=gross-fee; pnl=net-cost
+                  cash+=net; qty=cost=0.0; fees+=fee; sells+=1
+                  if pnl>0: wins+=1; gross_win+=pnl
+                  elif pnl<0: losses+=1; gross_loss-=pnl
+                  else: flat+=1
+              for i in range(start,end):
+                  b=bars[i]; p=b['open']; eq=mark(p)
+                  d=datetime.fromtimestamp(b['timestamp']/1000,timezone.utc).date()
+                  w=d.toordinal()-d.weekday()
+                  if d!=day: day=d; db=eq; dl=False
+                  if w!=week: week=w; wb=eq; wl=False
+                  dl=dl or db-eq>=cfg['dayLoss']; wl=wl or wb-eq>=cfg['weekLoss']
+                  signal=sig[i-1] if i>0 and b['timestamp']-bars[i-1]['timestamp']==STEP else None
+                  if qty:
+                      pct=(qty*p/cost-1)*100
+                      if dl or wl or signal=='sell' or pct<=-cfg['stopPct'] or pct>=cfg['takePct']:
+                          sell(p); last_exit=b['timestamp']
+                  elif signal=='buy' and not(dl or wl) and cash>=10 and b['timestamp']-last_exit>=24*3600000:
+                      cost=min(cash,cfg['orderEUR']); notional=cost/(1+FEE)
+                      qty=notional/(p*(1+SLIP)); cash-=cost; fees+=notional*FEE; buys+=1
+                  mark(p); eq=mark(b['close'])
+                  dl=dl or db-eq>=cfg['dayLoss']; wl=wl or wb-eq>=cfg['weekLoss']
+              if qty: sell(bars[end-1]['close']); mark(bars[end-1]['close'])
+              return dict(pnl=round(cash-START,2),end=round(cash,2),trades=sells,executions=buys+sells,wins=wins,losses=losses,flat=flat,winrate=round(wins/sells*100,2) if sells else None,drawdown=round(dd,4),fees=round(fees,2),profit_factor=round(gross_win/gross_loss,4) if gross_loss else None)
+
+          def compare(bars,cfg):
+              v=next(i for i,b in enumerate(bars) if b['timestamp']>=VALID)
+              t=next(i for i,b in enumerate(bars) if b['timestamp']>=SPLIT)
+              results=[]; all_signals={}
+              for name,kind,hours,fast,slow in STRATEGIES:
+                  sig=signals(bars,kind,hours,fast,slow)
+                  all_signals[name]=sig
+                  a=simulate(bars,sig,0,v,cfg)
+                  b=simulate(bars,sig,v,t,cfg)
+                  results.append({'name':name,'training':a,'validation':b})
+              candidates=[r for r in results if all(r[k]['pnl']>0 and r[k]['trades']>=10 for k in ('training','validation'))]
+              candidates.sort(key=lambda r:r['training']['pnl'],reverse=True)
+              best=candidates[0]['name'] if candidates else 'Kein Handel'
+              test=simulate(bars,all_signals[best],t,len(bars),cfg)
+              for r in results:
+                  print(r['name'], 'Training:', r['training']['pnl'], 'Trades:', r['training']['trades'], 'Validierung:', r['validation']['pnl'], 'Trades:', r['validation']['trades'], flush=True)
+              return {'bars':len(bars),'missing':(END-BEGIN)//STEP-len(bars),'config':cfg,'fee_per_side':FEE,'slippage_per_side':SLIP,'cooldown_hours':24,'training_period':'Jan-Apr 2026 UTC','validation_period':'Mai-Jun 2026 UTC','test_period':'Jul-Sep 2026 UTC','selection':results,'selectedStrategy':best,'test':test,'passed':best!='Kein Handel' and test['pnl']>0 and test['trades']>=10}
+
+          def main():
+              state=json.loads(query('SELECT data FROM trading_state WHERE id=1')[0]['data'])
+              cfg={k:float(state['config'][k]) for k in ('orderEUR','dayLoss','weekLoss','stopPct','takePct')}
+              for k,(lo,hi) in {'orderEUR':(10,100),'dayLoss':(1,20),'weekLoss':(1,50),'stopPct':(.5,2),'takePct':(1,10)}.items():
+                  if not lo<=cfg[k]<=hi: raise ValueError('Risikokonfiguration ungueltig: '+k)
+              bars=get_bars()
+              result=compare(bars,cfg)
+              print(json.dumps(result,indent=2,ensure_ascii=False),flush=True)
+              query('CREATE TABLE IF NOT EXISTS kraken_backtest_results_v2 (id INTEGER PRIMARY KEY, created_at INTEGER NOT NULL, result TEXT NOT NULL)')
+              query('INSERT INTO kraken_backtest_results_v2 (created_at,result) VALUES (?,?)',(int(time.time()*1000),json.dumps(result,allow_nan=False)))
+              print('BACKTEST ABGESCHLOSSEN',flush=True)
+
+          if __name__=='__main__': main()
+          PYCODE
