@@ -1,0 +1,281 @@
+
+name: JARVIS Ausstiegsoptimierung
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: kraken-backtest
+  cancel-in-progress: false
+jobs:
+  optimize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Ausstiegsstrategien testen
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, time, textwrap
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          source = Path('.github/workflows/historical-backtest-v3.yml').read_text()
+          lines = source.splitlines()
+          start = next(i for i,s in enumerate(lines) if s.strip()=="python3 - <<'PYCODE'")
+          end = next(i for i in range(start+1,len(lines)) if lines[i].strip()=='PYCODE')
+          base = {'__name__':'backtest_library'}
+          exec(compile(textwrap.dedent('\n'.join(lines[start+1:end])),'backtest_v3','exec'),base)
+
+          STEP = 300000
+          START, FEE, SLIP = 1000, .004, .001
+
+          def simulate(bars, sig, a, b, cfg, hours):
+              cash, qty, cost = START, 0., 0.
+              entered = 0
+              pending = None
+              force = False
+              last_exit = -10**15
+              day = week = None
+              day_base = week_base = START
+              day_lock = week_lock = False
+              peak = START
+              dd = fees = 0.
+              wins = losses = flat = 0
+              reasons = {}
+
+              def mark(p):
+                  nonlocal peak, dd
+                  eq = cash + qty*p*(1-SLIP)*(1-FEE)
+                  peak = max(peak,eq)
+                  dd = max(dd,100*(peak-eq)/peak)
+                  return eq
+
+              def locks(eq):
+                  nonlocal day_lock, week_lock
+                  day_lock |= day_base-eq >= cfg['dayLoss']
+                  week_lock |= week_base-eq >= cfg['weekLoss']
+                  return day_lock or week_lock
+
+              def sell(p,t,reason):
+                  nonlocal cash,qty,cost,fees,wins,losses,flat,last_exit
+                  gross = qty*p*(1-SLIP)
+                  fee = gross*FEE
+                  net = gross-fee
+                  pnl = net-cost
+                  cash += net
+                  fees += fee
+                  wins += pnl>0
+                  losses += pnl<0
+                  flat += pnl==0
+                  qty = cost = 0.
+                  last_exit = t
+                  reasons[reason] = reasons.get(reason,0)+1
+
+              def exit_reason(p,t,locked,signal):
+                  if locked:
+                      return 'Verlustlimit'
+                  net_pct = 100*(qty*p*(1-SLIP)*(1-FEE)/cost-1)
+                  book_pct = 100*(qty*p/cost-1)
+
+                  if net_pct <= -cfg['stopPct']:
+                      return 'Stop netto'
+                  if book_pct >= cfg['takePct']:
+                      return 'Gewinnsignal'
+                  if hours and t-entered>=hours*3600000:
+                      return 'Zeitlimit'
+                  if not hours and signal=='sell':
+                      return 'Verkaufssignal'
+                  return None
+
+              for i in range(a,b):
+                  bar = bars[i]
+                  t,p,c = bar['timestamp'],bar['open'],bar['close']
+                  eq = mark(p)
+                  d = datetime.fromtimestamp(t/1000,timezone.utc).date()
+                  w = d.toordinal()-d.weekday()
+
+                  if d!=day:
+                      day,day_base,day_lock=d,eq,False
+                  if w!=week:
+                      week,week_base,week_lock=w,eq,False
+
+                  locked = locks(eq)
+                  contiguous = i>a and t-bars[i-1]['timestamp']==STEP
+                  signal = sig[i-1] if contiguous else None
+
+                  if not contiguous:
+                      pending=None
+
+                  if qty:
+                      reason = force or exit_reason(p,t,locked,signal)
+                      if reason:
+                          sell(p,t,reason)
+                          force=False
+                          locked=locks(mark(p))
+
+                  elif not locked:
+                      if signal=='sell':
+                          pending=None
+
+                      if signal=='buy' and pending is None and t-last_exit>=24*3600000:
+                          pending=(t+cfg['vetoMinutes']*60000,bars[i-1]['close'])
+
+                      if pending and t>=pending[0]:
+                          due,ref=pending
+                          pending=None
+
+                          if t-due<=3*60000 and abs(p/ref-1)<=.01 and cash>=10:
+                              cost=min(cash,cfg['orderEUR'])
+                              notional=cost/(1+FEE)
+                              qty=notional/(p*(1+SLIP))
+                              fees+=notional*FEE
+                              cash-=cost
+                              entered=t
+                  else:
+                      pending=None
+
+                  locked=locks(mark(p))
+                  locked=locks(mark(c)) or locked
+
+                  if qty:
+                      force=exit_reason(c,t+STEP,locked,None)
+
+                  if locked:
+                      pending=None
+
+              if qty:
+                  sell(bars[b-1]['close'],bars[b-1]['timestamp']+STEP,'Periodenende')
+                  mark(bars[b-1]['close'])
+
+              n=wins+losses+flat
+
+              return dict(
+                  pnl=round(cash-START,2),
+                  trades=n,
+                  wins=wins,
+                  losses=losses,
+                  winrate=round(100*wins/n,2) if n else None,
+                  drawdown=round(dd,4),
+                  fees=round(fees,2),
+                  exits=reasons
+              )
+
+          def passes(r):
+              return (
+                  r['pnl']>0
+                  and r['trades']>=10
+                  and r['winrate']>50
+              )
+
+          def main():
+              query=base['query']
+              state=json.loads(query(
+                  'SELECT data FROM trading_state WHERE id=1'
+              )[0]['data'])
+
+              cfg={
+                  k:float(state['config'][k])
+                  for k in (
+                      'orderEUR','dayLoss','weekLoss',
+                      'stopPct','takePct','vetoMinutes'
+                  )
+              }
+
+              limits={
+                  'orderEUR':(10,100),
+                  'dayLoss':(1,20),
+                  'weekLoss':(1,50),
+                  'stopPct':(.5,2),
+                  'takePct':(1,10),
+                  'vetoMinutes':(1,30)
+              }
+
+              for k,(lo,hi) in limits.items():
+                  if not lo<=cfg[k]<=hi:
+                      raise ValueError('Ungueltige Einstellung: '+k)
+
+              bars=base['get_bars']()
+
+              v=next(i for i,b in enumerate(bars)
+                  if b['timestamp']>=base['VALID'])
+
+              t=next(i for i,b in enumerate(bars)
+                  if b['timestamp']>=base['SPLIT'])
+
+              bars=bars[:t]
+              rows=[]
+
+              for name,kind,hours,fast,slow in base['STRATEGIES']:
+                  if kind=='none':
+                      continue
+
+                  sig=base['signals'](
+                      bars,kind,hours,fast,slow
+                  )
+
+                  for hold in (0,6,24,72):
+                      a=simulate(bars,sig,0,v,cfg,hold)
+                      b=simulate(bars,sig,v,t,cfg,hold)
+
+                      label=name+' | '+(
+                          str(hold)+'h' if hold else 'Signal'
+                      )
+
+                      rows.append(dict(
+                          name=label,
+                          training=a,
+                          validation=b,
+                          passed=passes(a) and passes(b)
+                      ))
+
+              rows.sort(
+                  key=lambda r:r['validation']['pnl'],
+                  reverse=True
+              )
+
+              for r in rows:
+                  print(
+                      r['name'],
+                      'Training:',r['training']['pnl'],
+                      'Validierung:',r['validation']['pnl'],
+                      'Quote:',r['validation']['winrate'],
+                      'Trades:',r['validation']['trades'],
+                      'Bestanden:',r['passed'],
+                      flush=True
+                  )
+
+              eligible=[r for r in rows if r['passed']]
+
+              result=dict(
+                  config=cfg,
+                  selection=rows,
+                  candidates=eligible,
+                  passed=bool(eligible)
+              )
+
+              query(
+                  'CREATE TABLE IF NOT EXISTS kraken_exit_v1 '
+                  '(id INTEGER PRIMARY KEY, '
+                  'created_at INTEGER NOT NULL, '
+                  'result TEXT NOT NULL)'
+              )
+
+              query(
+                  'INSERT INTO kraken_exit_v1 '
+                  '(created_at,result) VALUES (?,?)',
+                  (int(time.time()*1000),
+                  json.dumps(result,allow_nan=False))
+              )
+
+              print('Varianten:',len(rows))
+              print('Geeignete Kandidaten:',len(eligible))
+              print('BACKTEST ABGESCHLOSSEN')
+
+          if __name__=='__main__':
+              main()
+          PYCODE
