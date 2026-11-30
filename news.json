@@ -1,6 +1,41 @@
 {
-  "updated": "2026-11-30T20:29:45.001555+00:00",
+  "updated": "2026-11-30T21:39:59.098596+00:00",
   "articles": [
+    {
+      "title": "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline",
+      "uri": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Seit Donnerstag zeigen viele Fahrkarten-Apps, auch für das Deutschlandticket, die Fahrkarten nicht richtig an. Grund dürfte eine Cyberattacke sein.",
+      "date": "2026-11-30T22:24:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "SpaceX: Sorgen in Mexiko wegen Raketenstarts",
+      "uri": "https://www.heise.de/news/SpaceX-Sorgen-in-Mexiko-wegen-Raketenstarts-11543640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bis zu einer Million Satelliten will SpaceX von Texas aus ins All schießen. In Mexiko sorgt das für Bedenken. Dort gehen immer wieder Trümmerteile nieder.",
+      "date": "2026-11-30T22:17:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Deutschlands Aufholjagd kommt gegen Polen zu spät",
+      "uri": "https://www.sportschau.de/basketball/nationalmannschaft/deutschlands-aufholjagd-kommt-gegen-polen-zu-spaet,wm-qualifikation-dbb-polen-100.html",
+      "text": "Die deutschen Basketballer haben sich nach der erfolgreichen WM-Qualifikation mit einer Niederlagen aus dem Länderspiel-Jahr verabschiedet. Der Welt- und Europameister unterlag Polen.",
+      "date": "Mon, 30 Nov 2026 21:48:32 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Google nimmt Abstand von umstrittener Richtlinie zum KI-Training",
+      "uri": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Suchmaschinenkonzern kündigt eine neue Einstellung an, die es Usern ermöglicht, ihren Suchverlauf aktiviert zu lassen, ohne damit KI-Modelle zu trainieren.",
+      "date": "2026-11-30T21:37:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | RSA-Verschlüsselung durch KI in Gefahr: Das ist dran an den Gerüchten",
+      "uri": "https://www.heise.de/hintergrund/RSA-Verschluesselung-durch-KI-in-Gefahr-Das-ist-dran-an-den-Geruechten-11542314.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Angeblich könnte KI eine Methode gefunden haben, die RSA-Verschlüsselung zu knacken. Was das für die Cybersicherheit und das Quantencomputing bedeuten würde.",
+      "date": "2026-11-30T21:22:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Wirtschaft vor acht vom 30.11.2026",
       "uri": "https://www.tagesschau.de/video/video-1692882.html",
@@ -20,13 +55,6 @@
       "uri": "https://www.sportschau.de/regional/rbb/rbb-handball-fuechse-siegen-dank-gidsel-gala-deutlich-gegen-hannover-100.html",
       "text": "Handball-Pokalsieger Füchse Berlin hat seine Bundesliga-Siegesserie verlängert. Durch einen ungefährdeten Sieg gegen die TSV Hannover-Burgdorf feierte der Hauptstadt-Klub seinen fünften Erfolg nacheinander",
       "date": "Mon, 30 Nov 2026 21:04:33 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Wird Deutschlands Aufholjagd noch belohnt?",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/basketball/fiba-wm-quali/ma12339229/deutschland_polen/liveticker",
-      "text": "Deutschlands Basketballer sind bereits für die WM qualifiziert. Im Spiel gegen Polen liegen die Deutschen zurück, haben aber noch das Schlussviertel Zeit, um den Spielstand zu drehen.",
-      "date": "Mon, 30 Nov 2026 21:02:41 +0100",
       "category": "Sport"
     },
     {
@@ -144,7 +172,7 @@
     {
       "title": "Die Rente wird zu einer Frage des Vertrauens",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
-      "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Am Abend berät Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt. Von Jan-Peter Bartels.",
+      "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Für den Abend war ein Treffen von Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt angesetzt. Von J.-P. Bartels.",
       "date": "Mon, 30 Nov 2026 18:00:15 +0100",
       "category": "Allgemein"
     },
@@ -270,7 +298,7 @@
     {
       "title": "Schweden: Kristersson wird wieder Ministerpräsident",
       "uri": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
-      "text": "Seine Partei wurde nur zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
+      "text": "Seine Partei wurde nur Zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
       "date": "Mon, 30 Nov 2026 15:59:06 +0100",
       "category": "Allgemein"
     },
@@ -471,25 +499,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise+ | Wie KI-Agenten die Entwicklungsumgebung neu verteilen",
-      "uri": "https://www.heise.de/hintergrund/Wie-KI-Agenten-die-Entwicklungsumgebung-neu-verteilen-11538811.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Mit ACP, MCP und Co. verteilen sich die Fähigkeiten der IDE auf viele Werkzeuge – eine Kolumne über die Zukunft des Entwickleralltags.",
-      "date": "2026-11-30T13:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
       "uri": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
       "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
       "date": "Mon, 30 Nov 2026 13:28:48 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Verbraucherschützer: Margen der Ölkonzerne statt Spritpreis begrenzen",
-      "uri": "https://www.heise.de/news/Verbraucherschuetzer-Margen-der-Oelkonzerne-statt-Spritpreis-begrenzen-11542862.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Hohe Spritpreise erklärt der Verbraucherzentrale Bundesverband nicht allein mit Lieferengpässen. Welche Alternative zum geplanten Preisdeckel er vorschlägt.",
-      "date": "2026-11-30T13:28:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Schießen konnte er schon immer – jetzt verblüfft Strelow auch in der Loipe",
@@ -511,20 +525,6 @@
       "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
       "date": "Mon, 30 Nov 2026 13:11:26 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Apple TV braucht für Deutschland neuen Inhaltechef",
-      "uri": "https://www.heise.de/news/Apple-TV-braucht-fuer-Deutschland-neuen-Inhaltechef-11541046.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der sogenannte „Head of Original Content“ soll auf Deutschland gemünzte Filme und Serien schaffen. Ein Gerücht, die Stelle falle weg, bestätigte sich nicht.",
-      "date": "2026-11-30T13:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Änderungen bei Instagram und Facebook – EU-Strafe drohte",
-      "uri": "https://www.heise.de/news/Aenderungen-bei-Instagram-und-Facebook-EU-Strafe-drohte-11542719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Gewalt, Betrug & Co.: Nutzer sollen illegale Inhalte auf den Meta-Plattformen Instagram und Facebook künftig leichter melden können. Was ändert sich konkret?",
-      "date": "2026-11-30T12:43:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Internationaler Strafgerichtshof: Recht sprechen unter Sanktionsdruck",
@@ -1024,13 +1024,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Frost verzögert Baustelle in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX2dTd1N2TXAzSFFhamxxdEdEMEFrM3Vla3BWOXNBY3ktaTZSQXhDMTdZeE05aTZSbVl5bmg3UnkxS3JleDVWNmh0bFFUT1JnMWJGVEdDRkdXVFhuWWFYeDlVeWZhYVFjd1ZfcFdEWE9yQmxVNEhtemFJb0Z5ZUdRVjhyVnRjQQ?oc=5",
-      "text": "Frost verzögert Baustelle in Remscheid  Radio RSG",
-      "date": "Fri, 27 Nov 2026 10:57:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete: Warnung vor leichtem Frost - tixio - Nachrichten",
       "uri": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR094UDF1SG15NklyazExNjJaeW42QVFsTHp2T0JmTmVkWjA5dF92c09ZNUp6eTA5NHp2T1VYUFZURmFlTVNUaUoyVnpoNW1mUjFWR1NXTGF4dG9YYmdXUVpwUk81emZtbmpKb2NqMUF4TGtlUHQ0YnNQOEJhSjQyX2MyYnFZc1kxckxMTjMwN2RUMjhTRWxPSTBHSGtlalV6b2hlT1lXUGNxTE5FdFJHcU9EZVVaeDFDYnhPMEo5RUxXX0k?oc=5",
       "text": "Für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete: Warnung vor leichtem Frost  tixio - Nachrichten",
@@ -1461,6 +1454,13 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
