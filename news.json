@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T10:00:04.540617+00:00",
+  "updated": "2026-12-01T12:33:03.174521+00:00",
   "articles": [
     {
       "title": "Live hören: Die Konferenz - Achtelfinale | Fußball DFB-Pokal",
@@ -37,7 +37,224 @@
       "category": "Sport"
     },
     {
-      "title": "Der neue Schach-Weltmeister steht schon so gut wie fest",
+      "title": "heise+ | Warum KI-Testagenten verlässliche Testdaten brauchen",
+      "uri": "https://www.heise.de/hintergrund/Warum-KI-Testagenten-verlaessliche-Testdaten-brauchen-11540173.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "CI/CD-Pipelines sind längst etabliert, doch Testdatenprozesse bleiben oft manuell und schlecht dokumentiert. Für Agentic QA wird das zum Risiko.",
+      "date": "2026-12-01T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Terrorverdacht in Trier: Viel Aufregung um wenig",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/terrorwarnung-trier-100.html",
+      "text": "Nachdem ein 22-jähriger Jordanier einen Anschlag angekündigt hatte, befand sich Trier bis zu seiner Ergreifung im Ausnahmezustand. Der Befund am Tag danach: Es bestand offenbar keine reale Gefahr. Von M. Götschenberg und H. Schmidt.",
+      "date": "Tue, 01 Dec 2026 13:29:46 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Google Authenticator: Nach Update gab es Abstürze auf dem iPhone",
+      "uri": "https://www.heise.de/news/Google-Authenticator-Nach-Update-gab-es-Abstuerze-auf-dem-iPhone-11544440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wer den Google Authenticator für 2FA-Codes auf iOS-Geräten nutzt, konnte die App über einen halben Tag lang nicht nutzen. Mittlerweile steht ein Update bereit.",
+      "date": "2026-12-01T13:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Cyber Resilience Act: Bundesregierung zieht erste Bilanz zu neuen Meldepflichten",
+      "uri": "https://www.heise.de/news/Cyber-Resilience-Act-Bundesregierung-zieht-erste-Bilanz-zu-neuen-Meldepflichten-11544400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Bundesregierung zieht eine erste Bilanz zu den neuen CRA-Meldepflichten: Meldeprozesse laufen, doch bei Prüfstellen und Kapazitäten gibt es Baustellen.",
+      "date": "2026-12-01T13:01:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
+      "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
+      "text": "Die Jobsuche wird gerade für junge Menschen immer schwerer, denn Personaler verzichten bei Neueinstellungen vor allem auf Berufseinsteiger. Dabei spielt nicht nur KI eine wichtige Rolle.",
+      "date": "Tue, 01 Dec 2026 13:00:43 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Apple schließt Nachrichten-Partnerschaften für Siri AI",
+      "uri": "https://www.heise.de/news/Apple-schliesst-Nachrichten-Partnerschaften-fuer-Siri-AI-11544314.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Apple hat Partnerschaften mit Verlagen geschlossen, um Siri AI mit Nachrichteninhalten zu erweitern und Konflikte wie bei anderen KI-Anbietern zu vermeiden.",
+      "date": "2026-12-01T12:49:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
+      "uri": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
+      "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute ist Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen vor Ort. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett.",
+      "date": "Tue, 01 Dec 2026 12:48:47 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kabeldiebstahl legt Zugverkehr rund um Essen lahm",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/vandalismus-legt-zugverkehr-rund-um-essen-lahm-100.html",
+      "text": "Aufgrund von gestohlenen Kabeln bei Essen in Nordrhein-Westfalen ist der Bahnverkehr in der Region gestört. Die Auswirkungen sind im gesamten Ruhrgebiet zu spüren. Auch Kabel-TV, Breitband-Internet und Festnetztelefonie sind eingeschränkt.",
+      "date": "Tue, 01 Dec 2026 12:46:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "US-Autohersteller Ford beendet Autoproduktion in Köln bis 2028",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-einstellung-produktion-koeln-100.html",
+      "text": "Der US-Autobauer Ford stellt seine Fahrzeugproduktion in Köln bis 2028 ein. Rund 2.300 Jobs sind betroffen. Ford begründet den Schritt mit anhaltenden Verlusten. Damit endet die rund 100-jährige Produktion von Ford-Fahrzeugen in Deutschland.",
+      "date": "Tue, 01 Dec 2026 12:35:39 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "iPhone-Duo-„Crackgate“: Konflikt um Supplier-Statement und Neues zur Reparatur",
+      "uri": "https://www.heise.de/news/iPhone-Duo-Crackgate-Konflikt-um-Supplier-Statement-und-Neues-zur-Reparatur-11539887.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Einzelne Käufer des iPhone Duo klagten über schnelle Hardwaredefekte. Ein Apple-Zulieferer nahm dazu Stellung. Doch die Informationen wurden schnell gestrichen.",
+      "date": "2026-12-01T12:33:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Lufthansa und Flugbegleitergewerkschaft UFO erzielen Tarifeinigung",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-tarifeinigung-102.html",
+      "text": "Mehrfach hatten Flugbegleiter gestreikt - nun konnten sie sich mit der Lufthansa einigen: Die Gewerkschaft UFO verkündete ein Ende des Tarifkonflikts. Das Kabinenpersonal soll mehr Lohn und mehr Schutz bekommen.",
+      "date": "Tue, 01 Dec 2026 12:27:15 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
+      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
+      "text": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
+      "date": "Tue, 01 Dec 2026 12:17:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
+      "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
+      "date": "Tue, 01 Dec 2026 12:09:47 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ford stellt Autoproduktion in Deutschland ein",
+      "uri": "https://www.heise.de/news/Medien-Ford-stellt-Autoproduktion-in-Deutschland-ein-11544340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ford stellt wegen hoher Kosten und schwacher Nachfrage seine Fahrzeugproduktion in Köln im Juni 2028 ein. Dadurch fallen 2300 Arbeitsplätze weg.",
+      "date": "2026-12-01T12:09:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Google Wallet kommt fürs iPhone – in den USA",
+      "uri": "https://www.heise.de/news/Google-Wallet-kommt-fuers-iPhone-in-den-USA-11539899.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Künftig soll es auf dem iPhone nicht mehr nur die Apple Wallet geben. Google bringt seine Kartensammelstelle – wenn auch technisch und örtlich eingeschränkt.",
+      "date": "2026-12-01T12:06:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "IT-Vorfall: pCloud meldet erfolgreichen Angriff auf pCloud Pass",
+      "uri": "https://www.heise.de/news/IT-Vorfall-pCloud-meldet-erfolgreichen-Angriff-auf-pCloud-Pass-11544142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Angreifer sind am Freitag beim Schweizer Anbieter pCloud eingedrungen und haben Zugriff auf verschlüsselte Passwortmanager-Daten erlangt.",
+      "date": "2026-12-01T12:02:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Nikon Z5IIC im Test: Vollformat ohne Sucher – aber was fehlt wirklich?",
+      "uri": "https://www.heise.de/tests/Nikon-Z5IIC-im-Test-Vollformat-ohne-Sucher-aber-was-fehlt-wirklich-11537810.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Nikon baut Vollformattechnik in ein flaches Gehäuse ohne Sucher. Wir zeigen, für wen das Konzept aufgeht – und für wen nicht.",
+      "date": "2026-12-01T12:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise-Angebot: S2N Agentic Ops: Generative und agentische KI im IT-Betrieb",
+      "uri": "https://www.heise.de/news/S2N-Agentic-Ops-Generative-und-agentische-KI-im-IT-Betrieb-11538735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Online-Konferenz am 9. Dezember zeigt, wie Sprachmodelle und KI-Agenten den Admin-Alltag ändern.",
+      "date": "2026-12-01T12:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Mehr Show, mehr Action – wird der Sport zur Nebensache?",
+      "uri": "https://www.sportschau.de/wintersport/freestyle/mehr-show-mehr-action-wird-der-sport-zur-nebensache,big-air-innsbruck-event-100.html",
+      "text": "Am Wochenende machte der Big-Air-Weltcup Station an der Bergiselschanze in Innsbruck. Und als wäre das nicht Event genug, traten zahlreiche Musiker auf.",
+      "date": "Tue, 01 Dec 2026 11:57:02 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "KI-Coding: Cursor geht in Grok Build auf",
+      "uri": "https://www.heise.de/news/KI-Coding-Cursor-geht-in-Grok-Build-auf-11544237.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "SpaceX führt die KI-Programmierwerkzeuge Cursor und Grok Build unter letzterem Namen zusammen und gibt den Anwendungen eine gemeinsame technische Grundlage.",
+      "date": "2026-12-01T11:56:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Krankenkassen erneuern Klagen im Streit um Grundsicherung",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
+      "text": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
+      "date": "Tue, 01 Dec 2026 11:52:18 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Weihnachtliche Schaufenster in Remscheid - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnRMT3ZTeklCZ2FTSHk1UVRuT3JOVHdqWGMtZ2E4YjRYZUdBSkNSUmh5OWpybURsR2Q1R3F6OUVqc3ZFZmRyYXhYeHVMZmpfLXlLY1BfR0FTVWdOVHo2NTh6MHRtMVhScDg2NGNCS2pGRlQ3dUNXREZjaUwzaDNxaWlFYlBpWGM?oc=5",
+      "text": "Weihnachtliche Schaufenster in Remscheid  Radio RSG",
+      "date": "Tue, 01 Dec 2026 10:50:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Verschiedene Attacken auf IBM InfoSphere Information Server möglich",
+      "uri": "https://www.heise.de/news/Verschiedene-Attacken-auf-IBM-InfoSphere-Information-Server-moeglich-11544241.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Angreifer können Unternehmen, die IBM InfoSphere Information Server nutzen, attackieren und im schlimmsten Fall Schadcode ausführen.",
+      "date": "2026-12-01T11:47:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "IT-Sicherheitsfirmen weisen Angriffsopfer ab: KI-Angriffe überlasten die Branche",
+      "uri": "https://www.heise.de/news/KI-gestuetzte-Cyberangriffe-Engpaesse-bei-Sicherheitsfirmen-und-Kriminellen-11544001.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Viele Cybersicherheitsfirmen haben wegen der stark gewachsenen Zahl erfolgreicher Cyberangriffe viel mehr zu tun. Der Anstieg ist teils enorm.",
+      "date": "2026-12-01T11:42:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Der Wolf im Roboter: Wie natürliche Bewegungsmuster Energie einsparen können",
+      "uri": "https://www.heise.de/news/Der-Wolf-im-Roboter-Wie-natuerliche-Bewegungsmuster-Energie-einsparen-koennen-11544155.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Natürliche Bewegungsmuster helfen dem Körper, Energie einzusparen. Das lässt sich auch auf Roboter übertragen.",
+      "date": "2026-12-01T11:37:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "GTA 6: Update beendet Bildratentrick auf der Xbox",
+      "uri": "https://www.heise.de/news/GTA-6-Update-beendet-Bildratentrick-auf-der-Xbox-11544106.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mit dem ersten großen Update für GTA 6 unterbindet Rockstar einen Bildratentrick auf der Xbox. Außerdem behebt der Patch Abstürze und blockierte Missionen.",
+      "date": "2026-12-01T11:24:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Norwegische Reederei will größten elektrischen Massengutfrachter einsetzen",
+      "uri": "https://www.heise.de/news/Norwegische-Reederei-will-groessten-elektrischen-Massengutfrachter-einsetzen-11544112.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Eine norwegische Reederei will den größten elektrischen Massengutfrachter einsetzen. Künftig treiben ihn eine Elektromaschine und Flettner-Rotoren an.",
+      "date": "2026-12-01T11:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: Geldpolitik steht im Fokus der Anleger",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
+      "text": "Die Anleger hoffen auf eine Jahresendrally, aktuell legt der DAX solide zu. Doch die Aussicht auf Zinserhöhungen der US-Notenbank Fed und der EZB im Dezember könnte die Kauflust dämpfen.",
+      "date": "Tue, 01 Dec 2026 11:08:40 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion",
+      "uri": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html",
+      "text": "Eine US-Richterin in Hawaii hat die Versteigerung von Regierungslizenzen für den Tiefseebergbau untersagt. Die USA wollten Abbaurechte für Manganknollen im Pazifik verkaufen. Zuletzt setzte US-Präsident Trump sich jedoch über ein Verbot hinweg.",
+      "date": "Tue, 01 Dec 2026 11:05:14 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "IKEA bringt 15-Euro-Thermostat Liljebagge und Wecker mit Qi nach Deutschland",
+      "uri": "https://www.heise.de/news/IKEA-bringt-15-Euro-Thermostat-Liljebagge-und-Wecker-mit-Qi-nach-Deutschland-11544102.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "IKEAs Matter-Thermostat Liljebagge ist in Deutschland für 15 Euro verfügbar. Auch der Wecker mit Qi-Ladedock, Hygro- und Thermometer lässt sich bestellen.",
+      "date": "2026-12-01T11:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "„4HTTP2ROOT“: Angriffe auf Lücke in Monitoring-Software Cacti",
+      "uri": "https://www.heise.de/news/4HTTP2ROOT-Angriffe-auf-Luecke-in-Monitoring-Software-Cacti-11544009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Eine Lücke in der Monitoring-Software Cacti ermöglicht Angreifern aus dem Netz das Einschleusen von Code. Und das machen die nun.",
+      "date": "2026-12-01T10:58:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Halbzeit der Schach-WM: Weltmeister steht schon fast fest",
       "uri": "https://www.sportschau.de/schach/der-neue-schach-weltmeister-steht-schon-so-gut-wie-fest,schach-wm-zwischenfazit-100.html",
       "text": "Halbzeit bei der Schach-WM – und Javokhir Sindarov steht als neuer Weltmeister so gut wie fest. Sein spektakulärer Sieg in der sechsten Partie beeindruckt sogar Ex-Weltmeister Magnus Carlsen.",
       "date": "Tue, 01 Dec 2026 10:55:04 +0100",
@@ -128,13 +345,6 @@
       "category": "Sport"
     },
     {
-      "title": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
-      "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
-      "date": "Tue, 01 Dec 2026 09:15:28 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Typo3 und Rejetto HFS werden attackiert",
       "uri": "https://www.heise.de/news/Typo3-und-Rejetto-HFS-werden-attackiert-11543862.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die US-amerikanische IT-Sicherheitsbehörde CISA warnt vor Angriffen in freier Wildbahn auf Typo3 und Rejetto HTTP File Server.",
@@ -191,13 +401,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Pistorius besucht Soldaten der deutschen Panzerbrigade in Litauen",
-      "uri": "https://www.tagesschau.de/ausland/europa/pistorius-litauen-128.html",
-      "text": "Seit diesem Jahr sind Bundeswehrsoldaten in Litauen stationiert. Heute kommt Verteidigungsminister Pistorius zum Weihnachtsbesuch und zu politischen Gesprächen. Die Brigade in dem NATO-Land nahe der Grenze zu Belarus ist noch nicht komplett.",
-      "date": "Tue, 01 Dec 2026 08:00:18 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "heise-Angebot: Der heise Adventskalender 2026: Täglich Deals, Gratis-Software und Gewinnspiele",
       "uri": "https://www.heise.de/news/Der-heise-Adventskalender-2026-Taeglich-Deals-Gratis-Software-und-Gewinnspiele-11541980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Gratis-Hefte, clevere Gadgets, nützliche Software-Vollversionen und starke Technik-Preise: Zum 13. Mal startet heute der große heise Adventskalender.",
@@ -209,34 +412,6 @@
       "uri": "https://www.heise.de/news/Kanada-meldet-mutmasslich-KI-gestuetzte-Cyberangriffe-11543752.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Kanadas Regierung hat unbefugte Aktivitäten in ihren Netzwerken festgestellt. Dahinter stecken offenbar Angreifer, die Künstliche Intelligenz einsetzen.",
       "date": "2026-12-01T07:59:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "SABA Videoplay: Die vergessene Ur-Konsole aus Deutschland",
-      "uri": "https://www.heise.de/hintergrund/Der-Spielkonsolen-Pionier-50-Jahre-Fairchild-Channel-F-11543243.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "1976 erscheint die erste Spielkonsole mit Mikroprozessor und Wechselmodulen auf ROM-Basis. Die Fairchild kommt hierzulande als SABA Videoplay heraus.",
-      "date": "2026-12-01T07:56:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "KI-Flut: Valve sagt das Steam Next Fest im Februar 2027 ab",
-      "uri": "https://www.heise.de/news/Steam-Next-Fest-Valve-sagt-Februar-Ausgabe-wegen-Pruefstau-ab-11543756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Valve sagt das Steam Next Fest im Februar 2027 ab: Neue Spiele und Demos stauen sich in der Prüfung. Die nächste Ausgabe soll im Juni stattfinden.",
-      "date": "2026-12-01T07:55:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "„Legitime Kriegsbeute“: Iranisches Regime gibt Besitz von Starlink-Terminals zu",
-      "uri": "https://www.heise.de/news/Legitime-Kriegsbeute-Iranisches-Regime-gibt-Besitz-von-Starlink-Terminals-zu-11543720.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach dem Bericht, der Iran habe das US-Militär auch mit Starlink angegriffen, bestätigt die Islamische Republik, die nötigen Terminals zu haben.",
-      "date": "2026-12-01T07:54:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Albatross-Software soll Aufklärungsdrohnen länger fliegen lassen",
-      "uri": "https://www.heise.de/news/Albatross-Autonome-Militaerdrohnen-nutzen-Aufwinde-zur-Reichweitenverlaengerung-11543764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Drohnen müssen in Militärmissionen weite Strecken überwinden und lange in der Luft bleiben. Das klappt energiesparend durch Ausnutzung natürlicher Aufwinde.",
-      "date": "2026-12-01T07:52:00+01:00",
       "category": "Technik"
     },
     {
@@ -261,39 +436,11 @@
       "category": "Sport"
     },
     {
-      "title": "Marktbericht: DAX dürfte sich langsam vorwärts mühen",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-jahresendrally-100.html",
-      "text": "Nach der eher schwachen Novemberbilanz hoffen die Anleger jetzt auf eine Jahresendrally im Dezember. An der Wall Street geht die Tech-Erholung weiter, auch der DAX dürfte zum Start leicht zulegen.",
-      "date": "Tue, 01 Dec 2026 07:33:19 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "heise+ | DIY-Projekt: Automatischer Absaug-Sperrschieber",
-      "uri": "https://www.heise.de/ratgeber/DIY-Projekt-Automatischer-Absaug-Sperrschieber-11477808.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Diese Steuerung erkennt automatisch, ob Säge, Hobel oder Schleifer laufen und öffnet mit Druckluft den passenden Absaug-Sperrschieber.",
-      "date": "2026-12-01T07:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Ein \"Kölsche Jung\" will den FC rauswerfen",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-ein-koelsche-jung-will-den-fc-rauswerfen-100.html",
       "text": "Der 1. FC Köln muss im DFB-Pokal nach Kiel. Kapitän der Norddeutschen ist Jonas Meffert - ein waschechter \"Kölsche Jung\".",
       "date": "Tue, 01 Dec 2026 07:23:00 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Wildberger erwartet kräftigen Wachstumsschub durch KI",
-      "uri": "https://www.heise.de/news/Wildberger-erwartet-kraeftigen-Wachstumsschub-durch-KI-11543714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "KI verändert laut Digitalminister Wildberger die Wirtschaft und erschwert den Berufseinstieg junger Menschen. Er sieht darin eine „Generationenaufgabe“.",
-      "date": "2026-12-01T07:19:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Anthropic knackt Post-Quanten-Verschlüsselung nur auf dem Papier",
-      "uri": "https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Post-Quanten-Verschlüsselung soll die IT auf Quantencomputer vorbereiten. Nun hat Anthropic eine mögliche Angriffsmethode entdeckt, reale Folgen hat das nicht.",
-      "date": "2026-12-01T07:14:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Irreführende Werbung - Dubioses Geschäft mit Fake-Ärzten auf Social Media",
@@ -317,25 +464,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Dienstag:Fahrkarten-Apps offline, Rolle rückwärts bei KI-Training",
-      "uri": "https://www.heise.de/news/Dienstag-Fahrkarten-Apps-offline-Rolle-rueckwaerts-bei-KI-Training-11543690.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Probleme bei Fahrkarten-Apps + Google rudert bei KI-Training zurück + Plan für europäische Herstellung + EU gegen US-Zwangsmaßnahmen + KI und Kryptografie",
-      "date": "2026-12-01T06:15:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Sechs Tote bei US-Angriff auf Boot in der Karibik",
       "uri": "https://www.tagesschau.de/ausland/amerika/tote-bei-us-angriff-auf-angebliches-schmugglerboot-100.html",
       "text": "Wieder hat das US-Militär ein Schnellboot in der Karibik angegriffen. Dabei sollen sechs Menschen getötet worden sein. Laut US-Angaben soll es sich um Drogenschmuggler gehandelt haben.",
       "date": "Tue, 01 Dec 2026 06:06:01 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "3D-NAND-Flash-Chips mit Penta-Level-Cells und 320 GByte oder mehr als 500 Lagen",
-      "uri": "https://www.heise.de/news/3D-NAND-Flash-Chips-mit-Penta-Level-Cells-und-320-GByte-oder-mehr-als-500-Lagen-11543531.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Samsung und Solidigm kündigen Flash-Speicherchips mit besonders hohen Kapazitäten an. Samsung schafft mehr als 500 Lagen, Solidigm 32 Zustände pro Zelle.",
-      "date": "2026-12-01T06:04:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Vereinte Nationen: Rennen um Guterres-Nachfolge weiter offen",
@@ -394,34 +527,6 @@
       "category": "Sport"
     },
     {
-      "title": "Hinweise auf Cyberattacke: Deutschlandticket-App und weitere noch offline",
-      "uri": "https://www.heise.de/news/Hinweise-auf-Cyberattacke-Deutschlandticket-App-und-weitere-noch-offline-11543495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Seit Donnerstag zeigen viele Fahrkarten-Apps, auch für das Deutschlandticket, die Fahrkarten nicht richtig an. Grund dürfte eine Cyberattacke sein.",
-      "date": "2026-11-30T22:24:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "SpaceX: Sorgen in Mexiko wegen Raketenstarts",
-      "uri": "https://www.heise.de/news/SpaceX-Sorgen-in-Mexiko-wegen-Raketenstarts-11543640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bis zu einer Million Satelliten will SpaceX von Texas aus ins All schießen. In Mexiko sorgt das für Bedenken. Dort gehen immer wieder Trümmerteile nieder.",
-      "date": "2026-11-30T22:17:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Google nimmt Abstand von umstrittener Richtlinie zum KI-Training",
-      "uri": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der Suchmaschinenkonzern kündigt eine neue Einstellung an, die es Usern ermöglicht, ihren Suchverlauf aktiviert zu lassen, ohne damit KI-Modelle zu trainieren.",
-      "date": "2026-11-30T21:37:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | RSA-Verschlüsselung durch KI in Gefahr: Das ist dran an den Gerüchten",
-      "uri": "https://www.heise.de/hintergrund/RSA-Verschluesselung-durch-KI-in-Gefahr-Das-ist-dran-an-den-Geruechten-11542314.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Angeblich könnte KI eine Methode gefunden haben, die RSA-Verschlüsselung zu knacken. Was das für die Cybersicherheit und das Quantencomputing bedeuten würde.",
-      "date": "2026-11-30T21:22:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Wirtschaft vor acht vom 30.11.2026",
       "uri": "https://www.tagesschau.de/video/video-1692882.html",
       "text": "Wirtschaft vor acht vom 30.11.2026",
@@ -450,25 +555,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "EU warnt USA vor Zwangsmaßnahmen gegen Chipausrüster",
-      "uri": "https://www.heise.de/news/EU-warnt-USA-vor-Zwangsmassnahmen-gegen-Chipausruester-11543599.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "US-Politiker wollen China von westlicher Chiptechnik abschneiden – notfalls auch mit Zwang gegen europäische Firmen. Kann Brüssel den Alleingang verhindern?",
-      "date": "2026-11-30T20:35:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Niederlage für Sánchez: Spanien hat den \"Überlebenskünstler\" abgewählt",
       "uri": "https://www.tagesschau.de/ausland/europa/spanien-wahl-152.html",
       "text": "Die Sozialdemokraten haben die Wahl in Spanien verloren, Parteichef Sánchez ist zurückgetreten. Mit ihm geht der letzte sozialdemokratische Regierungschef eines größeren EU-Landes. Fünf Erkenntnisse zum Wahlausgang. Von S. Kisters.",
       "date": "Mon, 30 Nov 2026 20:22:09 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Beheizbare Jacke im Test: Bosch & Makita gegen China – teuer hält, billig wärmt",
-      "uri": "https://www.heise.de/bestenlisten/ratgeber/beheizbare-jacke-im-test-bosch-und-makita-gegen-china-teuer-haelt-billig-waermt/j0yem26?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wer schnell friert, kann das klassische Zwiebelsystem anwenden oder zu beheizbaren Kleidungsstücken greifen. Wir zeigen, was Heizkleidung kostet und leistet.",
-      "date": "2026-11-30T20:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
@@ -506,25 +597,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "EU-Blaupause: Europa soll 36 Gigawatt Rechenkapazität bis 2030 aufbauen",
-      "uri": "https://www.heise.de/news/EU-Blaupause-Europa-soll-36-Gigawatt-Rechenkapazitaet-bis-2030-aufbauen-11543491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Dank KI werden wieder Rufe nach einer modernen europäischen Chipfertigung laut. Die EU-Kommission überprüft ambitionierte Ziele.",
-      "date": "2026-11-30T18:43:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Fünfter Kriegswinter in der Ukraine: \"Wir sind nicht vorbereitet genug\"",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-winter-vorbereitungen-100.html",
       "text": "Mehr als 50 Mal wurden die beiden wichtigsten verbliebenen Kraftwerke in Kiew dieses Jahr von Russland angegriffen. Nun geht die Ukraine in den fünften Kriegswinter. Welche Maßnahmen haben die Behörden ergriffen? Von Tobias Dammers.",
       "date": "Mon, 30 Nov 2026 18:37:32 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Vor Anhörungen: Nvidia verspricht bessere Exportkontrollen",
-      "uri": "https://www.heise.de/news/Vor-Anhoerungen-Nvidia-verspricht-bessere-Exportkontrollen-11543535.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Unmittelbar vor einer Befragung im US-Kongress ergreift Nvidia Maßnahmen für sein Exportgeschäft, auf die Jensen Huang in Washington verweisen kann.",
-      "date": "2026-11-30T18:37:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "FCB-Personallage dramatisch: Kompany sieht nun Zeit für Talente",
@@ -546,13 +623,6 @@
       "text": "Mit einem ruhigen Handelstag verabschiedet sich der DAX von einem spektakulären Börsenmonat. Trotz einer weiter sinkenden Inflation driftete der Leitindex leicht ins Minus.",
       "date": "Mon, 30 Nov 2026 18:08:36 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Warum Chinas Batterieflugzeug Europas Luftfahrtbranche beunruhigt",
-      "uri": "https://www.heise.de/news/Chinas-Elektroflugzeug-CE-25A-Prestigeprojekt-mit-physikalischen-Grenzen-11543417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Comacs Elektroflugzeug CE-25A gilt als Prestigeprojekt Chinas, doch Leistungsdaten und physikalische Grenzen relativieren die Euphorie über einen Durchbruch.",
-      "date": "2026-11-30T18:02:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Viertelfinale im DFB-Pokal wird am 13. Dezember ausgelost",
@@ -587,14 +657,14 @@
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
       "text": "Nvidia und andere Tech-Konzerne haben ein gigantisches Geflecht finanzieller Abhängigkeiten geschaffen. Ökonomen warnen vor Parallelen zur Dotcom-Blase - und vor einem gefährlichen Dominoeffekt. Von Angela Göpfert.",
       "date": "Mon, 30 Nov 2026 17:18:03 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
       "uri": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
       "text": "Ein Pariser Berufungsgericht hat den früheren französischen Präsidenten Sarkozy in der Affäre um Wahlkampfgelder aus Libyen zu fünf Jahren Haft ohne Bewährung verurteilt. Sarkozy will den Obersten Gerichtshof anrufen.",
       "date": "Mon, 30 Nov 2026 16:23:13 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Charmante Maisonettewohnung mit besonderem Wohngefühl in Remscheid-Lennep - Wohnglück",
@@ -615,14 +685,14 @@
       "uri": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
       "text": "Seine Partei wurde nur Zweite bei der Parlamentswahl in Schweden - trotzdem kann Ulf Kristersson jetzt als Ministerpräsident in einer neuen Minderheitsregierung weitermachen. Zuvor hatte die Zentrumspartei die Seiten gewechselt.",
       "date": "Mon, 30 Nov 2026 15:59:06 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Mit Motivation zu guten Leistungen",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html",
       "text": "Angela Schneider begeistert als Bio- und Chemie-Lehrerin am Heinrich-Heine-Gymnasium ihre Schüler für Naturwissenschaften. Sie wurde von ihnen nun für den deutschen Lehrkräftepreis nominiert. Von Teresa Peters.",
       "date": "Mon, 30 Nov 2026 15:55:31 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Nach Pleite gegen Argentinien: DFB-Frauen hoffen gegen Peru auf Lerneffekt",
@@ -636,7 +706,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/preisentwicklung-inflation-102.html",
       "text": "Die sehr hohen Inflationsraten scheinen erstmal vorbei. Dennoch ist die Teuerung immer noch da - und bleibt auf erhöhtem Niveau. Das stellt immer mehr Menschen vor ernsthafte Probleme. Von Axel John.",
       "date": "Mon, 30 Nov 2026 15:27:44 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Deutsche Inflationsrate sinkt im November auf 2,6 Prozent",
@@ -660,18 +730,18 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Kurskapriolen im November: Von Höhenflügen und Abstürzen",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-rueckblick-november-100.html",
-      "text": "Mit dem November geht heute ein besonders wilder Börsenmonat zuende. Die Anleger erlebten eine wahre Achterbahnfahrt mit Kursrekorden und tiefen Abstürzen. Von Detlev Landmesser.",
-      "date": "Mon, 30 Nov 2026 14:38:25 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Lehrkräftepreis: Diese Projekte und Lehrkräfte wurden ausgezeichnet",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/lehrkraeftepreis-ehrung-100.html",
       "text": "Lehrkräfte, die ihre Schülerinnen und Schüler stärken, Schulleitungen, die ihr Kollegium mit Weitblick motivieren. Mit dem Deutschen Lehrkräftepreis sind heute Lehrerinnen und Lehrer ausgezeichnet worden, die Schule voranbringen.",
       "date": "Mon, 30 Nov 2026 14:26:40 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
+    },
+    {
+      "title": "Nebenkostenabrechnung, Bahnfahren, Weihnachten – Das ändert sich im Dezember!",
+      "uri": "https://www.mdr.de/ratgeber/neu-ab/vermieter-geschenke-heizung,aenderungen-dezember-100.html",
+      "text": "Für viele gilt: Die Nebenkostenabrechnung für 2025 muss bis zum 31. Dezember zugestellt sein. Damit Weihnachtspost pünktlich ankommt, sollten Fristen beachtet werden. Bei der DB gilt ab 13. Dezember ein neuer Fahrplan.",
+      "date": "Mon, 30 Nov 2026 14:04:51 +0100",
+      "category": "Wirtschaft"
     },
     {
       "title": "Beschwerden auf Instagram und Facebook sollen einfacher werden",
@@ -688,6 +758,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Zinshaus / Renditenobjekt | WGL-2123751 - Wohnglück",
+      "uri": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1obU9nM0ZzRXVFTzJIWWVsZkJJWlFPRnlVaS1iRjFiT29LYTl0S3M4Qk95UnQzN09qeUQtRC1jVmVKdEdXWlhqc0tqSmxsQTA?oc=5",
+      "text": "Zinshaus / Renditenobjekt | WGL-2123751  Wohnglück",
+      "date": "Mon, 30 Nov 2026 12:42:02 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
       "uri": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
       "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
@@ -695,18 +772,18 @@
       "category": "Welt"
     },
     {
-      "title": "Schießen konnte er schon immer – jetzt verblüfft Strelow auch in der Loipe",
-      "uri": "https://www.sportschau.de/wintersport/biathlon/strelows-traumstart-ploetzlich-auch-in-der-loipe-vorn-dabei,biathlon-strelow-traumstart-100.html",
-      "text": "Es war ein Traumstart für Justus Strelow: Mit zwei zweiten Plätzen und einem fünften Rang hat der 29-Jährige den besten Saisonstart seiner Karriere hingelegt.",
-      "date": "Mon, 30 Nov 2026 13:20:31 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Frankreich: Tränengas-Einsatz offenbar mit schweren Folgen für Frauen",
       "uri": "https://www.tagesschau.de/ausland/europa/frankreich-traenengas-frauen-100.html",
       "text": "Bei den Protesten in Frankreich wurde massiv Tränengas eingesetzt - offenbar mit schweren Folgen insbesondere für Frauen. Zahlreiche Französinnen berichten von Unterleibskrämpfen, Blutungen und sogar Fehlgeburten. Von C. Dylla.",
       "date": "Mon, 30 Nov 2026 13:11:26 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Ampel zwischen Solingen und Wuppertal zerstört - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMHU0Sk4xaGs3SzdmeHBuVG8xa09ZRzdqajI3OURKamFLY2g0dGZkcDlfZW5CaDFOOUh6Wl9wSHlpd05JUGVpeGpqOW1HNktWV1dmSGlXMnJOekhvNm1YZEx5akgtU2xhdVlIaWh2bU9ncVROSnd1X1VYS2t0UmhPRmIxQktsV0pKMDJkOU91aDU?oc=5",
+      "text": "Ampel zwischen Solingen und Wuppertal zerstört  Radio RSG",
+      "date": "Mon, 30 Nov 2026 11:43:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Heimrecht für Zweitligisten!",
@@ -758,6 +835,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Jugendarbeitslosigkeit im RSG-Land steigt weiter an - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNODBtdnRleFB5MGdINVpGYTFkT29uVXNFLXZUdTA5NDJ0clh6eVFmaFJIeTFqMmRCTnluSVpQU1VKZU9Ta1I3cmRKZjhIQ2RISWFnQ09sZkhQeU0zNDh2c2hqWC1UN3VkSFk4eWNIX1Bnck9CMWROV2R1amhRMVBlbjdscm1vMVZQTXFmcUl3M0ZBeUVVeFE?oc=5",
+      "text": "Jugendarbeitslosigkeit im RSG-Land steigt weiter an  Radio RSG",
+      "date": "Mon, 30 Nov 2026 05:38:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Wieder Probleme bei der Postzustellung in Remscheid - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDB2OHp3OXpTYm0xQzAzOWtHREYyWk1MWmpuTmRDeXFmMFNaMmRLV0xaUEdodkRWcEpSa0YwU0M3MzBEQVROa1ZhdlhaMWM5cFlRUHN4Y3BCMlFFTkY1MVdPT0R5SUNDLVNPUEEzdl9TWnpMN2YxQW0xOEFHM2diaDhOVkgzZ0lCVXNpQWtHamxVUzlUMFE?oc=5",
       "text": "Wieder Probleme bei der Postzustellung in Remscheid  Radio RSG",
@@ -777,13 +861,6 @@
       "text": "Der FDP-Vorsitzende Kubicki nennt es \"die Beschlusslage der Wirklichkeit anzupassen\". Ab sofort dürfen Mandatsträger der Partei auch mit der AfD abstimmen. Ein alter Vorstandsbeschluss dazu wurde gekippt.",
       "date": "Mon, 30 Nov 2026 04:05:42 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Der RSG-Adventskalender 2026 - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pb2FOeE1LUHlhYTY1bEVwSk5YLU83YW1taDRQLVRLOVZiRGg1bk5XMEFXRzB6NlkxUVZSd1RsWkpjSnBtRi1VcVV3T3BpYVBYNzRiOVpmZFcxMGhlazhOcUZBbmdzSmY3NHVLVXg1ZmtCcUU2c1Zr?oc=5",
-      "text": "Der RSG-Adventskalender 2026  Radio RSG",
-      "date": "Sun, 29 Nov 2026 22:40:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
@@ -1024,32 +1101,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Beschlüsse im Bundestag - Stromsteuer sinkt, Zuckersteuer kommt",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/beschluss-zuckersteuer-stromsteuer-100.html",
-      "text": "Der Bundestag hat die Senkung der Stromsteuer für ein Jahr und eine Zuckersteuer bei Getränken beschlossen. Außerdem steigt die Abgabe auf hochprozentigen Alkohol. Auch Alkopops könnten teurer werden.",
-      "date": "Fri, 27 Nov 2026 17:09:18 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Abgeordneter für Solingen und Remscheid für Frauen - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2YzQzBnOGt6M203akxNaDRjWXZPem1qYnZ0Rk10OUxtWkxXQTZDanBFS3daNHg3MDRKUHNaSVRmNG5PakpLZXhpY05CWGI1OVV5d0luNEN6RlgtN21td0Fsd19fQWN0anhueXF1bnUyQlpFREpZOXZXa0hhcUR4WGNjUnJqczNkVUVkeExsdWVmMk1UWTM0?oc=5",
       "text": "Abgeordneter für Solingen und Remscheid für Frauen  Radio RSG",
       "date": "Fri, 27 Nov 2026 16:09:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Zentralrat der Juden reagiert scharf auf Kritik von AfD-Chefin Weidel",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/zentralrat-der-juden-kritik-afd-100.html",
-      "text": "Der Zentralrat der Juden positioniert sich seit Langem klar gegen die AfD. Parteichefin Weidel warf der Organisation nun vor, sie sei von der CDU \"fremdgesteuert\". Der Präsident des Zentralrats reagierte mit deutlichen Worten.",
-      "date": "Fri, 27 Nov 2026 15:13:55 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Kommentar: Hernández de Cos - ein EZB-Chef im Sinne Frankreichs",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html",
-      "text": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron. Der künftige EZB-Präsident Pablo Hernández de Cos steht eher für eine lockere Geldpolitik. In Zeiten hoher Inflation sind Konflikte programmiert. Von Klaus-Rainer Jackisch.",
-      "date": "Fri, 27 Nov 2026 14:20:03 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "SAP erwägt offenbar Abbau von Tausenden Stellen",
@@ -1094,13 +1150,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Textilbranche: Einigung auf Mindestlohn-Erhöhung in Bangladesch",
-      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/bangladesch-fast-fashion-100.html",
-      "text": "Beschäftigte der Textilbranche in Bangladesch fordern eine deutliche Verbesserung ihrer Lebens- und Arbeitsbedingungen. Inzwischen gibt es eine erste Einigung. Doch wie viel bleibt den Menschen zum Leben? Von Severine Naeve.",
-      "date": "Fri, 27 Nov 2026 08:59:40 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Schwerer Sturm sorgt in den USA an Thanksgiving für massive Einschränkungen",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-stuerme-thanksgiving-100.html",
       "text": "Gestrichene Flüge, Stromausfälle und Überschwemmungen: Ausgerechnet an Thanksgiving haben Starkregen und heftige Winde in vielen Teilen der USA für Chaos gesorgt. In einigen Bundesstaaten gilt der Notstand.",
@@ -1129,32 +1178,11 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Wofür steht der designierte EZB-Präsident Pablo Hernández de Cos?",
-      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/nachfolger-ezb-de-cos-portrait-100.html",
-      "text": "Der Spanier Pablo Hernández de Cos bringt viel geldpolitische Erfahrung mit. Welcher Kurs ist von dem 55-Jährigen Ökonomen zu erwarten, wenn er an die Spitze der Europäischen Zentralbank rückt?",
-      "date": "Thu, 26 Nov 2026 17:12:10 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlIZnNJMVM2SmowMDlsSzZsRXlXaXlQTXFOb21MUnR4aVhzSGo3a2dXbzhqdUV6N2NOODZnckFRNk5qMmRfMEQxVUNFNDNmT3dUTVV6ejZ6WXF1RVZRbmhaTklpWE4tS0RUR3VYNkZKakQxSXJOUTdKampLcWlUOWRRaTRJSVVUTElacEcyVUtzTEE?oc=5",
       "text": "Verkaufsoffene Sonntage in Remscheid und Solingen  Radio RSG",
       "date": "Thu, 26 Nov 2026 11:12:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Durchsuchungen in Remscheid wegen Anschlagsplan - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkVrTWVUSG5WQ2xqbjBWazhzMk9oN1JaS01WclotQUxfMUlfa1EyNTR1TGRzQkVrSF9fNHlWcGI4MWlGMGc3aWVsN1ZCOGc3cmxTUm50S3NfZUw1WDJpbTdfUHMxSS0tZ3c2RkppM0lLNnVLMllwZC1Jb2RabUVDM0U5X3lWYjY4WDRkb0hqbE0?oc=5",
-      "text": "Durchsuchungen in Remscheid wegen Anschlagsplan  Radio RSG",
-      "date": "Thu, 26 Nov 2026 11:06:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Black Weeks: Wie die Rabattschlacht Handel und Kunden verändert",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/black-friday-schnaeppchen-wahnsinn-100.html",
-      "text": "Früher war es ein einzelner Einkaufstag, heute zieht sich die Schnäppchenjagd über Wochen: Der Black Friday hat sich auf den ganzen Monat ausgedehnt. Verbraucher warten gezielt auf Rabatte, Händler müssen mitziehen. Von Anke Heinhaus.",
-      "date": "Thu, 26 Nov 2026 11:54:56 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Frostwarnung gilt für die Stadt Düsseldorf, die Stadt Remscheid und weitere Gebiete - tixio - Nachrichten",
@@ -1178,18 +1206,18 @@
       "category": "Welt"
     },
     {
+      "title": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd05oVG0wMjN0N3JRRDd5d3hVRGtmZ3ZvQmlTelZnaWlkNDkxdHU0TFByX095YjMtRmFNZ1d6QzNkWW5SdkNwaVZLUm00UFRVZmhBcUZlSW9VOWN6d3VWbkY2Q0VkYlNTMkdMWXNzUUxHQW1Cb0h4bUl1aXdfeUpZRXFsVWhBdDR5WlIwMkNQRE1NdXRIeXRNNUNxNGlhalFZNWduV3lNY21JczUxYjFQQmhR?oc=5",
+      "text": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
+      "date": "Thu, 26 Nov 2026 00:45:19 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Asteroiden-Abwehr - einfach schießen und hoffen reicht nicht",
       "uri": "https://www.tagesschau.de/wissen/sonde-hera-asteroid-100.html",
       "text": "Was tun, wenn ein Asteroid auf die Erde zusteuert? Die Sonde \"Hera\" untersucht einen Asteroiden, an dem so ein Abwehrversuch getestet wurde. Noch fehlen viele Informationen, klar ist aber: Einfach wird das nicht. Von David Beck.",
       "date": "Wed, 25 Nov 2026 18:30:09 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Gewalt gegen Frauen in Brasilien: Auf Streife gegen Femizide",
-      "uri": "https://www.tagesschau.de/ausland/amerika/brasilien-gewalt-gegen-frauen-100.html",
-      "text": "In Brasilien hat die Zahl der Frauenmorde vergangenes Jahr einen Höchststand erreicht. Eine Spezialeinheit der Polizei soll gefährdete Frauen schützen - unterwegs mit einer Patrouille in Rio de Janeiro. Von Xenia Böttcher.",
-      "date": "Wed, 25 Nov 2026 15:36:37 +0100",
-      "category": "Welt"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
@@ -1199,6 +1227,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "BHC verpasst vorzeitigen Play-off-Einzug - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVlRXM1p0Z1JDcWdvRUNIZG5RTlFqRXktaFg2Z0J1LVZoX1hhVm5udWt2NDJRY3ZnOXRnbkZ2cVJ1YzBMTUpkNzlOQUpybEF6aHNSbVUzdjFZZnhCVEJ0bktCZ25xc0Utc1czd3cxdDJaZnYzSm1Nc1JzWmNGWlhScUdVNjd5amc?oc=5",
+      "text": "BHC verpasst vorzeitigen Play-off-Einzug  Radio RSG",
+      "date": "Wed, 25 Nov 2026 06:01:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Jeder sechste Erwachsene in Remscheid &Solingen überschuldet - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2VQem5IMTV0bGFjek14R2l3dDFJOGdid0ZPU3pWcTVsbDdLWGVuazJSQ3ItcUdMeFlOUlE1RE41dFgzcEswTWNVUlVPNFRqVVBrZ3BiYmdZTVZmV2V0b2FMMWoyWGJmTzRMckRBQWVzUkdKemROX0Rhd0VPeGVESmZ2WW9OcHNXek1Gc09vWjVzT3RMR0tCVUFCM3VaX0EwRlE?oc=5",
       "text": "Jeder sechste Erwachsene in Remscheid &Solingen überschuldet  Radio RSG",
@@ -1206,10 +1241,10 @@
       "category": "Remscheid"
     },
     {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
+      "title": "Verhandlung in Remscheid: Schmiergeld-Prozess: Angeklagter sitzt seit März in Haft - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkRpOEdjSGY2NEl6TmtIeTFnX1diWlR3R2JITzJhakFYN3VFNkQ4UTgzSjB0dS1walJDS2N5NjBpcVQ0UlNlUDZZOGwtcUljX1ZuTk9ZaVJHWXc2ZWZ0NFZDdl9CZFJvREdwU0ZzVWdkLWhveGthRGEyazJUakVicDBDYkE2bG5TVWI2UFprVUtUV2ZzcGFKa0JFT0xKbHpJTEQxbF9Ic2swSkd5OEZvSWNDOA?oc=5",
+      "text": "Verhandlung in Remscheid: Schmiergeld-Prozess: Angeklagter sitzt seit März in Haft  RP Online",
+      "date": "Tue, 24 Nov 2026 16:59:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1218,6 +1253,20 @@
       "text": "Heute geht es los: Bei drei Vollmonden - im November, Dezember und Januar - wird der Mond der Erde besonders nahe sein. Das macht sie zu sogenannten Supermonden. Was genau steckt dahinter? Von Heike Westram.",
       "date": "Tue, 24 Nov 2026 13:55:34 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Kreispokal Remscheid/Solingen: Diese Überraschungen sind möglich - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRHRRam5WS3c1aTZDVUVVa1JqY3paQ1E4a2ZGQXRoRzlwNHZGVFBjX2M4VHl2Y3NTWjZTX1ZWZDFDUWZYNkRLZVJjaHpFX2tKOTB3U0U1RVFnUlY0M0dVVG93Zl85aDk2MUsxZm0yUjJuYzBLa2EyWmZLQ0otUmozNk9Fa2Z0Y0FySUFQYnJkQy1MRGJrRGdWVnVtaWdCRzA?oc=5",
+      "text": "Kreispokal Remscheid/Solingen: Diese Überraschungen sind möglich  FuPa ⚽️",
+      "date": "Tue, 24 Nov 2026 08:02:24 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUp3T3JQQkxiZm9NZllwZk1SMm1JZHlpS2pmZnlMVC00Zm5vVEtjMlZjMkZwTzVaWU41RWt2YzdUUGc2OVpOVmVPT1l2RzlpWnZiOXkzaEV1bjE3NlhLaUtiZ3BjM3VkT2s5cUl1VHRaTWdFc1gyTmY3elZqN2lQNkR5aXB5N01WT3ZuZml4a19kQnh6ejNJZi1SYW5QWnNCdFROQ1hrNEJGQzdudlBkbk5B?oc=5",
+      "text": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
+      "date": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Wie der Klimawandel den Winterschlaf der Tiere verändert",
@@ -1246,13 +1295,6 @@
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
       "date": "Mon, 23 Nov 2026 11:28:51 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Verbraucherschützer warnen zur Black Week vor Betrugsmaschen",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/blackweek-preisfallen-100.html",
-      "text": "Rabatte von 50, 60 oder sogar 70 Prozent: Rund um den Black Friday lockt der Handel mit vermeintlichen Schnäppchen. Die Branche erwartet Rekordumsätze. Doch Verbraucherschützer warnen auch vor Preisfallen und Betrügern. Von Jens Eberl.",
-      "date": "Mon, 23 Nov 2026 10:33:43 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
@@ -1325,38 +1367,10 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Stadt Remscheid verpasst Kauf von Schrottimmobilie - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTJ5U0hYbFJBbFZTVEdmbHRXRW5YUzAzUDduVWtjWFNmTk9Gd1BNZDFFMjg5WHFGRFBYcHVkbDYyaFdqcWJ1ZGo5dHZ2NE5oWXZHVWxFVzFsY191TmVxd1B5R1VMN01QSDZXS0hrQl9pZTRmZjBnT2FRdnRBeWxJOWJlNlE1d0tJNTRvUFVJSjlyWmNv?oc=5",
-      "text": "Stadt Remscheid verpasst Kauf von Schrottimmobilie  Radio RSG",
-      "date": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Start der Saisonvorbereitung für den Amboss Remscheid - rs1.tv",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbW9QQ2pkaUpnSEpOeVdVOXFEVXZGQktXRHNQV2NwcDlVMXU3UjNMUkxlQmozMEZQMVFIaUZNZWhwbWhDZlFMWTQ5RkVNUXN4QVdNV2xiLTdrSEhjZGFiTVZhbzU0REhsRDlDb2o3UkZKY01FdHgyY3lSUmVrRG13TEFiZTFQVDE5?oc=5",
-      "text": "Start der Saisonvorbereitung für den Amboss Remscheid  rs1.tv",
-      "date": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDBQZ3JtNTNfaTh0Q0NZZ2RxVWJuNEZBSXpZUmthOXZDYTluQVpUM0xmbk1LU0RlaERIaXQwdmR3NnNzUDZnNmwxNThlMldKQVVVS2ZxLXQ1M0M3QmU4cDJCb0l2TlhMaDVhQ3BoZF9rZ09vWXhCd2psb3NCWnFuQmp2ZDUwVmhZTnR1aU1n?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "\"Ausfälle bis zum geht nicht mehr\": Gespräche in Remscheid zur Problemlinie S7 - WDR",
       "uri": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS2hVUEtGM19NX0FfbTJyeEJGRUR5eVZ0c2tiZTd6UWV1N2tUQ1V5NlB5Zng3Uk1iT2RXaXdaSExFcUxfOHRob08zX2ROVVRhZG5CcnZMM29Db1NCZUxMa1JCY3Vleno1S1lBRmNyS2V6MmgtMkQtNVc3bEc1QzVEX2ZnRERXUWkyWEgzQW50dDdRdUU4TFFTQlZPNWxhNXRPcnVjaw?oc=5",
       "text": "\"Ausfälle bis zum geht nicht mehr\": Gespräche in Remscheid zur Problemlinie S7  WDR",
       "date": "Tue, 10 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Gedore schließt einen Standort in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQjZOTmpGT2IySlJqeVBCMFI1aXV2Z3FwM200VTYtRnYtMXZsSFBnZldhM2gzTFRaSXk4Z2MzbXZmWFdMSnpmNnQyV1ZsWWc2NzBERkt3Q1Y5NGlJYXdjclRnamhpeTRwQUVsRE81WGVRM2NsVk5vY2tibkhrSU1xQVdOSEtsdUdfX0pYUw?oc=5",
-      "text": "Gedore schließt einen Standort in Remscheid  Radio RSG",
-      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1386,13 +1400,6 @@
       "text": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
       "date": "Sun, 01 Nov 2026 09:01:01 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft - Spiegel",
-      "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hyeTN1OERiX1FzSmcxQVVYNU94SFFwUHM2X01qeUkzNnk2MkRJM3MxbmxSZ2RIbXVFaHNXNFRQYjJaN1RBcHRBZXBOdTNUSjdybDdGT04tV0FvazJJU2RhNmQ0UmJJMWY3dmJOUVNHb29YM3dGRmE4ZGxGUDI3M1BlQjlTS2hDRC1LVmdjYjVnd1Y3ZkJVQVZhSHpaaFdIalhkcjVOY3JDR0NMNHYzZFh2bjRFQ2pXQkhxVG5VMkNtZ09PWEFTX0lDbG9DTFc5dlpnYkIxdHdOb2s?oc=5",
-      "text": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft  Spiegel",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Nach Eskalation - Remscheid will durchgreifen - WDR",
@@ -1454,13 +1461,6 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
