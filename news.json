@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-01T21:19:00.706599+00:00",
+  "updated": "2026-12-01T23:27:36.283602+00:00",
   "articles": [
+    {
+      "title": "Sportschau Update am Mittwoch",
+      "uri": "https://www.sportschau.de/podcasts/sportschau-update/sportschau-update-112,audio-sportschau-update-1-12-100.html",
+      "text": "Pokal-Überraschung: Kiel schießt Köln aus dem DFB-Pokal. Gladbach-Krise verschärft sich: Die Gladbacher scheitern im Pokal an Darmstadt 98. Drei Spiele gesperrt: DFB-Sportgericht bestraft Bayern-Kapitän Joshua Kimmich nach roter Karte gegen den HSV.",
+      "date": "Wed, 02 Dec 2026 00:01:03 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DFB-Pokal: Bayern meldet sich mit Gala-Fußball gegen Hertha zurück",
+      "uri": "https://www.sportschau.de/fussball/dfbpokal/fc-bayern-meldet-sich-mit-gala-fussball-zurueck,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html",
+      "text": "Der FC Bayern München hat schwere Wochen hinter sich. Das Pokalspiel gegen Zweitligist Hertha BSC nutzte das Team, um schönen Fußball sprechen zu lassen.",
+      "date": "Tue, 01 Dec 2026 23:38:39 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Viertelfinale im DFB-Pokal wird am 13. Dezember ausgelost",
+      "uri": "https://www.sportschau.de/fussball/dfbpokal/viertelfinale-im-dfb-pokal-wird-am-13-dezember-ausgelost,auslosung-viertelfinale-120.html",
+      "text": "Die Viertelfinalspiele im DFB-Pokal werden am 13. Dezember ausgelost - live in der Sportschau.",
+      "date": "Tue, 01 Dec 2026 22:52:01 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DFB-Pokal: Darmstadt 98 besiegt Borussia Mönchengladbach",
+      "uri": "https://www.sportschau.de/fussball/dfbpokal/darmstadt-wirft-moenchengladbach-aus-dem-pokal,spielbericht-dfb-pokal-borussia-moenchengladbach-sv-darmstadt-100.html",
+      "text": "Einmal mehr ist Darmstadt 98 Endstadtion für Mönchengladbach im DFB-Pokal. Die Krise verschärft sich weiter - auch wegen einer strittigen Entscheidung.",
+      "date": "Tue, 01 Dec 2026 22:40:20 +0100",
+      "category": "Sport"
+    },
     {
       "title": "DFB-Pokal: Holstein Kiel nimmt 1. FC Köln auseinander",
       "uri": "https://www.sportschau.de/fussball/dfbpokal/kiel-erlebt-grossen-pokalabend-gegen-koeln,spielbericht-dfb-pokal-hoelstein-kiel-fc-koeln-100.html",
@@ -86,46 +114,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Live hören: Die Konferenz - Achtelfinale | Fußball DFB-Pokal",
-      "uri": "https://www.sportschau.de/fussball/dfbpokal/achtelfinale-die-konferenz,audiostream-achtelfinale-die-konferenz-130.html",
-      "text": "DFB-Pokal live - alle Spiele am 01.12.2026 um 20:45 Uhr in der Konferenz.",
-      "date": "Tue, 01 Dec 2026 20:30:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Bayern München gegen Hertha BSC - DFB-Pokal",
-      "uri": "https://www.sportschau.de/fussball/dfbpokal/bayern-muenchen-gegen-hertha-bsc,audiostream-bayern-muenchen-gegen-hertha-bsc-102.html",
-      "text": "Achtelfinale: Anpfiff des Spiels ist am 01.12.2026 um 20:45 Uhr. Hertha BSC spielt in München.",
-      "date": "Tue, 01 Dec 2026 20:30:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Borussia Mönchengladbach gegen SV Darmstadt 98 - DFB-Pokal",
-      "uri": "https://www.sportschau.de/fussball/dfbpokal/borussia-moenchengladbach-gegen-sv-darmstadt-98,audiostream-borussia-moenchengladbach-gegen-sv-darmstadt-98-102.html",
-      "text": "Achtelfinale: Anpfiff des Spiels ist am 01.12.2026 um 20:45 Uhr. SV Darmstadt 98 spielt in Mönchengladbach.",
-      "date": "Tue, 01 Dec 2026 20:30:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Viertelfinale im DFB-Pokal wird am 13. Dezember ausgelost",
-      "uri": "https://www.sportschau.de/fussball/dfbpokal/viertelfinale-im-dfb-pokal-wird-am-13-dezember-ausgelost,auslosung-viertelfinale-120.html",
-      "text": "Die Viertelfinalspiele im DFB-Pokal werden am 13. Dezember ausgelost - live in der Sportschau.",
-      "date": "Tue, 01 Dec 2026 20:09:38 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Top 10: Die beste Starthilfe-Powerbank im Test – jeder sollte eine haben",
       "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-starthilfe-powerbank-im-test-jeder-sollte-eine-haben/3bers0y?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Autobatterie leer? Schon für unter 50 Euro bringen Powerbanks mit Starthilfe den Wagen wieder in Gang. Wir zeigen die besten Modelle aus unseren Tests.",
       "date": "2026-12-01T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Aufstellungen: Geschwächte Bayern stürmen mit Codjo-Evora gegen Hertha",
-      "uri": "https://www.sportschau.de/fussball/dfbpokal/geschwaechte-bayern-stuermen-mit-codjo-evora-gegen-hertha,spielbericht-dfb-pokal-bayern-muenchen-hertha-bsc-100.html",
-      "text": "Vincent Kompany muss aktuell kreativ werden, um die vielen Ausfälle beim FC Bayern München zu kompensieren. Hertha BSC hofft mit seiner eingespielten Startelf auf eine Pokal-Überraschung.",
-      "date": "Tue, 01 Dec 2026 19:45:56 +0100",
-      "category": "Sport"
     },
     {
       "title": "Britischer Schauspieler und Oscar-Preisträger Michael Caine gestorben",
@@ -231,6 +224,13 @@
       "text": "Vor seiner Befragung im US-Kongress hat der Nvidia-Chef erklärt, er glaube nicht, seiner Geliebten vertrauliche Informationen verraten zu haben. Sein Unternehmen befolge alle Regeln, seine Affären hätten jedoch Unruhe in den Konzern gebracht.",
       "date": "Tue, 01 Dec 2026 17:03:15 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Florian Kästner neuer Coach der Mainzer Fußballerinnen",
+      "uri": "https://www.sportschau.de/regional/swr/swr-florian-kaestner-neuer-coach-der-mainzer-fussballerinnen-102.html",
+      "text": "Mainz 05 hat einen neuen Trainer für seine Bundesliga-Frauen gefunden: Florian Kästner kommt vom FC Carl Zeiss Jena und soll das Tabellenschlusslicht zum Klassenerhalt führen.",
+      "date": "Tue, 01 Dec 2026 16:55:55 +0100",
+      "category": "Sport"
     },
     {
       "title": "Kampf gegen HIV in Kenia: Eine Spritze macht Hoffnung",
@@ -590,6 +590,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Mit TV-Übersicht: Spielplan zur Handball-EM der Frauen",
+      "uri": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html",
+      "text": "Ab dem 3. Dezember geht es für das deutsche Handball-Frauen-Nationalteam um den Europameistertitel. Alle deutschen Spiele sind live im TV zu sehen, darunter in der Vorrunde zwei Partien im Ersten.",
+      "date": "Tue, 01 Dec 2026 11:18:01 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Niederlage für Trump: US-Gericht verbietet Tiefseebergbau-Auktion",
       "uri": "https://www.tagesschau.de/ausland/amerika/us-gericht-verbietet-tiefseebergbau-auktion-104.html",
       "text": "Eine US-Richterin in Hawaii hat die Versteigerung von Regierungslizenzen für den Tiefseebergbau untersagt. Die USA wollten Abbaurechte für Manganknollen im Pazifik verkaufen. Zuletzt setzte US-Präsident Trump sich jedoch über ein Verbot hinweg.",
@@ -601,20 +608,6 @@
       "uri": "https://www.sportschau.de/schach/der-neue-schach-weltmeister-steht-schon-so-gut-wie-fest,schach-wm-zwischenfazit-100.html",
       "text": "Halbzeit bei der Schach-WM – und Javokhir Sindarov steht als neuer Weltmeister so gut wie fest. Sein spektakulärer Sieg in der sechsten Partie beeindruckt sogar Ex-Weltmeister Magnus Carlsen.",
       "date": "Tue, 01 Dec 2026 10:55:04 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Glück für Darmstadt, VAR kassiert Mohyas Treffer",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal/ma12102630/borussia-moenchengladbach_sv-darmstadt-98/liveticker",
-      "text": "Im DFB-Pokal steht Mönchengladbach unter Druck. Gegen Darmstadt ist das Weiterkommen Pflicht, Erfolgserlebnisse unbedingt erwünscht.",
-      "date": "Tue, 01 Dec 2026 10:38:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - FC Bayern führt komfortabel, aber Urbig muss runter",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-dfb-pokal/ma12102627/bayern-muenchen_hertha-bsc/liveticker",
-      "text": "Im DFB-Pokal ist Hertha bei den Bayern zu Gast. Trainer Vincent Kompany fehlen verletzungsbedingt einige Stammkräfte - trotzdem führen die Bayern zur Pause mit 4:1.",
-      "date": "Tue, 01 Dec 2026 10:38:09 +0100",
       "category": "Sport"
     },
     {
@@ -650,13 +643,6 @@
       "uri": "https://www.sportschau.de/regional/hr/hr-fix-ehemaliger-eintracht-sportvorstand-markus-kroesche-wechselt-zur-ac-mailand-100.html",
       "text": "Nun ist es auch offiziell: Markus Krösche wechselt von Eintracht Frankfurt zur AC Mailand. Der hessische Fußball-Bundesligist erhält eine vergleichsweise hohe Ablöse für den Manager.",
       "date": "Tue, 01 Dec 2026 10:07:42 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Update am Dienstag",
-      "uri": "https://www.sportschau.de/audio/update-am-dienstag,audio-update-am-dienstag-100.html",
-      "text": "+++ Razzia bei Fans in Dresden +++ Frauenfußball Bundesliga +++ Miron Muslic kritisiert eigene Spieler +++ DFB-Pokal: Bayern München empfängt Hertha BSC +++ Holstein Kiel empfängt 1. FC Köln im Pokal-Achtelfinale ++++ Darts WM in London mit neun Deutschen +++",
-      "date": "Tue, 01 Dec 2026 10:02:26 +0100",
       "category": "Sport"
     },
     {
@@ -786,6 +772,13 @@
       "category": "Sport"
     },
     {
+      "title": "Lösbare Auftaktaufgaben für deutsche Profis",
+      "uri": "https://www.sportschau.de/darts/loesbare-auftaktaufgaben-fuer-deutsche-profis,auslosung-wm-108.html",
+      "text": "Die deutschen Dartsprofis haben bei der Auslosung für die WM in London insgesamt machbare Auftaktaufgaben erwischt. Beim Jahreshöhepunkt im Alexandra Palace sind erstmals neun deutsche Spieler vertreten.",
+      "date": "Mon, 30 Nov 2026 19:28:02 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Präsidentenwahl beim DOSB: Wohin geht's in Sportdeutschland?",
       "uri": "https://www.ardsounds.de/episode/urn:ard:episode:a89945263d178013/",
       "text": "Sportmanager Michael Mronz oder Triathlon-Präsident Martin Engelhardt? Die DOSB-Mitglieder haben am 5. Dezember 2026 die Wahl in Frankfurt am Main. Aber hinter den Kulissen brodelt es.",
@@ -819,6 +812,13 @@
       "text": "Vor rund einem Jahr entschied der Bundesgerichtshof: Wenn Ärzte während der Pandemie Fehler bei der Corona-Impfung gemacht haben, haftet der Staat. Doch wer genau? Der Bund oder die Länder? Darüber hat der BGH nun entschieden. Von Anne Stein.",
       "date": "Mon, 30 Nov 2026 18:23:05 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Frauen-Bundesliga weiter ohne Playoffs",
+      "uri": "https://www.sportschau.de/fussball/frauen-bundesliga/frauen-bundesliga-weiter-ohne-playoffs,ohne-playoffs-relegation-100.html",
+      "text": "Die Frauenfußball-Bundesliga wird auch zukünftig ihren Meister ohne Playoffs ermitteln - es bleibt bei einer Liga mit 14 Klubs.",
+      "date": "Mon, 30 Nov 2026 17:49:22 +0100",
+      "category": "Sport"
     },
     {
       "title": "Innenstadt von Trier: Stundenlange Gefährdungslage - Gesuchter festgenommen",
@@ -875,13 +875,6 @@
       "text": "Die Inflationsrate in Deutschland ist auch im zweiten Monat des Tankrabatts gesunken. Im November lagen die Verbraucherpreise um 2,6 Prozent über dem Niveau des Vorjahresmonats - nach 2,8 Prozent im Oktober.",
       "date": "Mon, 30 Nov 2026 15:27:43 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Darum könnte Hertha die Bayern tatsächlich schlagen",
-      "uri": "https://www.sportschau.de/regional/rbb/rbb-vor-pokalspiel-darum-koennte-hertha-die-bayern-tatsaechlich-schlagen-100.html",
-      "text": "Hertha reist mit einer außergewöhnlichen Erfolgsserie nach München. Vier Gründe, warum die Sensation gelingen kann.",
-      "date": "Mon, 30 Nov 2026 15:10:21 +0100",
-      "category": "Sport"
     },
     {
       "title": "ICE von Berlin nach Paris fährt ab Mitte Dezember wieder",
@@ -1064,13 +1057,6 @@
       "text": "Hat es sich gelohnt, im vergangenen Winter die Heizung herunterzudrehen? Das erfahren viele Mieter mit der Heizkostenabrechnung. Falls trotzdem eine Nachzahlung ansteht, sollten Mieter die Abrechnung überprüfen. Von J. Sagmeister und M. Wenzel.",
       "date": "Sun, 29 Nov 2026 11:17:27 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "So schön war der ideelle Weihnachtsmarkt in Lüttringhausen (viele Fotos) - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPX3Z5eEZiRFl0UE5fTFk0U281Y2JxeXBaUFJ0YnkwdlNZQ2tGVGxPdHJKcG9ZT09XVk5MRndvdlBFbUZTWmRlTzBqQ2t0RThhbEtURTBIbVpsY1VrNkNMQ0JoVmVLUzBzd3dibHJEYkNXb0w0V01RZ0xzeW44WnJvdEhfVFMxTWU2NmF1SmFjckc2ZEFLd3d4SWU0alV3UjRucHdpX3pDNWFuQWhreS1MaW1lYVpMaHN3bS00cmRxeFI5N1RGN2tQTlBTV19YcmdKQlJpaG93?oc=5",
-      "text": "So schön war der ideelle Weihnachtsmarkt in Lüttringhausen (viele Fotos)  RGA",
-      "date": "Sun, 29 Nov 2026 09:25:24 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Colonia Dignidad - ein Sekten-Straftäter in der CSU?",
@@ -1325,6 +1311,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Weihnachtsbasar: Wenn plötzlich alle in den Knast wollen - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWx1R0hPWVBHbTdlVUdfMlYxUDZRNklqWnpIVElwTmVFd2JxRG1CLUlrZUtnQm1TUVBxUGxFUHF1QVNWMGNMaGJxdVVqeFREN1VKbXBlZEJfM3hZb2pWSFFyWUhnUHlOWHF6M2pvWTF4SEdPZHVKcnFvYjlzU1VMYWFySTBFc3laTzdaWmxCYVJPODlGaTlIZlJ3ZUNxNWJVenBzcmJZLV9oeWhjbnNSeU9RcDRnbWN5VXZzZkVwbWUwZw?oc=5",
+      "text": "Weihnachtsbasar: Wenn plötzlich alle in den Knast wollen  RGA",
+      "date": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
       "uri": "https://www.tagesschau.de/wissen/forschung/jugendliche-in-der-dauerkrise-100.html",
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
@@ -1409,6 +1402,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Alles Wichtige zur Handball-EM der Frauen 2026",
+      "uri": "https://www.sportschau.de/handball/frauen-em/alles-wichtige-zur-handball-em-der-frauen,handball-em-frauen-140.html",
+      "text": "Am 3. Dezember beginnt die Handball-Europameisterschaft der Frauen. Nach der WM-Silbermedaille im vergangenen Jahr geht das DHB-Team als Mitfavorit ins Turnier. Hier die wichtigsten Infos im Überblick.",
+      "date": "Tue, 20 Oct 2026 14:16:05 +0200",
+      "category": "Sport"
+    },
+    {
       "title": "Keine Engpässe bei Antibiotika und Grippemitteln zu befürchten",
       "uri": "https://www.tagesschau.de/video/video-1667176.html",
       "text": "Keine Engpässe bei Antibiotika und Grippemitteln zu befürchten",
@@ -1448,6 +1448,13 @@
       "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkVoUFdjTWdpT1JHQ1kzNjdLV1RlVUlOd0NMZ3kwNDV4X3psV2Q5NEg1YTJ4YUhHbGF5Q1djNFZBVEg5Ny1VZW1QZ2lnOU1ic0RxOUdwWEg5RXBXM2sxd3BGNGctcVR3N2p4cG85ODY1MUJGVnlHNDF5Q3RZR2Y1ZlVLLXBMX2F6YWc?oc=5",
       "text": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen  WDR",
       "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Wetter Remscheid heute - aktuelle Wettervorhersage für Remscheid - wetter.com",
+      "uri": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hTDg1MEVLc2Z2Um1EYmZVeDQ3VTFOS1JMcnlIRHBZVmpUQ2czV2p4eG5TUnRHbXFJTlFQSWxBYnRCUGN2WXF6MmF5TE1wbGFGZFlCNGVDbS1RWEZ3OUgxS2FhRFJrVEtiOERV?oc=5",
+      "text": "Wetter Remscheid heute - aktuelle Wettervorhersage für Remscheid  wetter.com",
+      "date": "Fri, 25 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
     {
