@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-01T00:08:36.455944+00:00",
+  "updated": "2026-12-01T02:19:49.640640+00:00",
   "articles": [
+    {
+      "title": "Schweigen nach Rentengesprächen im Kanzleramt",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
+      "text": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
+      "date": "Tue, 01 Dec 2026 02:29:49 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Die Rente wird zu einer Frage des Vertrauens",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
+      "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Arbeitsminister Schweitzer hatte einen Kompromiss vorgeschlagen, doch damit für Ärger gesorgt. Von J.-P. Bartels.",
+      "date": "Tue, 01 Dec 2026 02:21:55 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Deutschlands Aufholjagd kommt gegen Polen zu spät",
       "uri": "https://www.sportschau.de/basketball/nationalmannschaft/deutschlands-aufholjagd-kommt-gegen-polen-zu-spaet,wm-qualifikation-dbb-polen-100.html",
@@ -161,13 +175,6 @@
       "text": "Comacs Elektroflugzeug CE-25A gilt als Prestigeprojekt Chinas, doch Leistungsdaten und physikalische Grenzen relativieren die Euphorie über einen Durchbruch.",
       "date": "2026-11-30T18:02:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Die Rente wird zu einer Frage des Vertrauens",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
-      "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Für den Abend war ein Treffen von Arbeitsminister Schweitzer mit führenden Unionsvertretern im Kanzleramt angesetzt. Von J.-P. Bartels.",
-      "date": "Mon, 30 Nov 2026 18:00:15 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Raspberry Pi OS: täglich frische Downloads für höhere Sicherheit",
@@ -611,13 +618,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Anklage gegen mutmaßlichen Drahtzieher von \"Pedo-Hunter\"-Netzwerk",
-      "uri": "https://www.tagesschau.de/investigativ/swr/pedo-hunter-germany-anklage-100.html",
-      "text": "Mitglieder eines bundesweiten \"Pedo-Hunter\"-Netzwerks sollen angebliche Pädokriminelle in die Falle gelockt und angegriffen haben. Einen mutmaßlichen Chat-Administrator hat die Staatsanwaltschaft Flensburg nun angeklagt.",
-      "date": "Mon, 30 Nov 2026 10:00:03 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Historischer Heim-Misserfolg - Rodler trotzdem nicht in Sorge",
       "uri": "https://www.sportschau.de/wintersport/rodeln/deutsches-rodel-team-mit-historischem-heim-misserfolg,historischer-misserfolg-heimweltcup-100.html",
       "text": "Erstmals seit 1997 sind die deutschen Rodlerinnen und Rodler ohne einen eigenen Erfolg bei einem Heim-Weltcup geblieben.",
@@ -1003,25 +1003,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Spionageverdacht: Ex-BND-Chef Hanning bleibt in Untersuchungshaft",
-      "uri": "https://www.tagesschau.de/inland/bnd-hanning-untersuchungshaft-spionageverdacht-100.html",
-      "text": "Die Festnahme des Ex-BND-Chefs Hanning hatte im Oktober international Schlagzeilen produziert. Nun steht fest, dass der 80-Jährige vorerst in Haft bleibt. Gegen Hanning wird unter anderem wegen Spionageverdachts ermittelt.",
-      "date": "Fri, 27 Nov 2026 15:10:01 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Kommentar: Hernández de Cos - ein EZB-Chef im Sinne Frankreichs",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/neuer-ezb-chef-de-cos-geldpolitik-100.html",
       "text": "Der neue EZB-Rat steht fest - eingefädelt durch Emmanuel Macron. Der künftige EZB-Präsident Pablo Hernández de Cos steht eher für eine lockere Geldpolitik. In Zeiten hoher Inflation sind Konflikte programmiert. Von Klaus-Rainer Jackisch.",
       "date": "Fri, 27 Nov 2026 14:20:03 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Remscheid: Bürgerinitiative Lennep zu Outlet-Verkehrsplänen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVVQzemV1azd6NElIWDVKSjc2eFBTdkY4a0hZMFg1aWN5bjRCNEYtRUp1YllIMUI4NmE5T3o4Rlhwd1dlVEg4RmpJYTg5QjRIY3dBbnR6OWhNYUpBaGJpLTcyd095NWZya1JvS1ZzeHFYdUl1d1lBMXZjTDlNemNfYURVcGs1eDRGam1vVlZqUGFzVWNxdE1kQ3N0eHkzeEFkY2c?oc=5",
-      "text": "Remscheid: Bürgerinitiative Lennep zu Outlet-Verkehrsplänen  Radio RSG",
-      "date": "Fri, 27 Nov 2026 11:17:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "SAP erwägt offenbar Abbau von Tausenden Stellen",
@@ -1248,13 +1234,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRUp3T3JQQkxiZm9NZllwZk1SMm1JZHlpS2pmZnlMVC00Zm5vVEtjMlZjMkZwTzVaWU41RWt2YzdUUGc2OVpOVmVPT1l2RzlpWnZiOXkzaEV1bjE3NlhLaUtiZ3BjM3VkT2s5cUl1VHRaTWdFc1gyTmY3elZqN2lQNkR5aXB5N01WT3ZuZml4a19kQnh6ejNJZi1SYW5QWnNCdFROQ1hrNEJGQzdudlBkbk5B?oc=5",
-      "text": "Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
-      "date": "Mon, 23 Nov 2026 23:54:20 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Wie der Klimawandel den Winterschlaf der Tiere verändert",
       "uri": "https://www.tagesschau.de/wissen/winterschlaf-klimawandel-tiere-100.html",
       "text": "Ungewöhnlich warme Winter, trockene Sommer - das hat auch Folgen für den Winterschlaf der Tiere. Igel, Siebenschläfer und Fledermäuse entwickeln dabei ganz unterschiedliche Strategien. Von Stefanie Peyk.",
@@ -1444,6 +1423,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Wetter Remscheid heute - aktuelle Wettervorhersage für Remscheid - wetter.com",
+      "uri": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hTDg1MEVLc2Z2Um1EYmZVeDQ3VTFOS1JMcnlIRHBZVmpUQ2czV2p4eG5TUnRHbXFJTlFQSWxBYnRCUGN2WXF6MmF5TE1wbGFGZFlCNGVDbS1RWEZ3OUgxS2FhRFJrVEtiOERV?oc=5",
+      "text": "Wetter Remscheid heute - aktuelle Wettervorhersage für Remscheid  wetter.com",
+      "date": "Fri, 25 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Weitere Nachrichten zu Gesundheit und Medizin",
       "uri": "https://www.tagesschau.de/wissen/gesundheit",
       "text": "Tagesaktuelle Nachrichten zu Medizin, Gesundheit und Corona. Neue Studien, Experten-Meinungen und Hintergründe zu aktuellen Wissens-Themen.",
@@ -1461,6 +1447,13 @@
       "title": "Remscheider SilberRock - Stadt Remscheid",
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW9SMXM5YW1IY2FzUmxpTTlRSkY4MlUtWXBSZ0cxOVU4MkN0SjlRX0IzZmN0UW5oWVVNWWlURGVFcEc3VllpdnE3M18xRm5DV1Bpb0ROTnVqSUxCQmxheG5UMTd3Ti1YVXBYbFhzX05IaVViX3RmNU5RVTBCNnNqYkFaN0x6UmpTY3M4RnVQSThRdVnSAZIBQVVfeXFMTUgyYkk1a0NhNUw2VUplTlJZcnVoXzA3MUdoTFBBYktWdlBqOFdYTWlrcHFERmxFeUtueEphQXNOX3dEdWlBV21tY0lISFBBdVdTQXlvWElHSnpMVUhtbkwzQm9SdkRfWjA1U05TdThVV1NaV0Q0NkVjODdGTGsteWNzbTJVb2tSbXR6QkhId0pLaGc?oc=5",
+      "text": "Jetzt greift Remscheid durch  WDR",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
