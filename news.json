@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-02T01:22:04.694270+00:00",
+  "updated": "2026-12-02T04:00:06.608978+00:00",
   "articles": [
     {
-      "title": "Warren Buffet gestorben",
+      "title": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundeskabinett-spritpreisdeckel-102.html",
+      "text": "Beim heutigen Treffen wird auch der Spritpreisdeckel diskutiert, der die hohen Benzinpreise dämpfen soll. Mehrere Nachrichtenagenturen meldeten am Abend eine Einigung zwischen Union und SPD - ohne Details zu nennen.",
+      "date": "Wed, 02 Dec 2026 04:56:58 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "USA: Heftiges Unwetter zieht über Süden Kaliforniens",
+      "uri": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-100.html",
+      "text": "Ein gewaltiger Sturm hat den Süden Kaliforniens mit sintflutartigen Regenfällen überzogen. Laut örtlichem Wetterdienst sind in mehreren Teilen des US-Bundesstaates bereits bis zu 200 Liter Regen pro Quadratmeter gefallen.",
+      "date": "Wed, 02 Dec 2026 02:54:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Warren Buffett gestorben",
       "uri": "https://www.heise.de/news/Warren-Buffet-gestorben-11545213.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Warren Buffet übernahm vor 70 Jahren eine Textilfirma und machte sie zu einem riesigen Investmentkonglomerat. Größter Brocken ist ein Datenkonzern.",
+      "text": "Warren Buffett übernahm vor 70 Jahren eine Textilfirma und machte sie zu einem riesigen Investmentkonglomerat. Größter Brocken ist ein Datenkonzern.",
       "date": "2026-12-02T01:36:00+01:00",
       "category": "Technik"
     },
@@ -559,7 +573,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
       "text": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
       "date": "Tue, 01 Dec 2026 12:17:37 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
@@ -587,7 +601,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html",
       "text": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
       "date": "Tue, 01 Dec 2026 11:52:18 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Weihnachtliche Schaufenster in Remscheid - Radio RSG",
@@ -1122,13 +1136,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "BSW-Chef Fabio de Masi wirbt für Zusammenarbeit mit der AfD",
-      "uri": "https://www.tagesschau.de/inland/bsw-zusammenarbeit-afd-de-masi-100.html",
-      "text": "Das BSW berät in Dresden an diesem Wochenende über seinen künftigen Kurs. Der Streit um den Umgang mit der AfD droht die Partei zu entzweien. BSW-Chef de Masi wirbt für mehr Spielraum bei der Zusammenarbeit.",
-      "date": "Sat, 28 Nov 2026 13:20:29 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Was beim Wechsel der Kfz-Versicherung zu beachten ist",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/auto-kfz-versicherung-wechsel-100.html",
       "text": "Um mehr als 60 Prozent sind die Preise für Kfz-Versicherungen in den vergangenen fünf Jahren gestiegen. Wer allerdings seinen Vertrag wechseln will, sollte nicht nur auf die Kündigungsfrist achten. Von C. Dörr und L.-M. Hiltscher.",
@@ -1213,13 +1220,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Jeder sechste Erwachsene in Remscheid &Solingen überschuldet - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2VQem5IMTV0bGFjek14R2l3dDFJOGdid0ZPU3pWcTVsbDdLWGVuazJSQ3ItcUdMeFlOUlE1RE41dFgzcEswTWNVUlVPNFRqVVBrZ3BiYmdZTVZmV2V0b2FMMWoyWGJmTzRMckRBQWVzUkdKemROX0Rhd0VPeGVESmZ2WW9OcHNXek1Gc09vWjVzT3RMR0tCVUFCM3VaX0EwRlE?oc=5",
-      "text": "Jeder sechste Erwachsene in Remscheid &Solingen überschuldet  Radio RSG",
-      "date": "Wed, 25 Nov 2026 05:47:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
       "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
       "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
@@ -1274,6 +1274,13 @@
       "text": "Zehn Milliarden Kilometer hat \"BepiColombo\" zurückgelegt und ist endlich am Ziel angekommen: dem Merkur. Jetzt beginnt die eigentliche Arbeit der 1,7 Milliarden Euro teuren europäisch-japanischen Weltraummission.",
       "date": "Sun, 22 Nov 2026 08:53:29 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Weihnachtsbasar: Wenn plötzlich alle in den Knast wollen - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZWx1R0hPWVBHbTdlVUdfMlYxUDZRNklqWnpIVElwTmVFd2JxRG1CLUlrZUtnQm1TUVBxUGxFUHF1QVNWMGNMaGJxdVVqeFREN1VKbXBlZEJfM3hZb2pWSFFyWUhnUHlOWHF6M2pvWTF4SEdPZHVKcnFvYjlzU1VMYWFySTBFc3laTzdaWmxCYVJPODlGaTlIZlJ3ZUNxNWJVenBzcmJZLV9oeWhjbnNSeU9RcDRnbWN5VXZzZkVwbWUwZw?oc=5",
+      "text": "Weihnachtsbasar: Wenn plötzlich alle in den Knast wollen  RGA",
+      "date": "Sat, 21 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
@@ -1353,16 +1360,16 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Stadt Remscheid verpasst Kauf von Schrottimmobilie - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTJ5U0hYbFJBbFZTVEdmbHRXRW5YUzAzUDduVWtjWFNmTk9Gd1BNZDFFMjg5WHFGRFBYcHVkbDYyaFdqcWJ1ZGo5dHZ2NE5oWXZHVWxFVzFsY191TmVxd1B5R1VMN01QSDZXS0hrQl9pZTRmZjBnT2FRdnRBeWxJOWJlNlE1d0tJNTRvUFVJSjlyWmNv?oc=5",
-      "text": "Stadt Remscheid verpasst Kauf von Schrottimmobilie  Radio RSG",
+      "title": "Start der Saisonvorbereitung für den Amboss Remscheid - rs1.tv",
+      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbW9QQ2pkaUpnSEpOeVdVOXFEVXZGQktXRHNQV2NwcDlVMXU3UjNMUkxlQmozMEZQMVFIaUZNZWhwbWhDZlFMWTQ5RkVNUXN4QVdNV2xiLTdrSEhjZGFiTVZhbzU0REhsRDlDb2o3UkZKY01FdHgyY3lSUmVrRG13TEFiZTFQVDE5?oc=5",
+      "text": "Start der Saisonvorbereitung für den Amboss Remscheid  rs1.tv",
       "date": "Wed, 11 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
-      "title": "Start der Saisonvorbereitung für den Amboss Remscheid - rs1.tv",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbW9QQ2pkaUpnSEpOeVdVOXFEVXZGQktXRHNQV2NwcDlVMXU3UjNMUkxlQmozMEZQMVFIaUZNZWhwbWhDZlFMWTQ5RkVNUXN4QVdNV2xiLTdrSEhjZGFiTVZhbzU0REhsRDlDb2o3UkZKY01FdHgyY3lSUmVrRG13TEFiZTFQVDE5?oc=5",
-      "text": "Start der Saisonvorbereitung für den Amboss Remscheid  rs1.tv",
+      "title": "Stadt Remscheid verpasst Kauf von Schrottimmobilie - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVTJ5U0hYbFJBbFZTVEdmbHRXRW5YUzAzUDduVWtjWFNmTk9Gd1BNZDFFMjg5WHFGRFBYcHVkbDYyaFdqcWJ1ZGo5dHZ2NE5oWXZHVWxFVzFsY191TmVxd1B5R1VMN01QSDZXS0hrQl9pZTRmZjBnT2FRdnRBeWxJOWJlNlE1d0tJNTRvUFVJSjlyWmNv?oc=5",
+      "text": "Stadt Remscheid verpasst Kauf von Schrottimmobilie  Radio RSG",
       "date": "Wed, 11 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
@@ -1371,6 +1378,13 @@
       "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDBQZ3JtNTNfaTh0Q0NZZ2RxVWJuNEZBSXpZUmthOXZDYTluQVpUM0xmbk1LU0RlaERIaXQwdmR3NnNzUDZnNmwxNThlMldKQVVVS2ZxLXQ1M0M3QmU4cDJCb0l2TlhMaDVhQ3BoZF9rZ09vWXhCd2psb3NCWnFuQmp2ZDUwVmhZTnR1aU1n?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Interview mit Frank Böse, Leiter der Autobahnmeisterei Remscheid - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNS1ZJd3oydW4tXzQ5aW9CTW8yUXc1MWUydDYwOTJnNUtaQTBEb3MzOEhGX3pRVWVwdm9Fa01EZ1Z2ajdLbGZwWlNMV2dyR1gyRFRISVowTzh1a1YzWGtRZ3FQV3lrMWNIYWtqelZfLVB6OF80bHpVdjN0bjFYbGUxRl9oSnVhUHFmcVpPM29fSl9Gczg2VmdYekZ2dmNRSXR6eXZpUzZuR2ZsNDl6WmdxaE1LS3Q4WTZSVkZrZ3hhdk5OTlBoV0w0X0dTdHRUSW5VZVNBOA?oc=5",
+      "text": "Interview mit Frank Böse, Leiter der Autobahnmeisterei Remscheid  tagesschau.de",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1393,13 +1407,6 @@
       "text": "Bekannt wurde die RNA-Medizin vor allem während der Corona-Pandemie - durch die mRNA-Impfstoffe. Künftig könnten solche Therapien auch bei Herz-Kreislauf-Erkrankungen, seltenen Krankheiten oder Krebs zum Einsatz kommen.",
       "date": "Wed, 04 Nov 2026 14:21:52 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "\"Heizungshammer\" oder Vorteil? Wärmepumpe im 122 Jahre alten Haus - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREpYWDlXTjZ3U0pRN2R1SHplVV9ZX0VtUzNCaWVjTWdNd0k1V01KWllreFRVcHplZWh3TkJQX3pUS1UtVUFibUd1R0JDbERPdmtLS0UtRElxOUhXU18zeW5UWlhhdUhMTEpOSmQ4T0FoeFhYSWhIQ3k2aWVJOXBjOFkxX2M2bjdlb1U2aE5TbFdyVl8z?oc=5",
-      "text": "\"Heizungshammer\" oder Vorteil? Wärmepumpe im 122 Jahre alten Haus  WDR",
-      "date": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
