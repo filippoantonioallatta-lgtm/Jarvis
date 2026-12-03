@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-03T20:51:25.644995+00:00",
+  "updated": "2026-12-03T22:58:43.173308+00:00",
   "articles": [
+    {
+      "title": "Bezahldienst Wero hält Einzug bei Adyen",
+      "uri": "https://www.heise.de/news/Bezahldienst-Wero-haelt-Einzug-bei-Adyen-11548710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der europäische Bezahldienst Wero hat einen großen Partner gewonnen: Den niederländischen Zahlungsdienstleister Adyen.",
+      "date": "2026-12-03T23:33:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Geldwäsche für Conti und Liebesbetrüger: Verdächtige Russen in Serbien verhaftet",
+      "uri": "https://www.heise.de/news/BKA-gelingt-schwerer-Schlag-gegen-Geldwaesche-mit-Kryptowaehrungen-11548686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mehr als 271 Millionen Euro, zwölf Millionen Chat-Nachrichten, und detaillierte Buchhaltung konnten Ermittler festmachen. Außerdem mehrere Verdächtige.",
+      "date": "2026-12-03T22:23:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Intensives Derby: TVB Stuttgart ringt Göppingen nieder",
+      "uri": "https://www.sportschau.de/regional/swr/swr-intensives-derby-tvb-stuttgart-ringt-goeppingen-nieder-100.html",
+      "text": "In einem packenden Baden-Württemberg-Duell zwischen dem TVB Stuttgart und Frisch Auf Göppingen behalten die Gastgeber die Oberhand. Auch, weil Simone Mengon nach der Halbzeitpause aufdreht.",
+      "date": "Thu, 03 Dec 2026 22:04:53 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Angriffe auf Kiew am Tag: \"Das hat ein Ziel: Panik auszulösen\"",
       "uri": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html",
@@ -401,25 +422,11 @@
       "category": "Technik"
     },
     {
-      "title": "Tschüss, Jira Server: OpenProject 18 übernimmt Sprints, Labels und Zeiten",
-      "uri": "https://www.heise.de/news/OpenProject-18-holt-Sprints-Labels-und-Zeiten-aus-Jira-Server-11547675.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "OpenProject 18 erleichtert den Wechsel von Jira Server, öffnet den MCP-Server für die Community Edition und ergänzt Sprintberichte sowie Typvarianten.",
-      "date": "2026-12-03T13:42:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
       "uri": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
       "text": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
       "date": "Thu, 03 Dec 2026 13:33:16 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Apples HomeView: Schwer zu kriegen – und mit neuer Software",
-      "uri": "https://www.heise.de/news/Apple-HomeView-bekommt-ein-Update-und-ist-erst-ab-Januar-wieder-erhaeltlich-11547049.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bei Apples neuer Heimzentrale, die es in der EU noch nicht zu kaufen gibt, kommt die Produktion nicht hinterher. Dafür gibt es ein weiteres Softwareupdate.",
-      "date": "2026-12-03T13:26:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen",
@@ -455,13 +462,6 @@
       "text": "Monatelang wurde nach der verheerenden Sturzflut in Nepal nach Vermissten gesucht. Nun hat die Regierung Gesetze geändert, um Tausende von ihnen offiziell für tot erklären zu können. Hinterbliebene hatten diesen Schritt gefordert.",
       "date": "Thu, 03 Dec 2026 12:35:05 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Hessen wirbt für eine 4. Liga",
-      "uri": "https://www.sportschau.de/regional/hr/hr-neuer-vorschlag-zur-regionalliga-reform-hessen-wirbt-fuer-eine-vierte-liga-100.html",
-      "text": "Seit vielen Jahren diskutieren die Fußball-Vereine und -Verbände aus den fünf Regionalligen in Deutschland über eine Neuregelung zum Aufstieg in die 3. Liga. Aus Hessen und Württemberg kommt nun ein weiteres Modell auf den Tisch.",
-      "date": "Thu, 03 Dec 2026 12:30:16 +0100",
-      "category": "Sport"
     },
     {
       "title": "ASG Remscheid car dealership expands involvement with Bayer 04 - Bayer04.de",
@@ -996,13 +996,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Weihnachtliche Schaufenster in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnRMT3ZTeklCZ2FTSHk1UVRuT3JOVHdqWGMtZ2E4YjRYZUdBSkNSUmh5OWpybURsR2Q1R3F6OUVqc3ZFZmRyYXhYeHVMZmpfLXlLY1BfR0FTVWdOVHo2NTh6MHRtMVhScDg2NGNCS2pGRlQ3dUNXREZjaUwzaDNxaWlFYlBpWGM?oc=5",
-      "text": "Weihnachtliche Schaufenster in Remscheid  Radio RSG",
-      "date": "Tue, 01 Dec 2026 10:50:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Mit TV-Übersicht: Spielplan zur Handball-EM der Frauen",
       "uri": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html",
       "text": "Ab dem 3. Dezember geht es für das deutsche Handball-Frauen-Nationalteam um den Europameistertitel. Alle deutschen Spiele sind live im TV zu sehen, darunter in der Vorrunde zwei Partien im Ersten.",
@@ -1175,6 +1168,13 @@
       "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2YzQzBnOGt6M203akxNaDRjWXZPem1qYnZ0Rk10OUxtWkxXQTZDanBFS3daNHg3MDRKUHNaSVRmNG5PakpLZXhpY05CWGI1OVV5d0luNEN6RlgtN21td0Fsd19fQWN0anhueXF1bnUyQlpFREpZOXZXa0hhcUR4WGNjUnJqczNkVUVkeExsdWVmMk1UWTM0?oc=5",
       "text": "Abgeordneter für Solingen und Remscheid für Frauen  Radio RSG",
       "date": "Fri, 27 Nov 2026 16:09:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Ausstellung zum Künstler Banksy im Allee-Center - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGtNaWNSbm9reGxLbFVmc0x0cXJxbUxkT3Y4TURfQmNRa0loNE9pR1dENEQ3MUJHNW45OTRDWEpobTNsOEd6aWxmUS14WGphQVc1Y2xSSF9xVGNCeDFVMFkwRk5mSDU4UDRyLVFoNFFwUmVYQy1HaDBjMEppb0FoQmViblpCMEpNZUlkOGl0dnI4Zw?oc=5",
+      "text": "Ausstellung zum Künstler Banksy im Allee-Center  Radio RSG",
+      "date": "Fri, 27 Nov 2026 09:38:00 GMT",
       "category": "Remscheid"
     },
     {
