@@ -1,12 +1,110 @@
 {
-  "updated": "2026-12-04T09:38:51.753398+00:00",
+  "updated": "2026-12-04T10:42:00.925672+00:00",
   "articles": [
+    {
+      "title": "Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage",
+      "uri": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
+      "text": "Bei einem Unfall und einem anschließenden Brand auf dem Gelände des russischen Atomforschungszentrums Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Es seien keine erhöhten Strahlenwerte festgestellt worden.",
+      "date": "Fri, 04 Dec 2026 11:38:49 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
+      "text": "25 Tote, viele Verletzte - und ein Einschlag nahe der deutschen Botschaft in Kiew: Nach massiven russischen Angriffen stellt Deutschland weitere Iris-T-Raketen bereit. Präsident Selenskyj kritisiert ausbleibende Waffenlieferungen - auch aus den USA.",
+      "date": "Fri, 04 Dec 2026 11:30:26 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jetzt live - Sprint der Frauen in Hochfilzen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co732/hochfilzen/ma11978417/liveticker-list",
+      "text": "Nach dem starken Saisonstart geht es für die deutschen Biathletinnen mit dem Sprint in Hochfilzen weiter.",
+      "date": "Fri, 04 Dec 2026 11:24:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Langlauf: Viktoria Carl wird bei Comeback-Rennen knapp Vierte",
+      "uri": "https://www.sportschau.de/wintersport/langlauf/victoria-carl-nach-der-hoelle-zurueck-im-weltcup,langlaufen-klassisch-trondheim-100.html",
+      "text": "Bei ihrem ersten Weltcup-Rennen nach der Doping-Sperre ist Victoria Carl nur knapp am Podest vorbeigeschrammt. Die Langläuferin belegte in Trondheim Rang vier.",
+      "date": "Fri, 04 Dec 2026 11:22:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "OpenAI wächst offenbar deutlich langsamer als erwartet",
+      "uri": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "OpenAIs Umsatzwachstum hat sich einem Bericht zufolge deutlich verlangsamt. Zuvor gab es bereits Gerüchte über Schwierigkeiten bei der Kapitalbeschaffung.",
+      "date": "2026-12-04T11:09:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: Anleger gehen vor US-Jobdaten kein Risiko ein",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
+      "text": "Das Thema Cybersicherheit drückt an den Märkten auf die Stimmung, die vor dem monatlichen US-Jobbericht ohnehin angespannt ist. Der DAX fällt leicht zurück. Rasant abwärts geht es für den Bitcoin.",
+      "date": "Fri, 04 Dec 2026 11:06:16 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jetzt live - Springen der Frauen in Trondheim",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co10844/trondheim/ma12318970/liveticker-list",
+      "text": "Startschuss für die Nordischen Kombiniererinnen! Im norwegischen Trondheim beginnt die Jagd auf die Kristallkugel. Kann Nathalie Armbruster gleich zum Saisonauftakt der starken Konkurrenz um Ida Marie Hagen Paroli bieten?",
+      "date": "Fri, 04 Dec 2026 10:54:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
+      "uri": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
+      "text": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung wird symbolisch in Betrieb genommen. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
+      "date": "Fri, 04 Dec 2026 10:52:25 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Humanoider Roboter Digit soll Flugzeugwartungen bei U.S. Air Force durchführen",
+      "uri": "https://www.heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der humanoide Roboter Digit von Agility Robotics soll Inspektionen an Flugzeugen der U.S. Air Force im Verbund mit Drohnen und Roboterhunden durchführen.",
+      "date": "2026-12-04T10:46:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Angriffe auf Acronis Backup für cPanel/WHM und Plesk",
+      "uri": "https://www.heise.de/news/Angriffe-auf-Acronis-Backup-fuer-cPanel-WHM-und-Plesk-11549272.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Acronis und die CISA warnen vor beobachteten Angriffen auf eine Sicherheitslücke in Acronis Backup für cPanel & WHM und Plesk.",
+      "date": "2026-12-04T10:41:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Der DOSB wählt seinen Präsidenten und seine Richtung",
+      "uri": "https://www.sportschau.de/der-dosb-waehlt-seinen-praesidenten-und-seine-richtung,dosb-praesident-mronz-engelhardt-100.html",
+      "text": "Manager Mronz gegen Funktionär Engelhardt: Der DOSB steht nach einem umstrittenen Findungsprozess vor einer richtungsweisenden Präsidentschaftswahl.",
+      "date": "Fri, 04 Dec 2026 10:40:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "iOS: Malware für mehrere Monate im App Store",
+      "uri": "https://www.heise.de/news/iOS-Malware-fuer-mehrere-Monate-im-App-Store-11545987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein Hersteller professioneller Spyware konnte eine iOS-Anwendung bei Apple unterbringen, die versteckte Schnüffelfunktionen enthielt. Es gab 5000 Downloads.",
+      "date": "2026-12-04T10:38:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Der Kick von Streamern und Fußballern kämpft ums Überleben",
+      "uri": "https://www.sportschau.de/fussball/der-kick-von-streamern-und-fussballern-kaempft-ums-ueberleben,hallenfussball-ligen-100.html",
+      "text": "Der Hype um Hallen-Fußballligen ist vorbei. Von ursprünglich drei solcher Ligen ist hierzulande mittlerweile nur noch die Icon League von Toni Kroos und Elias Nerlich übrig. Und auch dort gibt es Probleme.",
+      "date": "Fri, 04 Dec 2026 10:37:30 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Deutschland gegen Peru: Wück erwartet von DFB-Frauen \"eine andere Leistung\"",
       "uri": "https://www.sportschau.de/regional/ndr/fussball-dfb-frauen-deutschland-peru-vorbericht,dfbfrauen-208.html",
       "text": "Die deutschten Fußballerinnen treten heute zum zweiten Spiel ihrer Südamerika-Reise gegen Peru an. Dann wollen sie ein anderes Gesicht zeigen als zuletzt gegen Argentinien.",
       "date": "Fri, 04 Dec 2026 10:36:42 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Einschlafen und am Ziel aufwachen: Musks nächstes Autonomie-Versprechen",
+      "uri": "https://www.heise.de/news/Tesla-Hauptversammlung-Musk-kuendigt-unbeaufsichtigtes-FSD-weltweit-fuer-2027-an-11549114.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Tesla-Chef Elon Musk erwartet, dass unbeaufsichtigtes FSD im kommenden Jahr weltweit funktioniert. Die Behörden sehen das System bislang als Fahrerassistenz.",
+      "date": "2026-12-04T10:34:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "heise+ | Virtuos findern: 20 Tipps zu Apples macOS-Dateimanager",
@@ -16,7 +114,7 @@
       "category": "Technik"
     },
     {
-      "title": "Fünf Tote bei Zwischenfall in russischem Atomforschungszentrum Sarow",
+      "title": "Russisches Atominstitut: Tote nach „außerplanmäßiger Lage“",
       "uri": "https://www.heise.de/news/Fuenf-Tote-bei-Zwischenfall-in-russischem-Atomforschungszentrum-Sarow-11549373.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Im Atomforschungszentrum Sarow sind laut Zivilschutz fünf Mitarbeiter gestorben. Der Brand brach in einem Bereich ohne Nuklearmaterial aus.",
       "date": "2026-12-04T10:28:00+01:00",
@@ -56,13 +154,6 @@
       "text": "Google hat Android 17 QPR2 im AOSP veröffentlicht. Custom-ROM-Entwickler GrapheneOS steht kurz vor der Veröffentlichung des Updates für das Pixel 11.",
       "date": "2026-12-04T10:12:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Fünf Tote bei Unfall in russischer Atomanlage",
-      "uri": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
-      "text": "Bei einem Unfall im russischen Atomforschungszentrum Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Mehrere Menschen wurden verletzt. Laut Behördenangaben besteht keine Gefahr für Mensch und Umwelt.",
-      "date": "Fri, 04 Dec 2026 10:10:18 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "heise-Angebot: Jetzt in der Make 7/26: ESP32 als Universal-Transceiver",
@@ -168,13 +259,6 @@
       "text": "Steuert man Fritz-Thermostate nicht per Fritzbox, sondern über Home Assistant, kann man die Geräte erheblich smarter machen.",
       "date": "2026-12-04T07:30:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Marktbericht: Anleger warten auf US-Jobdaten",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-      "text": "Vor dem monatlichen US-Arbeitsmarktbericht dürften sich die Anleger zurückhalten. Er hat große Bedeutung für die Geldpolitik der US-Notenbank. Ist der Jobmarkt zu stark, könnte das den Aktienmarkt belasten.",
-      "date": "Fri, 04 Dec 2026 07:29:50 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "„Halo“: Activision kauft Methodical Games für das nächste Spiel der Reihe",
@@ -373,46 +457,11 @@
       "category": "Technik"
     },
     {
-      "title": "Bundeswehr plant Milliarden-Programm für Weltraumwaffen",
-      "uri": "https://www.heise.de/news/Bundeswehr-plant-Milliarden-Programm-fuer-Weltraumwaffen-11548465.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Bundesregierung plant ein Gesamtprogramm über 6,7 Milliarden Euro, um erstmals Offensivfähigkeiten im Orbit aufzubauen.",
-      "date": "2026-12-03T19:15:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "KI-Rechenzentren in Deutschland: Greenpeace-Liste schreckt Betreiber auf",
-      "uri": "https://www.heise.de/news/KI-Rechenzentren-in-Deutschland-Greenpeace-Liste-schreckt-Betreiber-auf-11548495.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Greenpeace bewertet 22 von 33 Projekten für KI-Rechenzentren als „mangelhaft“ oder „untragbar“. Branchenverbände halten dagegen, fordern aber auch Transparenz.",
-      "date": "2026-12-03T18:36:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Marktbericht: DAX-Erholung gerät ins Stocken",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
       "text": "Mit Blick auf den Kursrutsch beim Bitcoin und weiter steigende Zinsen haben sich die Anlegerinnen und Anleger heute zurückgehalten. Der DAX hat seine Erholung unterbrochen und kaum verändert geschlossen.",
       "date": "Thu, 03 Dec 2026 18:19:18 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "„Europarechner“: Lautloser Mini-PC mit EU-Hardware",
-      "uri": "https://www.heise.de/news/Europarechner-Lautloser-Mini-PC-mit-EU-Hardware-11548479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Extra Computer verwendet bei einem Mini-PC möglichst viele Komponenten aus Europa. Das Gehäuse wird in Deutschland gefräst.",
-      "date": "2026-12-03T18:19:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "So früh wie seit 15 Jahren nicht: Deutschlands Gasspeicher nur noch halb voll",
-      "uri": "https://www.heise.de/news/Gasspeicher-nur-noch-halb-voll-Keine-Krise-aber-der-Puffer-wird-jetzt-kleiner-11548339.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Zu diesem Zeitpunkt so stark geleert waren Deutschlands Gasspeicher seit mindestens 15 Jahren nicht mehr. Ein Anlass für Wachsamkeit, sagen Experten.",
-      "date": "2026-12-03T18:17:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | Volvo XC60 T8 im Fahrbericht: Plug-in-Hybrid mit riesiger E-Reichweite",
-      "uri": "https://www.heise.de/tests/Volvo-XC60-T8-mit-Plug-in-Hybrid-im-Fahrbericht-Grosser-Akku-kleiner-Haken-11544276.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Mit einem großen Akku kann der XC60 Plug-in-Hybrid elektrisch weit fahren. Doch er lädt nur langsam und ist teurer als das E-SUV EX60",
-      "date": "2026-12-03T18:15:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
@@ -468,7 +517,7 @@
       "uri": "https://www.tagesschau.de/inland/gesundheitsministerium-facharzt-termin-garantie-100.html",
       "text": "Gesetzlich Versicherte sollen künftig schneller dringende Facharzttermine bekommen. Eine geplante \"Sieben-Tage-Garantie\" des Gesundheitsministeriums soll das ermöglichen. Bis die bundesweit kommt, dürfte es jedoch dauern.",
       "date": "Thu, 03 Dec 2026 16:23:11 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Greenpeace: Verheerendes Umweltzeugnis für KI-Rechenzentren",
@@ -553,13 +602,6 @@
       "text": "ASG Remscheid car dealership expands involvement with Bayer 04  Bayer04.de",
       "date": "Thu, 03 Dec 2026 11:56:31 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Fußballer proben Aufstand gegen Infantino",
-      "uri": "https://www.sportschau.de/fussball/fussballer-proben-aufstand-gegen-infantino,fifa-spieler-einfluss-100.html",
-      "text": "Mitten in den Wirren des Machtkampfs beim Fußball-Weltverband FIFA ist eine weitere prominente Partei auf den Plan getreten. Zahlreiche aktuelle sowie ehemalige Profis stellen Forderungen.",
-      "date": "Thu, 03 Dec 2026 12:45:54 +0100",
-      "category": "Sport"
     },
     {
       "title": "Weltwetterorganisation: Stärkster und wohl auch längster El Niño",
@@ -679,13 +721,6 @@
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Thu, 03 Dec 2026 07:46:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Skispringen: DSV-Adler mit Karl Geiger vor Neustart in Wisla",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/neustart-in-wisla-mitter-baut-um-die-strukturfrage-bleibt,skispringen-wisla-102.html",
-      "text": "Die deutschen Skispringer sind aktuell das Sorgenkind im deutschen Skisport. Während der Bundestrainer sein Team umbaut, benennt der Verband die Probleme offen.",
-      "date": "Thu, 03 Dec 2026 08:40:58 +0100",
-      "category": "Sport"
     },
     {
       "title": "Handball-EM: Deutschlands Schlüsselspielerinnen",
@@ -912,20 +947,6 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - 10 km klassisch, Frauen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co764/trondheim/ma12539958/liveticker-list",
-      "text": "Die Langlauf-Elite macht Station im norwegischen Trondheim. Über zehn Kilometer in der klassischen Technik sind die Skandinavierinnen wie immer favorisiert.",
-      "date": "Tue, 01 Dec 2026 17:08:56 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 10.55 Uhr live - Springen der Frauen in Trondheim",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co10844/trondheim/ma12318970/liveticker-list",
-      "text": "Startschuss für die Nordischen Kombiniererinnen! Im norwegischen Trondheim beginnt die Jagd auf die Kristallkugel. Kann Nathalie Armbruster gleich zum Saisonauftakt der starken Konkurrenz um Ida Marie Hagen Paroli bieten?",
-      "date": "Tue, 01 Dec 2026 16:37:20 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
       "text": "AfD-Kandidat Siegmund will am 8. Dezember Ministerpräsident von Sachsen-Anhalt werden. Um das zu verhindern, suchen die anderen Parteien überparteiliche Gegenkandidaten - bisher vergeblich. Die Unsicherheit wächst, vor allem in der CDU.",
@@ -1010,7 +1031,7 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Ab 11.20 Uhr live - Wintersport im ZDF",
+      "title": "Jetzt live - Wintersport im ZDF",
       "uri": "https://www.zdf.de/kurzfassungen/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100#t=livestreams",
       "text": "Der Biathlon-Auftakt mit dem Sprint der Frauen in Hochfilzen. Dazu: Langlauf, Nordische Kombination und Skispringen.",
       "date": "Tue, 01 Dec 2026 12:23:29 +0100",
@@ -1073,13 +1094,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Politik schlägt \"Angstraummelder\" für mehr Sicherheit vor - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2VtMFdwN2xtNFpsbktLeU9KVmFWYmR5SWp2VzFMN2pmeEEwNnNoR1N2ZDB4bkF3RXZCVmdJZlluOVdPcWhZYTRxcm9TbjNMakxxSW9wN0xOcHJJTFdaMVRnN0hQNExOWkp5QnI5YWJwUDloWXF6TElHTDJLMHN5OXpOYXpFbi1RV1VMd0hPaWpEMEh3djdGVVFmWTFLdw?oc=5",
-      "text": "Politik schlägt \"Angstraummelder\" für mehr Sicherheit vor  Radio RSG",
-      "date": "Tue, 01 Dec 2026 05:21:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
       "uri": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
       "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
@@ -1091,13 +1105,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
       "text": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
       "date": "Tue, 01 Dec 2026 02:29:49 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Die Rente wird zu einer Frage des Vertrauens",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/rente-spd-union-100.html",
-      "text": "Im Rentenstreit vertrauen sich die Koalitionspartner kaum noch - nicht mal auf Zahlen können sie sich einigen. Arbeitsminister Schweitzer hatte einen Kompromiss vorgeschlagen, doch damit für Ärger gesorgt. Von J.-P. Bartels.",
-      "date": "Tue, 01 Dec 2026 02:21:55 +0100",
       "category": "Deutschland"
     },
     {
@@ -1136,7 +1143,7 @@
       "category": "Deutschland"
     },
     {
-      "title": "Ab 14.15 Uhr live - Sprint der Männer, Hochfilzen",
+      "title": "Ab 14.15 Uhr live - Sprint der Männer in Hochfilzen",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co721/hochfilzen/ma11978411/liveticker-list",
       "text": "Philipp Nawrath war beim Auftakt in Top-Form, verpasste das Podium nur um 1,8 Sekunden. Bestätigt er diese Leistung auch im Sprint in Hochfilzen?",
       "date": "Mon, 30 Nov 2026 17:08:02 +0100",
@@ -1169,13 +1176,6 @@
       "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
       "date": "Mon, 30 Nov 2026 13:28:48 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Der RSG-Adventskalender 2026 - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pb2FOeE1LUHlhYTY1bEVwSk5YLU83YW1taDRQLVRLOVZiRGg1bk5XMEFXRzB6NlkxUVZSd1RsWkpjSnBtRi1VcVV3T3BpYVBYNzRiOVpmZFcxMGhlazhOcUZBbmdzSmY3NHVLVXg1ZmtCcUU2c1Zr?oc=5",
-      "text": "Der RSG-Adventskalender 2026  Radio RSG",
-      "date": "Sun, 29 Nov 2026 22:40:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Mronz oder Engelhardt - wer wird neuer DOSB-Präsident?",
@@ -1218,13 +1218,6 @@
       "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
       "date": "Wed, 25 Nov 2026 00:00:56 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Ab 11.25 Uhr live - Sprint der Frauen, Hochfilzen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co732/hochfilzen/ma11978417/liveticker-list",
-      "text": "Nach dem starken Saisonstart geht es für die deutschen Biathletinnen mit dem Sprint in Hochfilzen weiter.",
-      "date": "Tue, 24 Nov 2026 16:48:19 +0100",
-      "category": "Sport"
     },
     {
       "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
@@ -1323,6 +1316,13 @@
       "text": "Weniger Zucker in Getränken, weniger Erkrankungen - das ist die Hoffnung hinter einer Zuckersteuer. Doch dabei kommt es darauf an, was tatsächlich in die Flasche kommt. Von Yasmin Appelhans.",
       "date": "Wed, 18 Nov 2026 12:43:38 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Wuppertal, Solingen und Remscheid wollen Besuchezentrum an der Müngstener Brücke - Westdeutsche Zeitung",
+      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeXdld0NFWEFQWXdURUlSN3lrRE5lRExaNHpBSU9EX2xqTHhpUmwteE16WDFpNnlUSFVkalVuNm14RUtDTHJZcThrWnZoSTZ1R1JaQjBKOF91WTF1NWFxdDFMcWIwN0dLQU1PUExRZUtlOVZSd3lEWEpfdjJhdktWVk5rZ3FMOFBLdWdnSDZ6TnhwaEI5VG5yOUtUM3NZb0REZnp3TXpucTZ5bFJmZE03TEc3cl9uSnVJV3lwTWE0U0lQWEpFRVE?oc=5",
+      "text": "Wuppertal, Solingen und Remscheid wollen Besuchezentrum an der Müngstener Brücke  Westdeutsche Zeitung",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "K.o.-Tropfen: Neue Spur im Urin hilft beim Nachweis",
@@ -1456,6 +1456,13 @@
       "text": "Tagesaktuelle Nachrichten zu Medizin, Gesundheit und Corona. Neue Studien, Experten-Meinungen und Hintergründe zu aktuellen Wissens-Themen.",
       "date": "Fri, 11 Sep 2026 11:08:28 +0200",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
+      "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Uwe Janssens, Deutsche Vereinigung für Intensiv- und Notfallmedizin, zu Investitionen in den Hitzeschutz",
