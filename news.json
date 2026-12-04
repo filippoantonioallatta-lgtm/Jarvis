@@ -1,11 +1,25 @@
 {
-  "updated": "2026-12-04T17:45:59.129030+00:00",
+  "updated": "2026-12-04T18:47:09.504877+00:00",
   "articles": [
     {
       "title": "Live hören: Bayern München gegen SC Paderborn 07 - Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-sc-paderborn-07,audiostream-bayern-muenchen-gegen-sc-paderborn-07-100.html",
       "text": "12. Spieltag: Anpfiff des Spiels ist am 04.12.2026 um 20:30 Uhr. SC Paderborn 07 spielt in München.",
       "date": "Fri, 04 Dec 2026 20:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
+      "uri": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
+      "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
+      "date": "Fri, 04 Dec 2026 19:15:13 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Deutschland siegt zum Auftakt gegen Schweden",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000290/schweden_deutschland/liveticker",
+      "text": "Am Freitagabend startet für die deutschen Handballerinnnen die Europameisterschaft. Mit Angstgegner Schweden wartet beim EM-Auftakt ein harter Brocken auf die DHB-Auswahl.",
+      "date": "Fri, 04 Dec 2026 18:51:43 +0100",
       "category": "Sport"
     },
     {
@@ -81,12 +95,12 @@
     {
       "title": "DSV-Frauen verpassen Podest - Reisch beste Deutsche",
       "uri": "https://www.sportschau.de/wintersport/skispringen/dsv-frauen-verpassen-podest-reisch-beste-deutsche,skispringen-wisla-frauen-102.html",
-      "text": "Die deutschen Skispringerinnen haben das Podest deutlich verpasst. Agnes Reisch war als Achte beste Deutsche. Der Sieg ging an die Schwedin Frida Westman.",
+      "text": "Die deutschen Skispringerinnen haben das Podest in Wisla verpasst. Agnes Reisch war als Achte beste Deutsche. Der Sieg ging an die Schwedin Frida Westman.",
       "date": "Fri, 04 Dec 2026 17:49:58 +0100",
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Dresden in Bielefeld, Kellerduell in Cottbus",
+      "title": "Jetzt live - Cottbus gleicht aus, keine Tore in Bielefeld",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4155/",
       "text": "Der 14. Spieltag in der zweiten Bundesliga startet mit dem Gastspiel von Dynamo Dresden in Bielefeld, Energie Cottbus spielt gegen Osnabrück.",
       "date": "Fri, 04 Dec 2026 17:46:32 +0100",
@@ -107,24 +121,10 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 19 Uhr live - MSV schielt gegen Mannheim auf Tabellenspitze",
+      "title": "Jetzt live - MSV schielt gegen Mannheim auf Tabellenspitze",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242677/msv-duisburg_waldhof-mannheim/liveticker",
       "text": "In der 3. Liga empfängt Duisburg Waldhof Mannheim. Für den MSV geht es um wichtige Punkte im Kampf um den Aufstieg.",
       "date": "Fri, 04 Dec 2026 17:41:21 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 19 Uhr live - Abfahrt der Männer, Beaver Creek",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co791/beaver-creek/ma12539442/liveticker-list",
-      "text": "Zweite Abfahrt auf der \"Birds of Prey\" binnen 24 Stunden. Wer hat diesmal die Nase vorn?",
-      "date": "Fri, 04 Dec 2026 17:39:36 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Schweden gegen Deutschland",
-      "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/vorrunde-schweden-deutschland-4-dezember-2026-live-100",
-      "text": "Am ersten Spieltag der Frauen-Handball-EM trifft Schweden auf Deutschland. Das Spiel im Livestream des ZDF.",
-      "date": "Fri, 04 Dec 2026 17:34:32 +0100",
       "category": "Sport"
     },
     {
@@ -317,13 +317,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Jetzt live - Gute Anfangsphase der DHB-Frauen gegen Schweden",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000290/schweden_deutschland/liveticker",
-      "text": "Am Freitagabend startet für die deutschen Handballerinnnen die Europameisterschaft. Mit Angstgegner Schweden wartet beim EM-Auftakt ein harter Brocken auf die DHB-Auswahl.",
-      "date": "Fri, 04 Dec 2026 14:25:28 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Hettich-Walz gelingt Ausrufezeichen in Hochfilzen",
       "uri": "https://www.sportschau.de/wintersport/biathlon/biathletin-janina-hettich-walz-sprintet-zu-platz-fuenf,biathlon-hochfilzen-frauen-sprint-100.html",
       "text": "Die Biathletin Janina Hettich-Walz ist beim Sprint in Hochfilzen auf den starken fünften Rang gelaufen. Der Sieg ging an die Italienerin Lisa Vittozzi.",
@@ -375,7 +368,7 @@
     {
       "title": "Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage",
       "uri": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
-      "text": "Bei einem Unfall und einem anschließenden Brand auf dem Gelände des russischen Atomforschungszentrums Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Es seien keine erhöhten Strahlenwerte festgestellt worden.",
+      "text": "Bei einem Vorfall und einem anschließenden Brand auf dem Gelände des russischen Atomforschungszentrums Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Es seien keine erhöhten Strahlenwerte festgestellt worden.",
       "date": "Fri, 04 Dec 2026 13:18:49 +0100",
       "category": "Allgemein"
     },
@@ -629,7 +622,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
       "text": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
       "date": "Thu, 03 Dec 2026 21:10:25 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
@@ -833,13 +826,6 @@
       "text": "Es wäre ein \"Einschnitt\": Ex-Kanzlerin Merkel hat eindringlich davor gewarnt, dem AfD-Politiker Siegmund in Sachsen-Anhalt bei der Ministerpräsidentenwahl zum Sieg zu verhelfen - auch ihre eigene Partei.",
       "date": "Thu, 03 Dec 2026 09:17:14 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Handball-EM: Deutschlands Schlüsselspielerinnen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/das-quartett-fuer-naechsten-grossen-erfolg-der-dhb-frauen,das-sind-die-schluesselspielerinnen-der-nationalmannschaft-100.html",
-      "text": "Als Vizeweltmeisterinnen reisen die deutschen Handballerinnen zur EM 2026. Bundestrainer Markus Gaugisch setzt auf eine eingespielte Achse.",
-      "date": "Thu, 03 Dec 2026 08:33:43 +0100",
-      "category": "Sport"
     },
     {
       "title": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
@@ -1094,6 +1080,20 @@
       "category": "Remscheid"
     },
     {
+      "title": "So läuft der Wintersport ab Freitag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Geht die Erfolgsgeschichte der Biathleten in Hochfilzen weiter und springen die DSV-Ski-Adler in Wisla aus der Krise? Hier gibt es den Überblick über alle Events.",
+      "date": "Tue, 01 Dec 2026 09:23:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Politik schlägt \"Angstraummelder\" für mehr Sicherheit vor - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2VtMFdwN2xtNFpsbktLeU9KVmFWYmR5SWp2VzFMN2pmeEEwNnNoR1N2ZDB4bkF3RXZCVmdJZlluOVdPcWhZYTRxcm9TbjNMakxxSW9wN0xOcHJJTFdaMVRnN0hQNExOWkp5QnI5YWJwUDloWXF6TElHTDJLMHN5OXpOYXpFbi1RV1VMd0hPaWpEMEh3djdGVVFmWTFLdw?oc=5",
+      "text": "Politik schlägt \"Angstraummelder\" für mehr Sicherheit vor  Radio RSG",
+      "date": "Tue, 01 Dec 2026 05:21:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
       "uri": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
       "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
@@ -1148,6 +1148,13 @@
       "text": "Manager Mronz gegen Funktionär Engelhardt: Der DOSB steht nach einem umstrittenen Findungsprozess vor einer richtungsweisenden Präsidentschaftswahl.",
       "date": "Sun, 29 Nov 2026 21:09:34 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Remscheid 1960: Wie 43 junge Spanierinnen Lennep veränderten - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcW84MVliaUN6TFd6OGNnbm56RDZfUURRZ0hIcnhZNFdIb1JVdmNRNVk0SnNYOVpHaXE3TFlNeXBCMHVZVlgzcm5EdUx2MXI2b3lQUkw2YzJFTE1UQTVtM0sxV2lBMzBqeUx0Qk5mMnM1dmdRZWdKQ2I0SnJ2QlE1SUx2S0h5TnRrRmlrTWJseDcyay1qZlpYNWl6M0ZpUWpiSDM2V2pNVTdFWDFvSGdYajFoTWJBQjZNMmZHMkxaODJTNlM5U2RzNtIB5AFBVV95cUxObFNHX3JGTzdFVDVfaDd0cl9oekpQN3FtdG16bkY2N1BCQVljYnlJTzUwNnNtTXNhT3FUd2hHMm9FaVdBdkJWZFFIYXpUOG1jZzdNblNIRDRkNjFnX1hRdUpuY29UeVFnRUFZdTFiOWd4YkhZbTBsVE5WdVVaRjh5MGxwTVc3bkdXY21WREJkOU91V1NaRlo2U2hrVTFVNlpCakFScDE5S01wSXNBN25QXzIwUE53bkFwQ2ZvQVJERS1KbVdrRGdiUXctQ2FBMmhnN3pqT25QRGxnSmlKazVpZXhaSnE?oc=5",
+      "text": "Remscheid 1960: Wie 43 junge Spanierinnen Lennep veränderten  RGA",
+      "date": "Sat, 28 Nov 2026 15:07:37 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Ausstellung zum Künstler Banksy im Allee-Center - Radio RSG",
@@ -1253,6 +1260,20 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Säbelfechterin Larissa Eifler - Wie man einen Rückstand in einen Sieg verwandelt",
+      "uri": "https://www.sportschau.de/saebelfechterin-larissa-eifler-wie-man-einen-rueckstand-in-einen-sieg-verwandelt,sportschau-f-larissa-eifler-100.html",
+      "text": "\"Es lohnt sich, Träume zu haben, und es ist möglich, sie zu erreichen\", sagt Fechterin Larissa Eifler. Als erste Deutsche wurde sie Weltmeisterin im Säbelfechten. In Sportschau F berichtet sie aber auch vom Trauma der verpassten Olympiaqualifikation.",
+      "date": "Fri, 20 Nov 2026 10:41:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zwei Herausforderer für FIFA-Präsident Infantino",
+      "uri": "https://www.sportschau.de/fussball/zwei-herausforderer-fuer-fifa-praesident-infantino,fifa-praesident-kandidaten-100.html",
+      "text": "Drei Kandidaten haben die nötige Unterstützung bekommen, um für das Amt des FIFA-Präsidenten zu kandidieren. Philippe Diallo und Kozo Tashima treten gegen Gianni Infantino an - vorbehaltlich eines Integritätschecks.",
+      "date": "Thu, 19 Nov 2026 11:28:47 +0100",
+      "category": "Sport"
     },
     {
       "title": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen - Stadt Remscheid",
