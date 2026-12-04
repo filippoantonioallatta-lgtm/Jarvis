@@ -1,12 +1,82 @@
 {
-  "updated": "2026-12-04T11:45:21.271654+00:00",
+  "updated": "2026-12-04T12:55:13.567520+00:00",
   "articles": [
     {
-      "title": "Hettich-Walz rutscht nach starkem Sprint vom Podium",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co732/hochfilzen/ma11978417/liveticker-list",
-      "text": "Janina Hettich Walz ist beim Sprintrennen auf einem starken fünften Rang gelandet. Rund 17 Sekunden fehlen der Deutschen auf das Podest. Damit hat sie eine gute Ausgangslage für die Verfolgung am Wochenende.",
-      "date": "Fri, 04 Dec 2026 12:37:58 +0100",
+      "title": "Jetzt live - DSV-Athletinnen wohl ohne Podiums-Chancen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co10844/trondheim/ma12318970/liveticker-list",
+      "text": "Startschuss für die Nordischen Kombiniererinnen! Im norwegischen Trondheim beginnt die Jagd auf die Kristallkugel. Kann Nathalie Armbruster gleich zum Saisonauftakt der starken Konkurrenz um Ida Marie Hagen Paroli bieten?",
+      "date": "Fri, 04 Dec 2026 13:53:11 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Koalition einigt sich auf Änderungen an Pflegereform",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html",
+      "text": "Die Pflegeversicherung ist in der Krise - und die Regierung sucht nach Lösungen. Nach Protesten gegen erste Sparpläne haben die Fraktionen nachgebessert: Die Verhinderungspflege bleibt, wird aber begrenzt. Für den Pflegegrad 1 gibt es Aufschub.",
+      "date": "Fri, 04 Dec 2026 13:45:29 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ausprobiert: Das kann Apples HomeView – und das nicht",
+      "uri": "https://www.heise.de/news/Ausprobiert-Das-kann-Apples-HomeView-und-das-nicht-11539891.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Noch ist Apples Smart-Home-Hub nicht in der EU erhältlich. Wir konnten bereits einen Blick auf ein US-Modell werfen – und seine Vor- und Nachteile.",
+      "date": "2026-12-04T13:40:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Skeleton - Keisinger verpasst zweiten Saisonsieg knapp",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Fri, 04 Dec 2026 13:35:43 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Proxmox Datacenter Manager 1.2 erweitert Verwaltung verteilter Infrastrukturen",
+      "uri": "https://www.heise.de/news/Proxmox-Datacenter-Manager-1-2-erweitert-Verwaltung-verteilter-Infrastrukturen-11549728.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Proxmox Datacenter Manager 1.2 erweitert die zentrale Verwaltung verteilter Infrastrukturen um Massenaktionen, Konsolenzugriff und differenzierte Rechte.",
+      "date": "2026-12-04T13:33:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Modernisierungsstau auflösen: Wie Asset-based Modernization Systeme bewertet",
+      "uri": "https://www.heise.de/hintergrund/Modernisierungsstau-aufloesen-Wie-Asset-based-Modernization-Systeme-bewertet-11544173.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Effektive IT-Modernisierung erfordert ganzheitliche Ansätze, die Technologie, Organisation und Prozesse integrieren und messbaren Geschäftswert liefern.",
+      "date": "2026-12-04T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage",
+      "uri": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
+      "text": "Bei einem Unfall und einem anschließenden Brand auf dem Gelände des russischen Atomforschungszentrums Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Es seien keine erhöhten Strahlenwerte festgestellt worden.",
+      "date": "Fri, 04 Dec 2026 13:18:49 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Qwen4 öffnet sich: Alibaba veröffentlicht Modell mit offenen Gewichten",
+      "uri": "https://www.heise.de/news/Qwen4-oeffnet-sich-Alibaba-veroeffentlicht-Modell-mit-offenen-Gewichten-11549647.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das erste Modell der Qwen4-Serie mit offenen Gewichten nutzt Mixture of Experts und ein anpassbares Reasoning, das standardmäßig viele Token verbraucht.",
+      "date": "2026-12-04T13:08:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Hettich-Walz gelingt Ausrufezeichen in Hochfilzen",
+      "uri": "https://www.sportschau.de/wintersport/biathlon/biathletin-janina-hettich-walz-sprintet-zu-platz-fuenf,biathlon-hochfilzen-frauen-sprint-100.html",
+      "text": "Die Biathletin Janina Hettich-Walz ist beim Sprint in Hochfilzen auf den starken fünften Rang gelaufen. Der Sieg ging an die Italienerin Lisa Vittozzi.",
+      "date": "Fri, 04 Dec 2026 13:02:22 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Remscheid-Kremenholl in 2027 - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaa2pUa29QSndwMDNSLXVDYnE1X3RNajkwN29HS3NCR3o2dnpVTWk5ZnFSNHZUS01lZkoxVDRXd2trTUcxeGctV1pqZ1Rha254cnBPdExQT3ptcGdBSUpiVlBVaF9tWEJ2TGlzNy1IajlOVWJ3Qmxn?oc=5",
+      "text": "Remscheid-Kremenholl in 2027  Radio RSG",
+      "date": "Fri, 04 Dec 2026 11:59:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "KI bei Apple: FileMaker mit Coding-Agenten, Online-Laden mit Agenten-Shopping",
+      "uri": "https://www.heise.de/news/KI-bei-Apple-FileMaker-mit-Coding-Agenten-Online-Laden-mit-Agenten-Shopping-11547053.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Auch bei Apple ist der Hype um agentische KI ausgebrochen. Erste Umsetzungen gibt es in Filemaker, im E-Commerce-Sektor sucht Apple noch Experten.",
+      "date": "2026-12-04T12:54:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Langlauf: Viktoria Carl wird bei Comeback-Rennen knapp Vierte",
@@ -23,14 +93,7 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Skeleton - Keisinger verpasst zweiten Saisonsieg knapp",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Fri, 04 Dec 2026 12:34:18 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Zimbra-Update stopft Nginx-Sicherheitslecks, lässt kritische Lücke offen",
+      "title": "Zimbra: Kritische Lücke bleibt offen, Nginx-Lücken mit Update geschlossen",
       "uri": "https://www.heise.de/news/Zimbra-Update-stopft-Nginx-Sicherheitslecks-laesst-kritische-Luecke-offen-11549549.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "In der Zimbra Collaboration Suite klaffen teils kritische Sicherheitslücken. Ein Update schließt zumindest Nginx-Schwachstellen.",
       "date": "2026-12-04T12:28:00+01:00",
@@ -51,7 +114,7 @@
       "category": "Technik"
     },
     {
-      "title": "Speicher für SSDs: Flash-Hersteller setzen erstmals 100 Milliarden US-Dollar um",
+      "title": "SSDs: Chinas YMTC arbeitet am stärksten gegen den Speichermangel",
       "uri": "https://www.heise.de/news/Speicher-fuer-SSDs-Flash-Hersteller-setzen-erstmals-100-Milliarden-US-Dollar-um-11549565.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Gut für Samsung, SK Hynix & Co., schlecht für Endkunden: Preiserhöhungen sorgen für Rekordumsätze mit NAND-Flash-Speicher.",
       "date": "2026-12-04T12:10:00+01:00",
@@ -128,13 +191,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Fünf Tote bei Unfall und Feuer auf Gelände von russischer Atomanlage",
-      "uri": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html",
-      "text": "Bei einem Unfall und einem anschließenden Brand auf dem Gelände des russischen Atomforschungszentrums Sarow sind nach Behördenangaben fünf Menschen ums Leben gekommen. Es seien keine erhöhten Strahlenwerte festgestellt worden.",
-      "date": "Fri, 04 Dec 2026 11:38:49 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
       "text": "25 Tote, viele Verletzte - und ein Einschlag nahe der deutschen Botschaft in Kiew: Nach massiven russischen Angriffen stellt Deutschland weitere Iris-T-Raketen bereit. Präsident Selenskyj kritisiert ausbleibende Waffenlieferungen - auch aus den USA.",
@@ -154,13 +210,6 @@
       "text": "Das Thema Cybersicherheit drückt an den Märkten auf die Stimmung, die vor dem monatlichen US-Jobbericht ohnehin angespannt ist. Der DAX fällt leicht zurück. Rasant abwärts geht es für den Bitcoin.",
       "date": "Fri, 04 Dec 2026 11:06:16 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Ab 13.50 Uhr - DSV-Athletinnen gehen mit Hypothek in den Langlauf",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co10844/trondheim/ma12318970/liveticker-list",
-      "text": "Startschuss für die Nordischen Kombiniererinnen! Im norwegischen Trondheim beginnt die Jagd auf die Kristallkugel. Kann Nathalie Armbruster gleich zum Saisonauftakt der starken Konkurrenz um Ida Marie Hagen Paroli bieten?",
-      "date": "Fri, 04 Dec 2026 10:54:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "Humanoider Roboter Digit soll Flugzeugwartungen bei U.S. Air Force durchführen",
@@ -324,13 +373,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "software-architektur.tv: REST – Integration wie im Web",
-      "uri": "https://www.heise.de/news/software-architektur-tv-REST-Integration-wie-im-Web-11547382.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "REST ist mehr als HTTP. Die Episode erklärt, welche Prinzipien hinter dem Web stehen und warum sie für verteilte Systeme wichtig bleiben.",
-      "date": "2026-12-04T08:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Flohmarkt in Remscheid: Flohmarkt Vohwinkeler Straße 121 am Wochenende - News.de",
       "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOFJ5OElQSEJOQXZnYVpZbHA5OEJoZGdvYlFaUDlTRXMzZTltN3VsT2xWVzl5UUFoNmpCdmlZSU03QkxIeU1QRTM0OUtzOTBrS3RyQUEtUEhtbXFkU0ZIVHBYbGk2UmtuSk4zQmRKWk9VNFU1MV8za1g1MVBnSXh3ajVTWUVEc19yRUlXV3FrcU9rekFhXzJGa2EtZlVscFVrSkpjcW1MTThYTkpaQVJhbWU4VzFOQ3JNSlAtSw?oc=5",
       "text": "Flohmarkt in Remscheid: Flohmarkt Vohwinkeler Straße 121 am Wochenende  News.de",
@@ -345,39 +387,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Effizienter programmieren mit Claude Code",
-      "uri": "https://www.heise.de/news/iX-Workshop-Claude-Code-in-der-Praxis-effizienter-entwickeln-mit-KI-Agenten-11533414.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Erfahren Sie, wie Sie Ihre Entwicklungsaufgaben mit Claude Code autonom bearbeiten lassen und Ihre Workflows mit KI-Agenten spürbar beschleunigen können.",
-      "date": "2026-12-04T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Tesla und SpaceX: Bislang keine Einigung auf eine Fusion",
-      "uri": "https://www.heise.de/news/Tesla-und-SpaceX-Bislang-keine-Einigung-auf-eine-Fusion-11548794.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bei der Aktionärsversammlung von Tesla hieß es jetzt einmal mehr, dass über eine Fusion mit SpaceX verhandelt wird. Dass sie kommt, sei aber nicht garantiert.",
-      "date": "2026-12-04T07:49:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
       "uri": "https://www.tagesschau.de/ausland/europa/vucic-praesidentenwahl-100.html",
       "text": "Nach der schweren Niederlage bei der Parlamentswahl will Serbiens frühere Regierungspartei SNS keinen Kandidaten ins Rennen ums Präsidentenamt schicken. Ex-Präsident Vucic rief dazu auf, am Wahltag zu Hause zu bleiben.",
       "date": "Fri, 04 Dec 2026 07:36:33 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise+ | Fritz-Thermostate mit Home Assistant smarter machen",
-      "uri": "https://www.heise.de/ratgeber/Fritz-Thermostate-mit-Home-Assistant-smarter-machen-11509308.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Steuert man Fritz-Thermostate nicht per Fritzbox, sondern über Home Assistant, kann man die Geräte erheblich smarter machen.",
-      "date": "2026-12-04T07:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "„Halo“: Activision kauft Methodical Games für das nächste Spiel der Reihe",
-      "uri": "https://www.heise.de/news/Halo-Activision-kauft-Methodical-Games-fuer-das-naechste-Spiel-der-Reihe-11548804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das nächste „Halo“ entwickelt Methodical Games aus North Carolina. Activision hat das Studio übernommen, von Halo Studios bleibt nur ein Rumpfteam.",
-      "date": "2026-12-04T07:05:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Europas Konservative blockieren das Ethikgremium",
@@ -590,13 +604,6 @@
       "category": "Sport"
     },
     {
-      "title": "Immer mehr junge Menschen verschulden sich bei Online-Händlern",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/schulden-online-haendler-100.html",
-      "text": "Jetzt kaufen, später bezahlen: Damit werben viele Online-Händler. Doch das hat Folgen. Onlineshopping wird immer häufiger zum Schuldengrund. Vor allem junge Menschen kaufen im Internet auf Pump.",
-      "date": "Thu, 03 Dec 2026 14:00:12 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
       "uri": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
       "text": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
@@ -618,18 +625,18 @@
       "category": "Deutschland"
     },
     {
-      "title": "IT-Störung schränkt Solinger Bürgerbüros ein - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZERTSmhoaEprRkRPcTRSZmxNdGg1Q1dJR0JhNVo5S21ocUY3TXlCeTRjUElQMmJubWRYSnFLVkZLVTliaEdpS1N5R29iRTdqNXd3OEdwNmRnbnNSNTBrejlwXzBDbFpuQUxPbzlfOWlheTJNNGZIMDR3YmFqdk9kZzVqeWVHR3RvUkE5MXVnbDF1dw?oc=5",
-      "text": "IT-Störung schränkt Solinger Bürgerbüros ein  Radio RSG",
-      "date": "Thu, 03 Dec 2026 12:14:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "ASG Remscheid car dealership expands involvement with Bayer 04 - Bayer04.de",
       "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFRLc0kxUm44bHJzR3F6eDZ5cWRIeEdteGJISFc1WTdyMktHbWlsOEZnWFV1bFl2aXp4QkhLX3ZpdGFIdm5oQkJiOVoyOGhpTkhUR1hKek85NjZLRHZOOHFQVmNtT3FfLTlkcG9BbDlQWUxHdXhxdFd6UmpvRDl6ajV1SloyNGZ2STI4ZUNSZnYwMFBNWVI4MWh5Y3RjQWlMTkZV?oc=5",
       "text": "ASG Remscheid car dealership expands involvement with Bayer 04  Bayer04.de",
       "date": "Thu, 03 Dec 2026 11:56:31 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Fußballer proben Aufstand gegen Infantino",
+      "uri": "https://www.sportschau.de/fussball/fussballer-proben-aufstand-gegen-infantino,fifa-spieler-einfluss-100.html",
+      "text": "Mitten in den Wirren des Machtkampfs beim Fußball-Weltverband FIFA ist eine weitere prominente Partei auf den Plan getreten. Zahlreiche aktuelle sowie ehemalige Profis stellen Forderungen.",
+      "date": "Thu, 03 Dec 2026 12:45:54 +0100",
+      "category": "Sport"
     },
     {
       "title": "Weltwetterorganisation: Stärkster und wohl auch längster El Niño",
@@ -791,13 +798,6 @@
       "text": "Eine Sammelklage gegen zwei Mitarbeiter des verurteilten Sexualstraftäters Epstein endet mit einem 35 Millionen Dollar schweren Vergleich: Sein früherer Anwalt und sein Buchhalter sollen den jahrelangen Missbrauch verschleiert haben.",
       "date": "Thu, 03 Dec 2026 05:01:56 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Streik bei Krankentransporten - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFpENGVXVVBTTXlIMlZIMTVXZFpUR2pFSkV0QzAyd1hRLXZocUpNT2xmZ0FMQnZyNkRIR0hjd1FIQW9HX3V2WEJDLXZEWC1EcW1NeW1PaTdPUjE1V19hNzExcTdMQllfNWZpTE9zb19ISmNaUmpQMlJNWjZJck9oWnlZd3NHZk1zVXdkY1NVQnBMbHJuWmVfd3ZUaVNGU3lMb0dNRTBLbHVQckF00gGrAUFVX3lxTE4xNFhaelhackNqaUFKOWV5NENIS2tSS2J6aVJvZGpqMm9ManpWQ19xNWhUMWVNMGdWQzJJc21sNzVKWWRQdGlfWmU4M0IyRF8tUGx3OVo1U052UVZZYjQxQXVUZ0s5QlNNS2Q2VHdSNkpsUVZFNk1IeGl4bGdtRUpmRk9sTHdaTUVJbkp3WnNGd2xaMTc4NGEtaVUyYThINnJwLXJpak5UYTRaWQ?oc=5",
-      "text": "Streik bei Krankentransporten  WDR",
-      "date": "Wed, 02 Dec 2026 19:32:41 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Was Anleger von Warren Buffett lernen können",
@@ -968,13 +968,6 @@
       "category": "Welt"
     },
     {
-      "title": "Jetzt live - 10 km klassisch, Männer",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co751/trondheim/ma12539946/liveticker-list",
-      "text": "Können die Norweger beim Heimweltcup überzeugen und wie schlagen sich die deutschen Starter?",
-      "date": "Tue, 01 Dec 2026 17:10:33 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wahl des Regierungschefs: Überparteiliche Kandidaten in Sachsen-Anhalt gesucht",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html",
       "text": "AfD-Kandidat Siegmund will am 8. Dezember Ministerpräsident von Sachsen-Anhalt werden. Um das zu verhindern, suchen die anderen Parteien überparteiliche Gegenkandidaten - bisher vergeblich. Die Unsicherheit wächst, vor allem in der CDU.",
@@ -1010,7 +1003,7 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 19 Uhr live - Abfahrt der Männer, Beaver Creek",
+      "title": "Ab 19 Uhr live - Abfahrt der Männer in Beaver Creek",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co791/beaver-creek/ma12539442/liveticker-list",
       "text": "Zweite Abfahrt auf der \"Birds of Prey\" binnen 24 Stunden. Wer hat diesmal die Nase vorn?",
       "date": "Tue, 01 Dec 2026 14:32:23 +0100",
@@ -1122,13 +1115,6 @@
       "category": "Welt"
     },
     {
-      "title": "Schweigen nach Rentengesprächen im Kanzleramt",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/schweigen-nach-rentengespraechen-im-kanzleramt-100.html",
-      "text": "Die schwarz-rote Koalition ringt weiter um eine Lösung im Rentenstreit - auch nach Beratungen im Kanzleramt gibt es keinen neuen Stand. Die Fraktionschefs von Union und SPD fordern Kompromissfähigkeit.",
-      "date": "Tue, 01 Dec 2026 02:29:49 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
       "uri": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
       "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
@@ -1150,7 +1136,7 @@
       "category": "Welt"
     },
     {
-      "title": "Ab 14.15 Uhr live - Sprint der Männer in Hochfilzen",
+      "title": "Jetzt live - Sprint der Männer in Hochfilzen",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co721/hochfilzen/ma11978411/liveticker-list",
       "text": "Philipp Nawrath war beim Auftakt in Top-Form, verpasste das Podium nur um 1,8 Sekunden. Bestätigt er diese Leistung auch im Sprint in Hochfilzen?",
       "date": "Mon, 30 Nov 2026 17:08:02 +0100",
