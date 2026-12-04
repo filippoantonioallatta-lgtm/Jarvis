@@ -1,12 +1,124 @@
 {
-  "updated": "2026-12-04T12:55:13.567520+00:00",
+  "updated": "2026-12-04T14:37:31.913916+00:00",
   "articles": [
     {
-      "title": "Jetzt live - DSV-Athletinnen wohl ohne Podiums-Chancen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co10844/trondheim/ma12318970/liveticker-list",
-      "text": "Startschuss für die Nordischen Kombiniererinnen! Im norwegischen Trondheim beginnt die Jagd auf die Kristallkugel. Kann Nathalie Armbruster gleich zum Saisonauftakt der starken Konkurrenz um Ida Marie Hagen Paroli bieten?",
-      "date": "Fri, 04 Dec 2026 13:53:11 +0100",
+      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
+      "uri": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
+      "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
+      "date": "Fri, 04 Dec 2026 15:27:31 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
+      "uri": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
+      "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
+      "date": "Fri, 04 Dec 2026 15:25:54 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "KI-Brillen: Meta kooperiert mit deutschem Blindverband",
+      "uri": "https://www.heise.de/news/KI-Brillen-Meta-kooperiert-mit-deutschem-Blindverband-11549987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Deutsche Blinden- und Sehbehindertenverband will gemeinsam mit Meta den praktischen Nutzen von KI-Brillen untersuchen.",
+      "date": "2026-12-04T15:22:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Speicherkrise: Smartphones und PCs werden 2027 laut IDC noch teurer",
+      "uri": "https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Speicherkrise soll den PC- und Smartphonemarkt auch im nächsten Jahr fest im Griff haben. IDC prognostiziert zweistellige Rückgänge und höhere Preise.",
+      "date": "2026-12-04T15:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Mitsuo Tsukahara - Der Erfinder des Mondsaltos ist tot",
+      "uri": "https://www.sportschau.de/regional/swr/swr-mitsuo-tsukahara-der-erfinder-des-mondsaltos-ist-tot-100.html",
+      "text": "Mitsuo Tsukahara erfand gleich mehrere Turnelemente, die seinen Namen tragen. \"Er hat das moderne Turnen revolutioniert\", sagt Eberhard Gienger über den fünffachen Olympiasieger, der mit 78 Jahren verstorben ist.",
+      "date": "Fri, 04 Dec 2026 15:14:24 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "EU zahlt Ukraine weitere Hilfsgelder",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
+      "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
+      "date": "Fri, 04 Dec 2026 15:07:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Kinder-Messenger Karri 2: Sprachnachrichten statt Smartphone-Risiken",
+      "uri": "https://www.heise.de/tests/Kinder-Messenger-Karri-2-Sprachnachrichten-statt-Smartphone-Risiken-11484061.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Erreichbar ohne Apps, Spiele und soziale Medien: Der Karri Messenger 2 verspricht Kindern Freiheit und Eltern Sicherheit. Wie gut klappt das?",
+      "date": "2026-12-04T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "KI-Update Deep-Dive: Lokale KI-Modelle selbst betreiben",
+      "uri": "https://www.heise.de/news/KI-Update-Deep-Dive-Lokale-KI-Modelle-selbst-betreiben-11544266.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wer sensible Daten oder eigenen Quellcode nicht an Cloud-Anbieter in den USA oder China schicken will, kann KI-Modelle auch auf eigener Hardware laufen lassen.",
+      "date": "2026-12-04T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Nach Rot im Pokal: Mega-Sperre für Leverkusens Facundo Medina",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-mega-sperre-fuer-leverkusens-medina-100.html",
+      "text": "Facundo Medina von Bayer Leverkusen ist nach seiner Tätlichkeit im Achtelfinale des DFB-Pokals für sechs Pflichtspiele gesperrt.",
+      "date": "Fri, 04 Dec 2026 14:56:42 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Grimm-Benne in Sachsen-Anhalt: \"AfD-Ministerpräsident ist verhinderbar\"",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-grimm-benne-100.html",
+      "text": "Ihr Ziel: eine AfD-Regierung stoppen. Petra Grimm-Benne will Ministerpräsidentin in Sachsen-Anhalt werden. Die gemeinsame Kandidatin von SPD und Grünen wirbt eindringlich um die demokratische Mitte - doch BSW und Teile der CDU bleiben skeptisch.",
+      "date": "Fri, 04 Dec 2026 14:55:14 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
+      "text": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
+      "date": "Fri, 04 Dec 2026 14:46:29 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Datenabfluss bei Verivox: Persönliche Daten und IBANs entwendet",
+      "uri": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen.",
+      "date": "2026-12-04T14:27:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-anthropic-100.html",
+      "text": "Mit Anthropic steigt nach SpaceX ein weiterer Tech-Riese in den US-Auswahlindex Nasdaq 100 auf. OpenAI ist auf dem Sprung, musste aber zuletzt Rückschläge hinnehmen.",
+      "date": "Fri, 04 Dec 2026 14:26:01 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ab 18 Uhr live - EM-Auftakt der DHB-Frauen gegen Schweden",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000290/schweden_deutschland/liveticker",
+      "text": "Am Freitagabend startet für die deutschen Handballerinnnen die Europameisterschaft. Mit Angstgegner Schweden wartet beim EM-Auftakt ein harter Brocken auf die DHB-Auswahl.",
+      "date": "Fri, 04 Dec 2026 14:25:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Google Pillowfort: KI-Tool macht Spieleentwicklung zum Kinderspiel",
+      "uri": "https://www.heise.de/news/Google-Pillowfort-KI-Tool-macht-Spieleentwicklung-zum-Kinderspiel-11549866.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das experimentelle Web-Tool Pillowfort, das Anfang Dezember vorgestellt wurde, macht aus wenigen Sätzen lauffähige Spiele. EU-Nutzer sind vorerst außen vor.",
+      "date": "2026-12-04T14:01:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Industrial Security nach IEC 62443 – Ein Praxisleitfaden",
+      "uri": "https://www.heise.de/news/iX-Workshop-Industrial-Security-nach-IEC-62443-Ein-Praxisleitfaden-11533426.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "IEC 62443 für industrielle Automatisierungs- und Steuerungssysteme – Wie Sie Ihre Produktentwicklung von Anfang an sicher und normenkonform gestalten.",
+      "date": "2026-12-04T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "#TGIQF: Das kleine Quiz rund um Nano",
+      "uri": "https://www.heise.de/news/TGIQF-Das-kleine-Quiz-rund-um-Nano-11548011.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Nanotechnik ist aus der Wissenschaft und Technik nicht mehr wegzudenken. Ein kleines Quiz über sehr kleine Dimensionen. Knobeln Sie mit!",
+      "date": "2026-12-04T13:50:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Koalition einigt sich auf Änderungen an Pflegereform",
@@ -188,7 +300,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
       "text": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne Sozialministerin Grimm-Benne als Ministerpräsidentin. Beim BSW und Teilen der CDU stößt der Vorschlag auf Ablehnung.",
       "date": "Fri, 04 Dec 2026 11:44:07 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Deutschland schickt weitere Flugabwehrraketen in die Ukraine",
@@ -268,13 +380,6 @@
       "category": "Technik"
     },
     {
-      "title": "Russisches Atominstitut: Tote nach „außerplanmäßiger Lage“",
-      "uri": "https://www.heise.de/news/Fuenf-Tote-bei-Zwischenfall-in-russischem-Atomforschungszentrum-Sarow-11549373.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Im Atomforschungszentrum Sarow sind laut Zivilschutz fünf Mitarbeiter gestorben. Der Brand brach in einem Bereich ohne Nuklearmaterial aus.",
-      "date": "2026-12-04T10:28:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Update Wirtschaft vom 04.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694992.html",
       "text": "Update Wirtschaft vom 04.12.2026",
@@ -289,39 +394,11 @@
       "category": "Sport"
     },
     {
-      "title": "Nach 60-jähriger Praxis: Russland meldet Militärsatelliten nicht mehr an UN",
-      "uri": "https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Russland hat aufgehört, den Vereinten Nationen gestartete Militärsatelliten zu melden. Dazu ist es nicht einmal im Kalten Krieg gekommen, warnt ein Experte.",
-      "date": "2026-12-04T10:24:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQXZZZFdLQXdEem50Q1lrZVJOc0xJajA2eU5lMEpzZUZYanpmMEJRbFJqTDBnbkVUb2hKUXlUTEU5YVhJNTBtamdyZU5UZVN0cUFQdWpqdmw2eDBWbXBEdjctdG9YaFpRT2dOYWRTdk5qNUU2eDBycWx2U1gybWlqN00td2JQQkM2N1VUNk5BQkVDbmdJazllRmNvYThHbWdaYndjWkJ1Vm5lLUlGRTloQXZmcURfQkdSeGFua3c4WWNKaW1JRXZ6aWVZSHI5a1ZBYTJfaWhCcVBRZ9IB9gFBVV95cUxPTDFOa3dGcVBHUE5Jamd5WGpkaEhuemJza1RWYlB2RUxfdmgzcVdYNU9xaFNUaWxnTkRYMUxzYXdlUXR4bzhyRkFXWi1LejNuYllweURlUE5BSnBDcmdScDVYcFVteHFiZ3lJeXFUOUF1RjZqUlVkM2dFTlF2T3llR0RybWRqOWozWWV2S0hfZXdlSFRDZWd0eTdaVWF4bnZTaHQtX182YUlJS2ZtSV8yeW5SR1BYWlFPX2JDSTdoRXZxTnYxb0tscFNheEsxRi1XTWdCUk9OUk45aW8xdGREdnVwTXo4TkhVb3JyMFRpMW8ybEtLcVE?oc=5",
       "text": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung  RGA",
       "date": "Fri, 04 Dec 2026 09:14:58 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Für Custom ROMs: Android 17 QPR2 im AOSP veröffentlicht",
-      "uri": "https://www.heise.de/news/Fuer-Custom-ROMs-Android-17-QPR2-im-AOSP-veroeffentlicht-11549216.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Google hat Android 17 QPR2 im AOSP veröffentlicht. Custom-ROM-Entwickler GrapheneOS steht kurz vor der Veröffentlichung des Updates für das Pixel 11.",
-      "date": "2026-12-04T10:12:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: Jetzt in der Make 7/26: ESP32 als Universal-Transceiver",
-      "uri": "https://www.heise.de/news/Jetzt-in-der-Make-7-26-ESP32-als-Universal-Transceiver-11547957.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der ESP32 kann mehr als WLAN und Bluetooth. Mit einem neu entdeckten Hack lässt sich der Funkteil des Mikrocontrollers auch für Software Defined Radio nutzen.",
-      "date": "2026-12-04T10:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Nvidia: Ransomware-Gang will Geschäftsgeheimnisse abgezogen haben",
-      "uri": "https://www.heise.de/news/Ransomware-Bande-behauptet-Datenklau-bei-Nvidia-11548968.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Cybergang INC Ransom behauptet auf ihrer Leaksite im Darknet, große Mengen an vertraulichen Daten bei Nvidia kopiert zu haben.",
-      "date": "2026-12-04T09:53:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid - RGA",
@@ -345,27 +422,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Roboterhund von Pudu Robotics unterstützt Forscher bei Gletscher-Expedition",
-      "uri": "https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der vierbeinige Roboterhund Pudu D5 unterstützte Forscher bei einer Gletscher-Expedition, transportierte Ausrüstung und filmte in Eishöhlen.",
-      "date": "2026-12-04T09:11:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | HVO-Heizöl: Wird es die Ölheizung retten?",
-      "uri": "https://www.heise.de/ratgeber/HVO-Heizoel-Wird-es-die-Oelheizung-retten-11530924.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "HVO-Diesel existiert. Künftiges HVO-Heizöl könnte die geforderte „Biotreppe“ für neue Ölheizungen erfüllen. Eine Einordnung, was das für Ölheizer bedeutet.",
-      "date": "2026-12-04T09:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "unkernel: Linux-Kernel als WebAssembly bootet im Browser in unter einer Sekunde",
-      "uri": "https://www.heise.de/news/unkernel-Linux-Kernel-als-WebAssembly-bootet-im-Browser-in-unter-einer-Sekunde-11548239.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein Link genügt für ein komplettes Linux samt Paketmanager im Browser-Tab. In Chromium-Browsern darf es auch auf USB und Bluetooth zugreifen.",
-      "date": "2026-12-04T09:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Nach zwei Jahren Exil: Oppositionspolitiker González in Venezuela",
       "uri": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html",
       "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
@@ -378,13 +434,6 @@
       "text": "Flohmarkt in Remscheid: Flohmarkt Vohwinkeler Straße 121 am Wochenende  News.de",
       "date": "Fri, 04 Dec 2026 07:12:02 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-      "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
-      "date": "Fri, 04 Dec 2026 08:01:05 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
@@ -534,13 +583,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Bei zwei Gegenstimmen: Profiklubs bekennen sich mehrheitlich zu 50+1",
-      "uri": "https://www.sportschau.de/fussball/profiklubs-bekennen-sich-mehrheitlich-zu-501,profiklubs-mehrheitlich-fuer-50plus1-100.html",
-      "text": "Die deutschen Profiklubs haben sich im Dauerstreit um \"50+1\" mit einer klaren Mehrheit zur Investorenregel bekannt.",
-      "date": "Thu, 03 Dec 2026 16:56:01 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
       "text": "Das Geschäft mit Selbstzahlerleistungen in Arztpraxen boomt. Gesetzlich Versicherte geben jährlich Milliarden Euro für IGeL-Leistungen aus. Doch viele sind mehr als fragwürdig, so der Medizinische Dienst. Von Andre Kartschall.",
@@ -559,7 +601,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html",
       "text": "Immer mehr KI-Rechenzentren werden gebaut - häufig auf Kosten der Umwelt. Greenpeace hat untersucht, wie 33 Projekte in Deutschland nach ökologischen und sozialen Kriterien abschneiden. Das Ergebnis: bemerkenswert schlecht.",
       "date": "Thu, 03 Dec 2026 16:09:54 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Sportschau Fußball-Podcast: Kommen die \"Wagner raus\"-Rufe zurück?",
@@ -569,32 +611,11 @@
       "category": "Sport"
     },
     {
-      "title": "Tech-Konzerne warnen vor Risiken bei Verschlüsselung",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/tech-konzerne-verschluesselung-risiken-ki-marktbericht-100.html",
-      "text": "Wegen der Gefahren durch KI haben US-Technologiekonzerne gemeinsam zu einer weltweiten Einführung strengerer Verschlüsselungsstandards aufgerufen. Der Bitcoin fällt angesichts der Sicherheitsbedenken auf ein Zwei-Jahres-Tief.",
-      "date": "Thu, 03 Dec 2026 14:37:36 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Im November mehr reine E-Autos als Hybride verkauft",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
       "text": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
       "date": "Thu, 03 Dec 2026 14:35:26 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "BVB geht mit neuen Sorgen ins Revierderby auf Schalke",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-bvb-geht-mit-neuen-sorgen-ins-revierderby-auf-schalke-100.html",
-      "text": "Etliche krasse Fehler bescheren dem BVB ein frühes Aus im DFB-Pokal und Sorgen mit Blick auf das Revierderby beim FC Schalke 04.",
-      "date": "Thu, 03 Dec 2026 14:23:23 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Vatikan fordert von deutschen Orden bessere Prävention gegen Missbrauch",
-      "uri": "https://www.tagesschau.de/ausland/europa/vatikan-missbrauch-jahresbericht-kritik-orden-deutschland-100.html",
-      "text": "Der Vatikan sieht erhebliche Defizite beim Schutz vor sexuellem Missbrauch in deutschen Ordensgemeinschaften. Der Päpstlichen Kinderschutzkommission fehlt es unter anderem an Kontrolle und zeitgemäßen Richtlinien.",
-      "date": "Thu, 03 Dec 2026 14:11:14 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "So eng war der Titelkampf seit 34 Jahren nicht mehr",
@@ -723,6 +744,13 @@
       "category": "Welt"
     },
     {
+      "title": "BVB geht mit neuen Sorgen ins Revierderby auf Schalke",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-bvb-geht-mit-neuen-sorgen-ins-revierderby-auf-schalke-100.html",
+      "text": "Etliche krasse Fehler bescheren dem BVB ein frühes Aus im DFB-Pokal und Sorgen mit Blick auf das Revierderby beim FC Schalke 04.",
+      "date": "Thu, 03 Dec 2026 10:40:00 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Ambiente-Trauungen | Ab 2027 „Ja“ sagen in der Feilenfabrik - Stadt Remscheid",
       "uri": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1JEaEp0YWV0MlRHQjI1UnNJeTdlRkpvcG00MjZrSktualAwWXdFS2tIa1FvbGFrTzZ3Y3o2clp2NEFXeVB6c3hCRl9OcHNYS1htaEhLWjJnZDBfY0JwWkxreFlseVhDcVAxc3RNcWZsT1NPQXl0aDFHVkNOLWlPMGpYSDZ5QWc1WlI4QTJTcXczdlQ1WUw2YU9ENjVHMTcyQjU5SGpDZw?oc=5",
       "text": "Ambiente-Trauungen | Ab 2027 „Ja“ sagen in der Feilenfabrik  Stadt Remscheid",
@@ -798,6 +826,13 @@
       "text": "Eine Sammelklage gegen zwei Mitarbeiter des verurteilten Sexualstraftäters Epstein endet mit einem 35 Millionen Dollar schweren Vergleich: Sein früherer Anwalt und sein Buchhalter sollen den jahrelangen Missbrauch verschleiert haben.",
       "date": "Thu, 03 Dec 2026 05:01:56 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Streik bei Krankentransporten - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNFpENGVXVVBTTXlIMlZIMTVXZFpUR2pFSkV0QzAyd1hRLXZocUpNT2xmZ0FMQnZyNkRIR0hjd1FIQW9HX3V2WEJDLXZEWC1EcW1NeW1PaTdPUjE1V19hNzExcTdMQllfNWZpTE9zb19ISmNaUmpQMlJNWjZJck9oWnlZd3NHZk1zVXdkY1NVQnBMbHJuWmVfd3ZUaVNGU3lMb0dNRTBLbHVQckF00gGrAUFVX3lxTE4xNFhaelhackNqaUFKOWV5NENIS2tSS2J6aVJvZGpqMm9ManpWQ19xNWhUMWVNMGdWQzJJc21sNzVKWWRQdGlfWmU4M0IyRF8tUGx3OVo1U052UVZZYjQxQXVUZ0s5QlNNS2Q2VHdSNkpsUVZFNk1IeGl4bGdtRUpmRk9sTHdaTUVJbkp3WnNGd2xaMTc4NGEtaVUyYThINnJwLXJpak5UYTRaWQ?oc=5",
+      "text": "Streik bei Krankentransporten  WDR",
+      "date": "Wed, 02 Dec 2026 19:32:41 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Was Anleger von Warren Buffett lernen können",
@@ -975,13 +1010,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Kampfabstimmung um Demokraten-Führung im US-Senat",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-demokraten-senat-100.html",
-      "text": "Wer führt künftig die Demokraten im US-Senat? Jahrzehntelang wurde diese Frage parteiintern meist geräuschlos entschieden. Dieses Mal gibt es eine Kampfabstimmung. Dabei geht es auch um den künftigen Kurs der Partei. Von Nina Barth.",
-      "date": "Tue, 01 Dec 2026 16:00:26 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Welt-Aids-Tag: Tabu trotz guter Therapie-Möglichkeiten",
       "uri": "https://www.tagesschau.de/inland/aids-deutschland-100.html",
       "text": "Etwa 100.000 Menschen leben in Deutschland mit einer HIV-Infektion, schätzt das Robert Koch-Institut. Der Ausbruch der Immunschwäche-Erkrankung lässt sich inzwischen verhindern. Und doch ist HIV für viele noch ein Tabuthema. Von T. Denzel und L. Weinig.",
@@ -1059,13 +1087,6 @@
       "category": "Sport"
     },
     {
-      "title": "Vorbild Schweiz - Böllerverbot auch in Deutschland?",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/boellerverbot-erneut-diskutiert-100.html",
-      "text": "In der Schweiz ist eine Mehrheit für ein Verbot lauter Böller. Auch in Deutschland wird immer wieder über ein Böllerverbot diskutiert. Die Innenminister der Bundesländer konnten sich bislang aber nicht einigen. Nun beraten sie erneut.",
-      "date": "Tue, 01 Dec 2026 12:09:47 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Mehr Pflegebedürftige in Remscheid und Solingen - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzZYVTVLQzZNX0lFYkFia1VSYnBLN296ZUJzb0l0UXlkWE1tTl96eUloazB2SU9YbGhxNm4yLUxPZkg3ZDVnb1lWd2R0a2ZMVnFHOWVwbEdfSDVoaVd2YWZfTWJKYzBOb3R0N05JaURHR2FoSUJRanhXWW9fbXJ5bXM3Nnd4QUNKaG9NN2wwZF9SUQ?oc=5",
       "text": "Mehr Pflegebedürftige in Remscheid und Solingen  Radio RSG",
@@ -1078,20 +1099,6 @@
       "text": "Wer soll die Gesundheitsversorgung von Grundsicherungsempfängern bezahlen? Die gesetzlichen Krankenkassen sagen: der Staat - und zwar komplett. Dafür ziehen sie nun zum zweiten Mal vor Gericht.",
       "date": "Tue, 01 Dec 2026 11:52:18 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Mit TV-Übersicht: Spielplan zur Handball-EM der Frauen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html",
-      "text": "Ab dem 3. Dezember geht es für das deutsche Handball-Frauen-Nationalteam um den Europameistertitel. Alle deutschen Spiele sind live im TV zu sehen, darunter in der Vorrunde zwei Partien im Ersten.",
-      "date": "Tue, 01 Dec 2026 11:18:01 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Schokolade, Kekse und Nüsse vor Nikolaustag günstiger",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-suessigkeiten-preise-schokolade-kekse-100.html",
-      "text": "Schokolade, Obst, Nüsse: Pünktlich zu Beginn der Weihnachtszeit sind die Preise für Süßwaren gesunken. Käufer müssen allerdings genau hinschauen, denn es gibt deutliche Unterschiede.",
-      "date": "Tue, 01 Dec 2026 10:21:26 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Travel Tuesday: Was hinter dem Rabatt-Tag der Reisebranche steckt",
@@ -1136,9 +1143,9 @@
       "category": "Welt"
     },
     {
-      "title": "Jetzt live - Sprint der Männer in Hochfilzen",
+      "title": "Nawrath läuft fehlerlos aufs Podest in Hochfilzen",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co721/hochfilzen/ma11978411/liveticker-list",
-      "text": "Philipp Nawrath war beim Auftakt in Top-Form, verpasste das Podium nur um 1,8 Sekunden. Bestätigt er diese Leistung auch im Sprint in Hochfilzen?",
+      "text": "Philipp Nawrath hat bei herrlichem Wetter in Hochfilzen den zweiten Platz geholt. Gewonnen hat Langläufer Einar Hedegart.",
       "date": "Mon, 30 Nov 2026 17:08:02 +0100",
       "category": "Sport"
     },
@@ -1164,13 +1171,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Nach Wahlniederlage in Spanien: Sánchez tritt als Parteichef zurück",
-      "uri": "https://www.tagesschau.de/ausland/europa/spanien-sanchez-ruecktritt-100.html",
-      "text": "Der abgewählte spanische Ministerpräsident Sánchez zieht Konsequenzen aus der Wahlniederlage: Er tritt als Vorsitzender der Sozialistischen Partei zurück und verzichtet auch auf sein Abgeordnetenmandat.",
-      "date": "Mon, 30 Nov 2026 13:28:48 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Der RSG-Adventskalender 2026 - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Pb2FOeE1LUHlhYTY1bEVwSk5YLU83YW1taDRQLVRLOVZiRGg1bk5XMEFXRzB6NlkxUVZSd1RsWkpjSnBtRi1VcVV3T3BpYVBYNzRiOVpmZFcxMGhlazhOcUZBbmdzSmY3NHVLVXg1ZmtCcUU2c1Zr?oc=5",
       "text": "Der RSG-Adventskalender 2026  Radio RSG",
@@ -1183,13 +1183,6 @@
       "text": "Manager Mronz gegen Funktionär Engelhardt: Der DOSB steht nach einem umstrittenen Findungsprozess vor einer richtungsweisenden Präsidentschaftswahl.",
       "date": "Sun, 29 Nov 2026 21:09:34 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Historisches Foto: Welche Sportfläche suchen wir? - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUU5LYUh3aHY5ZU5FN3YzcmtHMHRJTFpFNGFzNXg2aFJMOGdrbVZFSUZuam5HVVQ0TUc5UVpEc1Btd0ZpNW5UY3ZQY0pSRTZhemExeW9BV3d6OFNqeHhJNkZPVzBZMDU0dC11Tm9STFlLeGZsTUhNdXFKbGw4UDRHYVFHNXJCSnJ2WXpRSmNKRElud2hpNFo5UWNxeXcyN2xPWjZ5MjdTNnlBQk9ua3hkSE5kYWxDTTdi0gHUAUFVX3lxTFBRa3dyeEVzblc5emNCZUNET21iU05kSUxaeHFKOVdHOEUwSVZqWnd6cWNST0lwM2lOemNrV25TZnBRNllCV2pNME1lYk9aY0ZlNjZNcGI2d1pIUzB5TDR3S3dPYnUxcWJxOTIzOEVBeWo4T0Rtb1I3SXhlNm1rVzRFSXB6OE1kRkJ1UFhQVERyNi1xVG5XWjdJUHBsaTJTME5LT0N1UXlDWkNTS05NcFlmUlV2RkxNci03X0lIOW81ODkzZjNMbGY4OWVPWk55bmxGbm1Y?oc=5",
-      "text": "Historisches Foto: Welche Sportfläche suchen wir?  RGA",
-      "date": "Sun, 29 Nov 2026 06:11:39 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Ausstellung zum Künstler Banksy im Allee-Center - Radio RSG",
