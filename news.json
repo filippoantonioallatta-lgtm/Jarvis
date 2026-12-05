@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T06:45:40.100311+00:00",
+  "updated": "2026-12-05T08:04:00.686396+00:00",
   "articles": [
     {
       "title": "Live hören: Eintracht Frankfurt gegen Werder Bremen - Bundesliga",
@@ -79,6 +79,55 @@
       "category": "Sport"
     },
     {
+      "title": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
+      "uri": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
+      "text": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Die Ursache ist noch nicht bestätigt. Doch Medienberichte deuten auf einen Abschuss durch Irans Streitkräfte hin.",
+      "date": "Sat, 05 Dec 2026 08:44:20 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Huthi-Miliz verschärft Krise im Jemen durch Belagerungen",
+      "uri": "https://www.tagesschau.de/ausland/asien/jemen-taiz-102.html",
+      "text": "Seit Jahren versucht die Huthi-Miliz im Jemen, die Stadt Taiz zu erobern. Seit Oktober hat sich die Lage verschärft - es kommen kaum noch Hilfsgüter hinein. Und eine weitere Stadt stellt sich auf verschärfte Angriffe ein. Von M. Behrendt",
+      "date": "Sat, 05 Dec 2026 08:40:00 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
+      "uri": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
+      "text": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
+      "date": "Sat, 05 Dec 2026 08:28:20 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
+      "uri": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
+      "date": "2026-12-05T08:17:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+      "uri": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+      "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
+      "date": "Sat, 05 Dec 2026 08:12:53 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "date": "2026-12-05T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "date": "2026-12-05T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
       "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
       "text": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
@@ -91,20 +140,6 @@
       "text": "Smart TVs sind bequeme Streaming-Zentralen und gierige Datenkraken zugleich. Im c’t uplink diskutieren wir, wie man das Beste aus aktuellen Modellen herausholt.",
       "date": "2026-12-05T06:30:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
-      "uri": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
-      "text": "Die Protokolle der nicht-öffentlichen Befragungen von Huang im US-Kongress sind mehr als 250 Seiten lang. Es offenbarten sich einige Erinnerungslücken beim Nvidia-Chef.",
-      "date": "Sat, 05 Dec 2026 05:56:08 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "US-Kampfflugzeug bei Straße von Hormus abgestürzt",
-      "uri": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html",
-      "text": "Laut US-Präsident Trump ist vor der Küste der Straße von Hormus ein amerikanischer F-16-Kampfjet abgestürzt. Ob es sich um eine gezielte Attacke Irans, einen Defekt oder ein Versehen handelt, ist bisher unklar.",
-      "date": "Sat, 05 Dec 2026 03:31:52 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
@@ -207,7 +242,7 @@
     {
       "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
-      "text": "Die Todesstrafe gegen den Ford-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Nun soll er am Samstag von US-Soldaten erschossen werden.",
+      "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
       "date": "Fri, 04 Dec 2026 21:51:52 +0100",
       "category": "Allgemein"
     },
@@ -270,7 +305,7 @@
     {
       "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
       "uri": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
-      "text": "Kriva Planka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
+      "text": "Kriva Palanka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
       "date": "Fri, 04 Dec 2026 19:51:08 +0100",
       "category": "Allgemein"
     },
@@ -282,7 +317,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "In Norwegen sorgt die Besetzung des Nobelpreiskommitees für Streit",
+      "title": "In Norwegen sorgt die Besetzung des Nobelpreiskomitees für Streit",
       "uri": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
       "text": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
       "date": "Fri, 04 Dec 2026 18:30:13 +0100",
@@ -401,16 +436,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Motorola Edge 70 Plus im Test: 200-MP-Kamera und großer Akku für 399 Euro",
-      "uri": "https://www.heise.de/bestenlisten/testbericht/motorola-edge-70-plus-im-test-200-mp-kamera-und-grosser-akku-fuer-399-euro/nkp27vd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Edge 70 Plus überzeugt mit hellem Display und guten Fotos. Doch Ultraweitwinkel, Telekamera und Schutz vor Untertauchen fehlen. Lohnt es sich trotzdem?",
+      "title": "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen",
+      "uri": "https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.",
       "date": "2026-12-04T16:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen",
-      "uri": "https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.",
+      "title": "Motorola Edge 70 Plus im Test: 200-MP-Kamera und großer Akku für 399 Euro",
+      "uri": "https://www.heise.de/bestenlisten/testbericht/motorola-edge-70-plus-im-test-200-mp-kamera-und-grosser-akku-fuer-399-euro/nkp27vd?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das Edge 70 Plus überzeugt mit hellem Display und guten Fotos. Doch Ultraweitwinkel, Telekamera und Schutz vor Untertauchen fehlen. Lohnt es sich trotzdem?",
       "date": "2026-12-04T16:00:00+01:00",
       "category": "Technik"
     },
@@ -590,27 +625,6 @@
       "category": "Technik"
     },
     {
-      "title": "Ransomware: Großbritannien plant Lösegeldverbot und neue Meldepflichten",
-      "uri": "https://www.heise.de/news/Ransomware-Grossbritannien-plant-Loesegeldverbot-und-neue-Meldepflichten-11549483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Großbritannien will Schulen, Krankenhäusern und Betreibern kritischer Infrastruktur Lösegeldzahlungen verbieten. Zudem sind neue Meldepflichten geplant.",
-      "date": "2026-12-04T12:08:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Rekordquartal: 65,4 Prozent des eingespeisten Stroms aus erneuerbaren Quellen",
-      "uri": "https://www.heise.de/news/Rekordquartal-65-4-Prozent-des-eingespeisten-Stroms-aus-erneuerbaren-Quellen-11549411.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wind- und Solaranlagen haben im Sommer 2026 so viel Strom eingespeist wie nie in einem dritten Quartal. Aber auch Kohlekraftwerke lieferten mehr Strom.",
-      "date": "2026-12-04T12:07:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: Nur im Dezember: Das heise security Webinar-Bundle zu „KI & Security“",
-      "uri": "https://www.heise.de/news/Nur-im-Dezember-Das-heise-security-Webinar-Bundle-zu-KI-Security-11547834.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Zwei werbefreie heise security Webinare zeigen, wie KI-Angriffe ablaufen und wie IT-Verteidiger KI effektiv nutzen können. Jetzt zum reduzierten Jahresendpreis.",
-      "date": "2026-12-04T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html",
       "text": "Nach schwierigen Jahren läuft es wieder besser für die Grünen. Die Partei zeigt sich offen für Koalitionen - auch mit der Union. Nur muss die Spitze um Brantner und Banaszak erstmal einen Satzungsstreit in den Griff bekommen. Von Ruth Kirchner.",
@@ -622,7 +636,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
       "text": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Überblick.",
       "date": "Fri, 04 Dec 2026 11:53:33 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
@@ -636,7 +650,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/iris-t-lieferung-ukraine-100.html",
       "text": "25 Tote, viele Verletzte - und ein Einschlag nahe der deutschen Botschaft in Kiew: Nach massiven russischen Angriffen stellt Deutschland weitere Iris-T-Raketen bereit. Präsident Selenskyj kritisiert ausbleibende Waffenlieferungen - auch aus den USA.",
       "date": "Fri, 04 Dec 2026 11:30:26 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Update Wirtschaft vom 04.12.2026",
@@ -808,9 +822,9 @@
     },
     {
       "title": "ASG Remscheid car dealership expands involvement with Bayer 04 - Bayer04.de",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanVKMThHbEllLTZCeFd2NXBvSGsyM0ZZR3c4bFU3TGJ0ekVCYmdxZVZRLVFuWHVqQW43MWprNlFxelFZZXk5a1gwNnhyYWRxaVVmblRCVlZYU0JWaXlONmVCSDlDOEhiV0QyMVJhOTRvUlQyUU5xXzAxT2pSY3Q2YjFvcnJtbjh3UkhGSFpfZUQ5QWZ3b3RrSzUtazFYWEk?oc=5",
+      "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFRLc0kxUm44bHJzR3F6eDZ5cWRIeEdteGJISFc1WTdyMktHbWlsOEZnWFV1bFl2aXp4QkhLX3ZpdGFIdm5oQkJiOVoyOGhpTkhUR1hKek85NjZLRHZOOHFQVmNtT3FfLTlkcG9BbDlQWUxHdXhxdFd6UmpvRDl6ajV1SloyNGZ2STI4ZUNSZnYwMFBNWVI4MWh5Y3RjQWlMTkZV?oc=5",
       "text": "ASG Remscheid car dealership expands involvement with Bayer 04  Bayer04.de",
-      "date": "Thu, 03 Dec 2026 11:28:14 GMT",
+      "date": "Thu, 03 Dec 2026 11:56:31 GMT",
       "category": "Remscheid"
     },
     {
@@ -1015,13 +1029,6 @@
       "text": "In Hamburg beginnt die womöglich letzte Innenministerkonferenz ohne Vertreter einer AfD-geführten Landesregierung am Tisch. Die Vorkehrungen laufen - über manche wird gesprochen, über andere nicht. Von C. Kornmeier.",
       "date": "Wed, 02 Dec 2026 09:58:23 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "USA: John-Wayne-Flughafen nach Rassismusdebatte umbenannt",
-      "uri": "https://www.tagesschau.de/ausland/amerika/john-wayne-flughafen-umbennung-100.html",
-      "text": "Der Flughafen im kalifornischen Orange County trug jahrzehntelang den Namen der verstorbenen Filmlegende John Wayne. Das wird sich nun ändern - als Reaktion auf rassistische Aussagen des Schauspielers. Von Gabi Biesinger.",
-      "date": "Wed, 02 Dec 2026 09:17:07 +0100",
-      "category": "Welt"
     },
     {
       "title": "Bundeskabinett berät über Spritpreisdeckel - wohl Einigung gefunden",
