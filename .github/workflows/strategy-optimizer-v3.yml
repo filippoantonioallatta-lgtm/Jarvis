@@ -1,0 +1,298 @@
+name: JARVIS Erweiterte Trendstrategien
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: kraken-optimizer-v3
+  cancel-in-progress: false
+
+jobs:
+  optimizer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Erweiterte Strategien testen
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import itertools
+          import uuid
+          from datetime import datetime, timezone
+
+          START = 1000
+          ORDER = 100
+          FEE = 0.004
+          SLIP = 0.001
+          WARMUP = 288
+
+          URL = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + os.environ["CF_ACCOUNT"]
+              + "/d1/database/"
+              + os.environ["CF_DATABASE"]
+              + "/query"
+          )
+
+          def query(sql, params=None):
+              req = urllib.request.Request(
+                  URL,
+                  data=json.dumps({
+                      "sql": sql,
+                      "params": params or []
+                  }).encode(),
+                  headers={
+                      "Authorization": "Bearer " + os.environ["CF_TOKEN"],
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  data = json.load(response)
+              if not data.get("success"):
+                  raise RuntimeError(str(data.get("errors")))
+              result = data["result"][0]
+              if not result.get("success"):
+                  raise RuntimeError(str(result))
+              return result.get("results", [])
+
+          def ema(values, period):
+              output = [values[0]]
+              alpha = 2 / (period + 1)
+              for value in values[1:]:
+                  output.append(
+                      alpha * value + (1 - alpha) * output[-1]
+                  )
+              return output
+
+          def signals(rows, strategy, variant):
+              closes = [float(r["close"]) for r in rows]
+              volumes = [float(r["volume"]) for r in rows]
+
+              fast, slow = [
+                  (7, 25), (9, 21), (12, 26), (15, 45)
+              ][variant]
+
+              a = ema(closes, fast)
+              b = ema(closes, slow)
+              macd = [x - y for x, y in zip(a, b)]
+              signal = ema(macd, 9)
+
+              buys = [False] * len(rows)
+              sells = [False] * len(rows)
+
+              for i in range(WARMUP, len(rows)):
+                  if strategy == "EMA":
+                      buys[i] = a[i] > b[i] and a[i-1] <= b[i-1]
+                      sells[i] = a[i] < b[i]
+
+                  elif strategy == "MACD":
+                      buys[i] = (
+                          macd[i] > signal[i]
+                          and macd[i-1] <= signal[i-1]
+                          and a[i] > b[i]
+                      )
+                      sells[i] = macd[i] < signal[i]
+
+                  elif strategy == "VolumeBreakout":
+                      high = max(
+                          float(r["high"])
+                          for r in rows[i-slow:i]
+                      )
+                      volume = sum(volumes[i-slow:i]) / slow
+                      buys[i] = (
+                          closes[i] > high
+                          and volumes[i] > volume * 1.5
+                          and a[i] > b[i]
+                      )
+                      sells[i] = a[i] < b[i]
+
+              return buys, sells
+
+          def backtest(rows, buys, sells, begin, end, stop, take):
+              cash = START
+              quantity = 0
+              entry = 0
+              cost = 0
+              trades = 0
+              wins = 0
+              peak = START
+              drawdown = 0
+
+              def close_position(price):
+                  nonlocal cash, quantity, trades, wins
+                  proceeds = quantity * price * (1-SLIP) * (1-FEE)
+                  cash += proceeds
+                  trades += 1
+                  if proceeds > cost:
+                      wins += 1
+                  quantity = 0
+
+              for i in range(max(begin, WARMUP + 1), end):
+                  price = float(rows[i]["open"])
+                  previous = float(rows[i-1]["close"])
+
+                  if quantity:
+                      change = previous / entry - 1
+                      if sells[i-1] or change <= -stop or change >= take:
+                          close_position(price)
+
+                  elif buys[i-1] and cash >= ORDER:
+                      entry = price * (1 + SLIP)
+                      cost = ORDER
+                      quantity = ORDER * (1-FEE) / entry
+                      cash -= ORDER
+
+                  equity = cash + quantity * price * (1-SLIP) * (1-FEE)
+                  peak = max(peak, equity)
+                  drawdown = max(drawdown, (peak-equity)/peak)
+
+              if quantity:
+                  close_position(float(rows[end-1]["close"]))
+
+              drawdown = max(drawdown, (peak-cash)/peak)
+
+              return {
+                  "profit": round(cash-START, 2),
+                  "capital": round(cash, 2),
+                  "trades": trades,
+                  "winrate": round(wins/trades*100, 2) if trades else 0,
+                  "drawdown": round(drawdown*100, 2)
+              }
+
+          query("""
+              CREATE TABLE IF NOT EXISTS kraken_optimizer_multi_v3 (
+                  id TEXT PRIMARY KEY,
+                  pair TEXT,
+                  created_at TEXT,
+                  result TEXT
+              )
+          """)
+
+          markets = query("""
+              SELECT DISTINCT pair, timeframe
+              FROM trading_candles_all
+          """)
+
+          if not markets:
+              raise RuntimeError("Keine Marktdaten gefunden")
+
+          for market in markets:
+              pair = market["pair"]
+              timeframe = market["timeframe"]
+
+              rows = []
+
+              for offset in range(0, 20000, 1000):
+                  batch = query("""
+                      SELECT timestamp, open, high, low, close, volume
+                      FROM trading_candles_all
+                      WHERE pair = ? AND timeframe = ?
+                      ORDER BY timestamp DESC
+                      LIMIT 1000 OFFSET ?
+                  """, [pair, timeframe, offset])
+
+                  rows.extend(batch)
+
+                  if len(batch) < 1000:
+                      break
+
+              rows.reverse()
+
+              if len(rows) < 600:
+                  print(pair, timeframe, "Zu wenig Daten")
+                  continue
+
+              split = int(len(rows) * 0.7)
+              results = []
+
+              for strategy in ["EMA", "MACD", "VolumeBreakout"]:
+                  for variant in range(4):
+                      buys, sells = signals(rows, strategy, variant)
+
+                      for stop, take in itertools.product(
+                          [0.01, 0.015, 0.02, 0.03],
+                          [0.015, 0.02, 0.03, 0.04, 0.05, 0.06]
+                      ):
+                          training = backtest(
+                              rows, buys, sells,
+                              WARMUP, split, stop, take
+                          )
+
+                          results.append({
+                              "strategy": strategy,
+                              "variant": variant,
+                              "stop": stop,
+                              "take": take,
+                              "training": training
+                          })
+
+              results.sort(
+                  key=lambda r: r["training"]["profit"],
+                  reverse=True
+              )
+
+              finalists = []
+
+              for candidate in results[:5]:
+                  buys, sells = signals(
+                      rows,
+                      candidate["strategy"],
+                      candidate["variant"]
+                  )
+
+                  candidate["test"] = backtest(
+                      rows, buys, sells,
+                      split, len(rows),
+                      candidate["stop"],
+                      candidate["take"]
+                  )
+
+                  candidate["qualified"] = (
+                      candidate["training"]["profit"] > 0
+                      and candidate["test"]["profit"] > 0
+                      and candidate["test"]["trades"] >= 10
+                      and candidate["test"]["winrate"] > 50
+                      and candidate["test"]["drawdown"] <= 5
+                  )
+
+                  finalists.append(candidate)
+
+              report = {
+                  "mode": "PAPER_ONLY",
+                  "pair": pair,
+                  "timeframe": timeframe,
+                  "candles": len(rows),
+                  "tested": len(results),
+                  "qualified": sum(
+                      1 for r in finalists if r["qualified"]
+                  ),
+                  "finalists": finalists
+              }
+
+              query("""
+                  INSERT INTO kraken_optimizer_multi_v3
+                  (id, pair, created_at, result)
+                  VALUES (?, ?, ?, ?)
+              """, [
+                  str(uuid.uuid4()),
+                  pair,
+                  datetime.now(timezone.utc).isoformat(),
+                  json.dumps(report)
+              ])
+
+              print(json.dumps(report, indent=2))
+
+          print("JARVIS OPTIMIERUNG ABGESCHLOSSEN")
+          PY
