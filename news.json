@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:10:27.751074+00:00",
+  "updated": "2026-12-05T18:01:57.165117+00:00",
   "articles": [
     {
       "title": "Live hören: Hannover 96 gegen Hertha BSC - 2. Bundesliga",
@@ -9,24 +9,59 @@
       "category": "Sport"
     },
     {
-      "title": "Live hören: Eintracht Frankfurt gegen Werder Bremen - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/eintracht-frankfurt-gegen-werder-bremen,audiostream-eintracht-frankfurt-gegen-werder-bremen-108.html",
-      "text": "12. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 18:30 Uhr. Werder Bremen spielt in Frankfurt am Main.",
-      "date": "Sat, 05 Dec 2026 18:15:00 +0100",
+      "title": "Jetzt live - Eigentor Friedl! Frankfurt gleicht aus",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
+      "text": "Unter der Woche kegelte Eintracht Frankfurt Borussia Dortmund eindrucksvoll aus dem DFB-Pokal - gegen Werder Bremen schaffen die Frankfurter nach einer guten halben Stunde den Ausgleich.",
+      "date": "Sat, 05 Dec 2026 19:00:24 +0100",
       "category": "Sport"
     },
     {
-      "title": "Bundesliga: Kölner Patzer verhelfen Augsburg zum Sieg",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/koelner-patzer-verhelfen-augsburg-zum-sieg,spielbericht-fc-augsburg-koeln-104.html",
-      "text": "Der FC Augsburg hat dank später Tore den 1. FC Köln geschlagen und seinen Positivtrend fortgesetzt.",
-      "date": "Sat, 05 Dec 2026 18:09:55 +0100",
+      "title": "Anhänger sorgen für Fast-Abbruch: Randale stoppt United-Bus - Anpfiff mit 95 Minuten Verspätung",
+      "uri": "https://www.sportschau.de/fussball/premier-league/randale-stoppt-united-bus-anpfiff-mit-95-minuten-verspaetung,chaos-bei-manchester-united-100.html",
+      "text": "Der kriselnde Traditionsverein Manchester United stürzt ins Chaos: Das Heimspiel gegen Coventry City begann nach Fan-Randale mit 95 Minuten Verspätung.",
+      "date": "Sat, 05 Dec 2026 18:45:08 +0100",
       "category": "Sport"
     },
     {
       "title": "Bundesliga: Hamburg crasht Thorup-Debüt bei Union Berlin",
       "uri": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
       "text": "Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
-      "date": "Sat, 05 Dec 2026 18:09:35 +0100",
+      "date": "Sat, 05 Dec 2026 18:40:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
+      "uri": "https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Google, OpenAI und Nvidia unterzeichnen unverbindliche Leitlinien zu Rechenzentren, Widerspruchsrechten und Sicherheit. Kritiker fordern härtere Regulierung.",
+      "date": "2026-12-05T18:38:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Müde Nullnummer zwischen Düsseldorf und Wiesbaden",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-muede-nullnummer-zwischen-duesseldorf-und-wiesbaden-100.html",
+      "text": "Fortuna Düsseldorf ist gegen den SV Wehen Wiesbaden nicht über ein torloses Remis hinausgekommen.",
+      "date": "Sat, 05 Dec 2026 18:30:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
+      "text": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?",
+      "date": "Sat, 05 Dec 2026 18:24:38 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Wellinger wendet historisches Debakel für DSV-Team ab",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/wellinger-wendet-historisches-debakel-fuer-dsv-team-ab,einzel-maenner-wisla-samstag-100.html",
+      "text": "Die deutschen Skispringer sind weiter auf der Suche nach ihrer Form. In Wisla schaffte es nur Andreas Wellinger in den zweiten Durchgang.",
+      "date": "Sat, 05 Dec 2026 18:12:22 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Schick trifft drei Mal ins Gladbacher Herz",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
+      "text": "Borussia Mönchengladbach verpasst in Leverkusen greifbare Punkte. Gastgeber Bayer wachte extrem spät auf - dank der Einwechslung von Patrick Schick.",
+      "date": "Sat, 05 Dec 2026 18:11:54 +0100",
       "category": "Sport"
     },
     {
@@ -44,10 +79,10 @@
       "category": "Sport"
     },
     {
-      "title": "Last-Minute-K.o.: FCI unterliegt Verl und beklagt drei Ausfälle",
-      "uri": "https://www.sportschau.de/regional/br/br-last-minute-k-o--fci-unterliegt-verl-und-beklagt-drei-ausfaelle-102.html",
-      "text": "Der FC Ingolstadt 04 verliert in letzter Minute beim Abstiegskandidaten SC Verl und verharrt damit im Tabellenmittelfeld. Dabei dürfte die unglückliche Niederlage auch noch in anderer Hinsicht nachhallen.",
-      "date": "Sat, 05 Dec 2026 17:40:44 +0100",
+      "title": "Überraschung in der Formel 1: Hadjar holt in Abu Dhabi erste Pole seiner Karriere",
+      "uri": "https://www.sportschau.de/motorsport/formel1/hadjar-holt-in-abu-dhabi-erste-pole-seiner-karriere,qualifying-abu-dhabi--100.html",
+      "text": "Isack Hadjar hat sich überraschend die erste Pole Position seiner Formel-1-Karriere gesichert und startet im letzten Saisonrennen in Abu Dhabi vor den beiden Mercedes-Piloten.",
+      "date": "Sat, 05 Dec 2026 17:41:30 +0100",
       "category": "Sport"
     },
     {
@@ -58,24 +93,10 @@
       "category": "Sport"
     },
     {
-      "title": "Wellinger macht ein paar Plätze gut, Lanisek gewinnt",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co2291/wisla/ma12106951/liveticker-list",
-      "text": "Den deutschen Skispringern steht das nächste enttäuschende Ergebnis bevor. Lediglich Andreas Wellinger hat es in den zweiten Durchgang geschafft.",
-      "date": "Sat, 05 Dec 2026 17:28:31 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Hoffenheim punktet beim Top-Team aus Freiburg",
       "uri": "https://www.sportschau.de/regional/swr/swr-hoffenheim-punktet-beim-top-team-aus-freiburg-100.html",
       "text": "Im Baden-Württemberg-Duell zwischen dem SC Freiburg und der TSG Hoffenheim gibt es Highlights am Fließband - einen Sieger gibt es aber nicht.",
       "date": "Sat, 05 Dec 2026 17:26:14 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Gladbach schwer getroffen - keine Mittel gegen Schick",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-gladbach-schwer-getroffen-keine-mittel-gegen-schick-100.html",
-      "text": "Borussia Mönchengladbach verpasste in Leverkusen greifbare Punkte. Gastgeber Bayer war erst extrem spät aufgewacht.",
-      "date": "Sat, 05 Dec 2026 17:20:00 +0100",
       "category": "Sport"
     },
     {
@@ -119,13 +140,6 @@
       "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
       "date": "Sat, 05 Dec 2026 16:27:46 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Jetzt live - Düsseldorf empfängt Wehen Wiesbaden",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242731/fortuna-duesseldorf_sv-wehen-wiesbaden/liveticker",
-      "text": "In der 3. Liga blieb Fortuna Düsseldorf bisher hinter den Erwartungen. Im Samstags-Topspiel ist Wehen Wiesbaden zu Gast.",
-      "date": "Sat, 05 Dec 2026 16:25:36 +0100",
-      "category": "Sport"
     },
     {
       "title": "Kiel schießt Karlsruhe ans Tabellenende",
@@ -177,13 +191,6 @@
       "category": "Sport"
     },
     {
-      "title": "Fortuna Köln verzweifelt an Hansa-Torwart Klewin",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-fortuna-koeln-verzweifelt-an-hansa-torwart-klewin-100.html",
-      "text": "Fortuna Köln hat gegen Hansa Rostock eine unglückliche Heimniederlage kassiert.",
-      "date": "Sat, 05 Dec 2026 15:50:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
       "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
@@ -226,11 +233,25 @@
       "category": "Sport"
     },
     {
+      "title": "Glättewarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTmxobVRvNTJIRkV1ck4yVE9LaGhjM0FGdVV5T21FXzFBdExoQlBfeDhMXzd4MmFUVElGZ1ZnREoyZmZNdDdNaXZRa2VzSlVJekRvVFRpYTZEWi05NEE2dXU1anJFcUhYZk0wSUxDb0djQk1PbU5DT0JnUTRZb2VCNV9YRnp5YkloLXU5QnJyeUVaRlhHS0x4Z2VTT25TLUdWcHZCLXFmaDA5SzBZWmJOaHNn?oc=5",
+      "text": "Glättewarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
+      "date": "Sat, 05 Dec 2026 13:08:47 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Kanadischer Premierminister Carney erhält Karlspreis",
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/karlspreis-fuer-carney-100.html",
       "text": "Adenauer, Selenskyj und zuletzt Draghi: Sie alle haben den Karlspreis bereits bekommen - die wichtigste Auszeichnung für Verdienste um die europäische Einigung. Der nächste Preisträger kommt erstmals aus Kanada.",
       "date": "Sat, 05 Dec 2026 14:05:00 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Leichte Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOak9xbVN2WkMwOVdCYTVSMXpKM0NTX0ZBeVFJb2p4OVZncVNzRHlHTjJSSDNUTzhhdHBBdVF6VlJhb1JBbEQwUk9MenYyTGRYVG9VcGpLU2pDNkZKR0tjQVlWVW0za2YwandhSU5ZcnZQT3EwTXEwR3BJcnJzcWE4a1lFX19XSHNmUWlhMDd4S09BcmpXeERrcmFKaHNka0g0QTJJbWV0c1hGLXcxbDZGOVV4OUJxU2k5WHc?oc=5",
+      "text": "Leichte Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
+      "date": "Sat, 05 Dec 2026 12:48:46 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Geiselnahme an Kupfermine in Pakistan",
@@ -245,13 +266,6 @@
       "text": "Die Unterlagen für das letzte Quartal will Nvidia erst später bei der Börsenaufsicht abgeben. Auch vergangenen Berichten könne man nicht mehr trauen.",
       "date": "2026-12-05T13:29:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Glättewarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTmxobVRvNTJIRkV1ck4yVE9LaGhjM0FGdVV5T21FXzFBdExoQlBfeDhMXzd4MmFUVElGZ1ZnREoyZmZNdDdNaXZRa2VzSlVJekRvVFRpYTZEWi05NEE2dXU1anJFcUhYZk0wSUxDb0djQk1PbU5DT0JnUTRZb2VCNV9YRnp5YkloLXU5QnJyeUVaRlhHS0x4Z2VTT25TLUdWcHZCLXFmaDA5SzBZWmJOaHNn?oc=5",
-      "text": "Glättewarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
-      "date": "Sat, 05 Dec 2026 12:13:42 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
@@ -280,13 +294,6 @@
       "text": "Google überrascht am Freitag mit der Veröffentlichung der Beta 1 von Android 18. Neue Betaversionen sollen im 14-täglichen Rhythmus erscheinen.",
       "date": "2026-12-05T12:46:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Leichte Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOak9xbVN2WkMwOVdCYTVSMXpKM0NTX0ZBeVFJb2p4OVZncVNzRHlHTjJSSDNUTzhhdHBBdVF6VlJhb1JBbEQwUk9MenYyTGRYVG9VcGpLU2pDNkZKR0tjQVlWVW0za2YwandhSU5ZcnZQT3EwTXEwR3BJcnJzcWE4a1lFX19XSHNmUWlhMDd4S09BcmpXeERrcmFKaHNka0g0QTJJbWV0c1hGLXcxbDZGOVV4OUJxU2k5WHc?oc=5",
-      "text": "Leichte Frostwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
-      "date": "Sat, 05 Dec 2026 11:38:40 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Warum Polen in der NATO immer selbstbewusster auftritt",
@@ -324,13 +331,6 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
-      "date": "2026-12-05T10:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
       "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
@@ -338,9 +338,16 @@
       "category": "Technik"
     },
     {
-      "title": "Ab 18.30 Uhr live - Super G der Männer in Beaver Creek",
+      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
+      "date": "2026-12-05T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Jetzt live - Enger Super-G in Beaver Creek",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co791/beaver-creek/ma12539445/liveticker-list",
-      "text": "Zum Abschluss des Speed-Wochenendes in Beaver Creek sind die Allrounder gefragt. Wer spielt im Super-G seine Klasse aus?",
+      "text": "Beim Super-G in Beaver Creek geht es eng zur Sache. Im Moment führt der Österreicher Raphael Haaser.",
       "date": "Sat, 05 Dec 2026 09:58:47 +0100",
       "category": "Sport"
     },
@@ -443,13 +450,6 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 18.30 Uhr live - Frankfurt empfängt Werder",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194053/eintracht-frankfurt_werder-bremen/liveticker",
-      "text": "Im Bundesliga-Topspiel treffen Frankfurt und Bremen aufeinander.",
-      "date": "Sat, 05 Dec 2026 00:12:05 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
       "uri": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
       "text": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
@@ -538,7 +538,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
       "text": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
       "date": "Fri, 04 Dec 2026 18:18:11 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Quantensichere Kryptografie: Projekte beschleunigen Umstieg",
@@ -546,6 +546,20 @@
       "text": "Aus akutem Misstrauen gegenüber gängigen kryptografischen Verfahren forcieren viele Projekte ihren Umstieg auf quantensichere Alternativen.",
       "date": "2026-12-04T18:12:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Tor des Monats - hier abstimmen!",
+      "uri": "https://www1.sportschau.de/tdm/tdm",
+      "text": "Und? Haben Sie sich entschieden? Dann stimmen Sie jetzt hier für Ihr Tor.",
+      "date": "Fri, 04 Dec 2026 18:00:22 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Tor des Monats November - alle Tore",
+      "uri": "https://www.sportschau.de/tor-des-monats/tor-des-monats-november-alle-tore,tdm-november-2026-100.html",
+      "text": "Tim Civeja, Noel Futkeu, Alieke Tuin, Jonathan Burkardt und Albert Grönbaek sind für das Tor des Monats November nominiert. Alle Tore im Video.",
+      "date": "Fri, 04 Dec 2026 18:00:08 +0100",
+      "category": "Sport"
     },
     {
       "title": "Ausfall bei Handyticket.de dauert an: Nun sollen PDFs verschickt werden",
@@ -583,16 +597,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
@@ -686,13 +700,6 @@
       "text": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
       "date": "Fri, 04 Dec 2026 14:46:29 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Datenabfluss bei Verivox: Persönliche Daten und IBANs entwendet",
-      "uri": "https://www.heise.de/news/Cyberangriff-auf-Verivox-Angreifer-erbeuten-auch-Bankverbindungen-11549882.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bei einem Cyberangriff auf Verivox haben Unbekannte auch Bankverbindungen entwendet. Wie viele Kunden betroffen sind, lässt das Unternehmen offen.",
-      "date": "2026-12-04T14:27:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Marktbericht: Anthropic steigt in den Nasdaq 100 auf",
@@ -1077,13 +1084,6 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
       "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
       "date": "Wed, 02 Dec 2026 07:32:51 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
-      "text": "Dass Ford die Produktion am Standort Köln einstellen will, sorgt in der Politik für Bestürzung. NRW-Wirtschaftsministerin Neubaur appellierte an die Verantwortung des Unternehmens - und sicherte den Beschäftigten Hilfe zu.",
-      "date": "Tue, 01 Dec 2026 21:21:54 +0100",
       "category": "Wirtschaft"
     },
     {
