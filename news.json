@@ -1,19 +1,33 @@
 {
-  "updated": "2026-12-05T20:34:55.748635+00:00",
+  "updated": "2026-12-05T21:30:55.147077+00:00",
   "articles": [
+    {
+      "title": "Torwart Weinkauf schießt Hannover zum Ausgleich gegen Hertha",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195139/hannover-96_hertha-bsc/liveticker",
+      "text": "Was für ein Finale: In der Nachspielzeit trifft Hannovers Torhüter Leo Weinkauf zum 3:3 gegen Tabellenführer Hertha BSC.",
+      "date": "Sat, 05 Dec 2026 22:23:39 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Keine Punkte für Golla in Flensburg - SG-Handballer besiegen Melsungen",
+      "uri": "https://www.sportschau.de/regional/ndr/bei-golla-gastspiel-in-flensburg-sg-handballer-besiegen-melsungen,flensburg-handewitt-438.html",
+      "text": "Handball-Bundesligist SG Flensburg-Handewitt hat die MT Melsungen niedergerungen. Für Johannes Golla war es ein Gastspiel ohne den gewünschten Erfolg.",
+      "date": "Sat, 05 Dec 2026 22:20:43 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Fünf gehaltene Siebenmeter - Wolff ragt bei SIeg des THW Kiel gegen Balingen heraus",
       "uri": "https://www.sportschau.de/regional/ndr/wolff-show-beim-heimsieg-keeper-des-thw-kiel-pariert-fuenf-siebenmeter,thw-kiel-600.html",
       "text": "Handball-Bundesligist THW Kiel gelang am Samstagabend ein klarer Heimsieg gegen Balingen-Weilstetten. Überragend dabei: Torwart Andreas Wolff.",
-      "date": "Sat, 05 Dec 2026 20:57:04 +0100",
+      "date": "Sat, 05 Dec 2026 22:17:39 +0100",
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Hertha auch in Hannover drückend überlegen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195139/hannover-96_hertha-bsc/liveticker",
-      "text": "In der 2. Liga empfängt Hannover Tabellenführer Hertha BSC. Die Gastgeber machen das nicht schlecht, aber die Hertha ist aktuell zwar in der gleichen, aber auch in einer anderen Liga unterwegs.",
-      "date": "Sat, 05 Dec 2026 20:53:08 +0100",
-      "category": "Sport"
+      "title": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html",
+      "text": "In den USA werden regelmäßig Todesurteile vollstreckt. Doch die Hinrichtung von Nidal Hasan hat besonders viel Aufmerksamkeit bekommen. Woran liegt das? Und wie steht die amerikanische Gesellschaft generell zur Todesstrafe?",
+      "date": "Sat, 05 Dec 2026 22:11:37 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Eisschnellläufer Jílek pulverisiert Weltrekord",
@@ -23,17 +37,17 @@
       "category": "Sport"
     },
     {
+      "title": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
+      "text": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
+      "date": "Sat, 05 Dec 2026 20:32:54 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Österreicher Haaser rast zum Premieren-Sieg",
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/oesterreicher-haaser-rast-zum-premieren-sieg,super-g-beaver-creek-maenner-100.html",
       "text": "Marco Odermatt hatte es sich schon wieder in der Leaders Box gemütlich gemacht und auf seinen nächsten Weltcup-Sieg geschielt, da kam Raphael Haaser.",
       "date": "Sat, 05 Dec 2026 20:22:51 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Hannover 96 gegen Hertha BSC - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/hannover-96-gegen-hertha-bsc,audiostream-hannover-96-gegen-hertha-bsc-106.html",
-      "text": "14. Spieltag: Anpfiff des Spiels ist am 05.12.2026 um 20:30 Uhr. Hertha BSC spielt in Hannover.",
-      "date": "Sat, 05 Dec 2026 20:15:00 +0100",
       "category": "Sport"
     },
     {
@@ -366,16 +380,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
+      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
+      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
-      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
+      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
@@ -464,21 +478,14 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Flensburg empfängt Melsungen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12190813/sg-flensburg-handewitt_mt-melsungen/liveticker",
-      "text": "In der Handball-Bundesliga empfängt die SG Flensburg-Handewitt auf Tabellenplatz drei die MT Melsungen.",
-      "date": "Sat, 05 Dec 2026 00:27:06 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 21 Uhr live - City zu Gast in Brentford",
+      "title": "Jetzt live - City führt in Brentford",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153544/brentford-fc_manchester-city/liveticker",
       "text": "Manchester City ist zu Gast bei Brentford FC. Das Team von Enzo Maresca will an Tabellenführer Arsenal dranbleiben.",
       "date": "Sat, 05 Dec 2026 00:23:40 +0100",
       "category": "Sport"
     },
     {
-      "title": "Ab 21 Uhr live - Tabellenführer Barca empfängt Celta Vigo",
+      "title": "Jetzt live - Tabellenführer Barca gegen Celta Vigo vorn",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188224/fc-barcelona_rc-celta/liveticker",
       "text": "Der FC Barcelona kann in La Liga gegen Celta Vigo die deutliche Tabellenführung ausbauen.",
       "date": "Sat, 05 Dec 2026 00:23:40 +0100",
@@ -545,13 +552,6 @@
       "uri": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
       "text": "Kriva Palanka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
       "date": "Fri, 04 Dec 2026 19:51:08 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "EZB-Chefin Christine Lagarde wechselt zu Weltwirtschaftsforum",
-      "uri": "https://www.tagesschau.de/ausland/europa/weltwirtschaftsforum-davos-lagarde-100.html",
-      "text": "Ende Oktober hat Christine Lagarde ihren vorzeitigen Rückzug von der Europäischen Zentralbank verkündet. Nun steht fest, dass die Französin zum Weltwirtschaftsforum in die Schweiz wechselt.",
-      "date": "Fri, 04 Dec 2026 19:15:13 +0100",
       "category": "Allgemein"
     },
     {
@@ -749,13 +749,6 @@
       "text": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
       "date": "Fri, 04 Dec 2026 12:34:42 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Chance für RSG-Musiker auf Fördergelder - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1VOb1lEOHczTEVOMjZzaldSU0xKZ3RpalR4cURQeXZDaUtzNU1mYzVzMGN4ZUUzYV9ScHRqTi1wRmZfRHlCeW5oaUVKN252VGt2VFpuQUNMMHpldW96OGxxN1BaUV9HWUU3UXRRaW9DdTNFdUZqeXE1eTdybGoyRHVwY2VXLXBQ?oc=5",
-      "text": "Chance für RSG-Musiker auf Fördergelder  Radio RSG",
-      "date": "Fri, 04 Dec 2026 11:10:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische",
@@ -1014,13 +1007,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
       "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
       "date": "Thu, 03 Dec 2026 07:26:18 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "US-Berufungsgericht erlaubt Militärhinrichtung von Attentäter Hasan",
-      "uri": "https://www.tagesschau.de/ausland/amerika/fort-hood-attentat-100.html",
-      "text": "Der zum Tode verurteilte Attentäter Hasan darf nun doch vom US-Militär hingerichtet werden. Ein Berufungsgericht hob die Entscheidung einer unteren Instanz auf. Hasans Anwälte wollen jetzt den Supreme Court einschalten.",
-      "date": "Thu, 03 Dec 2026 06:35:43 +0100",
       "category": "Welt"
     },
     {
@@ -1461,6 +1447,13 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
