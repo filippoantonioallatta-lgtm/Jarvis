@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T05:42:29.770787+00:00",
+  "updated": "2026-12-06T06:43:56.679196+00:00",
   "articles": [
     {
       "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
@@ -93,13 +93,6 @@
       "category": "Sport"
     },
     {
-      "title": "Zahlen, Fakten, Hundebiss - alles Wichtige zum Revierderby",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
-      "text": "Das Revierderby ist zurück. Zum ersten Mal seit drei Jahren treffen Schalke 04 und der BVB aufeinander. Fragen und Antworten.",
-      "date": "Sat, 05 Dec 2026 23:39:56 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Ab 13.30 Uhr live - Wolfsburg gegen Magdeburg, Kellerduell in Darmstadt",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4161/",
       "text": "In der 2. Bundesliga treffen die Bundesliga-Absteiger St. Pauli und Heidenheim aufeinander. Im Keller empfängt Darmstadt Braunschweig.",
@@ -149,7 +142,7 @@
       "category": "Sport"
     },
     {
-      "title": "Friedls Eigentor der Wendepunkt: Frankfurt schlägt Bremen und schleicht sich oben ran",
+      "title": "Frankfurt schlägt Bremen und schleicht sich oben ran",
       "uri": "https://www.sportschau.de/fussball/bundesliga/frankfurt-dreht-spiel-gegen-bremen,spielbericht-eintracht-frankfurt-werder-bremen-108.html",
       "text": "Eintracht Frankfurts Aufholjagd in der Bundesliga geht weiter: Gegen Werder Bremen drehte das Team von Adi Hütter einen Rückstand.",
       "date": "Sat, 05 Dec 2026 20:32:54 +0100",
@@ -205,10 +198,17 @@
       "category": "Allgemein"
     },
     {
-      "title": "Bundesliga: Hamburg crasht Thorup-Debüt bei Union Berlin",
+      "title": "Hamburger SV crasht Thorups Debüt bei Union Berlin",
       "uri": "https://www.sportschau.de/fussball/bundesliga/hamburg-crasht-thorup-debuet-bei-union-berlin,spielbericht-union-berlin-hamburger-sv-100.html",
       "text": "Bis in die Nachspielzeit sah es nach einem ordentlichen Auftakt für Trainer Jess Thorup bei Union Berlin aus. Dann schlug doch der Hamburger SV noch einmal zu.",
       "date": "Sat, 05 Dec 2026 18:40:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zahlen, Fakten, Hundebiss - alles Wichtige zum Derby",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-zahlen-fakten-hundebiss-alles-wichtige-zum-derby-100.html",
+      "text": "Das Revierderby ist zurück. Zum ersten Mal seit drei Jahren treffen Schalke 04 und der BVB aufeinander. Fragen und Antworten.",
+      "date": "Sat, 05 Dec 2026 18:40:00 +0100",
       "category": "Sport"
     },
     {
@@ -436,16 +436,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
+      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
+      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
-      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
+      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
@@ -492,16 +492,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
@@ -646,16 +646,16 @@
       "category": "Technik"
     },
     {
-      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
@@ -1059,6 +1059,13 @@
       "category": "Welt"
     },
     {
+      "title": "Remscheider Kleingarten-Streit und Messerattacke vor Gericht - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWd0MlQxeVdTLWlkRGNlUW9RZUxjNTJUMDJERmh1SUlZa2V3dXpuTnhBM1ZxeVdmQlNiUzU2YXc2amEwWWdNUWFSbXEtT3JHLW5lQkJMLTVpRjM3Q1RQaHBEbXBjaUx6NUlKMVpvQzFwcUJOeHByY1NOS1RZZDVWdngwTlgzVGd1SGl2bHJPaFhtNEltVzNQcUlLZkRsOVVucVE?oc=5",
+      "text": "Remscheider Kleingarten-Streit und Messerattacke vor Gericht  Radio RSG",
+      "date": "Thu, 03 Dec 2026 05:50:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Was Anleger von Warren Buffett lernen können",
       "uri": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
       "text": "Warren Buffett prägte Generationen von Anlegern. Mit der Idee des \"Value Investing\" baute er Berkshire Hathaway zur Rendite-Maschine auf - und zeigte, dass Kapitalismus und Menschlichkeit zusammenpassen. Von Constantin Röse.",
@@ -1168,6 +1175,13 @@
       "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzZYVTVLQzZNX0lFYkFia1VSYnBLN296ZUJzb0l0UXlkWE1tTl96eUloazB2SU9YbGhxNm4yLUxPZkg3ZDVnb1lWd2R0a2ZMVnFHOWVwbEdfSDVoaVd2YWZfTWJKYzBOb3R0N05JaURHR2FoSUJRanhXWW9fbXJ5bXM3Nnd4QUNKaG9NN2wwZF9SUQ?oc=5",
       "text": "Mehr Pflegebedürftige in Remscheid und Solingen  Radio RSG",
       "date": "Tue, 01 Dec 2026 11:04:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Politik schlägt \"Angstraummelder\" für mehr Sicherheit vor - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2VtMFdwN2xtNFpsbktLeU9KVmFWYmR5SWp2VzFMN2pmeEEwNnNoR1N2ZDB4bkF3RXZCVmdJZlluOVdPcWhZYTRxcm9TbjNMakxxSW9wN0xOcHJJTFdaMVRnN0hQNExOWkp5QnI5YWJwUDloWXF6TElHTDJLMHN5OXpOYXpFbi1RV1VMd0hPaWpEMEh3djdGVVFmWTFLdw?oc=5",
+      "text": "Politik schlägt \"Angstraummelder\" für mehr Sicherheit vor  Radio RSG",
+      "date": "Tue, 01 Dec 2026 05:21:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1304,6 +1318,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Polizei durchsucht Gebäude in Remscheid und Solingen - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObFVmbzdNYm05OWlhcnQ3Ym5WU1JibjljQWdZSm11alVhOXdVeFhJaU9nM0hfa2sxZFhUZE5NenlvRGowY2ZUQ3MwekMyRzlyRC1YYnoyNDlRczRsdWIyUXQxZVlrUkZ0ZHFoQ0t0Xy1FVVphcnBYdkNmcmxpLURyVloxbWRoVU1URUFuaXF0WHRzRVRzTDB1VA?oc=5",
+      "text": "Polizei durchsucht Gebäude in Remscheid und Solingen  Radio RSG",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
       "uri": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
       "text": "Mit dem Deutschen Zukunftspreis des Bundespräsidenten soll besonders innovative Forschung ausgezeichnet werden. Dieses Jahr geht er an ein Forscher-Team, dessen Technik den Einsatz von lichtleitenden Mikrochips, die Daten schneller und energieeffizienter übertragen können, wesentlich einfacher macht.",
@@ -1346,11 +1367,32 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "\"Die Leute haben sich wütend in die Autos gesetzt und sind gefahren\" - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFprUXI4MnJyNm1jdjJjSDZwQmtQYVdfdWw0VjhqZEsxbjZoMHRoNzczRkJ6M1R5ZHBvS2RicXVfS1czWmdPdnFjcU5VYTNteDI1bnlFcVRsRDhBZjFPTnZ4VXdtV2pudGhHcEZ2cjRPdVpKMGRGblMtWklGZF9KSl9EVnVvOVZwcTJVWi11OWZBcEo3U0EtWkdmVHVfNkJWenVzcVo1X0llNjZpX0VQaXlpTzdOR2RmalE?oc=5",
+      "text": "\"Die Leute haben sich wütend in die Autos gesetzt und sind gefahren\"  RP Online",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Illegale Drogen in Vapes - \"Baller-Liquids\" gefährden Jugendliche",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/vapes-baller-liquids-drogen-jugendliche-100.html",
       "text": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft. Doch ihr schneller Rausch kann lebensbedrohlich sein. Von Jenny Witt.",
       "date": "Sun, 15 Nov 2026 05:11:26 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Der SC Germania Reusrath ist zu Gast beim FC Remscheid - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0dJRjZ1dk9vU2M5djl0aUwwSFNMM0dmMEJBUUZXdElRNExaQ0VTUXdLb1ZEWmJZa0lPVlNRR0NndUV6anJSdlJkWWFvNzM5TVprc1k1WmJCVUpmMG1EX21tWGgtYWZiR094UUU1aGh2QzgzQkVUZ2pYWHp2Y09GMzY5emRGbzR6XzhOdGpRbFFXQQ?oc=5",
+      "text": "Der SC Germania Reusrath ist zu Gast beim FC Remscheid  FuPa ⚽️",
+      "date": "Sat, 14 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Start der Saisonvorbereitung für den Amboss Remscheid - rs1.tv",
+      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbW9QQ2pkaUpnSEpOeVdVOXFEVXZGQktXRHNQV2NwcDlVMXU3UjNMUkxlQmozMEZQMVFIaUZNZWhwbWhDZlFMWTQ5RkVNUXN4QVdNV2xiLTdrSEhjZGFiTVZhbzU0REhsRDlDb2o3UkZKY01FdHgyY3lSUmVrRG13TEFiZTFQVDE5?oc=5",
+      "text": "Start der Saisonvorbereitung für den Amboss Remscheid  rs1.tv",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Remscheider SilberRock - Stadt Remscheid",
@@ -1379,34 +1421,6 @@
       "text": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
       "date": "Sun, 01 Nov 2026 09:01:01 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft - Spiegel",
-      "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hyeTN1OERiX1FzSmcxQVVYNU94SFFwUHM2X01qeUkzNnk2MkRJM3MxbmxSZ2RIbXVFaHNXNFRQYjJaN1RBcHRBZXBOdTNUSjdybDdGT04tV0FvazJJU2RhNmQ0UmJJMWY3dmJOUVNHb29YM3dGRmE4ZGxGUDI3M1BlQjlTS2hDRC1LVmdjYjVnd1Y3ZkJVQVZhSHpaaFdIalhkcjVOY3JDR0NMNHYzZFh2bjRFQ2pXQkhxVG5VMkNtZ09PWEFTX0lDbG9DTFc5dlpnYkIxdHdOb2s?oc=5",
-      "text": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft  Spiegel",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Nach Eskalation - Remscheid will durchgreifen - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQekE0aEhqMVMyeHY5RV93LUtJSVpUaG5HeTJHOVAwZEpOWF9Cdl9YVmlfbUFqcUdPdUt2Qkp1WTIzN2d6MGxfc3VjSEJFM1lFeHV4cjdaUldIRXdmWlZkVkRVWTRlRThLLXJScUEtaUs3M1BFRnd2N1hSbjl2XzJKdlk5MmTSAYMBQVVfeXFMTnpMX2h2Q2M0WG1oM2FacVVLdzgyXzVZOHFlUGRIVFlqcGxYUnhITU54SURjenpMUVNSODJKaDRuRko5YTN6WF9pQm1vS0hING1zQThqMWZLZVg2TjJJcjZIUnV5VmhVOWFob253U3B4RnJJV1NfeDJRbjl6ZFRnLTVIb2c?oc=5",
-      "text": "Nach Eskalation - Remscheid will durchgreifen  WDR",
-      "date": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“ - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
-      "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
-      "date": "Fri, 16 Oct 2026 04:19:27 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Aktuell im Rat - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE56cDFFMzBqV210QngtN0hPUlZPZEx0cjNRazRqUnhfLTdVMVZOUmVWR2VYWXVJM2dGQ2ZqeS1veHdfMUE2bnpxekJlNEdwOXpHVkhwVnhLdHFyV3NPWTd1dHc2U3BBX1otempaQXVzUGd2Zw?oc=5",
-      "text": "Remscheid: Aktuell im Rat  Radio RSG",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
@@ -1442,20 +1456,6 @@
       "text": "Tagesaktuelle Nachrichten zu Medizin, Gesundheit und Corona. Neue Studien, Experten-Meinungen und Hintergründe zu aktuellen Wissens-Themen.",
       "date": "Fri, 11 Sep 2026 11:08:28 +0200",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
-      "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Uwe Janssens, Deutsche Vereinigung für Intensiv- und Notfallmedizin, zu Investitionen in den Hitzeschutz",
