@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:22:40.618550+00:00",
+  "updated": "2026-12-06T05:42:29.770787+00:00",
   "articles": [
     {
       "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
@@ -436,16 +436,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
-      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
+      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
+      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
+      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
@@ -646,16 +646,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
@@ -1036,6 +1036,13 @@
       "text": "Es wäre ein \"Einschnitt\": Ex-Kanzlerin Merkel hat eindringlich davor gewarnt, dem AfD-Politiker Siegmund in Sachsen-Anhalt bei der Ministerpräsidentenwahl zum Sieg zu verhelfen - auch ihre eigene Partei.",
       "date": "Thu, 03 Dec 2026 09:17:14 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlA5dzNKdV94ZGFTVDB5eGltZGdXLXNuVkR5d2RscVNSd3lwVU5nQ3AwY01pTGxsOVhyZ3BaTmhpMHdKZXR3Mmp3QWVOQ1B3RXEtSW5DZ1piOTZHQmx4TkVBbTZVRGtOa0xVM3RrM1MtbnNMOVpZN3dXWUUyOGdWeGV2bXJIRWpwY0ZKOU9WLV8wR2pIYU1ibU54Ylludw?oc=5",
+      "text": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge  FuPa ⚽️",
+      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin - FuPa ⚽️",
@@ -1448,13 +1455,6 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "FC Remscheid 2 zg. (Herren) - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS1Fqcm14UnduN09zU1poSVNVN0RKUUZuT1NEQU4xaTh6TzUtRmJRckFFak9LTk1MZmdKc0RQRVNWYS1nZnQzRi01Z0x4Yl9YWFdqaHRYY3JaUHcyLTdqa0o1bFNfdkJiNHRKS2NSczRidXhpVTlVdURDRFFFTWFoMUlPSnpNMjJ4bUVUQlpVMHZDd2VEUEplUzlENmlXS0ptbm9ubU9YMGZxcGxhVWd2N3ZadVZ0c0VYRE9GWllpbFNMUEw4YzBwZA?oc=5",
-      "text": "FC Remscheid 2 zg. (Herren)  Fussball.de",
-      "date": "Sun, 16 Aug 2026 13:25:42 GMT",
       "category": "Remscheid"
     },
     {
