@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-06T17:30:04.411691+00:00",
+  "updated": "2026-12-06T18:28:16.250573+00:00",
   "articles": [
+    {
+      "title": "Schlimme Patzer in Serie: Elversberg bestraft Stuttgarter Slapstick-Abwehr gnadenlos",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
+      "text": "Aufsteiger SV Elversberg hat Stuttgart förmlich überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
+      "date": "Sun, 06 Dec 2026 19:26:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Max Verstappen gewinnt Formel-1-Saisonfinale spektakulär",
+      "uri": "https://www.sportschau.de/motorsport/formel1/max-verstappen-gewinnt-formel-1-saisonfinale,rennen-abu-dhabi-108.html",
+      "text": "Dank eines waghalsigen Überholmanövers kurz vor Schluss hat sich Max Verstappen den Sieg beim letzten Rennen dieser langen Formel-1-Saison gesichert.",
+      "date": "Sun, 06 Dec 2026 19:22:41 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Klopp-Team bei EM-Quali gegen Wales oder die Türkei",
+      "uri": "https://www.sportschau.de/fussball/quali-zur-em-2028-wird-am-6-dezember-ausgelost,em-2028-qualifikation-auslosung-100.html",
+      "text": "Noch steht nicht fest, in welcher Gruppe das DFB-Team in der EM-Qualifikation antreten muss. Gegner können unter anderem aber Wales oder die Türkei sein.",
+      "date": "Sun, 06 Dec 2026 19:13:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Terzic bremst mit Bilbao Real im Titelrennen",
+      "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/terzic-bremst-mit-bilbao-real-im-titelrennen,spielbericht-athletic-real-madrid-100.html",
+      "text": "Der frühere BVB-Trainer Edin Terzic hat mit Athletic Bilbao Real Madrid im spanischen Meisterschaftsrennen einen weiteren Rückschlag zugefügt.",
+      "date": "Sun, 06 Dec 2026 19:12:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Nahostkonflikt: Steinmeier wirbt in Israel für Zweistaatenlösung",
+      "uri": "https://www.tagesschau.de/ausland/asien/israel-steinmeier-herzog-besuch-100.html",
+      "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
+      "date": "Sun, 06 Dec 2026 18:45:29 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Rhein-Neckar Löwen krönen Aufholjagd gegen TVB Stuttgart",
+      "uri": "https://www.sportschau.de/regional/swr/swr-irre-aufholjagd-rhein-neckar-loewen-besiegen-den-tvb-stuttgart-100.html",
+      "text": "Die Rhein-Neckar Löwen liegen gegen den TVB Stuttgart scheinbar aussichtslos zurück, können am Ende aber doch noch jubeln.",
+      "date": "Sun, 06 Dec 2026 18:38:15 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Jetzt live - Nord-London-Derby zwischen Tottenham und Arsenal",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153565/tottenham-hotspur_arsenal-fc/liveticker",
@@ -16,13 +58,6 @@
       "category": "Technik"
     },
     {
-      "title": "Jetzt live - VfB-Fehler-Festival, Elversberg führt deutlich",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194068/sv-07-elversberg_vfb-stuttgart/liveticker",
-      "text": "Zum Abschluss des 12. Spieltags der Bundesliga ist der VfB Stuttgart in Elversberg zu Gast.",
-      "date": "Sun, 06 Dec 2026 18:14:28 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Rätsel um Jensen Huangs Sicherheitsfreigabe und Meldepflichten",
       "uri": "https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Jensen Huangs Sicherheitsfreigabe soll erloschen sein, und der Spionageverdacht gegen Alice Huang erhärtet sich.",
@@ -34,6 +69,13 @@
       "uri": "https://www.sportschau.de/regional/hr/hr-hsg-wetzlar-bestaetigt-in-hannover-den-aufwaertstrend-100.html",
       "text": "In der Handball-Bundesliga zeigt die Formkurve der HSG Wetzlar weiter nach oben. Der Sieg in Hannover lässt die Mittelhessen mit Blick auf die Tabelle deutlich aufatmen.",
       "date": "Sun, 06 Dec 2026 18:01:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Viertes Spiel ohne Sieg: Hannover-Burgdorf enttäuscht gegen Wetzlar",
+      "uri": "https://www.sportschau.de/regional/ndr/Handball-TSV-Hannover-Burgdorf-HSG-Wetzlar,recken-hannover-272.html",
+      "text": "Die \"Recken\" waren gut reingekommen ins HBL-Spiel gegen den Abstiegskandidaten, doch nach der Pause brachen die Hausherren ein.",
+      "date": "Sun, 06 Dec 2026 18:00:15 +0100",
       "category": "Sport"
     },
     {
@@ -58,13 +100,6 @@
       "category": "Sport"
     },
     {
-      "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html",
-      "text": "Vor dem Revierderby des FC Schalke 04 gegen Borussia Dortmund ist es zu schweren Ausschreitungen gekommen. Fans der Vereine lieferten sich auf der Haupttribüne wüste Schlägereien.",
-      "date": "Sun, 06 Dec 2026 17:40:49 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Handball: Tränen-Interview von Johannes Golla - \"Wollte niemals vor Gericht\"",
       "uri": "https://www.sportschau.de/regional/ndr/sg-flensburg-handewitt-golla-melsungen-traenen,flensburg-handewitt-442.html",
       "text": "Beim Spiel der Flensburger gegen Melsungen betonte der Kapitän der deutschen Handballer noch einmal seinen Wechselwunsch. Der Schritt vor Gericht sei unvermeidbar.",
@@ -79,23 +114,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "BVB gewinnt Revierderby gegen Schalke mit Glück und Guirassy",
+      "title": "Glück und Guirassy: BVB gewinnt Revierderby auf Schalke",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-bvb-gewinnt-derby-mit-glueck-und-guirassy-100.html",
       "text": "Schalke zeigt nach dem Paderborn-Debakel eine starke Reaktion. Das Revierderby geht dennoch an den BVB.",
       "date": "Sun, 06 Dec 2026 17:27:53 +0100",
       "category": "Sport"
     },
     {
-      "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/sv-07-elversberg-gegen-vfb-stuttgart,audiostream-sv-07-elversberg-gegen-vfb-stuttgart-100.html",
-      "text": "12. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 17:30 Uhr. VfB Stuttgart spielt in Elversberg.",
-      "date": "Sun, 06 Dec 2026 17:15:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Smits Treffer reicht - Darmstadt schlägt Braunschweig",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/smits-treffer-reicht-darmstadt-schlaegt-braunschweig,spielbericht-sv-darmstadt-eintracht-braunschweig-100.html",
-      "text": "Der SV Darmstadt 98 klettert so allmählich aus der Abstiegszone der 2. Liga. Gegen Eintracht Braunschweig reichte ein Geistesblitz vom Mittelstürmer zum Sieg.",
+      "text": "Der SV Darmstadt 98 klettert so allmählich aus der Abstiegszone der 2. Liga. Gegen Eintracht Braunschweig reichte ein Geistesblitz des Mittelstürmers zum Sieg.",
       "date": "Sun, 06 Dec 2026 17:05:27 +0100",
       "category": "Sport"
     },
@@ -149,13 +177,6 @@
       "category": "Technik"
     },
     {
-      "title": "Max Verstappen gewinnt Formel-1-Saisonfinale spektakulär",
-      "uri": "https://www.sportschau.de/motorsport/formel1/max-verstappen-gewinnt-formel-1-saisonfinale,rennen-abu-dhabi-108.html",
-      "text": "Dank eines waghalsigen Überholmanövers kurz vor Schluss hat sich Max Verstappen den Sieg beim letzten Rennen dieser langen Formel-1-Saison gesichert.",
-      "date": "Sun, 06 Dec 2026 15:55:31 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
       "text": "Für weitere zwei Jahre stehen Banaszak und Brantner an der Grünen-Spitze. Für das kommende Jahr hat sich die Partei selbstbewusste Ziele gesetzt: die demokratische Mitte erobern und sich breit aufstellen. Doch es gibt einige Hürden. Von Sabine Henkel.",
@@ -189,6 +210,13 @@
       "text": "Das Topduell zwischen dem VfL Wolfsburg und dem 1. FC Magdeburg geriet zu einer Magdeburger Machtdemonstration. Der FCM mit dem überragenden Baris Atik zählt spätestens jetzt zu den ernsthaften Aufstiegskandidaten.",
       "date": "Sun, 06 Dec 2026 15:43:00 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html",
+      "text": "Vor dem Revierderby des FC Schalke 04 gegen Borussia Dortmund ist es zu schweren Ausschreitungen gekommen. Fans der Vereine lieferten sich auf der Haupttribüne wüste Schlägereien.",
+      "date": "Sun, 06 Dec 2026 15:32:00 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Schulze-Marmeling punktet bei Debüt als Münster-Trainer",
@@ -338,9 +366,9 @@
       "category": "Allgemein"
     },
     {
-      "title": "Jetzt live - Odermatt legt beim Riesenslalom die Bestzeit vor",
+      "title": "21 Uhr live - Entscheidung im Riesenslalom",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co791/beaver-creek/ma12539448/liveticker-list",
-      "text": "Nach drei Speed-Rennen sind in Beaver Creek die Techniker gefragt. Aktuell vorn: der Schweizer Marco Odermatt.",
+      "text": "Der Schweizer Marco Odermatt hat beim Riesenslalom in Beaver Creek die Bestzeit aufgestellt und ist im zweiten Lauf der Gejagte. Top: Die fünf DSV-Skirennläufer sind im Finale dabei.",
       "date": "Sun, 06 Dec 2026 09:01:58 +0100",
       "category": "Sport"
     },
@@ -415,17 +443,10 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 19.30 Uhr live - Letzter Havelse vor großer Aufgabe auf dem Tivoli",
+      "title": "Jetzt live - Letzter Havelse vor großer Aufgabe auf dem Tivoli",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242683/alemannia-aachen_tsv-havelse/liveticker",
       "text": "Zum Abschluss des 16. Spieltags in der 3. Liga trifft Alemannia Aachen auf Schlusslicht Havelse.",
       "date": "Sat, 05 Dec 2026 23:35:55 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Hoffenheims Zweite empfängt Saarbrücken",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242707/tsg-hoffenheim-ii_1-fc-saarbruecken/liveticker",
-      "text": "In der 3. Liga ist Saarbrücken bei der Zweitvertretung der TSG Hoffenheim zu Gast. Mit einem Sieg wollen die Saarländer den Anschluss an die Tabellenspitze halten.",
-      "date": "Sat, 05 Dec 2026 23:35:54 +0100",
       "category": "Sport"
     },
     {
@@ -552,7 +573,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html",
       "text": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
       "date": "Sat, 05 Dec 2026 15:08:03 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Glättewarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
@@ -681,16 +702,16 @@
       "category": "Welt"
     },
     {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
@@ -1185,25 +1206,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Die Auslosung für die Qualifikation zur EM 2028",
-      "uri": "https://www.sportschau.de/fussball/die-auslosung-fuer-die-qualifikation-zur-em-2028,livestream-euro28-quali-auslosung-100.html",
-      "text": "Am 6. Dezember werden die Gruppen für die Qualifikation zur Fußball-Europameisterschaft 2028 ausgelost.",
-      "date": "Tue, 01 Dec 2026 10:15:51 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
       "uri": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
       "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
       "date": "Tue, 01 Dec 2026 05:09:12 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Qualifikation zur EM 2028 wird Sonntag ausgelost",
-      "uri": "https://www.sportschau.de/fussball/quali-zur-em-2028-wird-am-6-dezember-ausgelost,em-2028-qualifikation-auslosung-100.html",
-      "text": "Am Sonntag werden die Qualifikationsgruppen für die EM 2028 ausgelost. Für die deutsche Mannschaft wird es eine Ziehung ohne Endergebnis, ihre Gegner stehen erst später fest.",
-      "date": "Mon, 30 Nov 2026 23:15:16 +0100",
-      "category": "Sport"
     },
     {
       "title": "Polens Präsident Nawrocki stoppt Lockerung des Abtreibungsrechts",
