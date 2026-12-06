@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:12:40.397183+00:00",
+  "updated": "2026-12-06T10:13:27.399921+00:00",
   "articles": [
     {
       "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
@@ -21,6 +21,34 @@
       "text": "2. Bundesliga live - alle Spiele am 06.12.2026 um 13:30 Uhr in der Konferenz.",
       "date": "Sun, 06 Dec 2026 13:10:00 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Live hören: VfL Wolfsburg gegen 1. FC Magdeburg - 2. Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/vfl-wolfsburg-gegen-1-fc-magdeburg,audiostream-vfl-wolfsburg-gegen-1-fc-magdeburg-100.html",
+      "text": "14. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 13:30 Uhr. 1. FC Magdeburg spielt in Wolfsburg.",
+      "date": "Sun, 06 Dec 2026 13:10:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Mercedes-Benz und IG Metall einigen sich im Tarifstreit",
+      "uri": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mercedes und die Arbeitnehmerseite einigen sich: Keine Werksschließungen, dafür mehr unbezahlte Arbeitsstunden und Milliardeninvestitionen.",
+      "date": "2026-12-06T11:03:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
+      "uri": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
+      "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
+      "date": "Sun, 06 Dec 2026 10:59:05 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
+      "uri": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
+      "text": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
+      "date": "Sun, 06 Dec 2026 10:56:44 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
@@ -51,7 +79,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "Jetzt live - Nordische Kombination der Männer",
+      "title": "Ab 13.50 Uhr live - Fünf Deutsche mit Podestchancen in Trondheim",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co2516/trondheim/ma12318976/liveticker-list",
       "text": "Heimspiel für die norwegischen Kombinierer in Trondheim! Können Vinzenz Geiger und Julian Schmid die Gastgeber herausfordern?",
       "date": "Sun, 06 Dec 2026 09:30:19 +0100",
@@ -65,7 +93,7 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 10.15 live - Wintersport im ZDF",
+      "title": "Wintersport live im ZDF",
       "uri": "https://www.zdf.de/kurzfassungen/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100#t=livestreams",
       "text": "Wintersport im Livestream - mit Biathlon in Hochfilzen, Langlauf in Trondheim, Skispringen in Wisla.",
       "date": "Sun, 06 Dec 2026 09:19:29 +0100",
@@ -107,7 +135,7 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 10.30 Uhr live - 20km Skiathlon der Männer",
+      "title": "Jetzt live - 20km Skiathlon der Männer",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co751/trondheim/ma12539955/liveticker-list",
       "text": "Der Langlauf-Weltcup gastiert an diesem Wochenende im norwegischen Trondheim. Der Skiathlon der Männer im Liveticker.",
       "date": "Sun, 06 Dec 2026 09:01:09 +0100",
@@ -279,13 +307,6 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga/mainz-stoppt-leipzigs-ballermaenner,spielbericht-rb-leipzig-mainz-05-102.html",
       "text": "Der 1. FSV Mainz 05 hat der zuletzt gefürchteten Offensive von RB Leipzig den Stecker gezogen und feiert einen verdienten Auswärtssieg.",
       "date": "Sat, 05 Dec 2026 17:29:25 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Deutschen Biathleten fehlt diesmal die Frische",
-      "uri": "https://www.sportschau.de/wintersport/biathlon/deutschen-biathleten-fehlt-diesmal-die-frische,biathlon-verfolgung-maenner-126.html",
-      "text": "Nach dem starken Saisonstart fehlte den deutschen Biathleten im Verfolger von Hochfilzen die nötige Frische für ganz vorne.",
-      "date": "Sat, 05 Dec 2026 17:02:19 +0100",
       "category": "Sport"
     },
     {
@@ -478,16 +499,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
+      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
+      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
-      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
+      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
       "date": "2026-12-05T10:00:00+01:00",
       "category": "Technik"
     },
@@ -517,7 +538,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
       "text": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
       "date": "Sat, 05 Dec 2026 08:28:20 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
@@ -552,7 +573,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
       "text": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
       "date": "Sat, 05 Dec 2026 06:31:23 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Smart-TVs: So sammeln die Geräte Daten, so verhindern Sie es | c’t uplink",
@@ -674,16 +695,16 @@
       "category": "Technik"
     },
     {
-      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
@@ -709,13 +730,6 @@
       "category": "Technik"
     },
     {
-      "title": "Aufschub beim CO2-Faktor für PHEV könnte Marken aus Deutschland und China nützen",
-      "uri": "https://www.heise.de/news/Aufschub-beim-CO2-Faktor-fuer-PHEV-koennte-Marken-aus-Deutschland-und-China-nuetzen-11549928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Dass für PHEV ab 80 km E-Reichweite der Utility-Factor bis 2030 gelten soll, könnte vor allem deutschen Premiummarken und chinesischen Autoherstellern nützen.",
-      "date": "2026-12-04T16:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Droht dem Bitcoin jetzt der Crash?",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
       "text": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
@@ -734,7 +748,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
       "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
       "date": "Fri, 04 Dec 2026 15:27:31 +0100",
-      "category": "Welt"
+      "category": "Wirtschaft"
     },
     {
       "title": "EU zahlt Ukraine weitere Hilfsgelder",
@@ -1052,6 +1066,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlA5dzNKdV94ZGFTVDB5eGltZGdXLXNuVkR5d2RscVNSd3lwVU5nQ3AwY01pTGxsOVhyZ3BaTmhpMHdKZXR3Mmp3QWVOQ1B3RXEtSW5DZ1piOTZHQmx4TkVBbTZVRGtOa0xVM3RrM1MtbnNMOVpZN3dXWUUyOGdWeGV2bXJIRWpwY0ZKOU9WLV8wR2pIYU1ibU54Ylludw?oc=5",
+      "text": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge  FuPa ⚽️",
+      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin - FuPa ⚽️",
       "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVJZOG00Q3pkbnpGSG16dGo2bTFlQWNva3JNLUhFRTZhZUFxMEtFQ2ZCV1NELUVYWHg5WWI4NTR4WnYzZllLS2JJN21Ea2s2ZktUR0hMTndubWlsVDlXVEc0WE5qdDFCSG1xbnh6QWI2R25Sc3Z1Y0tFbk5VN0FUVHpVX2ZMakhYdEloUVhLcV9aVlhSZVJUTFl3?oc=5",
       "text": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin  FuPa ⚽️",
@@ -1085,13 +1106,6 @@
       "text": "Remscheid bekommt Ehrenamtsstipendium  Radio RSG",
       "date": "Wed, 02 Dec 2026 15:02:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Berechnung von Wirtschaftsforschern: Spritpreisdeckel sorgt kaum für Entlastung",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/spritpreisdeckel-entlastung-100.html",
-      "text": "Der neue Spritpreisdeckel der Bundesregierung wird die Preise an den Tankstellen wahrscheinlich nur minimal verringern. Das zeigen Berechnungen des Wirtschaftsforschungsinstituts RWI, die dem ARD-Hauptstadtstudio exklusiv vorliegen. Von J. Pentz.",
-      "date": "Wed, 02 Dec 2026 15:36:18 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Paket-Boom: DHL sortiert so viele Pakete am Tag wie noch nie",
@@ -1448,13 +1462,6 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "FC Remscheid 2 zg. (Herren) - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS1Fqcm14UnduN09zU1poSVNVN0RKUUZuT1NEQU4xaTh6TzUtRmJRckFFak9LTk1MZmdKc0RQRVNWYS1nZnQzRi01Z0x4Yl9YWFdqaHRYY3JaUHcyLTdqa0o1bFNfdkJiNHRKS2NSczRidXhpVTlVdURDRFFFTWFoMUlPSnpNMjJ4bUVUQlpVMHZDd2VEUEplUzlENmlXS0ptbm9ubU9YMGZxcGxhVWd2N3ZadVZ0c0VYRE9GWllpbFNMUEw4YzBwZA?oc=5",
-      "text": "FC Remscheid 2 zg. (Herren)  Fussball.de",
-      "date": "Sun, 16 Aug 2026 13:25:42 GMT",
       "category": "Remscheid"
     },
     {
