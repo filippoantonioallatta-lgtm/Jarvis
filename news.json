@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:13:05.403856+00:00",
+  "updated": "2026-12-06T04:22:40.618550+00:00",
   "articles": [
     {
       "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
@@ -42,6 +42,13 @@
       "text": "14. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 13:30 Uhr. Eintracht Braunschweig spielt in Darmstadt.",
       "date": "Sun, 06 Dec 2026 13:10:00 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
+      "uri": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
+      "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
+      "date": "Sun, 06 Dec 2026 04:58:54 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
@@ -485,16 +492,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
@@ -538,7 +545,7 @@
       "uri": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
       "text": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
       "date": "Fri, 04 Dec 2026 21:31:11 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "USA: Trumps Ex-Sicherheitsberater Bolton muss 6 Monate in Haft",
@@ -639,16 +646,16 @@
       "category": "Technik"
     },
     {
-      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
@@ -877,13 +884,6 @@
       "category": "Welt"
     },
     {
-      "title": "Wadephul: Russland hat Beschädigung der Botschaft bewusst in Kauf genommen",
-      "uri": "https://www.tagesschau.de/ausland/europa/wadephul-angriff-botschaft-kiew-100.html",
-      "text": "Dass eine Drohne nahe der deutschen Botschaft in Kiew abgestürzt ist, sei kein Zufall, sagt Außenminister Wadephul. Russland habe die Schäden bewusst in Kauf genommen. Der Kreml weist die Vorwürfe zurück.",
-      "date": "Thu, 03 Dec 2026 20:04:50 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Bundesgericht: Nachweis über Masernimpfung für Schulkinder verpflichtend",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html",
       "text": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
@@ -1050,13 +1050,6 @@
       "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
       "date": "Thu, 03 Dec 2026 07:26:18 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Remscheid-Lennep: Ehemaliges Pflegeheim Haus Lennep verfällt - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2xiQnFaQ3FoN29zSHNKUDNPdEpzSkdnXzRCSkJrTHZidlZFb0hxejUzckZ0ekVUQ2MxbXl5MFJjNTZCZjJXVWJicnR4Vkc1ek52WjFmZDRRVUNuTXIzZ0llM0NlQ1VHTExIWjJtVGI1ZU5BM2xRUmFxRjZtM3FPcTB3cXJjZzlpRnlRVVphOGI0Y1Z2YWtqN2M0aG9OYjBhZExiM0FBT3lZend4SFlLaHJnSDFfRXJMaVJFWkJVZ1BMaEF5T3Iyb9IB5AFBVV95cUxQak9qRTN4RUZVblo2ZjNBZnhzTExDTGx3b2dwc3JOYXpYRFJNQVN1V0syN3Atb1owVVJXQzNfQ1U1Z1hWWDI0Qy1NdC1BR2RoUUtPY2hqZlFaWUU0Sm9zN1o0aW1vV2VvNkFVSmJPUkpzZTZjUV9EeGM4Q3BXRmx2aEhLLU84YlhKQlZRZFpRYnZjMEtqWUFON0lJNzZ6NkdWUk96bUNOWGYxMVNESEZYYkNwRmFWUUxuSGFDdXkyQlloWjBqemhHM3gzNXZvbWtHSFN1d25KdTNseDdNemExR1FpN1g?oc=5",
-      "text": "Remscheid-Lennep: Ehemaliges Pflegeheim Haus Lennep verfällt  RGA",
-      "date": "Thu, 03 Dec 2026 05:05:47 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Was Anleger von Warren Buffett lernen können",
@@ -1455,6 +1448,13 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "FC Remscheid 2 zg. (Herren) - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS1Fqcm14UnduN09zU1poSVNVN0RKUUZuT1NEQU4xaTh6TzUtRmJRckFFak9LTk1MZmdKc0RQRVNWYS1nZnQzRi01Z0x4Yl9YWFdqaHRYY3JaUHcyLTdqa0o1bFNfdkJiNHRKS2NSczRidXhpVTlVdURDRFFFTWFoMUlPSnpNMjJ4bUVUQlpVMHZDd2VEUEplUzlENmlXS0ptbm9ubU9YMGZxcGxhVWd2N3ZadVZ0c0VYRE9GWllpbFNMUEw4YzBwZA?oc=5",
+      "text": "FC Remscheid 2 zg. (Herren)  Fussball.de",
+      "date": "Sun, 16 Aug 2026 13:25:42 GMT",
       "category": "Remscheid"
     },
     {
