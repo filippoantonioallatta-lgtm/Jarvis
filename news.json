@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:12:01.463656+00:00",
+  "updated": "2026-12-06T12:06:09.872986+00:00",
   "articles": [
     {
       "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
@@ -44,10 +44,38 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Podium rückt für DSV-Staffel in weite Ferne",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co4243/hochfilzen/ma11978420/liveticker-list",
-      "text": "Die deutsche Biathlon-Staffel mit Marlene Fichtner, Vanessa Voigt, Julia Tannheimer und Janina Hettich-Walz hat mittlerweile großen Rückstand auf Frankreich, Norwegen und Schweden.",
-      "date": "Sun, 06 Dec 2026 12:08:17 +0100",
+      "title": "Zu viele Nachlader - DSV-Frauen hoffen nur kurz",
+      "uri": "https://www.sportschau.de/wintersport/biathlon/zu-viele-nachlader-dsv-frauen-hoffen-nur-kurz,staffel-frauen-hochfilzen-104.html",
+      "text": "Die deutschen Biathletinnen sind in der ersten Staffel des Winters lange hinterhergelaufen. Die kleine Podiums-Hoffnung am Ende erfüllte sich nicht.",
+      "date": "Sun, 06 Dec 2026 13:02:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
+      "uri": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
+      "text": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um? Von A. Osius.",
+      "date": "Sun, 06 Dec 2026 13:00:40 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+      "uri": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+      "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
+      "date": "Sun, 06 Dec 2026 12:57:09 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Langlauf: Moch abgeschlagen bei Kläbos Rekordsieg",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sun, 06 Dec 2026 12:38:41 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - 20km Skiathlon der Frauen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co764/trondheim/ma12539967/liveticker-list",
+      "text": "Der Langlauf-Weltcup gastiert an diesem Wochenende im norwegischen Trondheim. Der Skiathlon der Frauen im Liveticker.",
+      "date": "Sun, 06 Dec 2026 12:29:35 +0100",
       "category": "Sport"
     },
     {
@@ -72,13 +100,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Israel meldet Tötung von Militärchef der Hamas im Gazastreifen",
-      "uri": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-      "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär offenbar auch Nafez Sabih getötet. Der Angriff passierte in Gaza-Stadt.",
-      "date": "Sun, 06 Dec 2026 11:38:47 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "China gelingt erstmals Probenentnahme von Asteroiden",
       "uri": "https://www.heise.de/news/China-gelingt-erstmals-Probenentnahme-von-Asteroiden-11550892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "China hat mit seiner Raumsonde „Tianwen-2“ erstmals erfolgreich Material von einem Asteroiden eingesammelt.",
@@ -91,13 +112,6 @@
       "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
       "date": "Sun, 06 Dec 2026 11:27:41 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Kombinierer Schmid in Trondheim auf Podestkurs",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 06 Dec 2026 11:14:56 +0100",
-      "category": "Sport"
     },
     {
       "title": "Mercedes-Benz sichert Standorte durch Kompromiss mit Beschäftigten",
@@ -188,13 +202,6 @@
       "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co4244/hochfilzen/ma11978423/liveticker-list",
       "text": "Zum Abschluss des Weltcups in Hochfilzen wird der Sieger im Staffelrennen der Männer gesucht. Das DSV-Quartett peilt ein Podiumsplatz an, reicht es sogar für mehr?",
       "date": "Sun, 06 Dec 2026 09:01:38 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 12.30 Uhr live - 20km Skiathlon der Frauen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co764/trondheim/ma12539967/liveticker-list",
-      "text": "Der Langlauf-Weltcup gastiert an diesem Wochenende im norwegischen Trondheim. Der Skiathlon der Frauen im Liveticker.",
-      "date": "Sun, 06 Dec 2026 09:01:29 +0100",
       "category": "Sport"
     },
     {
@@ -426,7 +433,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html",
       "text": "Es sollte ein Tag der Trauer sein - für die vielen zivilen Toten in der vergangenen Woche. Doch Russland griff am Abend und in der Nacht wieder die Ukraine an. Mindestens vier Menschen starben. Aus der EU kommt scharfe Kritik.",
       "date": "Sat, 05 Dec 2026 15:49:53 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Bochum schafft mit Sieg in Nürnberg Anschluss nach oben",
@@ -667,13 +674,6 @@
       "category": "Welt"
     },
     {
-      "title": "In Norwegen sorgt die Besetzung des Nobelpreiskomitees für Streit",
-      "uri": "https://www.tagesschau.de/ausland/nobelpreis-norwegen-streit-100.html",
-      "text": "Kommende Woche wird in Oslo der Friedensnobelpreis verliehen. Diesmal kam im Vorfeld Streit auf. Der Vorwurf: Das Nobelpreiskomitee sei politisch beeinflusst. Sogar US-Präsident Trump hat sich in die Debatte eingeschaltet. Von Annette Leiterer.",
-      "date": "Fri, 04 Dec 2026 18:30:13 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
       "text": "Nach dem \"PiSA-Schock\" vor 25 Jahren verbesserte sich das deutsche Bildungssystem deutlich. Doch seit einigen Jahren werden die Leistungen wieder schlechter. Wie gelingt eine nachhaltige Trendumkehr? Von Anja Braun.",
@@ -730,16 +730,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
+      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
+      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Wie findet man das beste lokale KI-Modell? | c't 3003",
-      "uri": "https://www.heise.de/news/Wie-findet-man-das-beste-lokale-KI-Modell-c-t-3003-11550142.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Immer mehr (lokale) Modelle, immer weniger Überblick: GiraffeBench 1.0 von c’t 3003 hilft bei der schnellen Qualitätseinschätzung.",
+      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
+      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
       "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
