@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T06:43:56.679196+00:00",
+  "updated": "2026-12-06T08:01:54.309477+00:00",
   "articles": [
     {
       "title": "Live hören: SV 07 Elversberg gegen VfB Stuttgart - Bundesliga",
@@ -42,6 +42,27 @@
       "text": "14. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 13:30 Uhr. Eintracht Braunschweig spielt in Darmstadt.",
       "date": "Sun, 06 Dec 2026 13:10:00 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
+      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
+      "text": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
+      "date": "Sun, 06 Dec 2026 08:17:02 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
+      "uri": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
+      "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B. Weber.",
+      "date": "Sun, 06 Dec 2026 08:11:31 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte",
+      "uri": "https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Emacs feiert seinen 50. Geburtstag und wird noch immer weiterentwickelt. Ein Rückblick auf die Geschichte des legendären Texteditors.",
+      "date": "2026-12-06T08:08:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
@@ -156,13 +177,6 @@
       "category": "Sport"
     },
     {
-      "title": "Österreicher Haaser rast zum Premieren-Sieg",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/oesterreicher-haaser-rast-zum-premieren-sieg,super-g-beaver-creek-maenner-100.html",
-      "text": "Marco Odermatt hatte es sich schon wieder in der Leaders Box gemütlich gemacht und auf seinen nächsten Weltcup-Sieg geschielt, da kam Raphael Haaser.",
-      "date": "Sat, 05 Dec 2026 20:22:51 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Top 10: Bestes Mittelklasse-Smartphone im Test – Xiaomi vor Honor und Motorola",
       "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-bestes-mittelklasse-smartphone-im-test-xiaomi-vor-honor-und-motorola/z2jyxsr?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Ein Flaggschiff ist zu teuer? Wir zeigen die besten Mittelklasse-Smartphones mit guter Kamera für 400 bis 700 Euro – von Samsung, Xiaomi, Motorola und Co.",
@@ -266,6 +280,13 @@
       "text": "Bund und Länder verzahnen ihre Drohnenabwehr mit Anlagenbetreibern. Die Innenminister mahnen mehr Tempo beim Kritis-Dachgesetz und Tech-Unabhängigkeit an.",
       "date": "2026-12-05T16:30:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Geht die Erfolgsgeschichte der Biathleten in Hochfilzen weiter und springen die DSV-Ski-Adler in Wisla aus der Krise? Hier gibt es den Überblick über alle Events.",
+      "date": "Sat, 05 Dec 2026 16:27:57 +0100",
+      "category": "Sport"
     },
     {
       "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
@@ -492,16 +513,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
@@ -527,18 +548,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Zweifel an Russlands Informationen nach Vorfall in Atomforschungsanlage",
-      "uri": "https://www.tagesschau.de/ausland/asien/russland-sarow-zwischenfall-100.html",
-      "text": "Russland versichert: Der Vorfall im Atom-Institut Sarow stelle absolut keine Gefahr dar. Überprüfen lässt sich das alles nicht. Ein russischer Forscher und Aktivist hält Misstrauen für angebracht - in mehrfacher Hinsicht. Von B. Blaschke.",
-      "date": "Sat, 05 Dec 2026 00:04:32 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html",
       "text": "Die Todesstrafe gegen den Fort-Hood-Attentäter Hasan darf vollstreckt werden. Der Supreme Court wies Hasans Bitte um Aufschub seiner Exekution ab. Er soll heute von US-Soldaten erschossen werden.",
       "date": "Fri, 04 Dec 2026 21:51:52 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
@@ -716,13 +730,6 @@
       "category": "Technik"
     },
     {
-      "title": "Speicherkrise: Smartphones und PCs werden 2027 laut IDC noch teurer",
-      "uri": "https://www.heise.de/news/Speicherkrise-Smartphones-und-PCs-werden-2027-laut-IDC-noch-teurer-11549946.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Speicherkrise soll den PC- und Smartphonemarkt auch im nächsten Jahr fest im Griff haben. IDC prognostiziert zweistellige Rückgänge und höhere Preise.",
-      "date": "2026-12-04T15:15:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "EU zahlt Ukraine weitere Hilfsgelder",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-eu-hilfen-iris-t-raketen-100.html",
       "text": "Die Ukraine kann bei der Verteidigung gegen Russland weiter auf Unterstützung aus Europa setzen. Neben Geld aus der EU kommen aus Deutschland neue Abwehrraketen. Präsident Selenskyj kritisiert jedoch ausbleibende Waffenlieferungen.",
@@ -819,6 +826,13 @@
       "text": "Mehrere Länder sahen ihn als Wahlsieger von 2024: Edmundo González Urrutia. Doch statt des Amtes als Staatspräsident Venezuelas drohte ihm Gefängnis. Nun ist er nach zwei Jahren im spanischen Exil zurückgekehrt.",
       "date": "Fri, 04 Dec 2026 08:49:50 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Flohmarkt in Remscheid: Flohmarkt Vohwinkeler Straße 121 am Wochenende - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOFJ5OElQSEJOQXZnYVpZbHA5OEJoZGdvYlFaUDlTRXMzZTltN3VsT2xWVzl5UUFoNmpCdmlZSU03QkxIeU1QRTM0OUtzOTBrS3RyQUEtUEhtbXFkU0ZIVHBYbGk2UmtuSk4zQmRKWk9VNFU1MV8za1g1MVBnSXh3ajVTWUVEc19yRUlXV3FrcU9rekFhXzJGa2EtZlVscFVrSkpjcW1MTThYTkpaQVJhbWU4VzFOQ3JNSlAtSw?oc=5",
+      "text": "Flohmarkt in Remscheid: Flohmarkt Vohwinkeler Straße 121 am Wochenende  News.de",
+      "date": "Fri, 04 Dec 2026 07:12:02 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Serbiens Ex-Präsident Vucic ruft zu Wahlboykott auf",
@@ -1122,13 +1136,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Haushalte haben 2025 mehr Heizenergie verbraucht",
-      "uri": "https://www.tagesschau.de/wirtschaft/energie/heizen-heizkosten-waermemonitor-100.html",
-      "text": "Der kältere Winter hat die Heizkosten und den Energieverbrauch im vergangenen Jahr steigen lassen. Für viele Menschen in Deutschland ist das Heizen ein finanzielles Problem.",
-      "date": "Wed, 02 Dec 2026 10:10:28 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
       "uri": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html",
       "text": "KI-Agenten lösen mittlerweile schwierigste mathematische Probleme und stellen damit die Mathematikwelt vor eine grundsätzliche Frage: Werden Mathematikerinnen und Mathematiker bald überflüssig? Von Pascal Kiss.",
@@ -1379,13 +1386,6 @@
       "text": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft. Doch ihr schneller Rausch kann lebensbedrohlich sein. Von Jenny Witt.",
       "date": "Sun, 15 Nov 2026 05:11:26 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Der SC Germania Reusrath ist zu Gast beim FC Remscheid - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQU0dJRjZ1dk9vU2M5djl0aUwwSFNMM0dmMEJBUUZXdElRNExaQ0VTUXdLb1ZEWmJZa0lPVlNRR0NndUV6anJSdlJkWWFvNzM5TVprc1k1WmJCVUpmMG1EX21tWGgtYWZiR094UUU1aGh2QzgzQkVUZ2pYWHp2Y09GMzY5emRGbzR6XzhOdGpRbFFXQQ?oc=5",
-      "text": "Der SC Germania Reusrath ist zu Gast beim FC Remscheid  FuPa ⚽️",
-      "date": "Sat, 14 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Start der Saisonvorbereitung für den Amboss Remscheid - rs1.tv",
