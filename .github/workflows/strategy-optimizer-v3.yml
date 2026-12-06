@@ -13,7 +13,7 @@ concurrency:
 jobs:
   optimizer:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
 
     steps:
       - name: Erweiterte Strategien testen
@@ -26,7 +26,9 @@ jobs:
           python3 - <<'PY'
           import os
           import json
+          import time
           import urllib.request
+          import urllib.error
           import itertools
           import uuid
           from datetime import datetime, timezone
@@ -58,27 +60,78 @@ jobs:
                   },
                   method="POST"
               )
-              with urllib.request.urlopen(req, timeout=60) as response:
-                  data = json.load(response)
+
+              for attempt in range(7):
+                  time.sleep(2)
+
+                  try:
+                      with urllib.request.urlopen(req, timeout=60) as response:
+                          data = json.load(response)
+                      break
+
+                  except urllib.error.HTTPError as error:
+                      body = error.read().decode(
+                          "utf-8", errors="replace"
+                      )
+
+                      if error.code != 429:
+                          raise RuntimeError(
+                              f"HTTP {error.code}: {body}"
+                          ) from error
+
+                      print("Cloudflare 429:", body, flush=True)
+
+                      if "daily row" in body.lower():
+                          raise RuntimeError(
+                              "D1 Tageslimit erreicht: " + body
+                          )
+
+                      if attempt == 6:
+                          raise RuntimeError(
+                              "API-Limit weiterhin aktiv"
+                          ) from error
+
+                      delay = min(300, 30 * (2 ** attempt))
+
+                      try:
+                          retry_after = int(
+                              error.headers.get("Retry-After", "0")
+                          )
+                          delay = max(delay, retry_after)
+                      except ValueError:
+                          pass
+
+                      print(
+                          f"API-Limit: Wiederholung in {delay} Sekunden",
+                          flush=True
+                      )
+                      time.sleep(delay + 1)
+
               if not data.get("success"):
                   raise RuntimeError(str(data.get("errors")))
+
               result = data["result"][0]
+
               if not result.get("success"):
                   raise RuntimeError(str(result))
+
               return result.get("results", [])
 
           def ema(values, period):
               output = [values[0]]
               alpha = 2 / (period + 1)
+
               for value in values[1:]:
                   output.append(
-                      alpha * value + (1 - alpha) * output[-1]
+                      alpha * value + (1-alpha) * output[-1]
                   )
+
               return output
 
           def signals(rows, strategy, variant):
               closes = [float(r["close"]) for r in rows]
               volumes = [float(r["volume"]) for r in rows]
+              highs = [float(r["high"]) for r in rows]
 
               fast, slow = [
                   (7, 25), (9, 21), (12, 26), (15, 45)
@@ -86,15 +139,19 @@ jobs:
 
               a = ema(closes, fast)
               b = ema(closes, slow)
-              macd = [x - y for x, y in zip(a, b)]
+              macd = [x-y for x, y in zip(a, b)]
               signal = ema(macd, 9)
 
               buys = [False] * len(rows)
               sells = [False] * len(rows)
 
               for i in range(WARMUP, len(rows)):
+
                   if strategy == "EMA":
-                      buys[i] = a[i] > b[i] and a[i-1] <= b[i-1]
+                      buys[i] = (
+                          a[i] > b[i]
+                          and a[i-1] <= b[i-1]
+                      )
                       sells[i] = a[i] < b[i]
 
                   elif strategy == "MACD":
@@ -106,11 +163,9 @@ jobs:
                       sells[i] = macd[i] < signal[i]
 
                   elif strategy == "VolumeBreakout":
-                      high = max(
-                          float(r["high"])
-                          for r in rows[i-slow:i]
-                      )
+                      high = max(highs[i-slow:i])
                       volume = sum(volumes[i-slow:i]) / slow
+
                       buys[i] = (
                           closes[i] > high
                           and volumes[i] > volume * 1.5
@@ -132,29 +187,43 @@ jobs:
 
               def close_position(price):
                   nonlocal cash, quantity, trades, wins
-                  proceeds = quantity * price * (1-SLIP) * (1-FEE)
+
+                  proceeds = (
+                      quantity * price * (1-SLIP) * (1-FEE)
+                  )
+
                   cash += proceeds
                   trades += 1
+
                   if proceeds > cost:
                       wins += 1
+
                   quantity = 0
 
-              for i in range(max(begin, WARMUP + 1), end):
+              for i in range(max(begin, WARMUP+1), end):
                   price = float(rows[i]["open"])
                   previous = float(rows[i-1]["close"])
 
                   if quantity:
                       change = previous / entry - 1
-                      if sells[i-1] or change <= -stop or change >= take:
+
+                      if (
+                          sells[i-1]
+                          or change <= -stop
+                          or change >= take
+                      ):
                           close_position(price)
 
                   elif buys[i-1] and cash >= ORDER:
-                      entry = price * (1 + SLIP)
+                      entry = price * (1+SLIP)
                       cost = ORDER
                       quantity = ORDER * (1-FEE) / entry
                       cash -= ORDER
 
-                  equity = cash + quantity * price * (1-SLIP) * (1-FEE)
+                  equity = (
+                      cash + quantity * price * (1-SLIP) * (1-FEE)
+                  )
+
                   peak = max(peak, equity)
                   drawdown = max(drawdown, (peak-equity)/peak)
 
@@ -188,9 +257,16 @@ jobs:
           if not markets:
               raise RuntimeError("Keine Marktdaten gefunden")
 
+          print("Gefundene Maerkte:", len(markets), flush=True)
+
           for market in markets:
               pair = market["pair"]
               timeframe = market["timeframe"]
+
+              print(
+                  "Verarbeite:", pair, timeframe,
+                  flush=True
+              )
 
               rows = []
 
@@ -219,12 +295,15 @@ jobs:
 
               for strategy in ["EMA", "MACD", "VolumeBreakout"]:
                   for variant in range(4):
-                      buys, sells = signals(rows, strategy, variant)
+                      buys, sells = signals(
+                          rows, strategy, variant
+                      )
 
                       for stop, take in itertools.product(
                           [0.01, 0.015, 0.02, 0.03],
                           [0.015, 0.02, 0.03, 0.04, 0.05, 0.06]
                       ):
+
                           training = backtest(
                               rows, buys, sells,
                               WARMUP, split, stop, take
@@ -282,7 +361,7 @@ jobs:
               }
 
               query("""
-                  INSERT INTO kraken_optimizer_multi_v3
+                  INSERT OR IGNORE INTO kraken_optimizer_multi_v3
                   (id, pair, created_at, result)
                   VALUES (?, ?, ?, ?)
               """, [
@@ -292,7 +371,7 @@ jobs:
                   json.dumps(report)
               ])
 
-              print(json.dumps(report, indent=2))
+              print(json.dumps(report, indent=2), flush=True)
 
           print("JARVIS OPTIMIERUNG ABGESCHLOSSEN")
           PY
