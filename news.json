@@ -1,39 +1,95 @@
 {
-  "updated": "2026-12-06T14:31:43.938239+00:00",
+  "updated": "2026-12-06T15:30:23.381204+00:00",
   "articles": [
     {
-      "title": "Jetzt live - Revierderby: BVB zu Gast auf Schalke",
+      "title": "Smits Treffer reicht - Darmstadt schlägt Braunschweig",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/smits-treffer-reicht-darmstadt-schlaegt-braunschweig,spielbericht-sv-darmstadt-eintracht-braunschweig-100.html",
+      "text": "Der SV Darmstadt 98 klettert so allmählich aus der Abstiegszone der 2. Liga. Gegen Eintracht Braunschweig reichte ein Geistesblitz vom Mittelstürmer zum Sieg.",
+      "date": "Sun, 06 Dec 2026 16:29:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Schalke kämpft, aber der BVB dominiert",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12193588/fc-schalke-04_borussia-dortmund/liveticker",
-      "text": "Zeit für das erste Revierderby seit mehr als drei Jahren! Nach der 1:8-Klatsche in Paderborn muss Schalke gegen den BVB eine Reaktion zeigen. Endspiel für Trainer Miron Muslic?",
-      "date": "Sun, 06 Dec 2026 15:27:33 +0100",
+      "text": "Zeit für das erste Revierderby seit mehr als drei Jahren! Nach der 1:8-Klatsche in Paderborn muss Schalke gegen den BVB eine Reaktion zeigen. Der BVB will wieder an die Tabellenspitze.",
+      "date": "Sun, 06 Dec 2026 16:17:25 +0100",
       "category": "Sport"
     },
     {
       "title": "St. Pauli dreht Partie gegen Heidenheim",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/st-pauli-dreht-partie-gegen-heidenheim,spielbericht-st-pauli-heidenheim-106.html",
-      "text": "Der FC St. Pauli hat gegen den 1. FC Heidenheim einen Rückstand gedreht und sich damit für eine ganz starke zweite Halbzeit belohnt.",
-      "date": "Sun, 06 Dec 2026 15:24:05 +0100",
+      "text": "Der FC St. Pauli hat gegen den 1. FC Heidenheim in der 2. Fußball-Bundesliga einen Rückstand gedreht und sich damit für eine ganz starke zweite Halbzeit belohnt.",
+      "date": "Sun, 06 Dec 2026 16:14:17 +0100",
       "category": "Sport"
     },
     {
-      "title": "Smits trifft für Darmstadt 98 - Eintracht Braunschweig am Böllenfalltor geschlagen",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/smits-treffer-reicht-darmstadt-schlaegt-braunschweig,spielbericht-sv-darmstadt-eintracht-braunschweig-100.html",
-      "text": "Der SV Darmstadt 98 klettert so allmählich aus der Abstiegszone der 2. Liga. Gegen Eintracht Braunschweig reichte ein Geistesblitz vom Mittelstürmer zum Sieg.",
-      "date": "Sun, 06 Dec 2026 15:22:28 +0100",
+      "title": "Jetzt live - Real zu Gast in Bilbao",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188212/athletic-club_real-madrid/liveticker",
+      "text": "Der Tabellenzweite Real Madrid ist in La Liga zu Gast bei Athletic Bilbao.",
+      "date": "Sun, 06 Dec 2026 16:08:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Top 7: Der beste Hemdenbügler im Test – nie wieder von Hand bügeln",
+      "uri": "https://www.heise.de/bestenlisten/testsieger/top-7-der-beste-hemdenbuegler-im-test-nie-wieder-von-hand-buegeln/f3wvxj6?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Hemdenbügler ersparen Bügelbrett und heißes Eisen. Wir haben sieben Bügelpuppen von 45 bis 140 Euro getestet, das günstigste Modell ist besser als manch teures.",
+      "date": "2026-12-06T16:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Max Verstappen gewinnt Formel-1-Saisonfinale",
+      "uri": "https://www.sportschau.de/motorsport/formel1/max-verstappen-gewinnt-formel-1-saisonfinale,rennen-abu-dhabi-108.html",
+      "text": "Dank eines Überholmanövers kurz vor Schluss hat sich Max Verstappen den Sieg beim letzten Rennen dieser langen Formel-1-Saison gesichert.",
+      "date": "Sun, 06 Dec 2026 15:55:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
+      "text": "Für weitere zwei Jahre stehen Banaszak und Brantner an der Grünen-Spitze. Für das kommende Jahr hat sich die Partei selbstbewusste Ziele gesetzt: die demokratische Mitte erobern und sich breit aufstellen. Doch es gibt einige Hürden. Von Sabine Henkel.",
+      "date": "Sun, 06 Dec 2026 15:51:45 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
+      "text": "Wie hält es das BSW mit der AfD? Diese Frage spaltet die Partei. Nun sind weitere hochrangige Mitglieder ausgetreten. Sie sehen unter der Parteigründerin Wagenknecht eine politische Verschiebung nach rechts.",
+      "date": "Sun, 06 Dec 2026 15:50:07 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Helm-Verstoß: Skispringer Prevc disqualifiziert und gesperrt",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sun, 06 Dec 2026 15:47:48 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Deutsche Männer-Staffel auch nur auf Rang vier",
+      "uri": "https://www.sportschau.de/wintersport/biathlon/deutsche-maenner-staffel-auch-nur-auf-rang-vier,staffel-maenner-hochfilzen-102.html",
+      "text": "Lange Zeit haben die deutschen Biathleten in der Staffel auf Podestkurs gelegen, mussten aber mit dem Schlussläufer abreißen lassen.",
+      "date": "Sun, 06 Dec 2026 15:46:37 +0100",
       "category": "Sport"
     },
     {
       "title": "Atik überragt: Magdeburg wirbelt Wolfsburg auseinander",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-wirbelt-wolfsburg-auseinander,spielbericht-vfl-wolfsburg-magdeburg-100.html",
       "text": "Das Topduell zwischen dem VfL Wolfsburg und dem 1. FC Magdeburg geriet zu einer Magdeburger Machtdemonstration. Der FCM mit dem überragenden Baris Atik zählt spätestens jetzt zu den ernsthaften Aufstiegskandidaten.",
-      "date": "Sun, 06 Dec 2026 15:22:04 +0100",
+      "date": "Sun, 06 Dec 2026 15:43:00 +0100",
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Nachlader kosten DSV-Männern wohl das Podest",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co4244/hochfilzen/ma11978423/liveticker-list",
-      "text": "Deutschlands Schlussläufer Philipp Horn hat zwei Nachlader im Stehen gebraucht und ist damit vom zweiten Platz nach hinten durchgereicht worden. Kann er nochmal Plätze gutmachen?",
-      "date": "Sun, 06 Dec 2026 15:21:46 +0100",
+      "title": "Jetzt live - Skispringen der Männer in Wisla",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co2291/wisla/ma12106954/liveticker-list",
+      "text": "Zum Abschluss des Weltcup-Wochenendes in Wisla geht es für die DSV-Adler erneut um wertvolle Punkte. Machen Philipp Raimund und Co. einen Schritt nach vorn?",
+      "date": "Sun, 06 Dec 2026 15:36:24 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Schulze-Marmeling punktet bei Debüt als Münster-Trainer",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-schulze-marmeling-punktet-bei-debuet-als-muenster-trainer-100.html",
+      "text": "Gelungener Einstand für Schulze-Marmeling: Münster holt bei Ex-Coach Hildmann in Regensburg ein verdientes Remis.",
+      "date": "Sun, 06 Dec 2026 15:26:00 +0100",
       "category": "Sport"
     },
     {
@@ -49,13 +105,6 @@
       "text": "Glühwein, Nikolaus und Handgemachtes: So schön war der 30. Hastener Weihnachtstreff  RGA",
       "date": "Sun, 06 Dec 2026 14:13:17 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Nolte dominiert im Zweierbob, Fiebig feiert Podestplatz für USA",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 06 Dec 2026 14:56:42 +0100",
-      "category": "Sport"
     },
     {
       "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
@@ -93,20 +142,6 @@
       "category": "Technik"
     },
     {
-      "title": "Jetzt live - Saisonabschluss der Formel 1 in Abu Dhabi",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/motorsport/formel-1/co948/grosser-preis-von-abu-dhabi/ma11135892/liveticker-list",
-      "text": "In der Formel 1 steht mit dem Großen Preis von Abu Dhabi das letzte Rennen an. Isack Hadjar ließ seine Konkurrenten beim Qualifying überraschend hinter sich.",
-      "date": "Sun, 06 Dec 2026 13:55:07 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Krisenduell zwischen Regensburg und Münster",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242695/jahn-regensburg_preussen-muenster/liveticker",
-      "text": "In der 3. Liga ist Preußen Münster bei Jahn Regensburg zu Gast. Für beide Teams geht es um wichtige Punkte im Abstiegskampf.",
-      "date": "Sun, 06 Dec 2026 13:54:53 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Tankstelle für Kultur: Remscheider Theater erobert das Einkaufszentrum - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemVNY0psM2JpV3NKdEIzZVJldUtGbUV5MzJ3VW9FZ0NwZl9BUnBmZkkzallOaFJjbkIzYUp6dUs0TWYwUEQ5bUIzaDVaMHh3blJNdDhneFlqYlZkWEY1WXRGZWxVSUtySzVxaWZVd0E5TzBnbERRRC1YSlloaFVEbDVCaWFuV2g0R0d4ZTQ5LW16U3hCTVI1cUdubkRkeWJhdV9WTElXMml0SG5lX3pJQUJmQXJ5Y3pPTFFJQTdfUFhBVjhQTFBpdVNqbGdyRUdNY1lyY0pn0gHyAUFVX3lxTE83bGdhYmU1Rzd4UkVjaVlSbXYzT0xLaHhjZFBsLVpGRk9CS1d4S3ZINmhmNXM2Smo0dlVkVDgyaE5xS19CN19UaXNxTE13TEtoRHhacG5EcXIzTUstNTlWaVZzdHNTUksyaGVab2Z1cjZuRUMzQnpHcFVvcWR1ZjVXQTlaXzFUZnYwNnlnbVlESWJ1RTdKZm1iLS1zWVNvUlJFX2NYREpTdEFFOUt5NzBkeFU5bWVfeVdHa2hHd2JaU0l2dldSNW5hQVRQX0Y2THhLNllKcDdsNVpfMU1TdkczaVpzVW5lNTJsVGQxUjZOTTlR?oc=5",
       "text": "Tankstelle für Kultur: Remscheider Theater erobert das Einkaufszentrum  RGA",
@@ -118,41 +153,6 @@
       "uri": "https://www.sportschau.de/wintersport/langlauf/naechster-starker-carl-auftritt-bei-schwedischem-doppelsieg,langlaufen-skiathlon-frauen-trondheim-100.html",
       "text": "Victoria Carl hat im Skiathlon in Trondheim den nächsten starken Auftritt hingelegt und das Podium knapp verpasst. Schweden feierte einen Doppelsieg.",
       "date": "Sun, 06 Dec 2026 13:51:21 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Warnung vor leichtem Frost für die Stadt Düsseldorf, die Stadt Mönchengladbach und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUs1MHhOdmVVSGJhdEdSYXIzSm1FWkluWV9zTzlQZXVpc0dJckwxUWhtNmJISTVicndKcFNjYm5TRnI2WFhDeUwzMDEzRHp6VUhfVFpWQWFjMVFlRUhqbHlyN2ljMkFsb0VUMkgtTkdTeUJZWXFtVW9NRmhoXzM4TWY5emxjbWZvVVZvdGoxOHdWcWlxUlcycjhYRkRISEs2RG9acE5oaUU0ZkhsSTFOajR4NVdmWEVsZUprTTZHanY5YlRlTE9EYktwVDNhMk0?oc=5",
-      "text": "Warnung vor leichtem Frost für die Stadt Düsseldorf, die Stadt Mönchengladbach und weitere Gebiete  tixio - Nachrichten",
-      "date": "Sun, 06 Dec 2026 12:17:28 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Live hören: Die Konferenz - 14. Spieltag | Fußball 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/14-spieltag-die-konferenz,audiostream-14-spieltag-die-konferenz-138.html",
-      "text": "2. Bundesliga live - alle Spiele am 06.12.2026 um 13:30 Uhr in der Konferenz.",
-      "date": "Sun, 06 Dec 2026 13:10:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: VfL Wolfsburg gegen 1. FC Magdeburg - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/vfl-wolfsburg-gegen-1-fc-magdeburg,audiostream-vfl-wolfsburg-gegen-1-fc-magdeburg-100.html",
-      "text": "14. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 13:30 Uhr. 1. FC Magdeburg spielt in Wolfsburg.",
-      "date": "Sun, 06 Dec 2026 13:10:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: FC St. Pauli gegen 1. FC Heidenheim 1846 - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/fc-st-pauli-gegen-1-fc-heidenheim-1846,audiostream-fc-st-pauli-gegen-1-fc-heidenheim-1846-106.html",
-      "text": "14. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 13:30 Uhr. 1. FC Heidenheim 1846 spielt in Hamburg.",
-      "date": "Sun, 06 Dec 2026 13:10:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: SV Darmstadt 98 gegen Eintracht Braunschweig - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/sv-darmstadt-98-gegen-eintracht-braunschweig,audiostream-sv-darmstadt-98-gegen-eintracht-braunschweig-106.html",
-      "text": "14. Spieltag: Anpfiff des Spiels ist am 06.12.2026 um 13:30 Uhr. Eintracht Braunschweig spielt in Darmstadt.",
-      "date": "Sun, 06 Dec 2026 13:10:00 +0100",
       "category": "Sport"
     },
     {
@@ -268,13 +268,6 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 15.40 Uhr live - Skispringen der Männer in Wisla",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co2291/wisla/ma12106954/liveticker-list",
-      "text": "Zum Abschluss des Weltcup-Wochenendes in Wisla geht es für die DSV-Adler erneut um wertvolle Punkte. Machen Philipp Raimund und Co. einen Schritt nach vorn?",
-      "date": "Sun, 06 Dec 2026 09:01:48 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
       "text": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
@@ -331,6 +324,13 @@
       "category": "Sport"
     },
     {
+      "title": "Ab 18 Uhr live - Zweites Gruppenspiel der DHB-Frauen gegen Serbien",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000296/deutschland_serbien/liveticker",
+      "text": "Der nächste EM-Gegner der deutschen Handballerinnen heißt Serbien. Gegen Schweden konnten die DHB-Frauen bereits zwei Punkte einfahren.",
+      "date": "Sat, 05 Dec 2026 23:49:41 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Hannovers Keeper Weinkauf sorgt für irres Finale gegen Hertha",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/hannovers-keeper-weinkauf-sorgt-fuer-irres-finale-gegen-hertha,spielbericht-hannover-96-hertha-bsc-100.html",
       "text": "Hertha BSC schien bei Hannover 96 lange auf den nächsten Sieg zuzusteuern, doch in der irren Schlussphase kamen die 96er stark zurück und feierten am Ende ihren Keeper.",
@@ -342,6 +342,27 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga2/hannovers-leo-weinkauf-ist-noch-nicht-in-meinem-kopf-angekommen,int-hannovers-weinkauf-100.html",
       "text": "Nach dem Unentschieden gegen Hertha BSC spricht Hannovers Leo Weinkauf über die Leistung seiner Mannschaft.",
       "date": "Sat, 05 Dec 2026 23:41:58 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 19.30 Uhr live - Letzter Havelse vor großer Aufgabe auf dem Tivoli",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242683/alemannia-aachen_tsv-havelse/liveticker",
+      "text": "Zum Abschluss des 16. Spieltags in der 3. Liga trifft Alemannia Aachen auf Schlusslicht Havelse.",
+      "date": "Sat, 05 Dec 2026 23:35:55 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Hoffenheims Zweite empfängt Saarbrücken",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242707/tsg-hoffenheim-ii_1-fc-saarbruecken/liveticker",
+      "text": "In der 3. Liga ist Saarbrücken bei der Zweitvertretung der TSG Hoffenheim zu Gast. Mit einem Sieg wollen die Saarländer den Anschluss an die Tabellenspitze halten.",
+      "date": "Sat, 05 Dec 2026 23:35:54 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Keine Punkte für Golla in Flensburg - SG-Handballer besiegen Melsungen",
+      "uri": "https://www.sportschau.de/regional/ndr/bei-golla-gastspiel-in-flensburg-sg-handballer-besiegen-melsungen,flensburg-handewitt-438.html",
+      "text": "Handball-Bundesligist SG Flensburg-Handewitt hat die MT Melsungen niedergerungen. Für Johannes Golla war es ein Gastspiel ohne den gewünschten Erfolg.",
+      "date": "Sat, 05 Dec 2026 23:17:42 +0100",
       "category": "Sport"
     },
     {
@@ -380,13 +401,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Katastrophale erste Halbzeit: Klatsche für Würzburg gegen Köln",
-      "uri": "https://www.sportschau.de/regional/br/br-katastrophale-erste-halbzeit-klatsche-fuer-wuerzburg-gegen-koeln-102.html",
-      "text": "Ein blutleerer Auftritt in der ersten Hälfte leitet eine klare Niederlage für die Würzburger Kickers gegen Viktoria Köln in der 3. Liga ein. Tatsächlich haben die Franken Glück, nicht noch höher zu verlieren.",
-      "date": "Sat, 05 Dec 2026 19:32:40 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-brantner-vorsitzende-100.html",
       "text": "Die Co-Vorsitzende der Grünen, Franziska Brantner, bleibt an der Spitze ihrer Partei. Auf der Bundesdelegiertenkonferenz in Berlin erhielt sie gut 80 Prozent der Delegiertenstimmen.",
@@ -422,13 +436,6 @@
       "category": "Technik"
     },
     {
-      "title": "Überraschung in der Formel 1: Hadjar holt in Abu Dhabi erste Pole seiner Karriere",
-      "uri": "https://www.sportschau.de/motorsport/formel1/hadjar-holt-in-abu-dhabi-erste-pole-seiner-karriere,qualifying-abu-dhabi--100.html",
-      "text": "Isack Hadjar hat sich überraschend die erste Pole Position seiner Formel-1-Karriere gesichert und startet im letzten Saisonrennen in Abu Dhabi vor den beiden Mercedes-Piloten.",
-      "date": "Sat, 05 Dec 2026 17:41:30 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "26 Tote bei Feuer in Autobahntunnel im Süden Chinas",
       "uri": "https://www.tagesschau.de/ausland/asien/feuer-autobahntunnel-china-102.html",
       "text": "Beim Brand eines Sattelzugs in einem Autobahntunnel im Süden Chinas sind 26 Menschen ums Leben gekommen. Die meisten Opfer saßen in einem Bus, der durch den brennenden Auflieger blockiert wurde.",
@@ -443,13 +450,6 @@
       "category": "Technik"
     },
     {
-      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Geht die Erfolgsgeschichte der Biathleten in Hochfilzen weiter und springen die DSV-Ski-Adler in Wisla aus der Krise? Hier gibt es den Überblick über alle Events.",
-      "date": "Sat, 05 Dec 2026 16:27:57 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
       "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
@@ -462,13 +462,6 @@
       "text": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
       "date": "Sat, 05 Dec 2026 16:10:56 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "3. Liga: Rot-Weiss Essen feiert beim SV Meppen sechsten Sieg in Folge",
-      "uri": "https://www.sportschau.de/regional/ndr/kein-schiri-glueck-sv-meppen-unterliegt-rot-weiss-essen,meppen-406.html",
-      "text": "Die Emsländer beklagen vor dem entscheidenden Gegentor ein Foul. Zudem wird der Ausgleich wohl fälschlicherweise wegen Abseits zurückgepfiffen.",
-      "date": "Sat, 05 Dec 2026 16:02:24 +0100",
-      "category": "Sport"
     },
     {
       "title": "ix-plore: Server-Racks aus Zellgewebe",
@@ -587,14 +580,14 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html",
       "text": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben.",
       "date": "Sat, 05 Dec 2026 10:57:56 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
       "text": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
       "date": "Sat, 05 Dec 2026 10:44:55 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
@@ -679,6 +672,13 @@
       "text": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.",
       "date": "Sat, 05 Dec 2026 03:03:03 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Deutschland feiert klaren Auftaktsieg gegen Schweden",
+      "uri": "https://www.sportschau.de/handball/handball-em-vorrunde-deutschland-schweden,em-schweden-deutschland-102.html",
+      "text": "Die DHB-Frauen sind mit einem am Ende deutlichen Sieg gegen Schweden in die EM gestartet. Das Team von Bundestrainer Markus Gaugisch leistete sich dabei nur nach der Pause eine kurze Schwächephase.",
+      "date": "Fri, 04 Dec 2026 21:55:39 +0100",
+      "category": "Sport"
     },
     {
       "title": "USA: Supreme Court erlaubt Militärhinrichtung von Attentäter",
@@ -783,13 +783,6 @@
       "uri": "https://www.heise.de/news/iPhone-Duo-400-000-optimierte-Apps-kommt-jetzt-Bewegung-rein-11550120.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "400.000 Apps sollen für Apples faltbares iPhone Duo optimiert sein, doch wichtige Apps wie Microsoft Teams zeigen weiterhin schwarze Balken.",
       "date": "2026-12-04T17:01:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | Kryptografie im KI-Zeitalter: Was hinter der aktuellen Panik steckt",
-      "uri": "https://www.heise.de/hintergrund/Kryptografie-im-KI-Zeitalter-Was-hinter-der-aktuellen-Panik-steckt-11547702.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "In der Welt der Kryptografie herrscht gerade Chaos, Gerüchte um geknackte Verfahren machen die Runde. Wir geben einen Überblick über die ungewöhnliche Lage.",
-      "date": "2026-12-04T17:00:00+01:00",
       "category": "Technik"
     },
     {
@@ -1087,20 +1080,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Kinder- und Jugendgipfel in Bonn: Der Politik selbst Anregungen geben",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/kinder-jugend-gipfel-bundesregierung-100.html",
-      "text": "Die Bundesregierung hat etwa 500 junge Menschen zum \"Kinder- und Jugendgipfel\" nach Bonn eingeladen. Sie sollen dort Einblicke in den politischen Alltag erhalten - und Politik und Behörden auch selbst Anregungen geben.",
-      "date": "Thu, 03 Dec 2026 11:26:13 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Rhetorik der AfD-Chefin: Wie Alice Weidel spricht",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/weidel-afd-wortwahl-100.html",
-      "text": "Unterstützer feiern AfD-Chefin Weidel für ihre Auftritte: ihre scharfen Formulierungen und ihren aggressiven Tonfall. Ihre Gegner verachten sie dafür. Das ARD-Hauptstadtstudio und das SWR Data Lab haben ihre Reden analysiert. Von K. Pfeffer und N. Widmann.",
-      "date": "Thu, 03 Dec 2026 11:22:59 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
       "text": "Nvidia-Chef Jensen Huang bekommt kurz vor seiner öffentlichen Anhörung vor dem US-Senat Gegenwind aus den eigenen Reihen. Chefjustiziar Tim Teter widersprach offenbar in einer Befragung vor dem Repräsentantenhaus Aussagen Huangs.",
@@ -1127,6 +1106,13 @@
       "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
       "date": "Thu, 03 Dec 2026 07:26:18 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Remscheid-Lennep: Ehemaliges Pflegeheim Haus Lennep verfällt - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2xiQnFaQ3FoN29zSHNKUDNPdEpzSkdnXzRCSkJrTHZidlZFb0hxejUzckZ0ekVUQ2MxbXl5MFJjNTZCZjJXVWJicnR4Vkc1ek52WjFmZDRRVUNuTXIzZ0llM0NlQ1VHTExIWjJtVGI1ZU5BM2xRUmFxRjZtM3FPcTB3cXJjZzlpRnlRVVphOGI0Y1Z2YWtqN2M0aG9OYjBhZExiM0FBT3lZend4SFlLaHJnSDFfRXJMaVJFWkJVZ1BMaEF5T3Iyb9IB5AFBVV95cUxQak9qRTN4RUZVblo2ZjNBZnhzTExDTGx3b2dwc3JOYXpYRFJNQVN1V0syN3Atb1owVVJXQzNfQ1U1Z1hWWDI0Qy1NdC1BR2RoUUtPY2hqZlFaWUU0Sm9zN1o0aW1vV2VvNkFVSmJPUkpzZTZjUV9EeGM4Q3BXRmx2aEhLLU84YlhKQlZRZFpRYnZjMEtqWUFON0lJNzZ6NkdWUk96bUNOWGYxMVNESEZYYkNwRmFWUUxuSGFDdXkyQlloWjBqemhHM3gzNXZvbWtHSFN1d25KdTNseDdNemExR1FpN1g?oc=5",
+      "text": "Remscheid-Lennep: Ehemaliges Pflegeheim Haus Lennep verfällt  RGA",
+      "date": "Thu, 03 Dec 2026 05:05:47 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Was Anleger von Warren Buffett lernen können",
@@ -1183,6 +1169,13 @@
       "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
       "date": "Wed, 02 Dec 2026 07:32:51 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Livestream - Handball-EM der Frauen: Schweden gegen die Slowakei",
+      "uri": "https://www.sportschau.de/handball/em/schweden-gegen-slowakei,livestream-handball-em-schweden-slowakei-100.html",
+      "text": "Am zweiten Gruppenspieltag der Handball-EM der Frauen trifft Schweden in Bratislava auf die Slowakei. Das Spiel im Livestream der ARD.",
+      "date": "Tue, 01 Dec 2026 15:13:11 +0100",
+      "category": "Sport"
     },
     {
       "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
@@ -1316,6 +1309,13 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Livestream - Handball-EM der Frauen: Deutschland gegen Serbien",
+      "uri": "https://www.sportschau.de/handball/em/deutschland-gegen-serbien,livestream-handball-em-deutschland-serbien-100.html",
+      "text": "Am zweiten Gruppenspieltag der Handball-EM der Frauen trifft Deutschland in Bratislava auf Serbien. Das Spiel im Livestream.",
+      "date": "Thu, 19 Nov 2026 11:31:27 +0100",
+      "category": "Sport"
     },
     {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
