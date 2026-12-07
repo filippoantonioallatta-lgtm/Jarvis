@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-07T04:56:17.879545+00:00",
+  "updated": "2026-12-07T06:40:05.250929+00:00",
   "articles": [
+    {
+      "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+      "text": "Vor dem Zinsentscheid der US-Notenbank am Mittwoch bleiben die Anleger zurückhaltend. Nach zwei Gewinnwochen in Folge dürften einige auch zu Gewinnmitnahmen neigen. Der Bitcoin bleibt ebenfalls ein Thema.",
+      "date": "Mon, 07 Dec 2026 07:30:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | ESP32 als Transceiver für zahlreiche Funktechniken einsetzen",
+      "uri": "https://www.heise.de/ratgeber/ESP32-als-Transceiver-fuer-zahlreiche-Funktechniken-einsetzen-11536314.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Der in fast allen ESP32 eingebaute 2,4-GHz-Sender und -Empfänger kann für zahlreiche Funktechniken eingesetzt werden – bis hin zum DECT-Monitor für zu Hause.",
+      "date": "2026-12-07T07:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
+      "uri": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
+      "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff. Auch ein Kraftwerk auf einer Touristeninsel wurde getroffen.",
+      "date": "Mon, 07 Dec 2026 07:27:47 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
+      "uri": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
+      "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
+      "date": "Mon, 07 Dec 2026 07:11:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "KI und Kryptografie: OpenAI und Anthropic äußern sich – nebulös",
+      "uri": "https://www.heise.de/news/KI-und-Kryptografie-OpenAI-und-Anthropic-aeussern-sich-nebuloes-11551086.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Spekulationen über angeblich von KI-Technik gefundene Schwächen der Verschlüsselung haben sich OpenAI und Anthropic geäußert. Klarer wird dadurch nichts.",
+      "date": "2026-12-07T07:07:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Bessere Kamera dank KI: Vibegecodete Firmware auf OM System OM-3 ausprobiert",
+      "uri": "https://www.heise.de/tests/Bessere-Kamera-dank-KI-Vibegecodete-Firmware-auf-OM-System-OM-3-ausprobiert-11531634.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Mithilfe von KI rüsten Entwickler praktische Funktionen auf immer mehr alten und neuen Kameras nach. Wir haben ausprobiert, was die erweiterte Firmware bringt.",
+      "date": "2026-12-07T07:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | E-Auto Skoda Epiq im Test: Außen kompakt, innen groß",
+      "uri": "https://www.heise.de/tests/E-Auto-Skoda-Epiq-im-Test-Aussen-kompakt-innen-gross-11539099.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Auf einen Skoda Epiq muss ein Kunde derzeit lange warten. Was darf er dafür erwarten? Ein kleines E-SUV mit großen inneren Werten – und nur wenigen Schwächen.",
+      "date": "2026-12-07T07:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Die Hupe: Renaissance der Supersportwagen",
+      "uri": "https://www.heise.de/meinung/Die-Hupe-Renaissance-der-Supersportwagen-11547824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bei Sport- und Supersportwagen geht es nicht um Energie- oder Kosteneffizienz, sondern um Erlebnisintensität. Es lebe der Supersport!",
+      "date": "2026-12-07T06:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Warum Unternehmen aus Tarifverträgen aussteigen",
+      "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/tarifbindung-ausstieg-100.html",
+      "text": "Steigende Kosten und Konkurrenz aus dem Ausland setzen Unternehmen unter Druck. Immer mehr steigen aus der Tarifbindung aus. Für Beschäftigte wächst die Unsicherheit. Von J. Gräfe und S. Marcinkowski.",
+      "date": "Mon, 07 Dec 2026 06:27:48 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Montag: Nvidias vergessene & verschobene Meldepflichten von CEO & Finanzbericht",
+      "uri": "https://www.heise.de/news/Montag-Nvidias-vergessene-verschobene-Meldepflichten-von-CEO-Finanzbericht-11551082.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Sicherheitsfreigabe von Jensen Huang + Meldeaufschub wegen Manager-Affäre + Cyberattacke auf US-Haftanstalten + Datenhunger von Smart-TVs + 50. Emacs-Jubiläum",
+      "date": "2026-12-07T06:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
+      "uri": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
+      "text": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar erlauben, operativer tätig zu werden. Nach WDR-Recherchen werden im Dienst schon konkrete Vorbereitungen getroffen, um die Ukraine-Unterstützung auszuweiten. Von Florian Flade.",
+      "date": "Mon, 07 Dec 2026 06:00:18 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Bei wohl iranischen Cyberangriffen auf US-Gefängnisse Gefangenendaten gestohlen",
       "uri": "https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -16,8 +93,8 @@
       "category": "Allgemein"
     },
     {
-      "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
-      "uri": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
+      "title": "Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html",
       "text": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
       "date": "Mon, 07 Dec 2026 04:09:15 +0100",
       "category": "Allgemein"
@@ -58,7 +135,7 @@
       "category": "Sport"
     },
     {
-      "title": "Schlimme Patzer in Serie: Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
+      "title": "Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
       "uri": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
       "text": "Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
       "date": "Mon, 07 Dec 2026 00:01:00 +0100",
@@ -177,7 +254,7 @@
       "category": "Remscheid"
     },
     {
-      "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
+      "title": "CDU einigt sich auf Zieschang als Kandidatin in Sachsen-Anhalt",
       "uri": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
       "text": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt: Die bisherige Innenministerin Zieschang soll nach ARD-Informationen am Dienstag gegen den AfD-Politiker Siegmund antreten.",
       "date": "Sun, 06 Dec 2026 22:43:43 +0100",
@@ -238,13 +315,6 @@
       "text": "Der FC Arsenal schien bei Tottenham auf dem Weg zur Niederlage. Bevor ein echter Kraftakt den Meister bei den Spurs rettete.",
       "date": "Sun, 06 Dec 2026 20:13:37 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Huthi-Miliz beschießt Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad",
-      "uri": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html",
-      "text": "Der Faisalijah-Wolkenkratzer - ein Wahrzeichen der saudi-arabischen Hauptstadt Riad - ist von einem Geschoss getroffen worden. Die Huthi-Miliz bekannte sich zu dem Angriff. Sie hatte schon tags zuvor gedroht, den Turm zu attackieren.",
-      "date": "Sun, 06 Dec 2026 20:08:47 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Deutschland gegen Serbien - Analyse mit Bundestrainer Gaugisch",
@@ -545,21 +615,14 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
       "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
       "date": "Sun, 06 Dec 2026 04:58:54 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Acht Minenarbeiter getötet: Pakistanische Armee beendet Geiselnahme",
-      "uri": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html",
-      "text": "In Pakistan hat die Armee eine Geiselnahme an einer Gold- und Kupfermine beendet. Acht Arbeiter sind getötet worden. Die Regierung wirft dem Nachbarn Indien vor, hinter dem Überfall zu stecken.",
-      "date": "Sun, 06 Dec 2026 04:04:03 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Wie China den Bau von Rechenzentren vorantreibt",
       "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/rechenzentren-ki-china-energieversorgung-100.html",
       "text": "China will die USA an der Weltspitze ablösen, gerade bei Zukunftstechnologien und der Künstlichen Intelligenz. Darum boomt der Bau von Rechenzentren - vor allem in der Inneren Mongolei. Von Marie von Mallinckrodt.",
       "date": "Sun, 06 Dec 2026 04:03:55 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Anstehende Pflegereform: Deutlich mehr Anträge bei großen Pflegekassen",
@@ -730,13 +793,6 @@
       "category": "Welt"
     },
     {
-      "title": "„Absolute Ausverkaufsstimmung“: Bitcoin verliert weiter deutlich an Wert",
-      "uri": "https://www.heise.de/news/Bitcoin-faellt-auf-tiefsten-Stand-seit-Januar-2024-11550678.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der Bitcoin-Kurs ist in der Nacht vorübergehend unter 42.000 US-Dollar gesackt – der tiefste Stand seit fast zwei Jahren.",
-      "date": "2026-12-05T11:39:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Klingbeil erhöht bei der Einkommensteuerreform den Druck",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/klingbeil-einkommensteuerreform-100.html",
       "text": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben.",
@@ -749,20 +805,6 @@
       "text": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
       "date": "Sat, 05 Dec 2026 10:44:55 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11546175.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
-      "date": "2026-12-05T10:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "KI vor Gericht und Sonys Echtheitszertifikat – Fotonews der Woche 49/26",
-      "uri": "https://www.heise.de/news/KI-vor-Gericht-und-Sonys-Echtheitszertifikat-Fotonews-der-Woche-49-26-11549839.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Deutsche Fotografen verklagen Stability AI, Sony will echte Fotos schützen, Fujifilm bringt die X-T6 und Nikon die Z70 mit 41 Megapixeln.",
-      "date": "2026-12-05T10:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Wenn Ehrenamtler immer mehr Aufgaben schultern",
@@ -786,32 +828,11 @@
       "category": "Welt"
     },
     {
-      "title": "Developer-Häppchen: Laravel wagt Rust, Next.js legt beim Build-Tempo zu",
-      "uri": "https://www.heise.de/news/Developer-Haeppchen-Laravel-wagt-Rust-Next-js-legt-beim-Build-Tempo-zu-11548021.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Quarkus, Bio7, Next.js, Python Software Foundation, Rancher, Laravel, CMake, PyPy und Routebase.",
-      "date": "2026-12-05T08:17:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
       "text": "Nach dem Abgang von Katie Zacharia war der Sprecherposten im Weißen Haus wochenlang unbesetzt, jetzt gibt es einen Nachfolger: Mike Waltz diente Präsident Trump schon in verschiedenen Funktionen - nicht immer pannenfrei.",
       "date": "Sat, 05 Dec 2026 08:12:53 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
-      "date": "2026-12-05T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
-      "date": "2026-12-05T08:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
@@ -1087,6 +1108,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Neue Bahn-Einschränkungen für Solingen und Remscheid - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXRWeGdLS2dvTHNPS1BHNXV2QXgtTkw3ZVVRbnN4b0xRbE5fbk5mSlZOUXB5d2NpdXFqQXozYjdVNUJjaVpZdlhndEw3T1UwaDFWUktKcHp3Nkx0MHdmb0pJcGtzaGRYRTBQMGI2N1ZIZXJIQXBzRmd0Q29iN1ZmbkZtbEFydVZVMkxhSFpsc2xfc2tnRFBlVElB?oc=5",
+      "text": "Neue Bahn-Einschränkungen für Solingen und Remscheid  Radio RSG",
+      "date": "Thu, 03 Dec 2026 14:24:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Im November mehr reine E-Autos als Hybride verkauft",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
       "text": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
@@ -1099,13 +1127,6 @@
       "text": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
       "date": "Thu, 03 Dec 2026 13:33:16 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Blinde Eltern: Die Welt mit den Augen ihrer Kinder sehen",
-      "uri": "https://www.tagesschau.de/inland/gesellschaft/blinde-eltern-100.html",
-      "text": "Saiman Mehra und Arya Raoufi-Mehra aus Gelsenkirchen sind blind. Ihr Sohn kann sehen, ebenso wie ihre neugeborene Tochter. Ihre Geschichte zeigt, wie ein selbstbestimmtes Familienleben mit Unterstützung gelingen kann. Von M. Klüting und J. Eberl.",
-      "date": "Thu, 03 Dec 2026 13:19:01 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "ASG Remscheid car dealership expands involvement with Bayer 04 - Bayer04.de",
@@ -1206,25 +1227,11 @@
       "category": "Welt"
     },
     {
-      "title": "Wie Deutschlands Schulden andere Eurostaaten belasten",
-      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/staatsschulden-deutschland-europa-zinsen-100.html",
-      "text": "Die Bundesregierung setzt auf neue Schulden, um die Wirtschaft anzukurbeln. Diese Strategie könnte nicht nur Deutschland, sondern auch die übrigen Staaten im Währungsraum teuer zu stehen kommen. Von Angela Göpfert.",
-      "date": "Wed, 02 Dec 2026 13:13:03 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
       "uri": "https://www.tagesschau.de/wissen/technologie/ki-mathematik-100.html",
       "text": "KI-Agenten lösen mittlerweile schwierigste mathematische Probleme und stellen damit die Mathematikwelt vor eine grundsätzliche Frage: Werden Mathematikerinnen und Mathematiker bald überflüssig? Von Pascal Kiss.",
       "date": "Wed, 02 Dec 2026 08:45:44 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "US-Investor Buffett ist tot: Bodenständig - und sehr, sehr reich",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html",
-      "text": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch bescheiden. Von N. Barth.",
-      "date": "Wed, 02 Dec 2026 07:46:37 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
@@ -1316,13 +1323,6 @@
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
       "date": "Mon, 23 Nov 2026 11:28:51 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Korruptionsprozess in Wuppertal: Top-Manager von Vaillant soll Schmiergeld aus China kassiert haben - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTG83YWJYWG9vTGZhMGo4OEJXeVRscFR6VGlLM2w2VlBVNUhyejRXR2hnRG51OG43eWJnaUhpYkN2Z0JyMUgwTWpfNmpYOUE5UmplZkM5cW91ZXhsOXJNdEEyZHBfbWVzRHFLbjQwbEpvN1dzdHprcTQ4dmRibEdNd3RrS3pxRjZVZndObUUtWUk2X1ZyRDVPOGYyMVJkODNic21feFJWcEhUcXhwUXh3UkNhNkpLb3FtTkoxTw?oc=5",
-      "text": "Korruptionsprozess in Wuppertal: Top-Manager von Vaillant soll Schmiergeld aus China kassiert haben  RP Online",
-      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
