@@ -1,12 +1,82 @@
 {
-  "updated": "2026-12-07T15:31:39.285191+00:00",
+  "updated": "2026-12-07T16:44:07.186487+00:00",
   "articles": [
+    {
+      "title": "Neun Tore und ein Wörterbuch: Farrelle Njinkeu begeistert bei EM-Debüt",
+      "uri": "https://www.sportschau.de/handball/nationalmannschaft/neun-tore-und-ein-woerterbuch-farrelle-njinkeu-begeistert-bei-em-debuet,dhb-frauen-farelle-njinkeu-100.html",
+      "text": "Bei ihrem EM-Debüt begeistert Farrelle Njinkeu mit neun Toren. Auf dem Spielfeld versteht sie sich mit dem DHB-Team blind. In der Kabine braucht es dafür noch ein GenZ-Lexikon.",
+      "date": "Mon, 07 Dec 2026 17:41:56 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
-      "text": "CDU, SPD, Grüne und Linke in Sachsen-Anhalt haben bis morgen Zeit, um eine gemeinsame Kandidatin zu finden. Unionsfraktionschef Frei zeigt sich überzeugt: Kein CDU-Abgeordneter wird für den AfD-Politiker Siegmund stimmen.",
-      "date": "Mon, 07 Dec 2026 16:04:09 +0100",
+      "text": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, wer gegen ihn antritt.",
+      "date": "Mon, 07 Dec 2026 17:38:47 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "G.Skill: Downloads schleusten eine Woche lang Backdoor-Trojaner ein",
+      "uri": "https://www.heise.de/news/G-Skill-Downloads-schleusten-eine-Woche-lang-Backdoor-Trojaner-ein-11552157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Angreifer haben die Download-Links beim RAM- und Peripherie-Hersteller G.Skill ausgetauscht. PCs sind gefährdet.",
+      "date": "2026-12-07T17:36:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Schalke, Union und Gladbach: Platz 15 historisch weit weg",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
+      "text": "Einen so großen Rückstand aufs rettende Ufer zu einem so frühen Zeitpunkt hat es seit Einführung der Drei-Punkte-Regel in der Bundesliga noch nicht gegeben. Union, Schalke und Gladbach stehen vor einer Mammutaufgabe.",
+      "date": "Mon, 07 Dec 2026 17:33:25 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Interview: Ubuntu-Chef erklärt das Comeback von Ubuntu Core Desktop",
+      "uri": "https://www.heise.de/hintergrund/Interview-Ubuntu-Chef-erklaert-das-Comeback-von-Ubuntu-Core-Desktop-11538295.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Die Achterbahnfahrt um Ubuntu Core Desktop, Canonicals robustes Linux, und was sich damit für die Nutzer ändert, erklärt Ubuntu-Chef Jon Seager im Interview.",
+      "date": "2026-12-07T17:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
+      "uri": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html",
+      "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das griechische Helden-Epos \"The Odyssee\" ins Rennen.",
+      "date": "Mon, 07 Dec 2026 17:29:49 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Zölle drücken: Audi-Aufsichtsrat gibt grünes Licht für eigenes US-Werk",
+      "uri": "https://www.heise.de/news/Audi-Aufsichtsrat-stimmt-fuer-US-Werk-VW-Gremium-muss-noch-entscheiden-11552042.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Audis Aufsichtsrat hat einstimmig für ein eigenes Werk in Georgia gestimmt. Das letzte Wort mit Zweidrittelmehrheit hat der VW-Aufsichtsrat.",
+      "date": "2026-12-07T17:01:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "So läuft der Wintersport ab Donnerstag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Hier gibt es den Überblick über alle Events.",
+      "date": "Mon, 07 Dec 2026 16:58:47 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Neue Bücherbox für den Remscheider Kremenholl - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTlNQaGF2cmRKOHI1N2d6blFmQXg5QThjc2JMTUs3SUl5ZmU5MDJhSDV4QTFWTDVTeGNqcUwtNG5TdHNtNXFjMXBRRVIxb3JWUVdlTk1jV1dzTFJRNVdNQXdILVJKZFhBTG9Xam5tb2VSZlJvWmZrLWlERWtHSExLMFc3Zkc5ZXNoWTBYUi12QVk?oc=5",
+      "text": "Neue Bücherbox für den Remscheider Kremenholl  Radio RSG",
+      "date": "Mon, 07 Dec 2026 15:39:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Metas KI-Agent Muse startet in Deutschland",
+      "uri": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Metas persönlicher KI-Agent Muse arbeitet Aufgaben selbstständig ab und ist ab sofort in Deutschland verfügbar.",
+      "date": "2026-12-07T16:36:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Als die DDR in Innsbruck die Weltelite überraschte",
+      "uri": "https://www.sportschau.de/wintersport/bob/als-die-ddr-in-innsbruck-die-weltelite-ueberraschte,video-mima-historie-bobbahn-innsbruck-100.html",
+      "text": "Bei den Olympischen Spielen 1976 feierte die DDR um Bobfahrer Meinhard Nehmer einen echten Coup. Dieser kam jedoch nicht von ungefähr, sondern war das Resultat einer intensiven Vorbereitung.",
+      "date": "Mon, 07 Dec 2026 16:32:14 +0100",
+      "category": "Sport"
     },
     {
       "title": "Blaupunkt DAB’n’Play 550 im Test: DAB+-Adapter erlaubt auch verdeckte Montage",
@@ -72,16 +142,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | c’t-Story: Kauzige Intelligenz",
-      "uri": "https://www.heise.de/hintergrund/c-t-Story-Kauzige-Intelligenz-11483719.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Wenn alle Welt in winterlicher Kälte innehält, sollte es auch dort, wo kybernetische Wunderwesen wohnen, mal ein bisschen Ruhe geben dürfen – doch weit gefehlt!",
+      "title": "Monatlich kündbar: Der beste Handyvertrag im Dezember – 45 GB Vodafone für 7 €",
+      "uri": "https://www.heise.de/bestenlisten/ratgeber/monatlich-kuendbar-der-beste-handyvertrag-im-dezember-45-gb-vodafone-fuer-7-euro/6r7pf35?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "20 GB im O2-Netz für 5 Euro, 45 GB im Vodafone-Netz für 70 Euro oder 400 GB für 22 Euro? Das sind die besten monatlich kündbaren Handytarife im Dezember.",
       "date": "2026-12-07T15:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Monatlich kündbar: Der beste Handyvertrag im Dezember – 45 GB Vodafone für 7 €",
-      "uri": "https://www.heise.de/bestenlisten/ratgeber/monatlich-kuendbar-der-beste-handyvertrag-im-dezember-45-gb-vodafone-fuer-7-euro/6r7pf35?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "20 GB im O2-Netz für 5 Euro, 45 GB im Vodafone-Netz für 70 Euro oder 400 GB für 22 Euro? Das sind die besten monatlich kündbaren Handytarife im Dezember.",
+      "title": "heise+ | c’t-Story: Kauzige Intelligenz",
+      "uri": "https://www.heise.de/hintergrund/c-t-Story-Kauzige-Intelligenz-11483719.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Wenn alle Welt in winterlicher Kälte innehält, sollte es auch dort, wo kybernetische Wunderwesen wohnen, mal ein bisschen Ruhe geben dürfen – doch weit gefehlt!",
       "date": "2026-12-07T15:00:00+01:00",
       "category": "Technik"
     },
@@ -130,7 +200,7 @@
     {
       "title": "PV5 Cargo L2H2: Was Handwerker und Lieferdienste vom Hochdach-Kia haben",
       "uri": "https://www.heise.de/news/Kia-PV5-Cargo-L2H2-Hochdach-E-Transporter-ab-knapp-40-000-Euro-bestellbar-11551849.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mit 2,20 Meter Höhe und 5,17 Kubikmeter Laderaum ergänzt Kia den PV5 Cargo um ein Hochdach. Die Nutzlast hängt stark vom gewählten Akku ab.",
+      "text": "Kia ergänzt sein PV5-Cargo-Angebot um eine Hochdach-Version mit 2,20 Meter Höhe und 5,17 Kubikmeter Laderaum. Die Nutzlast hängt stark vom gewählten Akku ab.",
       "date": "2026-12-07T14:25:00+01:00",
       "category": "Technik"
     },
@@ -317,13 +387,6 @@
       "category": "Technik"
     },
     {
-      "title": "OpenEuroLLM veröffentlicht erstes offenes KI-Sprachmodell",
-      "uri": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das europäische KI-Projekt OpenEuroLLM veröffentlicht sein erstes Sprachmodell Prelude 9B und legt auch dessen Trainingsprozess offen.",
-      "date": "2026-12-07T11:11:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Niedriglohnsektor in Deutschland schrumpft",
       "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html",
       "text": "Jeder achte Job in Deutschland wird noch immer mit einem sogenannten Niedriglohn bezahlt. Frauen sind davon häufiger betroffen als Männer. Trotzdem wird der Abstand zwischen Gering- und den Besserverdienenden kleiner.",
@@ -352,13 +415,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "HPE: Intelligenter Storage soll Tokenverbrauch um bis zu 88 Prozent senken",
-      "uri": "https://www.heise.de/news/HPE-Intelligenter-Storage-soll-Tokenverbrauch-um-bis-zu-88-Prozent-senken-11551372.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Neue Funktionen zur Datenbereitstellung, hybridem Model-Routing und einer funktionalen Entkopplung von CPU- und GPU-Ressourcen sollen KI-Kosten reduzieren.",
-      "date": "2026-12-07T10:55:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
       "text": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls.",
@@ -373,25 +429,11 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Lücken in Azure, OpenEMR, PingIDM, TeamCity und Veeam attackiert",
-      "uri": "https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Cyberangriffe auf zahlreiche Produkte laufen. Admins mit Azure, OpenEMR, PingIDM, TeamCity und Veeam müssen reagieren.",
-      "date": "2026-12-07T10:18:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Maschinenbau-Bilanz 2026: Wo \"Made in Germany\" noch spitze ist",
       "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/maschinenbau-jahresbilanz-2026-100.html",
       "text": "Die Maschinenbaubranche schaut auf ein schlechtes Jahr und hofft auf Besserung 2027. Einige Firmen können den Krisen aber trotzen. Zu Besuch bei einem \"Hidden Champion\" in Rheinland-Pfalz. Von Axel John.",
       "date": "Mon, 07 Dec 2026 10:00:09 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise-Angebot: secIT 2027: „Pay or Pray – Live-Verhandlung mit einer Ransomware-Gang“",
-      "uri": "https://www.heise.de/news/secIT-2027-Pay-or-Pray-Live-Verhandlung-mit-einer-Ransomware-Gang-11549174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Programm der IT-Security-Konferenzmesse secIT 2027 ist größtenteils online. Redaktionell ausgewählte Inhalte helfen etwa gegen Attacken von KI-Agenten.",
-      "date": "2026-12-07T10:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Sportschau Fußball-Podcast: Eintrachts Knauff einer für Jürgen Klopp?",
@@ -548,6 +590,13 @@
       "category": "Sport"
     },
     {
+      "title": "Torwart Weinkauf wird Hannovers Held gegen Hertha",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/torwart-weinkauf-wird-hannovers-held-gegen-hertha,video-zweite-bundesliga-hannover-96-hertha-bsc-berlin-zusammenfassung-100.html",
+      "text": "Mit seinen Paraden alleine wäre Hannovers Torwart Leo Weinkauf gegen Hertha BSC schon der Held gewesen - aber er rettete den \"Roten\" in der Nachspielzeit auch noch in Stürmer-Manier einen Punkt.",
+      "date": "Mon, 07 Dec 2026 00:00:18 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Schicks später Joker-Dreierpack schockt Gladbach",
       "uri": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
       "text": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewechselte Torjäger Patrik Schick",
@@ -576,13 +625,6 @@
       "category": "Sport"
     },
     {
-      "title": "Odermatt gewinnt schon wieder - DSV-Asse schaffen Historisches",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/odermatt-feiert-double-dsv-asse-schaffen-historisches,ski-alpin-beaver-creek-riesenslalom-maenner-100.html",
-      "text": "Marco Odermatt ist der König von Beaver Creek: Nach seinem Triumph in der Abfahrt gewinnt der Schweizer auch den Riesenslalom. Auch die Deutschen um Anton Grammel sorgen für Furore.",
-      "date": "Sun, 06 Dec 2026 23:20:23 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "FW-RS: Kaminbrand in Bliedinghausen/Feuer greift auf Dachkonstruktion über - Presseportal",
       "uri": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0wdFBEMklpcGlBeGRzLXAyNFdseUl1NDlWS2dZekpfUmZVbVV4ZFFIc25WSUlpODhEN3BNdmJ0ZjNKczRnamRxWWZKZlRsT0ViRElkLXRzbk9Ma2tRclFkZW9VTTNuZw?oc=5",
       "text": "FW-RS: Kaminbrand in Bliedinghausen/Feuer greift auf Dachkonstruktion über  Presseportal",
@@ -597,13 +639,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Fußball-Bundesliga: Schlägerei zwischen Schalke- und BVB-Fans",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fussball-bundesliga-schalke-bvb-ausschreitungen-100.html",
-      "text": "Vor dem Revierderby des FC Schalke 04 gegen Borussia Dortmund ist es zu schweren Ausschreitungen gekommen. Fans der Vereine lieferten sich auf der Haupttribüne wüste Schlägereien.",
-      "date": "Sun, 06 Dec 2026 21:56:00 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Eisenkot meldet Regierungsbildung in Israel",
       "uri": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
       "text": "Israel könnte vor einem Machtwechsel stehen: Ex-Militärchef Eisenkot teilte kurz vor Ablauf einer Frist mit, er habe erfolgreich eine Koalition geschmiedet. Um die Regierung Netanjahu abzulösen, muss er ein Vertrauensvotum im Parlament gewinnen.",
@@ -611,32 +646,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Deutschland nach klarem Sieg gegen Serbien in der Hauptrunde",
-      "uri": "https://www.sportschau.de/handball/em-vorrunde-deutschland-serbien,em-deutschland-serbien-100.html",
-      "text": "Die deutschen Handballerinnen haben gegen Serbien den erhofften klaren Sieg gefeiert und vorzeitig die Hauptrunde bei der EM erreicht. In Bratislava konnte man schon früh einen Klassenunterschied erkennen.",
-      "date": "Sun, 06 Dec 2026 20:56:52 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Highlights Handball-EM: Deutschland gegen Serbien",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-serbien-die-highlights,video-zusammenfassung-deutschland-serbien-102.html",
-      "text": "Bei der Handball-EM 2026 treffen Deutschland und Serbien aufeinander. Die Highlights der Partie im Video.",
-      "date": "Sun, 06 Dec 2026 20:51:49 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
       "uri": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
       "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
       "date": "Sun, 06 Dec 2026 20:40:24 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "FC Arsenal spielt remis bei Tottenham Hotspur",
-      "uri": "https://www.sportschau.de/fussball/premier-league/arsenal-rettet-spaet-einen-punkt-bei-tottenham,spielbericht-tottenham-arsenal-102.html",
-      "text": "Der FC Arsenal schien bei Tottenham auf dem Weg zur Niederlage. Bevor ein echter Kraftakt den Meister bei den Spurs rettete.",
-      "date": "Sun, 06 Dec 2026 20:13:37 +0100",
-      "category": "Sport"
     },
     {
       "title": "DFB-Team bei EM-Quali gegen Wales oder die Türkei",
@@ -653,13 +667,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Max Verstappen gewinnt Formel-1-Saisonfinale spektakulär",
-      "uri": "https://www.sportschau.de/motorsport/formel1/max-verstappen-gewinnt-formel-1-saisonfinale,rennen-abu-dhabi-108.html",
-      "text": "Dank eines waghalsigen Überholmanövers kurz vor Schluss hat sich Max Verstappen den Sieg beim letzten Rennen dieser langen Formel-1-Saison gesichert.",
-      "date": "Sun, 06 Dec 2026 19:22:41 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Terzic bremst mit Bilbao Real im Titelrennen",
       "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/terzic-bremst-mit-bilbao-real-im-titelrennen,spielbericht-athletic-real-madrid-100.html",
       "text": "Der frühere BVB-Trainer Edin Terzic hat mit Athletic Bilbao Real Madrid im spanischen Meisterschaftsrennen einen weiteren Rückschlag zugefügt.",
@@ -672,13 +679,6 @@
       "text": "Steinmeier ist zum letzten Mal als Bundespräsident in Israel. Ein Treffen mit Präsident Herzog nutzt er für einen Appell im Nahost-Konflikt - und äußert Sorge wegen des zunehmenden Antisemitismus in Deutschland.",
       "date": "Sun, 06 Dec 2026 18:45:29 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "\"Kleine Schritte\", aber erneut kein Top-15-Platz für DSV-Springer",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/kleine-schritte-aber-erneut-kein-top-15-platz-fuer-dsv-springer,einzel-maenner-wisla-sonntag-100.html",
-      "text": "Die deutschen Skispringer hecheln der Weltspitze weiter hinterher. Beim zweiten Springen in Wisla schaffte es aber immerhin ein Trio ins Finale.",
-      "date": "Sun, 06 Dec 2026 17:49:45 +0100",
-      "category": "Sport"
     },
     {
       "title": "Kindergarten in der Ukraine: Ein Leben ohne Krieg kennen sie nicht",
@@ -1101,13 +1101,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Für den Wahlkreis Radevormwald und Remscheid: Nadine Heuser zur AfD-Landtagskandidatin gewählt - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVdnVEphdXpEQmRWWUY0bWV4Nlg1TGpIS3dLcVExTUxQMm02NUFWOTFVR3NPdXMxRkNfY01MNEZzd1hDWHByUURLS0hmVjE2d1d1Y2tQNlMzRkljai0wdllKc2Vxem9FeU1VWWlEUmdBVkFMNGNQYVB1Q0lpaW9ieEdFWEVETHhJMkZoVk5KX1dFU29sN3ZhMl9OWjFkS0JPSk81alpXYUNlU0NzMHFGS0NDOA?oc=5",
-      "text": "Für den Wahlkreis Radevormwald und Remscheid: Nadine Heuser zur AfD-Landtagskandidatin gewählt  RP Online",
-      "date": "Thu, 03 Dec 2026 11:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kader noch nicht fertig: So läuft der Umbruch des FC Remscheid - FuPa ⚽️",
       "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWROTVBUNXpMckd4VWFKVE8tX1ZJMTlDX01ncHg5WHFMNmxmWEY4eDVQdHRyTUdPMWNvZWpmWWRvYVIydHo0SzNrZ2I3emRXTU1ReTY3V1ZaZkhWUmpldU5TcGhzSE5PdG14aEtYWElGZ2UtZ0lQSUpVcWhxRDZ5QzJuMlR4c1daZUxBbzJJZ2JCVVFKTVZ2QU9aQko?oc=5",
       "text": "Kader noch nicht fertig: So läuft der Umbruch des FC Remscheid  FuPa ⚽️",
@@ -1232,6 +1225,13 @@
       "text": "Angesichts der globalen Bedrohungslage gewinnt der Weltraum beim Thema Verteidigung an Bedeutung. Eine neue Technologie aus Deutschland soll den schnellen Transport von Waffen aus dem Orbit auf die Erde ermöglichen. Von U. Gradwohl und L.Wager.",
       "date": "Thu, 26 Nov 2026 20:15:35 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Slowenien gegen Montenegro, ab 17.30 Uhr",
+      "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/vorrunde-slowenien-montenegro-7-dezember-2026-livestream-100",
+      "text": "Am dritten Spieltag der Frauen-Handball-EM trifft Slowenien auf Montenegro. Das Spiel im Livestream des ZDF.",
+      "date": "Thu, 26 Nov 2026 09:26:19 +0100",
+      "category": "Sport"
     },
     {
       "title": "Asteroiden-Abwehr - einfach schießen und hoffen reicht nicht",
