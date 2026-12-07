@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-06T23:28:14.679110+00:00",
+  "updated": "2026-12-07T00:30:48.455803+00:00",
   "articles": [
+    {
+      "title": "Sportschau Fußball-Podcast: Eintrachts Knauff einer für Jürgen Klopp?",
+      "uri": "https://www.sportschau.de/ist-eintrachts-knauff-einer-fuer-juergen-klopp,bundesliga-update-rueckblick-spieltag-12-100.html",
+      "text": "Der Bundestrainer war beim Topspiel in Frankfurt live im Stadion. Aber hat er sich wirklich die Stürmer angeschaut? Im \"Bundesliga Update\" gibt es eine andere Vermutung.",
+      "date": "Mon, 07 Dec 2026 01:08:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
+      "uri": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+      "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
+      "date": "Mon, 07 Dec 2026 01:03:43 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
       "uri": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html",
@@ -83,13 +97,6 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga/koeln-schlaegt-sich-in-augsburg-selbst,video-bundesliga-fc-augsburg-1-fc-koeln-zusammenfassung-100.html",
       "text": "Ein Eigentor und ein abgefälschter Schuss besiegeln die späte Niederlage des 1. FC Köln in der Bundesliga beim FC Augsburg.",
       "date": "Mon, 07 Dec 2026 00:00:31 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Magdeburg mit Machtdemonstration in Wolfsburg",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-mit-machtdemonstration-in-wolfsburg,video-zweite-bundesliga-vfl-wolfsburg-1-fc-magdeburg-zusammenfassung-100.html",
-      "text": "Im Verfolgerduell der 2. Bundesliga feiert der 1. FC Magdeburg einen klaren Erfolg und setzt sich in der Spitzengruppe fest.",
-      "date": "Mon, 07 Dec 2026 00:00:28 +0100",
       "category": "Sport"
     },
     {
@@ -559,7 +566,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
       "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
       "date": "Sat, 05 Dec 2026 19:50:56 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Grünen-Bundesparteitag: Brantner als Co-Vorsitzende wiedergewählt",
@@ -772,16 +779,16 @@
       "category": "Welt"
     },
     {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
