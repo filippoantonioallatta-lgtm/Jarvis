@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-07T06:40:05.250929+00:00",
+  "updated": "2026-12-07T08:26:22.288036+00:00",
   "articles": [
+    {
+      "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
+      "uri": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+      "text": "Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
+      "date": "Mon, 07 Dec 2026 09:08:11 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Softwareentwicklung: Was NuGet Package Pruning seit .NET 10 bringt",
+      "uri": "https://www.heise.de/hintergrund/Softwareentwicklung-Was-NuGet-Package-Pruning-seit-NET-10-bringt-11544023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Eingebundene NuGet-Pakete bringen Dopplungen und indirekte Abhängigkeiten mit. Das in .NET 10 erweiterte Package Pruning bereinigt sie im Dependency-Graphen.",
+      "date": "2026-12-07T09:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Neuer Druck für Klubchefs von Manchester City",
+      "uri": "https://www.sportschau.de/fussball/premier-league/neuer-druck-fuer-klubchefs-von-manchester-city,manchester-city-urteil-100.html",
+      "text": "Das vollständige Urteil gegen Manchester City ist da und zeigt: Einige der einflussreichsten Personen im Klub wussten von dem regelwidrigen Vorgehen und billigten es. Die Strafe gegen sie und den Klub ist noch offen.",
+      "date": "Mon, 07 Dec 2026 08:54:15 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
+      "uri": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
+      "text": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
+      "date": "Mon, 07 Dec 2026 08:46:13 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Umfrage: Gesetzlich Versicherte warten 14 Tage auf Facharzttermin",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/umfrage-facharzttermine-wartezeit-krankenversicherungen-100.html",
+      "text": "Die Wartezeit für einen Termin beim Facharzt hat sich für gesetzlich Versicherte verlängert: von im Schnitt zehn auf 14 Tage. Das ist das Ergebnis einer Umfrage der gesetzlichen Krankenkassen. Diese fordern Reformen.",
+      "date": "Mon, 07 Dec 2026 08:44:34 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kohfeldts Gute-Laune-Befehl und Schiri-Rüffel",
+      "uri": "https://www.sportschau.de/regional/hr/hr-nach-brutal-wichtigem-sieg-kohfeldt-mit-gute-laune-befehl-und-schiri-rueffel-100.html",
+      "text": "Der SV Darmstadt 98 setzt seine Mini-Erfolgsserie gegen Eintracht Braunschweig fort und kann im Tabellenkeller der 2. Liga durchatmen. Trainer Florian Kohfeldt verordnet positive Gefühle, nur der Schiedsrichter bekommt sein Fett weg.",
+      "date": "Mon, 07 Dec 2026 08:12:44 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
+      "uri": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11546227.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.",
+      "date": "2026-12-07T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Social-Media-Verbot: Meta hat in Australien 1,5 Millionen Konten gesperrt",
+      "uri": "https://www.heise.de/news/Social-Media-Verbot-Meta-hat-in-Australien-1-5-Millionen-Konten-gesperrt-11551110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bei Meta in Australien gewinnt der Kampf gegen Konten von Minderjährigen auch dank KI an Fahrt: Die Zahl gesperrter Konten hat sich seit Ende Juni verdoppelt.",
+      "date": "2026-12-07T07:48:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
+      "uri": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
+      "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
+      "date": "Mon, 07 Dec 2026 07:42:11 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Sparkassenkarten in Google Pay: So muss das!",
+      "uri": "https://www.heise.de/meinung/Sparkassenkarten-in-Google-Pay-So-muss-das-11550942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Sparkassenkunden mit Android-Geräten können nun endlich mittels Google Pay zahlen, auch mit Smartwatch. Das Ende von viel Frust, findet Dirk Knop.",
+      "date": "2026-12-07T07:31:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
@@ -79,6 +149,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
+      "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
+      "date": "Mon, 07 Dec 2026 05:02:00 +0100",
+      "category": "Allgemein"
+    },
+    {
       "title": "Bei wohl iranischen Cyberangriffen auf US-Gefängnisse Gefangenendaten gestohlen",
       "uri": "https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Tablets von Inhaftierten zeigten plötzlich Bombendrohungen. Offenbar iranische Cyberangreifer konnten sich Zugang verschaffen und persönliche Daten entwenden.",
@@ -97,7 +174,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html",
       "text": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
       "date": "Mon, 07 Dec 2026 04:09:15 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
@@ -128,23 +205,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Smits Treffer reicht - Darmstadt schlägt Braunschweig",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/smits-treffer-reicht-darmstadt-schlaegt-braunschweig,spielbericht-sv-darmstadt-eintracht-braunschweig-100.html",
-      "text": "Der SV Darmstadt 98 klettert so allmählich aus der Abstiegszone der 2. Liga. Gegen Eintracht Braunschweig reichte ein Geistesblitz des Mittelstürmers zum Sieg.",
-      "date": "Mon, 07 Dec 2026 00:01:04 +0100",
+      "title": "Beim BVB zählt nur der Derbysieg",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-beim-bvb-zaehlt-nur-der-derbysieg-100.html",
+      "text": "Starke erste Halbzeit, dann ein eklatanter Leistungsabfall: Dortmund kommt zu der Erkenntnis, dass allein der Derbysieg zählt.",
+      "date": "Mon, 07 Dec 2026 00:01:00 +0100",
       "category": "Sport"
     },
     {
       "title": "Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
       "uri": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
       "text": "Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
-      "date": "Mon, 07 Dec 2026 00:01:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Beim BVB zählt nur der Derbysieg",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-beim-bvb-zaehlt-nur-der-derbysieg-100.html",
-      "text": "Starke erste Halbzeit, dann ein eklatanter Leistungsabfall: Dortmund kommt zu der Erkenntnis, dass allein der Derbysieg zählt.",
       "date": "Mon, 07 Dec 2026 00:01:00 +0100",
       "category": "Sport"
     },
@@ -205,16 +275,9 @@
       "category": "Sport"
     },
     {
-      "title": "Torwart Weinkauf wird Hannovers Held gegen Hertha",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/torwart-weinkauf-wird-hannovers-held-gegen-hertha,video-zweite-bundesliga-hannover-96-hertha-bsc-berlin-zusammenfassung-100.html",
-      "text": "Mit seinen Paraden alleine wäre Hannovers Torwart Leo Weinkauf gegen Hertha BSC schon der Held gewesen - aber er rettete den \"Roten\" in der Nachspielzeit auch noch in Stürmer-Manier einen Punkt.",
-      "date": "Mon, 07 Dec 2026 00:00:18 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Schicks später Joker-Dreierpack schockt Gladbach",
       "uri": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
-      "text": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewchselte Torjäger Patrik Schick",
+      "text": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewechselte Torjäger Patrik Schick",
       "date": "Mon, 07 Dec 2026 00:00:16 +0100",
       "category": "Sport"
     },
@@ -255,7 +318,7 @@
     },
     {
       "title": "CDU einigt sich auf Zieschang als Kandidatin in Sachsen-Anhalt",
-      "uri": "https://www.tagesschau.de/inland/cdu-kandidatin-100.html",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/cdu-kandidatin-100.html",
       "text": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt: Die bisherige Innenministerin Zieschang soll nach ARD-Informationen am Dienstag gegen den AfD-Politiker Siegmund antreten.",
       "date": "Sun, 06 Dec 2026 22:43:43 +0100",
       "category": "Allgemein"
@@ -331,7 +394,7 @@
       "category": "Technik"
     },
     {
-      "title": "Klopp-Team bei EM-Quali gegen Wales oder die Türkei",
+      "title": "DFB-Team bei EM-Quali gegen Wales oder die Türkei",
       "uri": "https://www.sportschau.de/fussball/quali-zur-em-2028-wird-am-6-dezember-ausgelost,em-2028-qualifikation-auslosung-100.html",
       "text": "Noch steht nicht fest, in welcher Gruppe das DFB-Team in der EM-Qualifikation antreten muss. Gegner können unter anderem aber Wales oder die Türkei sein.",
       "date": "Sun, 06 Dec 2026 19:54:49 +0100",
@@ -410,7 +473,7 @@
     {
       "title": "Musk: „Drittanbieter“ soll an Teslas HW3-Debakel schuld sein",
       "uri": "https://www.heise.de/news/Musk-Drittanbieter-soll-an-Teslas-HW3-Debakel-schuld-sein-11550928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Probleme mit dem Fahrassistenten bei älteren Modellen seien der Fehler eines „Drittanbieters“ – Betroffene sollen Rabatt beim Kauf eines neuen Teslas bekommen.",
+      "text": "Probleme mit dem Fahrassistenten bei älteren Modellen seien der Fehler eines „Drittanbieters“. Betroffene sollen Rabatt beim Kauf eines neuen Teslas bekommen.",
       "date": "2026-12-06T16:44:00+01:00",
       "category": "Technik"
     },
@@ -566,7 +629,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/sturm-bilanz-kalifornien-100.html",
       "text": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
       "date": "Sun, 06 Dec 2026 10:56:44 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
@@ -580,7 +643,7 @@
       "uri": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html",
       "text": "Am Dienstag will sich der AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt wählen lassen. Dafür braucht er Stimmen von anderen Parteien. Die CDU-Spitze will verhindern, dass es Überläufer gibt - und warnt erneut die eigenen Leute.",
       "date": "Sun, 06 Dec 2026 09:38:09 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Remscheid: Ist mein Weihnachtsbaum wirklich frisch? - RGA",
@@ -594,14 +657,14 @@
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
       "text": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
       "date": "Sun, 06 Dec 2026 08:17:02 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
       "uri": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
       "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B. Weber.",
       "date": "Sun, 06 Dec 2026 08:11:31 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte",
@@ -665,13 +728,6 @@
       "text": "Google, OpenAI und Nvidia unterzeichnen unverbindliche Leitlinien zu Rechenzentren, Widerspruchsrechten und Sicherheit. Kritiker fordern härtere Regulierung.",
       "date": "2026-12-05T18:38:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Mercedes-Benz will alle deutschen Werke erhalten",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/mercedes-benz-werke-100.html",
-      "text": "Seit Wochen gibt es Streit bei Mercedes-Benz: Das Unternehmen will sparen, die Arbeitnehmer sind besorgt. Auch Werksschließungen standen zuletzt im Raum. Die sind nun vom Tisch. Beide Seiten einigten sich auf einen Kompromiss. Wie sieht er aus?",
-      "date": "Sat, 05 Dec 2026 18:24:38 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "China will soziale Interaktion mit Humanoiden regulieren",
@@ -751,39 +807,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Nvidia verschiebt Quartalsbericht, Trump distanziert sich",
-      "uri": "https://www.heise.de/news/Nvidia-verschiebt-Quartalsbericht-Trump-distanziert-sich-11550708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Unterlagen für das letzte Quartal will Nvidia erst später bei der Börsenaufsicht abgeben. Auch vergangenen Berichten könne man nicht mehr trauen.",
-      "date": "2026-12-05T13:29:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Zwischen Chanukka, Advent und Kriegsnarben - \"Fest der Feste\" in Haifa",
       "uri": "https://www.tagesschau.de/ausland/haifia-chanukka-fest-100.html",
       "text": "Im Dezember wird in Haifa das Festival \"Fest der Feste\" gefeiert. Im Viertel Wadi Nisnas sind viele Kunstwerke zu sehen. Der israelische Künstler Touma pflegt die Werke seiner Mutter- auch um ein Zeichen der Hoffnung zu setzen. Von J. Segador.",
       "date": "Sat, 05 Dec 2026 13:11:39 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "40C3: Veranstalter verkaufen weitere Tickets",
-      "uri": "https://www.heise.de/news/40C3-Weitere-Ticket-Verkaufsrunde-angekuendigt-11550696.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der CCC wendet sich mit einer weiteren 40C3-Ticketverkaufsrunde an die Community – und einer Entschuldigung.",
-      "date": "2026-12-05T13:10:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: c’t-Webinar –Wärmepumpen-Grundlagen",
-      "uri": "https://www.heise.de/news/c-t-Webinar-Waermepumpen-Grundlagen-11547772.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Viele zweifeln, ob sich eine Wärmepumpe für ihr Gebäude eignet. Das Webinar vermittelt notwendiges Grundlagenwissen und das herstellerunabhängig.",
-      "date": "2026-12-05T13:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Android 18: Google veröffentlicht überraschend erste Beta",
-      "uri": "https://www.heise.de/news/Android-18-Google-veroeffentlicht-ueberraschend-erste-Beta-11550670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Google überrascht am Freitag mit der Veröffentlichung der Beta 1 von Android 18. Neue Betaversionen sollen im 14-täglichen Rhythmus erscheinen.",
-      "date": "2026-12-05T12:46:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Warum Polen in der NATO immer selbstbewusster auftritt",
@@ -842,13 +870,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
-      "uri": "https://www.tagesschau.de/ausland/amerika/kuba-flugblaetter-100.html",
-      "text": "Ein Kleinflugzeug hat über Kubas Hauptstadt Havanna Flugblätter abgeworfen. Die regierungskritischen Botschaften umfassten die Forderung nach freien Wahlen und Meinungsfreiheit. Medienberichten zufolge steckt ein Kanadier hinter der Aktion.",
-      "date": "Sat, 05 Dec 2026 03:03:03 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
       "uri": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
       "text": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
@@ -877,20 +898,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Marktbericht: Anleger wagen sich wieder vor",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-      "text": "Der DAX hat zum Wochenschluss der KI-Unsicherheit an der Wall Street getrotzt. Der Leitindex beendete eine erfolgreiche Börsenwoche und nähert sich wieder der Marke von 26.000 Punkten an.",
-      "date": "Fri, 04 Dec 2026 18:18:11 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-      "uri": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-      "text": "Russland macht mit maroden Tankern unter fremder Flagge Milliarden - und finanziert so den Ukraine-Krieg. Die EU und Großbritannien wollen nun mit neuen Sanktionen das \"Ökosystem der Schattenflotte\" treffen - darunter auch die Kapitäne.",
-      "date": "Fri, 04 Dec 2026 17:07:03 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
       "uri": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
       "text": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. Flade, R. Pinkert und J. Schreijäg.",
@@ -910,13 +917,6 @@
       "text": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot.",
       "date": "Fri, 04 Dec 2026 15:41:17 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Spionage-Affäre um Nvidia-Chef:Trump geht auf Distanz zu Huang",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html",
-      "text": "Nvidia-Chef Huang hat in einer stundenlangen Anhörung des US-Senats erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Die Senatoren schonten ihn nicht mit ihren Fragen - und nun geht auch US-Präsident Trump auf Distanz.",
-      "date": "Fri, 04 Dec 2026 15:27:31 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "EU zahlt Ukraine weitere Hilfsgelder",
@@ -961,13 +961,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Nord-Süd-\"Stromautobahn\" Ultranet geht in Betrieb",
-      "uri": "https://www.tagesschau.de/wirtschaft/energie/stromautobahn-ultranet-nord-sued-100.html",
-      "text": "Der Ausbau der Stromnetze kommt voran: Die 340 Kilometer lange Ultranet-Leitung ist symbolisch in Betrieb genommen worden. Sie soll Strom von NRW nach Baden-Württemberg transportieren - und später Windenergie von der Küste.",
-      "date": "Fri, 04 Dec 2026 12:34:42 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Beginn des Parteitags: Die Grünen wollen raus aus der Nische",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-banaszak-brantner-100.html",
       "text": "Nach schwierigen Jahren läuft es wieder besser für die Grünen. Die Partei zeigt sich offen für Koalitionen - auch mit der Union. Nur muss die Spitze um Brantner und Banaszak erstmal einen Satzungsstreit in den Griff bekommen. Von Ruth Kirchner.",
@@ -979,13 +972,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/facharzttermine-garantie-plaene-linnemann-100.html",
       "text": "Gesundheitsminister Linnemann plant eine gesetzliche Garantie für einen dringenden Facharzttermin binnen sieben Tagen. Wie soll das Ganze funktionieren, welche Rolle käme den Hausärzten zu - und ab wann könnte die Regelung greifen? Ein Überblick.",
       "date": "Fri, 04 Dec 2026 11:53:33 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Sachsen-Anhalt: SPD und Grüne wollen Grimm-Benne als Ministerpräsidentin",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html",
-      "text": "Kommende Woche entscheidet sich, wer Sachsen-Anhalt künftig regiert. Laut ARD-Hauptstadtstudio wollen SPD und Grüne Sozialministerin Grimm-Benne als Ministerpräsidentin. Beim BSW und Teilen der CDU stößt der Vorschlag auf Ablehnung.",
-      "date": "Fri, 04 Dec 2026 11:44:07 +0100",
       "category": "Deutschland"
     },
     {
@@ -1024,13 +1010,6 @@
       "category": "Welt"
     },
     {
-      "title": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
-      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
-      "text": "Der Westen will den Druck auf Russlands Schattenflotte erhöhen. Die Entwicklung am weltweiten Ölmarkt könnte dabei helfen. Ein Überangebot würde Moskaus Öleinnahmen schmälern - und Benzin, Diesel und Heizöl günstiger machen. Von Angela Göpfert.",
-      "date": "Fri, 04 Dec 2026 06:23:01 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Sachsen-Anhalt: AfD übernimmt Vorsitz im Verfassungsschutz-Kontrollgremium",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/kontrollgremium-sachsenanhalt-afd-100.html",
       "text": "Ein AfD-Politiker steht künftig an der Spitze des Kontrollgremiums in Sachsen-Anhalt, das die Arbeit des Verfassungsschutzes überwacht. Der AfD-Landesverband wird vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft.",
@@ -1043,13 +1022,6 @@
       "text": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen.",
       "date": "Thu, 03 Dec 2026 21:20:52 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Nvidia-Chef Huang räumt Wissen über Chip-Umleitung nach China ein",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html",
-      "text": "Es klingt wie ein James-Bond-Film: Geld, Macht und eine Affäre mit einer Spionin. Vor dem US-Senat räumte Nvidia-Chef Huang ein, dass seine Chips illegal nach China gelangten. Und wie stark war der Druck des Weißen Hauses für seine Rückkehr?",
-      "date": "Thu, 03 Dec 2026 21:10:25 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Chipherstellung: EU alarmiert über US-\"Zwang\" zu Exportbeschränkungen",
@@ -1073,34 +1045,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Zahl der Milliardäre laut Großbank UBS weltweit auf Rekordhoch",
-      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/zahl-milliardaere-rekordhoch-100.html",
-      "text": "Die Superreichen werden immer reicher - und es gibt immer mehr von ihnen. Das hat die Schweizer Großbank UBS in einer Studie errechnet. Demnach leben weltweit mehr als 3.000 Milliardäre, knapp 200 von ihnen in Deutschland.",
-      "date": "Thu, 03 Dec 2026 17:41:49 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
-      "text": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
-      "date": "Thu, 03 Dec 2026 17:04:18 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Medizinischer Dienst kritisiert fragwürdiges Geschäft mit IGeL-Leistungen",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/umstrittene-igel-leistungen-gesundheit-100.html",
-      "text": "Das Geschäft mit Selbstzahlerleistungen in Arztpraxen boomt. Gesetzlich Versicherte geben jährlich Milliarden Euro für IGeL-Leistungen aus. Doch viele sind mehr als fragwürdig, so der Medizinische Dienst. Von Andre Kartschall.",
-      "date": "Thu, 03 Dec 2026 16:53:13 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Greenpeace: Verheerendes Umweltzeugnis für KI-Rechenzentren",
-      "uri": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html",
-      "text": "Immer mehr KI-Rechenzentren werden gebaut - häufig auf Kosten der Umwelt. Greenpeace hat untersucht, wie 33 Projekte in Deutschland nach ökologischen und sozialen Kriterien abschneiden. Das Ergebnis: bemerkenswert schlecht.",
-      "date": "Thu, 03 Dec 2026 16:09:54 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Für Remscheid ist das Wasser knapp - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORzZpU05OdU0wUGFYdnVFR0FPYXJaZ1Vkc3BVcDFnbUVaWkhXa2VTVndtc1h6V0xQbWRtVTFyc2Y4OUVBTm9wS1Azbi1Hb1ZMLVJBdzdtSk9oQjhwNXRobVI1bUZxWDZNZk11aGlhSDNHb3ZGdXktSjBuQVMxX2dpVA?oc=5",
       "text": "Für Remscheid ist das Wasser knapp  Radio RSG",
@@ -1115,27 +1059,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Im November mehr reine E-Autos als Hybride verkauft",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/kba-neuzulassungen-boom-e-autos-deutschland-100.html",
-      "text": "Deutschlands Autofahrer steigen zunehmend auf Elektro um: Im November wurden mehr Autos ausschließlich mit E-Antrieb als Hybridfahrzeuge neu zugelassen. Benziner und Diesel verlieren weiter an Bedeutung.",
-      "date": "Thu, 03 Dec 2026 14:35:26 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "EU droht Meta mit Milliardenstrafe wegen betrügerischer Werbeanzeigen",
-      "uri": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html",
-      "text": "Falsche Shops auf Facebook, Fake-Profile von Promis auf Instagram: Häufig fallen Nutzer auf solche Werbeanzeigen rein. Die EU wirft dem Mutterkonzern Meta vor, zu wenig dagegen zu unternehmen - und droht mit einer Milliardenstrafe.",
-      "date": "Thu, 03 Dec 2026 13:33:16 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "ASG Remscheid car dealership expands involvement with Bayer 04 - Bayer04.de",
-      "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTFRLc0kxUm44bHJzR3F6eDZ5cWRIeEdteGJISFc1WTdyMktHbWlsOEZnWFV1bFl2aXp4QkhLX3ZpdGFIdm5oQkJiOVoyOGhpTkhUR1hKek85NjZLRHZOOHFQVmNtT3FfLTlkcG9BbDlQWUxHdXhxdFd6UmpvRDl6ajV1SloyNGZ2STI4ZUNSZnYwMFBNWVI4MWh5Y3RjQWlMTkZV?oc=5",
-      "text": "ASG Remscheid car dealership expands involvement with Bayer 04  Bayer04.de",
-      "date": "Thu, 03 Dec 2026 11:56:31 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Weltwetterorganisation: Stärkster und wohl auch längster El Niño",
       "uri": "https://www.tagesschau.de/wissen/klima/wmo-el-nino-100.html",
       "text": "Der aktuelle El Niño ist der stärkste und wohl auch längste, der je gemessen wurde. Die UN gehen davon aus, dass das Klimaphänomen noch bis Mai andauert. Die Folgen: mehr extreme Hitze und Regenfälle.",
@@ -1143,31 +1066,10 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Strompreis steigt auf Rekordhoch",
-      "uri": "https://www.tagesschau.de/wirtschaft/energie/strompreis-sportmarkt-deutschland-rekord-2026-100.html",
-      "text": "Die Strompreise an der Börse erreichen heute einen Rekordwert für das laufende Jahr. Gerade Verbraucher mit dynamischen Tarifen sollten deshalb auf ihren Verbrauch achten.",
-      "date": "Thu, 03 Dec 2026 12:05:25 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Für den Wahlkreis Radevormwald und Remscheid: Nadine Heuser zur AfD-Landtagskandidatin gewählt - RP Online",
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVdnVEphdXpEQmRWWUY0bWV4Nlg1TGpIS3dLcVExTUxQMm02NUFWOTFVR3NPdXMxRkNfY01MNEZzd1hDWHByUURLS0hmVjE2d1d1Y2tQNlMzRkljai0wdllKc2Vxem9FeU1VWWlEUmdBVkFMNGNQYVB1Q0lpaW9ieEdFWEVETHhJMkZoVk5KX1dFU29sN3ZhMl9OWjFkS0JPSk81alpXYUNlU0NzMHFGS0NDOA?oc=5",
       "text": "Für den Wahlkreis Radevormwald und Remscheid: Nadine Heuser zur AfD-Landtagskandidatin gewählt  RP Online",
       "date": "Thu, 03 Dec 2026 11:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Nvidia-Chefjurist bringt Konzernchef Huang unter Druck",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjurist-us-kongress-100.html",
-      "text": "Nvidia-Chef Jensen Huang bekommt kurz vor seiner öffentlichen Anhörung vor dem US-Senat Gegenwind aus den eigenen Reihen. Chefjustiziar Tim Teter widersprach offenbar in einer Befragung vor dem Repräsentantenhaus Aussagen Huangs.",
-      "date": "Thu, 03 Dec 2026 10:47:12 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Kader noch nicht fertig: So läuft der Umbruch des FC Remscheid - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWROTVBUNXpMckd4VWFKVE8tX1ZJMTlDX01ncHg5WHFMNmxmWEY4eDVQdHRyTUdPMWNvZWpmWWRvYVIydHo0SzNrZ2I3emRXTU1ReTY3V1ZaZkhWUmpldU5TcGhzSE5PdG14aEtYWElGZ2UtZ0lQSUpVcWhxRDZ5QzJuMlR4c1daZUxBbzJJZ2JCVVFKTVZ2QU9aQko?oc=5",
-      "text": "Kader noch nicht fertig: So läuft der Umbruch des FC Remscheid  FuPa ⚽️",
-      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
       "category": "Remscheid"
     },
     {
@@ -1213,13 +1115,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Was Anleger von Warren Buffett lernen können",
-      "uri": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html",
-      "text": "Warren Buffett prägte Generationen von Anlegern. Mit der Idee des \"Value Investing\" baute er Berkshire Hathaway zur Rendite-Maschine auf - und zeigte, dass Kapitalismus und Menschlichkeit zusammenpassen. Von Constantin Röse.",
-      "date": "Wed, 02 Dec 2026 19:06:32 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Eiseskälte in Bulgarien - und Tausende ohne Heizung und Warmwasser",
       "uri": "https://www.tagesschau.de/ausland/europa/bulgarien-krise-strom-fernwaerme-100.html",
       "text": "Rund 22.500 Haushalte stehen derzeit allein in Sofia ohne Heizung und Warmwasser da - inmitten eisiger Temperaturen und Schneechaos. Bulgariens Strom- und Fernwärmenetz ist marode und müsste dringend saniert werden. Von Silke Hahne",
@@ -1232,13 +1127,6 @@
       "text": "KI-Agenten lösen mittlerweile schwierigste mathematische Probleme und stellen damit die Mathematikwelt vor eine grundsätzliche Frage: Werden Mathematikerinnen und Mathematiker bald überflüssig? Von Pascal Kiss.",
       "date": "Wed, 02 Dec 2026 08:45:44 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "US-Abgeordnete kritisieren Antworten des Nvidia-Chefs Huang",
-      "uri": "https://www.tagesschau.de/ausland/amerika/huang-anhoerung-100.html",
-      "text": "Fast zwölf Stunden haben Abgeordnete im US-Kongress den Nvidia-Chef Huang befragt. Mit ernüchterndem Ergebnis: Bei entscheidenden Punkten habe Huang oft darauf verwiesen, sich nicht erinnern zu können.",
-      "date": "Wed, 02 Dec 2026 07:32:51 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
@@ -1267,6 +1155,13 @@
       "text": "Mehr Pflegebedürftige in Remscheid und Solingen  Radio RSG",
       "date": "Tue, 01 Dec 2026 11:04:00 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Warum sich KI nur schwer kontrollieren lässt",
+      "uri": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html",
+      "text": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
+      "date": "Tue, 01 Dec 2026 08:04:17 +0100",
+      "category": "Wirtschaft"
     },
     {
       "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
@@ -1323,6 +1218,13 @@
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
       "date": "Mon, 23 Nov 2026 11:28:51 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Korruptionsprozess in Wuppertal: Top-Manager von Vaillant soll Schmiergeld aus China kassiert haben - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTG83YWJYWG9vTGZhMGo4OEJXeVRscFR6VGlLM2w2VlBVNUhyejRXR2hnRG51OG43eWJnaUhpYkN2Z0JyMUgwTWpfNmpYOUE5UmplZkM5cW91ZXhsOXJNdEEyZHBfbWVzRHFLbjQwbEpvN1dzdHprcTQ4dmRibEdNd3RrS3pxRjZVZndObUUtWUk2X1ZyRDVPOGYyMVJkODNic21feFJWcEhUcXhwUXh3UkNhNkpLb3FtTkoxTw?oc=5",
+      "text": "Korruptionsprozess in Wuppertal: Top-Manager von Vaillant soll Schmiergeld aus China kassiert haben  RP Online",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
@@ -1441,6 +1343,13 @@
       "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
       "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
       "date": "Fri, 16 Oct 2026 04:19:27 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Aktuell im Rat - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE56cDFFMzBqV210QngtN0hPUlZPZEx0cjNRazRqUnhfLTdVMVZOUmVWR2VYWXVJM2dGQ2ZqeS1veHdfMUE2bnpxekJlNEdwOXpHVkhwVnhLdHFyV3NPWTd1dHc2U3BBX1otempaQXVzUGd2Zw?oc=5",
+      "text": "Remscheid: Aktuell im Rat  Radio RSG",
+      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
     {
