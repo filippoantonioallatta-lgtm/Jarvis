@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T03:22:07.618303+00:00",
+  "updated": "2026-12-07T04:56:17.879545+00:00",
   "articles": [
+    {
+      "title": "Bei wohl iranischen Cyberangriffen auf US-Gefängnisse Gefangenendaten gestohlen",
+      "uri": "https://www.heise.de/news/Bei-wohl-iranischen-Cyberangriffen-auf-US-Gefaengnisse-Gefangenendaten-gestohlen-11551072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Tablets von Inhaftierten zeigten plötzlich Bombendrohungen. Offenbar iranische Cyberangreifer konnten sich Zugang verschaffen und persönliche Daten entwenden.",
+      "date": "2026-12-07T05:02:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
+      "uri": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
+      "text": "In Konflikten versorgen Rotes Kreuz oder Roter Halbmond die Verletzten. Doch immer wieder werden Helfer selbst zum Ziel. Um den Angriffen etwas entgegenzusetzen, richtet Jordanien nun eine Konferenz aus. Von M. Behrendt.",
+      "date": "Mon, 07 Dec 2026 05:01:45 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Was wird wichtig zur Ministerpräsidentenwahl in Sachsen-Anhalt?",
       "uri": "https://www.tagesschau.de/wahl-ministerpraesident-sachsen-anhalt-102.html",
@@ -552,7 +566,7 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/antraege-pflegekassen-100.html",
       "text": "Die Koalition will vor Weihnachten ein Spargesetz für die Pflegeversicherung beschließen. Einer Befragung großer Pflegekassen zufolge reichen deshalb viele Menschen jetzt noch ihre Anträge ein.",
       "date": "Sun, 06 Dec 2026 04:03:40 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Todesstrafe: Warum der Fall Hasan so kontrovers diskutiert wird",
@@ -786,16 +800,16 @@
       "category": "Welt"
     },
     {
-      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
-      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
+      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
+      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Dunst und Strukturen: Die Bilder der Woche 49",
-      "uri": "https://www.heise.de/news/Dunst-und-Strukturen-Die-Bilder-der-Woche-49-11547246.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von vernebelten Deichen bis zu filigranen Mustern: Diese Woche beeindrucken Stille, Struktur und besondere Lichtstimmungen.",
+      "title": "Nach OpenProject jetzt BlueSpice: Bund kann Jira und Confluence ablösen",
+      "uri": "https://www.heise.de/news/BlueSpice-wird-Wiki-Plattform-des-Bundes-11550273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Confluence und Jira Data Center laufen im März 2029 aus. Das ITZBund baut beim Wissensmanagement der Behörden jetzt auf BlueSpice.",
       "date": "2026-12-05T08:00:00+01:00",
       "category": "Technik"
     },
@@ -805,13 +819,6 @@
       "text": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
       "date": "Sat, 05 Dec 2026 06:31:23 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Smart-TVs: So sammeln die Geräte Daten, so verhindern Sie es | c’t uplink",
-      "uri": "https://www.heise.de/news/Smart-TVs-So-sammeln-die-Geraete-Daten-so-verhindern-Sie-es-c-t-uplink-11549198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Smart TVs sind bequeme Streaming-Zentralen und gierige Datenkraken zugleich. Im c’t uplink diskutieren wir, wie man das Beste aus aktuellen Modellen herausholt.",
-      "date": "2026-12-05T06:30:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Kuba: Flugzeug wirft kritische Flugblätter über Havanna ab",
@@ -1266,13 +1273,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/polen-abtreibungsrecht-lockerung-veto-100.html",
       "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
       "date": "Mon, 30 Nov 2026 21:15:22 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "Kanzler Merz in Rom: Differenzen nur beim EU-Haushalt",
-      "uri": "https://www.tagesschau.de/ausland/europa/italien-merz-meloni-papst-leo-100.html",
-      "text": "Nach seiner Audienz bei Papst Leo traf Kanzler Merz in Rom auch Italiens Ministerpräsidentin Meloni. Einig waren sich beide in Sicherheitsfragen und bei der Unterstützung der Ukraine. Beim EU-Haushalt ist ein Kompromiss noch fern. Von Anna Giordano.",
-      "date": "Mon, 30 Nov 2026 18:48:59 +0100",
       "category": "Welt"
     },
     {
