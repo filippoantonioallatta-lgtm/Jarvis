@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-07T21:19:42.007645+00:00",
+  "updated": "2026-12-07T22:47:28.283456+00:00",
   "articles": [
+    {
+      "title": "Deutliche Niederlage für Ulm gegen Bamberg",
+      "uri": "https://www.sportschau.de/regional/swr/swr-deutliche-niederlage-fuer-ulm-gegen-bamberg-100.html",
+      "text": "Die Basketballer von ratiopharm Ulm haben in der BBL deutlich gegen die Bamberg Baskets verloren. In heimischer Halle unterlagen die Schwaben mit 84:105.",
+      "date": "Mon, 07 Dec 2026 22:49:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Handball-Champions-League: Nur ein Bundesligist auf Kurs",
+      "uri": "https://www.sportschau.de/handball/championsleague/drei-bundesligisten-im-rennen-nur-einer-auf-kurs,bericht-deutsche-teams-100.html",
+      "text": "Drei deutsche Teams, drei unterschiedliche Saisonverläufe: Während Magdeburg souverän auf Kurs bleibt, müssen Berlin und Melsungen um ihre Ziele bangen.",
+      "date": "Mon, 07 Dec 2026 22:35:04 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Spanierin So Delgado wirft 22 Tore und bricht Rekord",
       "uri": "https://www.sportschau.de/handball/frauen-em/spanierin-so-delgado-wirft-22-tore-und-bricht-rekord,delgado-106.html",
@@ -51,13 +65,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Alles Wichtige zur Darts-WM",
-      "uri": "https://www.sportschau.de/darts/alles-wichtige-zur-darts-wm,faq-wm-100.html",
-      "text": "Wer kann den Überflieger Luke Littler bei der Darts-WM stoppen? Neben neun Deutschen will auch die Britin Beau Greaves für eine Überraschung sorgen.",
-      "date": "Mon, 07 Dec 2026 20:31:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Sachsen-Anhalt: Das Wichtigste zur Ministerpräsidentenwahl im Landtag",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html",
       "text": "Nach der Landtagswahl in Sachsen-Anhalt will AfD-Spitzenkandidat Siegmund Ministerpräsident werden. Ihm fehlen nur drei Stimmen zur Mehrheit, die anderen Parteien suchen Alternativen. Wie wird der Wahltag laufen? Ein Überblick.",
@@ -91,6 +98,13 @@
       "text": "Wirtschaft vor acht vom 07.12.2026",
       "date": "Mon, 07 Dec 2026 19:44:45 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVRyQzEyN0c4LXpYenl4Q25SS3BIV1BSZ2gwQmFXUjlOOHUtN0hXUzlmSjJWRHcxYVlJVml6OFZjZGw3SDFscTczeVotY2V3MUozcm1qMk8zLVNvZGNTTERuaENYYUhkQUFVcGhBTnhkeDNMZEM1YnkzR185VXFSVlhoaFVidnJOVTFEbGNON2xnU0oxTy1KXzN2TUg3MTRFbUVCeWV3ODhRR1dpQWcyNUxB?oc=5",
+      "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  tagesschau.de",
+      "date": "Mon, 07 Dec 2026 18:35:24 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "ARD-Umfrage: Leichte Verschiebung nach rechts",
@@ -403,7 +417,7 @@
     {
       "title": "Rückschlag für Elon Musk: Tesla und SpaceX beenden abrupt Fusionsgespräche",
       "uri": "https://www.heise.de/news/Rueckschlag-fuer-Elon-Musk-Tesla-und-SpaceX-beenden-abrupt-Fusionsgespraeche-11551829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Seit Wochen hatten Tesla und SpaceX über eine Fusion verhandelt, es sollte schnell gehen. Jetzt wurden die Gespräche beendet, die Hürden waren zu hoch.",
+      "text": "Seit Wochen haben Tesla und SpaceX über eine Fusion verhandelt, es sollte schnell gehen. Jetzt sind die Gespräche beendet, die Hürden waren zu hoch.",
       "date": "2026-12-07T13:40:00+01:00",
       "category": "Technik"
     },
@@ -476,13 +490,6 @@
       "text": "Am Dienstag wählt der Landtag in Magdeburg einen Ministerpräsidenten oder eine Ministerpräsidentin. Gegen Wahlgewinner Siegmund von der AfD treten drei Kandidatinnen an. Die Entwicklungen im Liveblog.",
       "date": "Mon, 07 Dec 2026 11:43:52 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Bamberg schlägt Ulm mit 105:84",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12415948/ratiopharm-ulm_bamberg-baskets/liveticker",
-      "text": "Am 11. Spieltag der BBL haben die Bamberg Baskets deutlich gegen Ulm gewonnen.",
-      "date": "Mon, 07 Dec 2026 11:24:50 +0100",
-      "category": "Sport"
     },
     {
       "title": "Niedriglohnsektor in Deutschland schrumpft",
@@ -560,6 +567,13 @@
       "text": "Die Wartezeit für einen Termin beim Facharzt hat sich für gesetzlich Versicherte verlängert: von im Schnitt zehn auf 14 Tage. Das ist das Ergebnis einer Umfrage der gesetzlichen Krankenkassen. Diese fordern Reformen.",
       "date": "Mon, 07 Dec 2026 08:44:34 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHdkZWlRUExOVk52NlViMzZoazdvQk5zcGM1RXZneVhWMjJZb2MxdHRMTEd2T3dZYkVFM09ocm4wQ1BXVE9sLVdINVo0NmxyaWNETWVkS2dmdmpGd1ZUTU5TbEhHUUFYaHVIOEthMXB0OEUtaGZhVW80bE5wWXBKVTBCWGM?oc=5",
+      "text": "IGR Herren siegen in der Verlängerung  Radio RSG",
+      "date": "Mon, 07 Dec 2026 07:23:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
@@ -1024,13 +1038,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Remscheid-Kremenholl in 2027 - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBaa2pUa29QSndwMDNSLXVDYnE1X3RNajkwN29HS3NCR3o2dnpVTWk5ZnFSNHZUS01lZkoxVDRXd2trTUcxeGctV1pqZ1Rha254cnBPdExQT3ptcGdBSUpiVlBVaF9tWEJ2TGlzNy1IajlOVWJ3Qmxn?oc=5",
-      "text": "Remscheid-Kremenholl in 2027  Radio RSG",
-      "date": "Fri, 04 Dec 2026 11:59:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSHlZWm52RGN6MWVUeGhJUS1Wc2poQXNzWUN5NHJkTEZwSGlMQmRqOEt0UWtFcWY4dnNqSEhTWWRCQmRyQlZFWFlTUHE2NXR6ajZrclh5YTh3ZGJXOC1MSHVWRUVPNDBzZGFucjVGRmlWOHRBeGY0Ti03U1hYdFB1ZDBPTkVXSmEyTkpmbHN4RGZlS0dxRElFQlg1MU1fS2MzZW5tQVNYbWhYbkgtS1NYemNqQzI4dW5pRlBRcXFPbzNCZTlIR01QcTByaEdELVNMNmp2eVNrTWlYSWlW0gH4AUFVX3lxTE5qYjBEd0ZoQUYyRzVlM2oyQ3BJOWxndm9idE1WWll1T2E1QkNwTEFZSGJ6TWVUSlRKM2kyajVodlZhSG9qR3JCdTJpMVBGNG91d0V6U2hOc3ppWEtJMzh6VlVwRnFUbmRMUWhQUWdHeUc3V0hRMkQ5T3l2c2wtRzltZjBfdmd2ZVNSenp1TjFFTDNsM3hXT01MS1lDTVF0MndFTVNoNW1XcTF2dmlHckgtNl9HODV4aXpsYkxkOHRNZVVEa3dQUUZ0cXRwLWI5ejZIVUI5UUJtTU83WW5fZ0dpNWVSRm9tRklsVHRIRkRLdnlSUE41Rzh0?oc=5",
       "text": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid  RGA",
@@ -1225,13 +1232,6 @@
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "date": "Wed, 25 Nov 2026 15:05:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
