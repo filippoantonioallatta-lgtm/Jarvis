@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-07T09:59:05.584904+00:00",
+  "updated": "2026-12-07T11:26:16.677934+00:00",
   "articles": [
+    {
+      "title": "Microsoft Exchange: Jetzt handeln! Angreifer nutzen Zero-Day-Lücke",
+      "uri": "https://www.heise.de/news/Microsoft-Exchange-Jetzt-handeln-Angreifer-nutzen-Zero-Day-Luecke-11551449.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Microsoft meldet als Nikolausgeschenk eine kritische Spoofing-Lücke in Exchange. Angreifer attackieren sie bereits. Ein Update fehlt.",
+      "date": "2026-12-07T12:02:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | 3D-Browser-Tools für Bastler: 3D-Modelle einfach zusammenklicken",
+      "uri": "https://www.heise.de/ratgeber/3D-Browser-Tools-fuer-Bastler-3D-Modelle-einfach-zusammenklicken-11531357.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Wir stellen Browser-Tools vor, mit denen man sich individuelle 3D-Modelle zusammenstellen kann – und das ganz ohne CAD-Kenntnisse.",
+      "date": "2026-12-07T12:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise-Angebot: Ethical Hacking für Fortgeschrittene – sich selbst hacken, bevor es andere tun",
+      "uri": "https://www.heise.de/news/Ethical-Hacking-fuer-Fortgeschrittene-sich-selbst-hacken-bevor-es-andere-tun-11546779.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "In fünf Terminen lernen Admins und IT-Security-Verantwortliche ab dem 16. Februar, ihre eigenen Systeme zu hacken, um sich effektiv vor Angriffen zu schützen.",
+      "date": "2026-12-07T12:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Artex: KI-Angriffstool für Cyberangreifer hackt sich selbst",
+      "uri": "https://www.heise.de/news/Artex-KI-Angriffstool-fuer-Cyberangreifer-hackt-sich-selbst-11551585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das KI-Tool Artex wird für Angriffe auf Institutionen verantwortlich gemacht. Doch Forscher zeigen: das Tool ist vor Angriffen auf sich selbst nicht gefeit.",
+      "date": "2026-12-07T11:58:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Bob-Anschieberin Leonie Fiebig: Neustart in den USA",
+      "uri": "https://www.sportschau.de/wintersport/bob/bob-anschieberin-fiebig-neustart-in-usa,anschieberin-leonie-fiebig-neustart-in-den-usa-100.html",
+      "text": "Für Anschieberin Leonie Fiebig beginnt ein neues Kapitel. Nachdem sie zu Beginn des Jahres nicht für die Olympischen Spiele nominiert wurde, startet sie in dieser Saison für die USA. Trotz des finanziellen Risikos.",
+      "date": "Mon, 07 Dec 2026 11:55:30 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Dank KI-Vorschlag neue Coronaviren in Fledermausproben aus Museum gefunden",
+      "uri": "https://www.heise.de/news/Dank-KI-in-Museums-Fledermaeusen-neue-SARS-aehnliche-Coronaviren-aufgespuert-11551206.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Naturkundemuseen sind ein immenses, weitgehend unangetastetes Archiv, meint eine Forschungsgruppe. Mit KI-Hilfe haben sie darin nach Coronaviren gesucht.",
+      "date": "2026-12-07T11:49:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Sachsen-Anhalt: Liveticker zur Ministerpräsidentenwahl",
+      "uri": "https://www.tagesschau.de/inland/regional/sachsenanhalt/ministerpraesidentenwahl-sachsen-anhalt-liveblog-100.html",
+      "text": "Am Dienstag wählt der Landtag in Magdeburg einen Ministerpräsidenten oder eine Ministerpräsidentin. Gegen Wahlgewinner Siegmund von der AfD treten drei Kandidatinnen an. Die Entwicklungen im Liveblog.",
+      "date": "Mon, 07 Dec 2026 11:43:52 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "iPhone Duo: Reparatur bei „Crackgate“ kann dauern",
+      "uri": "https://www.heise.de/news/iPhone-Duo-Reparatur-bei-Crackgate-kann-dauern-11549539.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das iPhone Duo ist über einen Monat auf dem Markt. Die meisten Kunden sind zufrieden, doch bei Displayproblemen heißt es: Warten. Apple repariert oft selbst.",
+      "date": "2026-12-07T11:39:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "OpenEuroLLM veröffentlicht erstes offenes KI-Sprachmodell",
+      "uri": "https://www.heise.de/news/Europaeische-KI-OpenEuroLLM-legt-erstes-Sprachmodell-offen-11550209.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das europäische KI-Projekt OpenEuroLLM veröffentlicht sein erstes Sprachmodell Prelude 9B und legt auch dessen Trainingsprozess offen.",
+      "date": "2026-12-07T11:11:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Niedriglohnsektor in Deutschland schrumpft",
+      "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html",
+      "text": "Jeder achte Job in Deutschland wird noch immer mit einem sogenannten Niedriglohn bezahlt. Frauen sind davon häufiger betroffen als Männer. Trotzdem wird der Abstand zwischen Gering- und den Besserverdienenden kleiner.",
+      "date": "Mon, 07 Dec 2026 11:09:40 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Stuttgarts Deniz Undav: \"Fällt mir sehr schwer, zu lachen\"",
+      "uri": "https://www.sportschau.de/regional/swr/swr-deniz-undav-mit-beichte-es-faellt-mir-sehr-schwer-zu-lachen-100.html",
+      "text": "Nach der deutlichen Pleite des VfB Stuttgart bei der SV Elversberg zeigt sich Deniz Undav niedergeschlagen und erstaunlich offen.",
+      "date": "Mon, 07 Dec 2026 11:09:10 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
+      "uri": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
+      "text": "Es ist eines der größten Mysterien der Luftfahrt: Im März 2014 verschwand Flug MH370 mit 239 Menschen an Bord vom Radar - bis heute sind nur wenige Wrackteile des Flugzeugs gefunden worden. Jetzt haben Experten eine neue Suchaktion gestartet.",
+      "date": "Mon, 07 Dec 2026 11:04:58 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
@@ -9,11 +93,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "VfB Stuttgart vogelwild in Elversberg",
-      "uri": "https://www.sportschau.de/regional/swr/swr-vogelwild-in-elversberg-vfb-stuttgart-geht-beim-aufsteiger-baden-100.html",
-      "text": "Der VfB Stuttgart leistet sich in Elversberg schwere individuelle Patzer. In dieser Verfassung wird es schwer zu punkten, stellt VfB-Trainer Sebastian Hoeneß fest.",
-      "date": "Mon, 07 Dec 2026 10:44:39 +0100",
-      "category": "Sport"
+      "title": "HPE: Intelligenter Storage soll Tokenverbrauch um bis zu 88 Prozent senken",
+      "uri": "https://www.heise.de/news/HPE-Intelligenter-Storage-soll-Tokenverbrauch-um-bis-zu-88-Prozent-senken-11551372.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Neue Funktionen zur Datenbereitstellung, hybridem Model-Routing und einer funktionalen Entkopplung von CPU- und GPU-Ressourcen sollen KI-Kosten reduzieren.",
+      "date": "2026-12-07T10:55:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
@@ -46,7 +130,7 @@
     {
       "title": "DFB-Boss kritisiert Hoeneß im Umgang mit Musiala",
       "uri": "https://www.sportschau.de/regional/br/br-dfb-boss-kritisiert-hoeness-im-umgang-mit-musiala-empathielos-102.html",
-      "text": "Der Umgang des FC Bayern mit Jamal Musiala sorgt für Kritik. Der scheidende DFB-Boss Andreas Rettig nimmt besonders Uli Hoeneß in die Pflicht und zieht einen Vergleich zu Sebastian Deisler. Zudem berichtet er von einem Zwischenfall während der WM.",
+      "text": "Der Umgang des FC Bayern mit Jamal Musiala sorgt für Kritik. Der scheidende DFB-Boss Andreas Rettig nimmt besonders Uli Hoeneß in die Pflicht. Zudem berichtet er von einem \"Zwischenfall\" bei Musiala während der WM.",
       "date": "Mon, 07 Dec 2026 10:18:13 +0100",
       "category": "Sport"
     },
@@ -112,6 +196,13 @@
       "text": "Die Wartezeit für einen Termin beim Facharzt hat sich für gesetzlich Versicherte verlängert: von im Schnitt zehn auf 14 Tage. Das ist das Ergebnis einer Umfrage der gesetzlichen Krankenkassen. Diese fordern Reformen.",
       "date": "Mon, 07 Dec 2026 08:44:34 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Kohfeldts Gute-Laune-Befehl und Schiri-Rüffel",
+      "uri": "https://www.sportschau.de/regional/hr/hr-nach-brutal-wichtigem-sieg-kohfeldt-mit-gute-laune-befehl-und-schiri-rueffel-100.html",
+      "text": "Der SV Darmstadt 98 setzt seine Mini-Erfolgsserie gegen Eintracht Braunschweig fort und kann im Tabellenkeller der 2. Liga durchatmen. Trainer Florian Kohfeldt verordnet positive Gefühle, nur der Schiedsrichter bekommt sein Fett weg.",
+      "date": "Mon, 07 Dec 2026 08:12:44 +0100",
+      "category": "Sport"
     },
     {
       "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
@@ -324,6 +415,13 @@
       "category": "Sport"
     },
     {
+      "title": "Torwart Weinkauf wird Hannovers Held gegen Hertha",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/torwart-weinkauf-wird-hannovers-held-gegen-hertha,video-zweite-bundesliga-hannover-96-hertha-bsc-berlin-zusammenfassung-100.html",
+      "text": "Mit seinen Paraden alleine wäre Hannovers Torwart Leo Weinkauf gegen Hertha BSC schon der Held gewesen - aber er rettete den \"Roten\" in der Nachspielzeit auch noch in Stürmer-Manier einen Punkt.",
+      "date": "Mon, 07 Dec 2026 00:00:18 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Schicks später Joker-Dreierpack schockt Gladbach",
       "uri": "https://www.sportschau.de/fussball/bundesliga/schicks-spaeter-joker-dreierpack-schockt-gladbach,video-bundesliga-bayer-leverkusen-borussia-moenchengladbach-zusammenfassung-100.html",
       "text": "Bayer Leverkusen feiert einen hart erkämpften, späten Heimsieg gegen Borussia Mönchengladbach. Mann des Tages: der eingewechselte Torjäger Patrik Schick",
@@ -395,7 +493,7 @@
     },
     {
       "title": "Deutschland nach klarem Sieg gegen Serbien in der Hauptrunde",
-      "uri": "https://www.sportschau.de/regional/mdr/em-vorrunde-deutschland-serbien,em-deutschland-serbien-100.html",
+      "uri": "https://www.sportschau.de/handball/em-vorrunde-deutschland-serbien,em-deutschland-serbien-100.html",
       "text": "Die deutschen Handballerinnen haben gegen Serbien den erhofften klaren Sieg gefeiert und vorzeitig die Hauptrunde bei der EM erreicht. In Bratislava konnte man schon früh einen Klassenunterschied erkennen.",
       "date": "Sun, 06 Dec 2026 20:56:52 +0100",
       "category": "Sport"
@@ -405,13 +503,6 @@
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-serbien-die-highlights,video-zusammenfassung-deutschland-serbien-102.html",
       "text": "Bei der Handball-EM 2026 treffen Deutschland und Serbien aufeinander. Die Highlights der Partie im Video.",
       "date": "Sun, 06 Dec 2026 20:51:49 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Highlights Handball-EM: Schweden gegen Slowakei",
-      "uri": "https://www.sportschau.de/handball/frauen-em/schweden-gegen-slowakei-die-highlights,video-zusammenfassung-schweden-slowakei-104.html",
-      "text": "Bei der Handball-EM 2026 treffen Schweden und die Slowakei aufeinander. Die Highlights der Partie im Video.",
-      "date": "Sun, 06 Dec 2026 20:43:49 +0100",
       "category": "Sport"
     },
     {
@@ -429,13 +520,6 @@
       "category": "Sport"
     },
     {
-      "title": "Deutschland gegen Serbien - Analyse mit Bundestrainer Gaugisch",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-serbien-analyse-und-stimmen,analyse-stimmen-deutschland-serbien-100.html",
-      "text": "Deutschland gewinnt mit 33:13 gegen Serbien. Die Analyse mit Bundestrainer Markus Gaugisch.",
-      "date": "Sun, 06 Dec 2026 20:05:20 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Top 10: Überwachungskamera mit Akku & Solar – neuer Testsieger hat zwei Augen",
       "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-ueberwachungskamera-mit-akku-und-solar-neuer-testsieger-hat-zwei-augen/0spn5e4?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "4K-Auflösung, Dual-Objektiv, Akku, Wi-Fi und Laden per Solarmodul: Kabellose Überwachungskameras haben viel zu bieten. Wir zeigen die besten Modelle.",
@@ -447,13 +531,6 @@
       "uri": "https://www.sportschau.de/fussball/quali-zur-em-2028-wird-am-6-dezember-ausgelost,em-2028-qualifikation-auslosung-100.html",
       "text": "Noch steht nicht fest, in welcher Gruppe das DFB-Team in der EM-Qualifikation antreten muss. Gegner können unter anderem aber Wales oder die Türkei sein.",
       "date": "Sun, 06 Dec 2026 19:54:49 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Re-Live Handball-EM: Deutschland gegen Serbien",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-serbien-re-live,re-live-deutschland-serbien-102.html",
-      "text": "Bei der Handball-EM 2026 treffen Deutschland und Serbien aufeinander. Die Partie in voller Länge.",
-      "date": "Sun, 06 Dec 2026 19:46:45 +0100",
       "category": "Sport"
     },
     {
@@ -604,46 +681,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Zu viele Nachlader - DSV-Frauen hoffen nur kurz",
-      "uri": "https://www.sportschau.de/wintersport/biathlon/zu-viele-nachlader-dsv-frauen-hoffen-nur-kurz,staffel-frauen-hochfilzen-104.html",
-      "text": "Die deutschen Biathletinnen sind in der ersten Staffel des Winters lange hinterhergelaufen und auch die kleine Podiums-Hoffnung am Ende erfüllte sich nicht.",
-      "date": "Sun, 06 Dec 2026 13:02:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
-      "uri": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
-      "text": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um? Von A. Osius.",
-      "date": "Sun, 06 Dec 2026 13:00:40 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke",
-      "uri": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Laut einer Studie des Weltwirtschaftsforums wälzt Künstliche Intelligenz den Arbeitsmarkt um. Doch jedem 7. Beschäftigten fehlt wohl die nötige Weiterbildung.",
-      "date": "2026-12-06T11:45:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Gemälde von TV-Maler Bob Ross versteigert",
       "uri": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
       "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
       "date": "Sun, 06 Dec 2026 11:43:14 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "China gelingt erstmals Probenentnahme von Asteroiden",
-      "uri": "https://www.heise.de/news/China-gelingt-erstmals-Probenentnahme-von-Asteroiden-11550892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "China hat mit seiner Raumsonde „Tianwen-2“ erstmals erfolgreich Material von einem Asteroiden eingesammelt.",
-      "date": "2026-12-06T11:33:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Viele Fotos: So war die Mitmachaktion \"Galerie zu Süß & Salzig\" - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTktaG4zNjhHY0NzU0FEWlN3UHc5ZW56YU9LWGQwb21rZGwtZENhdXJER1otLTZHN0lTck5pYzBJRW4zbTdGQkZjTzFSRHdMZDlJZE9oNnN5YTNueHZEQkp4SVEzblZmMVdXZDFOUDJUTURMT0hyYTF0RXFWQkdiV2NGUmJmUm11MVlKcURWS1pacFlhS3R3eHFDQUtFZDJOZkVBNGw5cmVzUGYwRGc?oc=5",
-      "text": "Viele Fotos: So war die Mitmachaktion \"Galerie zu Süß & Salzig\"  RGA",
-      "date": "Sun, 06 Dec 2026 10:30:37 GMT",
-      "category": "Remscheid"
+      "category": "Welt"
     },
     {
       "title": "Wadephul in China: Eine fast unbemerkte Kurskorrektur",
@@ -651,13 +693,6 @@
       "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
       "date": "Sun, 06 Dec 2026 11:27:41 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Mercedes-Benz sichert Standorte durch Kompromiss mit Beschäftigten",
-      "uri": "https://www.heise.de/news/Mercedes-Benz-und-IG-Metall-einigen-sich-im-Tarifstreit-11550888.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mercedes und die Arbeitnehmerseite einigen sich: Keine Werksschließungen, dafür mehr unbezahlte Arbeitsstunden und Milliardeninvestitionen.",
-      "date": "2026-12-06T11:03:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "\"Operationsplan Deutschland\": Wenn Panzer über die Autobahn rollen",
@@ -672,13 +707,6 @@
       "text": "Überflutete Straßen, zwei Tote: Die Behörden in Südkalifornien haben nach dem schweren Wintersturm vergangene Woche eine erste Bilanz gezogen: Sie schätzen die Schäden auf mehrere Hundert Millionen Dollar. Von Antje Sieb.",
       "date": "Sun, 06 Dec 2026 10:56:44 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "heise-Angebot: iX-Workshop: Identitäten in Entra ID mit Conditional Access Policies schützen",
-      "uri": "https://www.heise.de/news/iX-Workshop-Identitaeten-in-Entra-ID-mit-Conditional-Access-Policies-schuetzen-11540349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Erfahren Sie, wie Sie die Zero-Trust-Architektur mit Zugriffsrichtlinien in Entra ID umsetzen und so Ihr Unternehmensnetzwerk effektiv schützen.",
-      "date": "2026-12-06T10:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund: \"Das darf nicht passieren\"",
@@ -709,13 +737,6 @@
       "category": "Welt"
     },
     {
-      "title": "Emacs wird 50: Wie der Texteditor die Softwarewelt prägte",
-      "uri": "https://www.heise.de/hintergrund/Emacs-wird-50-Wie-der-Texteditor-die-Softwarewelt-praegte-11545601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Emacs feiert seinen 50. Geburtstag und wird noch immer weiterentwickelt. Ein Rückblick auf die Geschichte des legendären Texteditors.",
-      "date": "2026-12-06T08:08:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "CIA-Chef: Putin wohl erst im Frühjahr offen für Diplomatie",
       "uri": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html",
       "text": "Laut CIA-Chef Ratcliffe ist Russlands Präsident Putin entschlossen, den Winter über weiter gegen die Ukraine zu kämpfen. Erst im Frühjahr sieht Ratcliffe Chancen für Verhandlungen - und Russland in einer zunehmend schlechten Position.",
@@ -744,13 +765,6 @@
       "category": "Welt"
     },
     {
-      "title": "Top 10: Bestes Mittelklasse-Smartphone im Test – Xiaomi vor Honor und Motorola",
-      "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-bestes-mittelklasse-smartphone-im-test-xiaomi-vor-honor-und-motorola/z2jyxsr?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein Flaggschiff ist zu teuer? Wir zeigen die besten Mittelklasse-Smartphones mit guter Kamera für 400 bis 700 Euro – von Samsung, Xiaomi, Motorola und Co.",
-      "date": "2026-12-05T20:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Trump benennt Berg und Wald nach Western-Star John Wayne",
       "uri": "https://www.tagesschau.de/ausland/amerika/john-wayne-trump-wald-100.html",
       "text": "US-Präsident Trump lässt einen Wald und einen Berg in Südkalifornien nach John Wayne benennen. Nach Rassismus-Vorwürfen war zuvor der Name des Western-Schauspielers von einem kalifornischen Flughafen entfernt worden.",
@@ -763,20 +777,6 @@
       "text": "Die Co-Vorsitzende der Grünen, Franziska Brantner, bleibt an der Spitze ihrer Partei. Auf der Bundesdelegiertenkonferenz in Berlin erhielt sie gut 80 Prozent der Delegiertenstimmen.",
       "date": "Sat, 05 Dec 2026 19:20:29 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "10 KI-Prinzipien: Tech-Konzerne geloben bei König Charles menschliche Kontrolle",
-      "uri": "https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Google, OpenAI und Nvidia unterzeichnen unverbindliche Leitlinien zu Rechenzentren, Widerspruchsrechten und Sicherheit. Kritiker fordern härtere Regulierung.",
-      "date": "2026-12-05T18:38:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "China will soziale Interaktion mit Humanoiden regulieren",
-      "uri": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der rapide Einzug von robotischen Begleitern in die chinesische Gesellschaft alarmiert die Behörden: Menschen sollen sich daran nicht zu sehr gewöhnen.",
-      "date": "2026-12-05T17:53:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
@@ -868,13 +868,6 @@
       "text": "Mit KI, bundesweiten Rechercheteams und Hinweisen an Finanzämter will die AfD gegen zivilgesellschaftliche Organisationen vorgehen. Unterstützung holt sich die Partei aus den USA. Von Ottilie Wied.",
       "date": "Sat, 05 Dec 2026 09:18:44 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "138-mal \"Kann mich nicht erinnern\" von Nvidia-Chef",
-      "uri": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html",
-      "text": "Der US-Chipkonzern Nvidia und sein Chef Jensen Huang kommen nicht zur Ruhe: Einen Tag nach der Anhörung im Senat sorgt ein Protokoll zu einem Auftritt von Huang vor dem Repräsentantenhaus für Aufsehen.",
-      "date": "Sat, 05 Dec 2026 08:28:20 +0100",
-      "category": "Welt"
     },
     {
       "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
@@ -1136,6 +1129,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Livestream - Handball-EM der Frauen: Frankreich gegen Färöer",
+      "uri": "https://www.sportschau.de/handball/em/frankreich-gegen-faeroeer,livestream-handball-em-frankreich-faeroeer-100.html",
+      "text": "Am zweiten Gruppenspieltag der Handball-EM der Frauen trifft Frankreich in Kattowitz auf die Färöer Inseln. Das Spiel im Sportschau-Livestream.",
+      "date": "Tue, 01 Dec 2026 15:14:08 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
@@ -1204,6 +1204,13 @@
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "date": "Wed, 25 Nov 2026 15:05:33 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
+      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
+      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
