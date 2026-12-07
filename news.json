@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-07T08:26:22.288036+00:00",
+  "updated": "2026-12-07T09:59:05.584904+00:00",
   "articles": [
+    {
+      "title": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
+      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
+      "text": "Ab heute können Bahnreisende auch auf Plattformen der Deutschen Bahn Tickets von FlixTrain kaufen. Außerdem lassen sich Verbindungen beider Anbieter künftig miteinander kombinieren.",
+      "date": "Mon, 07 Dec 2026 10:57:42 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "VfB Stuttgart vogelwild in Elversberg",
+      "uri": "https://www.sportschau.de/regional/swr/swr-vogelwild-in-elversberg-vfb-stuttgart-geht-beim-aufsteiger-baden-100.html",
+      "text": "Der VfB Stuttgart leistet sich in Elversberg schwere individuelle Patzer. In dieser Verfassung wird es schwer zu punkten, stellt VfB-Trainer Sebastian Hoeneß fest.",
+      "date": "Mon, 07 Dec 2026 10:44:39 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Marktbericht: Nvidia-Sorgen belasten den DAX",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+      "text": "Auch in der neuen Handelswoche steht die Technologiebranche im Fokus: Die Sorgen rund um die Nvidia-Bilanz drücken auf die Stimmung - und die schwachen Industrieaufträge belasten den DAX ebenfalls.",
+      "date": "Mon, 07 Dec 2026 10:39:45 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Update Wirtschaft vom 07.12.2026",
+      "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1696534.html",
+      "text": "Update Wirtschaft vom 07.12.2026",
+      "date": "Mon, 07 Dec 2026 10:34:02 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "heise+ | Law as Code: Wie das Recht maschinenlesbar werden soll",
+      "uri": "https://www.heise.de/hintergrund/Law-as-Code-Wie-das-Recht-maschinenlesbar-werden-soll-11534091.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Bund und Länder wollen dem Law-as-Code-Ansatz mit der Rulemapping-Methode zum Durchbruch verhelfen. Ein Pilottest in Thüringen zeigt: Das wird schwierig.",
+      "date": "2026-12-07T10:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html",
+      "text": "Dass AfD-Kandidat Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt werden könnte, hat Gründe. Die politische Konkurrenz der AfD hat den Wahlkampf verschlafen - und verstrickt sich nun in Widersprüchen. Von T. Lehning.",
+      "date": "Mon, 07 Dec 2026 10:29:02 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "DFB-Boss kritisiert Hoeneß im Umgang mit Musiala",
+      "uri": "https://www.sportschau.de/regional/br/br-dfb-boss-kritisiert-hoeness-im-umgang-mit-musiala-empathielos-102.html",
+      "text": "Der Umgang des FC Bayern mit Jamal Musiala sorgt für Kritik. Der scheidende DFB-Boss Andreas Rettig nimmt besonders Uli Hoeneß in die Pflicht und zieht einen Vergleich zu Sebastian Deisler. Zudem berichtet er von einem Zwischenfall während der WM.",
+      "date": "Mon, 07 Dec 2026 10:18:13 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Lücken in Azure, OpenEMR, PingIDM, TeamCity und Veeam attackiert",
+      "uri": "https://www.heise.de/news/Luecken-in-Azure-OpenEMR-PingIDM-TeamCity-und-Veeam-attackiert-11551162.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Cyberangriffe auf zahlreiche Produkte laufen. Admins mit Azure, OpenEMR, PingIDM, TeamCity und Veeam müssen reagieren.",
+      "date": "2026-12-07T10:18:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Maschinenbau-Bilanz 2026: Wo \"Made in Germany\" noch spitze ist",
+      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/maschinenbau-jahresbilanz-2026-100.html",
+      "text": "Die Maschinenbaubranche schaut auf ein schlechtes Jahr und hofft auf Besserung 2027. Einige Firmen können den Krisen aber trotzen. Zu Besuch bei einem \"Hidden Champion\" in Rheinland-Pfalz. Von Axel John.",
+      "date": "Mon, 07 Dec 2026 10:00:09 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: secIT 2027: „Pay or Pray – Live-Verhandlung mit einer Ransomware-Gang“",
+      "uri": "https://www.heise.de/news/secIT-2027-Pay-or-Pray-Live-Verhandlung-mit-einer-Ransomware-Gang-11549174.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das Programm der IT-Security-Konferenzmesse secIT 2027 ist größtenteils online. Redaktionell ausgewählte Inhalte helfen etwa gegen Attacken von KI-Agenten.",
+      "date": "2026-12-07T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Sportschau Fußball-Podcast: Eintrachts Knauff einer für Jürgen Klopp?",
+      "uri": "https://www.sportschau.de/ist-eintrachts-knauff-einer-fuer-juergen-klopp,bundesliga-update-rueckblick-spieltag-12-100.html",
+      "text": "Der Bundestrainer war beim Topspiel in Frankfurt live im Stadion. Aber hat er sich wirklich die Stürmer angeschaut? Im \"Bundesliga Update\" gibt es eine andere Vermutung.",
+      "date": "Mon, 07 Dec 2026 09:29:33 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
       "uri": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
@@ -37,13 +114,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Kohfeldts Gute-Laune-Befehl und Schiri-Rüffel",
-      "uri": "https://www.sportschau.de/regional/hr/hr-nach-brutal-wichtigem-sieg-kohfeldt-mit-gute-laune-befehl-und-schiri-rueffel-100.html",
-      "text": "Der SV Darmstadt 98 setzt seine Mini-Erfolgsserie gegen Eintracht Braunschweig fort und kann im Tabellenkeller der 2. Liga durchatmen. Trainer Florian Kohfeldt verordnet positive Gefühle, nur der Schiedsrichter bekommt sein Fett weg.",
-      "date": "Mon, 07 Dec 2026 08:12:44 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
       "uri": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11546227.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.",
@@ -70,13 +140,6 @@
       "text": "Sparkassenkunden mit Android-Geräten können nun endlich mittels Google Pay zahlen, auch mit Smartwatch. Das Ende von viel Frust, findet Dirk Knop.",
       "date": "2026-12-07T07:31:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Marktbericht: Fed-Zinsentscheid macht Anleger unruhig",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
-      "text": "Vor dem Zinsentscheid der US-Notenbank am Mittwoch bleiben die Anleger zurückhaltend. Nach zwei Gewinnwochen in Folge dürften einige auch zu Gewinnmitnahmen neigen. Der Bitcoin bleibt ebenfalls ein Thema.",
-      "date": "Mon, 07 Dec 2026 07:30:44 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "heise+ | ESP32 als Transceiver für zahlreiche Funktechniken einsetzen",
@@ -184,13 +247,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Sportschau Fußball-Podcast: Eintrachts Knauff einer für Jürgen Klopp?",
-      "uri": "https://www.sportschau.de/ist-eintrachts-knauff-einer-fuer-juergen-klopp,bundesliga-update-rueckblick-spieltag-12-100.html",
-      "text": "Der Bundestrainer war beim Topspiel in Frankfurt live im Stadion. Aber hat er sich wirklich die Stürmer angeschaut? Im \"Bundesliga Update\" gibt es eine andere Vermutung.",
-      "date": "Mon, 07 Dec 2026 01:08:50 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Nahost: USA offenbar für Absturz von US-Kampfjet verantwortlich",
       "uri": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
       "text": "Am Freitag war ein US-Kampfjet über der Straße von Hormus abgestürzt. Nun hat das US-Militär mitgeteilt, selbst für den Absturz verantwortlich zu sein. Das hatte zuvor schon Iran vermutet.",
@@ -208,13 +264,6 @@
       "title": "Beim BVB zählt nur der Derbysieg",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-beim-bvb-zaehlt-nur-der-derbysieg-100.html",
       "text": "Starke erste Halbzeit, dann ein eklatanter Leistungsabfall: Dortmund kommt zu der Erkenntnis, dass allein der Derbysieg zählt.",
-      "date": "Mon, 07 Dec 2026 00:01:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Fünferpack! Elversberg bestraft Stuttgarter Slapstick-Abwehr",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/elversberg-bestraft-stuttgarter-slapstick-abwehr-gnadenlos,spielbericht-sv-elversberg-vfb-stuttgart-100.html",
-      "text": "Aufsteiger SV Elversberg hat Stuttgart regelrecht überrannt und ist in der Tabelle wieder am VfB vorbeigezogen. Der Champions-League-Klub leistete sich dabei hanebüchene Abwehrpatzer.",
       "date": "Mon, 07 Dec 2026 00:01:00 +0100",
       "category": "Sport"
     },
@@ -569,13 +618,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-      "uri": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-      "text": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-      "date": "Sun, 06 Dec 2026 12:57:09 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "KI treibt Jobwandel: 89 Millionen Stellen mehr, aber große Weiterbildungslücke",
       "uri": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Laut einer Studie des Weltwirtschaftsforums wälzt Künstliche Intelligenz den Arbeitsmarkt um. Doch jedem 7. Beschäftigten fehlt wohl die nötige Weiterbildung.",
@@ -608,7 +650,7 @@
       "uri": "https://www.tagesschau.de/inland/wadephul-reise-china-102.html",
       "text": "Nach fast einem Jahr reist Außenminister Wadephul erneut nach China. Die Beziehungen zwischen Deutschland und China sind nach wie vor schwierig - und seit seinem letzten Besuch hat sich der Umgang gewandelt. Von Nicole Markwald.",
       "date": "Sun, 06 Dec 2026 11:27:41 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Mercedes-Benz sichert Standorte durch Kompromiss mit Beschäftigten",
@@ -622,7 +664,7 @@
       "uri": "https://www.tagesschau.de/inland/nato-truppen-autobahnen-100.html",
       "text": "Eine Eskalation an der NATO-Ostflanke würde einen massiven Truppenaufmarsch durch Deutschland zur Folge haben. In Niedersachsen informiert die Bundeswehr, was das für die Zivilgesellschaft heißt. Von T. Hildebrandt.",
       "date": "Sun, 06 Dec 2026 10:59:05 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Nach Unwetter in Südkalifornien: Zwei Tote und Millionenschäden",
@@ -737,13 +779,6 @@
       "category": "Technik"
     },
     {
-      "title": "Innenminister beschließen Drohnenabwehrstrategie und fordern Tech-Souveränität",
-      "uri": "https://www.heise.de/news/Innenminister-beschliessen-Drohnenabwehrstrategie-und-fordern-Tech-Souveraenitaet-11550766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bund und Länder verzahnen ihre Drohnenabwehr mit Anlagenbetreibern. Die Innenminister mahnen mehr Tempo beim Kritis-Dachgesetz und Tech-Unabhängigkeit an.",
-      "date": "2026-12-05T16:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
       "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
@@ -756,20 +791,6 @@
       "text": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
       "date": "Sat, 05 Dec 2026 16:10:56 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "ix-plore: Server-Racks aus Zellgewebe",
-      "uri": "https://www.heise.de/hintergrund/ix-plore-Server-Racks-aus-Zellgewebe-11546893.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lebende Nervenzellen als Rechenwerk: Amazon-CTO Werner Vogels hält Biocomputing von Cortical Labs für zukunftsträchtig. Was heutige Wetware schon kann.",
-      "date": "2026-12-05T16:02:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Heißluftfritteuse Cosori Iconic Dual im Test: Wenn Geld keine Rolle spielt",
-      "uri": "https://www.heise.de/bestenlisten/testbericht/heissluftfritteuse-cosori-iconic-dual-im-test-wenn-geld-keine-rolle-spielt/gfy8sd9?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Heißluftfritteuse Cosori Iconic Dual bietet eine App und zwei gleich große Körbe – und ist einwandfrei verarbeitet. Wir haben den Premium-Airfryer getestet.",
-      "date": "2026-12-05T16:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Krieg gegen die Ukraine: Am Tag der Trauer tötet Russland weitere Zivilisten in Kiew",
@@ -872,7 +893,7 @@
     {
       "title": "Schlagerkomponist und Produzent Ralph Siegel mit 81 Jahren gestorben",
       "uri": "https://www.tagesschau.de/inland/ralph-siegel-tot-106.html",
-      "text": "\"Ein bisschen Frieden\", \"Griechischer Wein\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
+      "text": "\"Ein bisschen Frieden\", \"Theater\" oder \"Dschingis Kahn\" - kaum jemand hat den deutschen Schlager so geprägt wie Ralph Siegel. Nun ist der Komponist und Musikproduzent mit 81 Jahren gestorben.",
       "date": "Fri, 04 Dec 2026 21:31:11 +0100",
       "category": "Deutschland"
     },
@@ -982,13 +1003,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Update Wirtschaft vom 04.12.2026",
-      "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1694992.html",
-      "text": "Update Wirtschaft vom 04.12.2026",
-      "date": "Fri, 04 Dec 2026 10:27:52 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSHlZWm52RGN6MWVUeGhJUS1Wc2poQXNzWUN5NHJkTEZwSGlMQmRqOEt0UWtFcWY4dnNqSEhTWWRCQmRyQlZFWFlTUHE2NXR6ajZrclh5YTh3ZGJXOC1MSHVWRUVPNDBzZGFucjVGRmlWOHRBeGY0Ti03U1hYdFB1ZDBPTkVXSmEyTkpmbHN4RGZlS0dxRElFQlg1MU1fS2MzZW5tQVNYbWhYbkgtS1NYemNqQzI4dW5pRlBRcXFPbzNCZTlIR01QcTByaEdELVNMNmp2eVNrTWlYSWlW0gH4AUFVX3lxTE5qYjBEd0ZoQUYyRzVlM2oyQ3BJOWxndm9idE1WWll1T2E1QkNwTEFZSGJ6TWVUSlRKM2kyajVodlZhSG9qR3JCdTJpMVBGNG91d0V6U2hOc3ppWEtJMzh6VlVwRnFUbmRMUWhQUWdHeUc3V0hRMkQ5T3l2c2wtRzltZjBfdmd2ZVNSenp1TjFFTDNsM3hXT01MS1lDTVF0MndFTVNoNW1XcTF2dmlHckgtNl9HODV4aXpsYkxkOHRNZVVEa3dQUUZ0cXRwLWI5ejZIVUI5UUJtTU83WW5fZ0dpNWVSRm9tRklsVHRIRkRLdnlSUE41Rzh0?oc=5",
       "text": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid  RGA",
@@ -1038,13 +1052,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "ARD-DeutschlandTrend: Viele befürchten, im Alter nicht gut abgesichert zu sein",
-      "uri": "https://www.tagesschau.de/inland/deutschlandtrend/deutschlandtrend-dezember-104.html",
-      "text": "Wie viel Rente gibt es - und was ist, wenn sie nicht reicht? Vielen Deutschen macht das Sorgen, ebenso wie die Absicherung im Pflegefall. Zur Wahl eines möglichen AfD-Ministerpräsidenten ist die Meinung im ARD-DeutschlandTrend gespalten. Von C. Müller.",
-      "date": "Thu, 03 Dec 2026 18:00:07 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Für Remscheid ist das Wasser knapp - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORzZpU05OdU0wUGFYdnVFR0FPYXJaZ1Vkc3BVcDFnbUVaWkhXa2VTVndtc1h6V0xQbWRtVTFyc2Y4OUVBTm9wS1Azbi1Hb1ZMLVJBdzdtSk9oQjhwNXRobVI1bUZxWDZNZk11aGlhSDNHb3ZGdXktSjBuQVMxX2dpVA?oc=5",
       "text": "Für Remscheid ist das Wasser knapp  Radio RSG",
@@ -1070,6 +1077,13 @@
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVdnVEphdXpEQmRWWUY0bWV4Nlg1TGpIS3dLcVExTUxQMm02NUFWOTFVR3NPdXMxRkNfY01MNEZzd1hDWHByUURLS0hmVjE2d1d1Y2tQNlMzRkljai0wdllKc2Vxem9FeU1VWWlEUmdBVkFMNGNQYVB1Q0lpaW9ieEdFWEVETHhJMkZoVk5KX1dFU29sN3ZhMl9OWjFkS0JPSk81alpXYUNlU0NzMHFGS0NDOA?oc=5",
       "text": "Für den Wahlkreis Radevormwald und Remscheid: Nadine Heuser zur AfD-Landtagskandidatin gewählt  RP Online",
       "date": "Thu, 03 Dec 2026 11:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Kader noch nicht fertig: So läuft der Umbruch des FC Remscheid - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLWROTVBUNXpMckd4VWFKVE8tX1ZJMTlDX01ncHg5WHFMNmxmWEY4eDVQdHRyTUdPMWNvZWpmWWRvYVIydHo0SzNrZ2I3emRXTU1ReTY3V1ZaZkhWUmpldU5TcGhzSE5PdG14aEtYWElGZ2UtZ0lQSUpVcWhxRDZ5QzJuMlR4c1daZUxBbzJJZ2JCVVFKTVZ2QU9aQko?oc=5",
+      "text": "Kader noch nicht fertig: So läuft der Umbruch des FC Remscheid  FuPa ⚽️",
+      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
       "category": "Remscheid"
     },
     {
@@ -1099,13 +1113,6 @@
       "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
       "date": "Thu, 03 Dec 2026 07:26:18 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Remscheid-Lennep: Ehemaliges Pflegeheim Haus Lennep verfällt - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd2xiQnFaQ3FoN29zSHNKUDNPdEpzSkdnXzRCSkJrTHZidlZFb0hxejUzckZ0ekVUQ2MxbXl5MFJjNTZCZjJXVWJicnR4Vkc1ek52WjFmZDRRVUNuTXIzZ0llM0NlQ1VHTExIWjJtVGI1ZU5BM2xRUmFxRjZtM3FPcTB3cXJjZzlpRnlRVVphOGI0Y1Z2YWtqN2M0aG9OYjBhZExiM0FBT3lZend4SFlLaHJnSDFfRXJMaVJFWkJVZ1BMaEF5T3Iyb9IB5AFBVV95cUxQak9qRTN4RUZVblo2ZjNBZnhzTExDTGx3b2dwc3JOYXpYRFJNQVN1V0syN3Atb1owVVJXQzNfQ1U1Z1hWWDI0Qy1NdC1BR2RoUUtPY2hqZlFaWUU0Sm9zN1o0aW1vV2VvNkFVSmJPUkpzZTZjUV9EeGM4Q3BXRmx2aEhLLU84YlhKQlZRZFpRYnZjMEtqWUFON0lJNzZ6NkdWUk96bUNOWGYxMVNESEZYYkNwRmFWUUxuSGFDdXkyQlloWjBqemhHM3gzNXZvbWtHSFN1d25KdTNseDdNemExR1FpN1g?oc=5",
-      "text": "Remscheid-Lennep: Ehemaliges Pflegeheim Haus Lennep verfällt  RGA",
-      "date": "Thu, 03 Dec 2026 05:05:47 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Streik bei Krankentransporten - WDR",
