@@ -1,0 +1,408 @@
+name: JARVIS Erweitertes KI Training
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 14 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-ai-multi-model
+  cancel-in-progress: false
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Python vorbereiten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: KI Bibliotheken installieren
+        run: pip install numpy scikit-learn TA-Lib
+
+      - name: KI Modelle trainieren und vergleichen
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import urllib.request
+          import numpy as np
+          import talib
+
+          from sklearn.neighbors import KNeighborsClassifier
+          from sklearn.ensemble import RandomForestClassifier
+          from sklearn.ensemble import GradientBoostingClassifier
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+          from sklearn.dummy import DummyClassifier
+
+          LIMIT = 20
+          STAKE = 100
+          DAY = 86400000
+          RUN = os.environ["GITHUB_RUN_ID"] + "-" + \
+                os.environ["GITHUB_RUN_ATTEMPT"]
+
+          endpoint = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + os.environ["CF_ACCOUNT"]
+              + "/d1/database/"
+              + os.environ["CF_DATABASE"]
+              + "/query"
+          )
+
+          def d1(sql, params=None):
+              req = urllib.request.Request(
+                  endpoint,
+                  data=json.dumps({
+                      "sql": sql,
+                      "params": params or []
+                  }, allow_nan=False).encode(),
+                  headers={
+                      "Authorization": "Bearer " + os.environ["CF_TOKEN"],
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  data = json.loads(response.read())
+
+              if not data.get("success"):
+                  raise RuntimeError(data)
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError(result)
+
+              return result.get("results", [])
+
+          assets = d1("""
+              SELECT c.pair, COUNT(*) AS n
+              FROM trading_candles c
+              WHERE c.timeframe = 1440
+                AND c.pair LIKE '%/%'
+              GROUP BY c.pair
+              HAVING COUNT(*) >= 200
+              ORDER BY COALESCE((
+                  SELECT MAX(r.trained_at)
+                  FROM jarvis_ai_model_results r
+                  WHERE r.pair = c.pair
+              ), 0), c.pair
+              LIMIT ?
+          """, [LIMIT])
+
+          pattern_names = talib.get_function_groups()[
+              "Pattern Recognition"
+          ]
+
+          print("Verfuegbare Kerzenmuster:", len(pattern_names))
+
+          trained = 0
+
+          for asset in assets:
+              pair = asset["pair"]
+
+              rows = d1("""
+                  SELECT timestamp, open, high,
+                         low, close, volume
+                  FROM trading_candles
+                  WHERE pair = ?
+                    AND timeframe = 1440
+                  ORDER BY timestamp
+              """, [pair])
+
+              ts = np.array([
+                  int(r["timestamp"]) for r in rows
+              ], dtype=np.int64)
+
+              o, h, l, c, v = [
+                  np.array([
+                      float(r[key]) for r in rows
+                  ], dtype=float)
+                  for key in [
+                      "open", "high", "low",
+                      "close", "volume"
+                  ]
+              ]
+
+              if not np.all(np.isfinite([o,h,l,c,v])):
+                  continue
+
+              if np.any(np.minimum.reduce([o,h,l,c]) <= 0):
+                  continue
+
+              if np.any(v < 0):
+                  continue
+
+              # Technische Indikatoren
+              rsi = talib.RSI(c, timeperiod=14)
+              ema9 = talib.EMA(c, timeperiod=9)
+              ema21 = talib.EMA(c, timeperiod=21)
+              ema50 = talib.EMA(c, timeperiod=50)
+
+              macd, signal, hist = talib.MACD(c)
+
+              atr = talib.ATR(h,l,c,timeperiod=14)
+              adx = talib.ADX(h,l,c,timeperiod=14)
+              cci = talib.CCI(h,l,c,timeperiod=14)
+              mfi = talib.MFI(h,l,c,v,timeperiod=14)
+
+              upper, middle, lower = talib.BBANDS(c)
+              slowk, slowd = talib.STOCH(h,l,c)
+
+              # Alle verfuegbaren TA-Lib Kerzenmuster
+              patterns = [
+                  getattr(talib, name)(o,h,l,c)
+                  for name in pattern_names
+              ]
+
+              X = []
+              y = []
+              profits = []
+              dates = []
+              targets = []
+
+              for i in range(60, len(c)-1):
+
+                  if np.any(
+                      np.diff(ts[i-60:i+2]) != DAY
+                  ):
+                      continue
+
+                  features = [
+                      c[i]/c[i-1]-1,
+                      c[i]/c[i-3]-1,
+                      c[i]/c[i-5]-1,
+                      c[i]/c[i-10]-1,
+                      c[i]/c[i-20]-1,
+                      (c[i]-o[i])/o[i],
+                      (h[i]-l[i])/o[i],
+                      rsi[i]/100,
+                      c[i]/ema9[i]-1,
+                      c[i]/ema21[i]-1,
+                      c[i]/ema50[i]-1,
+                      macd[i]/c[i],
+                      signal[i]/c[i],
+                      hist[i]/c[i],
+                      atr[i]/c[i],
+                      adx[i]/100,
+                      cci[i]/100,
+                      mfi[i]/100,
+                      (upper[i]-lower[i])/c[i],
+                      (c[i]-middle[i])/c[i],
+                      slowk[i]/100,
+                      slowd[i]/100,
+                      np.log1p(v[i]) -
+                      np.log1p(v[i-1])
+                  ]
+
+                  features.extend([
+                      float(p[i])/100
+                      for p in patterns
+                  ])
+
+                  if not np.all(np.isfinite(features)):
+                      continue
+
+                  # Kauf naechste Eroeffnung
+                  # Verkauf naechster Schluss
+                  # Gebuehren und Slippage enthalten
+                  net = STAKE * (
+                      (c[i+1]*0.999*0.996) /
+                      (o[i+1]*1.001*1.004)-1
+                  )
+
+                  X.append(features)
+                  y.append(int(net > 0))
+                  profits.append(net)
+                  dates.append(ts[i])
+                  targets.append(ts[i+1])
+
+              if len(X) < 120:
+                  print(pair, "Zu wenige Muster")
+                  continue
+
+              X = np.array(X)
+              y = np.array(y)
+              profits = np.array(profits)
+              dates = np.array(dates)
+              targets = np.array(targets)
+
+              a = int(len(X)*0.60)
+              b = int(len(X)*0.80)
+
+              train = np.where(
+                  targets < dates[a]
+              )[0]
+
+              val = np.where(
+                  (dates >= dates[a]) &
+                  (targets < dates[b])
+              )[0]
+
+              test = np.arange(b,len(X))
+
+              if len(np.unique(y[train])) < 2:
+                  continue
+
+              models = {
+                  "KNN": make_pipeline(
+                      StandardScaler(),
+                      KNeighborsClassifier(
+                          n_neighbors=15,
+                          weights="distance"
+                      )
+                  ),
+
+                  "RANDOM_FOREST":
+                      RandomForestClassifier(
+                          n_estimators=150,
+                          max_depth=6,
+                          min_samples_leaf=5,
+                          random_state=42,
+                          n_jobs=2
+                      ),
+
+                  "GRADIENT_BOOSTING":
+                      GradientBoostingClassifier(
+                          n_estimators=100,
+                          max_depth=2,
+                          learning_rate=0.03,
+                          random_state=42
+                      ),
+
+                  "BASELINE":
+                      DummyClassifier(
+                          strategy="prior"
+                      )
+              }
+
+              candidates = []
+
+              for name, model in models.items():
+
+                  model.fit(X[train],y[train])
+
+                  pv = model.predict_proba(X[val])[
+                      :,list(model.classes_).index(1)
+                  ]
+
+                  # Standardentscheidung: kein Handel
+                  best_threshold = 1.01
+                  best_profit = 0.0
+
+                  # Auswahl ausschliesslich anhand
+                  # der Validierungsdaten
+                  for threshold in [
+                      0.50,0.55,0.60,
+                      0.65,0.70,0.75
+                  ]:
+
+                      mask = pv >= threshold
+
+                      if np.sum(mask) < 10:
+                          continue
+
+                      result = float(
+                          np.sum(profits[val][mask])
+                      )
+
+                      if result > best_profit:
+                          best_profit = result
+                          best_threshold = threshold
+
+                  candidates.append({
+                      "name": name,
+                      "model": model,
+                      "threshold": best_threshold,
+                      "validation_profit": best_profit
+                  })
+
+              # Modellwahl vor Auswertung der Testdaten
+              winner = max(
+                  candidates,
+                  key=lambda z: z["validation_profit"]
+              )
+
+              for item in candidates:
+
+                  model = item["model"]
+
+                  pt = model.predict_proba(X[test])[
+                      :,list(model.classes_).index(1)
+                  ]
+
+                  mask = pt >= item["threshold"]
+
+                  trades = profits[test][mask]
+
+                  accuracy = float(np.mean(
+                      model.predict(X[test]) == y[test]
+                  ))
+
+                  net_profit = float(np.sum(trades))
+
+                  selected = int(
+                      item["name"] == winner["name"]
+                      and winner["validation_profit"] > 0
+                  )
+
+                  d1("""
+                      INSERT INTO jarvis_ai_model_results (
+                          run_id,pair,model,
+                          training_samples,
+                          validation_samples,
+                          test_samples,accuracy,
+                          threshold,validation_profit,
+                          trades,wins,losses,
+                          net_profit,selected,trained_at
+                      )
+                      VALUES (
+                          ?,?,?,?,?,?,?,?,?,?,?,?,?,?,?
+                      )
+                      ON CONFLICT(run_id,pair,model)
+                      DO NOTHING
+                  """,[
+                      RUN,pair,item["name"],
+                      len(train),len(val),len(test),
+                      accuracy,
+                      item["threshold"],
+                      item["validation_profit"],
+                      len(trades),
+                      int(np.sum(trades>0)),
+                      int(np.sum(trades<0)),
+                      net_profit,
+                      selected,
+                      int(time.time())
+                  ])
+
+                  print(
+                      pair,item["name"],
+                      "TRADES:",len(trades),
+                      "ERGEBNIS:",round(net_profit,2),
+                      "AUSGEWAEHLT:",selected
+                  )
+
+              trained += 1
+
+          print("TRAINING ABGESCHLOSSEN")
+          print("Trainierte Maerkte:",trained)
+
+          if trained == 0:
+              raise RuntimeError(
+                  "Keine auswertbaren Trainingsdaten"
+              )
+          PY
