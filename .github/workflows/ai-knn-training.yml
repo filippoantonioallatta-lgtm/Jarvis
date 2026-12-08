@@ -1,0 +1,343 @@
+name: JARVIS KI Mustertraining KNN
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '45 12 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-knn-training
+  cancel-in-progress: false
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Python vorbereiten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: KI Bibliotheken installieren
+        run: pip install numpy scikit-learn
+
+      - name: Historische Muster trainieren
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import urllib.request
+          import numpy as np
+
+          from sklearn.neighbors import KNeighborsClassifier
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+
+          LIMIT = 40
+          INTERVAL = 1440
+          DAY = 86400000
+          THRESHOLD = 0.005
+          NEIGHBORS = 15
+
+          endpoint = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + os.environ["CF_ACCOUNT"]
+              + "/d1/database/"
+              + os.environ["CF_DATABASE"]
+              + "/query"
+          )
+
+          def d1(sql, params=None):
+              req = urllib.request.Request(
+                  endpoint,
+                  data=json.dumps({
+                      "sql": sql,
+                      "params": params or []
+                  }).encode(),
+                  headers={
+                      "Authorization": "Bearer " + os.environ["CF_TOKEN"],
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  data = json.loads(response.read())
+
+              if not data.get("success"):
+                  raise RuntimeError(data)
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError(result)
+
+              return result.get("results", [])
+
+          assets = d1("""
+              SELECT c.pair, COUNT(*) AS n
+              FROM trading_candles c
+              LEFT JOIN jarvis_knn_results r
+                ON c.pair = r.pair
+                AND c.timeframe = r.timeframe
+              WHERE c.timeframe = 1440
+                AND c.pair LIKE '%/%'
+              GROUP BY c.pair
+              HAVING COUNT(*) >= 100
+              ORDER BY COALESCE(MAX(r.trained_at), 0),
+                       c.pair
+              LIMIT ?
+          """, [LIMIT])
+
+          def direction(change):
+              if change > THRESHOLD:
+                  return 1
+              if change < -THRESHOLD:
+                  return -1
+              return 0
+
+          labels = {
+              -1: "FALLEND",
+               0: "SEITWAERTS",
+               1: "STEIGEND"
+          }
+
+          total_tests = 0
+          total_correct = 0
+          trained = 0
+
+          for asset in assets:
+              pair = asset["pair"]
+
+              candles = d1("""
+                  SELECT timestamp, open, high,
+                         low, close, volume
+                  FROM trading_candles
+                  WHERE pair = ?
+                    AND timeframe = ?
+                  ORDER BY timestamp
+              """, [pair, INTERVAL])
+
+              X = []
+              y = []
+              dates = []
+              targets = []
+              changes = []
+
+              for i in range(5, len(candles) - 1):
+                  window = candles[i-5:i+2]
+
+                  timestamps = [
+                      int(c["timestamp"])
+                      for c in window
+                  ]
+
+                  if any(
+                      b - a != DAY
+                      for a, b in zip(
+                          timestamps, timestamps[1:]
+                      )
+                  ):
+                      continue
+
+                  c = candles[i]
+                  previous = candles[i-1]
+                  future = candles[i+1]
+
+                  closes = np.array([
+                      float(r["close"])
+                      for r in candles[i-5:i+1]
+                  ])
+
+                  if np.any(closes <= 0):
+                      continue
+
+                  o = float(c["open"])
+                  h = float(c["high"])
+                  l = float(c["low"])
+                  close = float(c["close"])
+
+                  if min(o, h, l, close) <= 0:
+                      continue
+
+                  features = list(
+                      np.diff(np.log(closes))
+                  )
+
+                  features.extend([
+                      (close - o) / o,
+                      (h - l) / o,
+                      np.log1p(float(c["volume"]))
+                      - np.log1p(float(previous["volume"]))
+                  ])
+
+                  if not np.all(np.isfinite(features)):
+                      continue
+
+                  change = float(future["close"]) / close - 1
+
+                  if not np.isfinite(change):
+                      continue
+
+                  X.append(features)
+                  y.append(direction(change))
+                  dates.append(int(c["timestamp"]))
+                  targets.append(int(future["timestamp"]))
+                  changes.append(change)
+
+              if len(X) < 80:
+                  print(pair, "Zu wenig gueltige Muster")
+                  continue
+
+              X = np.array(X)
+              y = np.array(y)
+
+              split = int(len(X) * 0.75)
+
+              train_indices = [
+                  i for i in range(split)
+                  if targets[i] < dates[split]
+              ]
+
+              if len(train_indices) < NEIGHBORS:
+                  continue
+
+              X_train = X[train_indices]
+              y_train = y[train_indices]
+
+              X_test = X[split:]
+              y_test = y[split:]
+
+              model = make_pipeline(
+                  StandardScaler(),
+                  KNeighborsClassifier(
+                      n_neighbors=NEIGHBORS,
+                      weights="distance"
+                  )
+              )
+
+              model.fit(X_train, y_train)
+
+              predictions = model.predict(X_test)
+              probabilities = model.predict_proba(X_test)
+
+              correct = int(
+                  np.sum(predictions == y_test)
+              )
+
+              accuracy = correct / len(y_test)
+
+              classes, counts = np.unique(
+                  y_train,
+                  return_counts=True
+              )
+
+              majority = classes[np.argmax(counts)]
+
+              baseline = float(
+                  np.mean(y_test == majority)
+              )
+
+              model_classes = model.classes_
+
+              details = []
+
+              for j, prediction in enumerate(predictions):
+                  probability = {
+                      labels[int(k)]: 0.0
+                      for k in [-1, 0, 1]
+                  }
+
+                  for k, cls in enumerate(model_classes):
+                      probability[labels[int(cls)]] = round(
+                          float(probabilities[j][k]), 4
+                      )
+
+                  details.append({
+                      "timestamp": dates[split+j],
+                      "target_timestamp": targets[split+j],
+                      "prediction": labels[int(prediction)],
+                      "actual": labels[int(y_test[j])],
+                      "probabilities": probability,
+                      "actual_change_pct": round(
+                          changes[split+j] * 100, 4
+                      ),
+                      "correct": bool(
+                          prediction == y_test[j]
+                      )
+                  })
+
+              d1("""
+                  INSERT INTO jarvis_knn_results (
+                      pair, timeframe,
+                      training_samples, test_samples,
+                      correct_predictions, accuracy,
+                      baseline_accuracy,
+                      predictions_json, trained_at
+                  )
+                  VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+                  ON CONFLICT(pair, timeframe)
+                  DO UPDATE SET
+                      training_samples =
+                          excluded.training_samples,
+                      test_samples =
+                          excluded.test_samples,
+                      correct_predictions =
+                          excluded.correct_predictions,
+                      accuracy = excluded.accuracy,
+                      baseline_accuracy =
+                          excluded.baseline_accuracy,
+                      predictions_json =
+                          excluded.predictions_json,
+                      trained_at =
+                          excluded.trained_at
+              """, [
+                  pair,
+                  INTERVAL,
+                  len(X_train),
+                  len(X_test),
+                  correct,
+                  float(accuracy),
+                  baseline,
+                  json.dumps(details, allow_nan=False),
+                  int(time.time())
+              ])
+
+              trained += 1
+              total_tests += len(y_test)
+              total_correct += correct
+
+              print(
+                  pair,
+                  "TRAINING:", len(X_train),
+                  "TEST:", len(y_test),
+                  "TREFFERQUOTE:", round(accuracy*100, 2),
+                  "BASIS:", round(baseline*100, 2)
+              )
+
+          print("KI TRAINING ABGESCHLOSSEN")
+          print("Trainierte Handelspaare:", trained)
+          print("Getestete Prognosen:", total_tests)
+          print("Richtige Prognosen:", total_correct)
+
+          if total_tests:
+              print(
+                  "Gesamttrefferquote:",
+                  round(total_correct / total_tests * 100, 2)
+              )
+          else:
+              raise RuntimeError(
+                  "Keine auswertbaren Trainingsdaten"
+              )
+          PY
