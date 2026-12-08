@@ -1,0 +1,331 @@
+name: JARVIS KI Finanznachrichten
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-financial-news
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Python vorbereiten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Finanz-KI installieren
+        run: |
+          pip install torch \
+            --index-url https://download.pytorch.org/whl/cpu
+          pip install "transformers>=4.48,<5" feedparser
+
+      - name: Finanznachrichten analysieren
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import time
+          import hashlib
+          import calendar
+          import urllib.request
+          import feedparser
+          import torch
+
+          from transformers import pipeline
+
+          MODEL = "ProsusAI/finbert"
+
+          torch.set_num_threads(2)
+
+          SOURCES = {
+              "FED": (
+                  "https://www.federalreserve.gov/"
+                  "feeds/press_all.xml"
+              ),
+              "FED_MONETARY": (
+                  "https://www.federalreserve.gov/"
+                  "feeds/press_monetary.xml"
+              ),
+              "FED_SPEECHES": (
+                  "https://www.federalreserve.gov/"
+                  "feeds/speeches.xml"
+              ),
+              "ECB": (
+                  "https://www.ecb.europa.eu/"
+                  "rss/press.html"
+              )
+          }
+
+          account = os.environ["CF_ACCOUNT"].strip()
+          database = os.environ["CF_DATABASE"].strip()
+          token = os.environ["CF_TOKEN"].strip()
+
+          url = (
+              "https://api.cloudflare.com/client/v4"
+              f"/accounts/{account}/d1/database/"
+              f"{database}/query"
+          )
+
+          def query(sql, params=()):
+              body = json.dumps({
+                  "sql": sql,
+                  "params": [
+                      "" if x is None else str(x)
+                      for x in params
+                  ]
+              }).encode()
+
+              req = urllib.request.Request(
+                  url,
+                  data=body,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Content-Type": "application/json"
+                  }
+              )
+
+              with urllib.request.urlopen(
+                  req, timeout=60
+              ) as response:
+                  data = json.load(response)
+
+              if not data.get("success"):
+                  raise RuntimeError("D1 API Fehler")
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError("D1 SQL Fehler")
+
+              return result.get("results", [])
+
+          query("""
+              CREATE TABLE IF NOT EXISTS
+              jarvis_ai_news (
+                  id TEXT PRIMARY KEY,
+                  source TEXT NOT NULL,
+                  headline TEXT NOT NULL,
+                  url TEXT NOT NULL,
+                  published_at INTEGER,
+                  first_seen INTEGER NOT NULL,
+                  analyzed_at INTEGER NOT NULL,
+                  model TEXT NOT NULL,
+                  sentiment TEXT NOT NULL,
+                  positive REAL NOT NULL,
+                  neutral REAL NOT NULL,
+                  negative REAL NOT NULL,
+                  sentiment_score REAL NOT NULL
+              )
+          """)
+
+          print("FINBERT WIRD GELADEN", flush=True)
+
+          classifier = pipeline(
+              "text-classification",
+              model=MODEL,
+              device=-1,
+              top_k=None,
+              trust_remote_code=False,
+              model_kwargs={
+                  "use_safetensors": True
+              }
+          )
+
+          saved = 0
+          errors = []
+          available = 0
+
+          for source, feed_url in SOURCES.items():
+
+              print("\nQUELLE:", source, flush=True)
+
+              try:
+                  request = urllib.request.Request(
+                      feed_url,
+                      headers={
+                          "User-Agent": "JARVIS-News/1.0"
+                      }
+                  )
+
+                  with urllib.request.urlopen(
+                      request, timeout=30
+                  ) as response:
+                      raw = response.read(5000000)
+
+                  feed = feedparser.parse(raw)
+
+                  if not feed.entries:
+                      raise RuntimeError(
+                          "Keine RSS-Eintraege"
+                      )
+
+                  available += 1
+                  first_seen = int(time.time()*1000)
+
+                  for entry in feed.entries[:15]:
+
+                      title = entry.get(
+                          "title", ""
+                      ).strip()
+
+                      link = entry.get(
+                          "link", ""
+                      ).strip()
+
+                      if not title or not link:
+                          continue
+
+                      news_id = hashlib.sha256(
+                          (link + "|" + title).encode()
+                      ).hexdigest()
+
+                      exists = query("""
+                          SELECT id
+                          FROM jarvis_ai_news
+                          WHERE id = ?
+                      """, [news_id])
+
+                      if exists:
+                          continue
+
+                      published = entry.get(
+                          "published_parsed"
+                      )
+
+                      published_at = (
+                          calendar.timegm(published)
+                          * 1000
+                          if published else None
+                      )
+
+                      if (
+                          published_at is not None
+                          and published_at > first_seen
+                      ):
+                          continue
+
+                      result = classifier(
+                          [title],
+                          truncation=True,
+                          max_length=512
+                      )[0]
+
+                      scores = {
+                          r["label"].lower():
+                          float(r["score"])
+                          for r in result
+                      }
+
+                      positive = scores["positive"]
+                      neutral = scores["neutral"]
+                      negative = scores["negative"]
+
+                      sentiment = max(
+                          scores,
+                          key=scores.get
+                      )
+
+                      score = positive - negative
+
+                      query("""
+                          INSERT OR IGNORE INTO
+                          jarvis_ai_news (
+                              id,
+                              source,
+                              headline,
+                              url,
+                              published_at,
+                              first_seen,
+                              analyzed_at,
+                              model,
+                              sentiment,
+                              positive,
+                              neutral,
+                              negative,
+                              sentiment_score
+                          )
+                          VALUES (
+                              ?, ?, ?, ?,
+                              NULLIF(?, ''),
+                              ?, ?, ?, ?,
+                              ?, ?, ?, ?
+                          )
+                      """, [
+                          news_id,
+                          source,
+                          title,
+                          link,
+                          published_at,
+                          first_seen,
+                          int(time.time()*1000),
+                          MODEL,
+                          sentiment,
+                          positive,
+                          neutral,
+                          negative,
+                          score
+                      ])
+
+                      saved += 1
+
+                      print(
+                          sentiment.upper(),
+                          round(score, 3),
+                          title,
+                          flush=True
+                      )
+
+              except Exception as error:
+                  errors.append(source)
+                  print(
+                      "QUELLENFEHLER:",
+                      source,
+                      type(error).__name__,
+                      flush=True
+                  )
+
+          print("\nFINANZWISSEN GESAMT")
+
+          results = query("""
+              SELECT
+                  source,
+                  COUNT(*) AS nachrichten,
+                  SUM(sentiment = 'positive')
+                      AS positiv,
+                  SUM(sentiment = 'neutral')
+                      AS neutral,
+                  SUM(sentiment = 'negative')
+                      AS negativ,
+                  ROUND(AVG(sentiment_score),4)
+                      AS stimmung
+              FROM jarvis_ai_news
+              GROUP BY source
+          """)
+
+          for result in results:
+              print(result)
+
+          print("Erreichbare Quellen:", available)
+          print("Neue Nachrichten:", saved)
+          print("Fehlerhafte Quellen:", errors)
+          print("ECHTGELDHANDEL: DEAKTIVIERT")
+
+          if available == 0 or errors:
+              raise RuntimeError(
+                  "Nachrichtenimport unvollstaendig"
+              )
+
+          PY
