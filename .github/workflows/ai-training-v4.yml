@@ -1,0 +1,509 @@
+name: JARVIS KI Zukunftstraining V4
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '13 */4 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-ai-training
+  cancel-in-progress: false
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Zukunftsprognosen und Auswertung
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import math
+          import time
+          import urllib.request
+          import urllib.parse
+
+          STEP = 14400000
+          K = 20
+
+          PAIRS = {
+              "BTC/EUR": "XBTEUR",
+              "ETH/EUR": "ETHEUR",
+              "SOL/EUR": "SOLEUR",
+              "XRP/EUR": "XRPEUR",
+              "DOGE/EUR": "XDGEUR",
+              "ADA/EUR": "ADAEUR"
+          }
+
+          LABELS = [
+              "STEIGEND",
+              "SEITWAERTS",
+              "FALLEND"
+          ]
+
+          account = os.environ["CF_ACCOUNT"].strip()
+          database = os.environ["CF_DATABASE"].strip()
+          token = os.environ["CF_TOKEN"].strip()
+
+          url = (
+              "https://api.cloudflare.com/client/v4"
+              f"/accounts/{account}/d1/database/"
+              f"{database}/query"
+          )
+
+          def query(sql, params=()):
+              body = json.dumps({
+                  "sql": sql,
+                  "params": [str(x) for x in params]
+              }).encode()
+
+              req = urllib.request.Request(
+                  url,
+                  data=body,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Content-Type": "application/json"
+                  }
+              )
+
+              with urllib.request.urlopen(
+                  req, timeout=60
+              ) as response:
+                  data = json.load(response)
+
+              if not data.get("success"):
+                  raise RuntimeError("D1 API Fehler")
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError("D1 SQL Fehler")
+
+              return result.get("results", [])
+
+          def direction(value):
+              if value > 0.5:
+                  return 0
+              if value < -0.5:
+                  return 2
+              return 1
+
+          def prediction(probs):
+              ranked = sorted(
+                  range(3),
+                  key=lambda i: probs[i],
+                  reverse=True
+              )
+
+              if math.isclose(
+                  probs[ranked[0]],
+                  probs[ranked[1]]
+              ):
+                  return None
+
+              return ranked[0]
+
+          def features(block):
+              base = block[0][4]
+
+              return [
+                  100 * math.log(p / base)
+                  for row in block
+                  for p in row[1:5]
+              ]
+
+          def continuous(block):
+              return all(
+                  block[i+1][0] - block[i][0] == STEP
+                  for i in range(len(block)-1)
+              )
+
+          def valid(row):
+              return all(
+                  math.isfinite(p) and p > 0
+                  for p in row[1:5]
+              )
+
+          def brier(probs, actual):
+              return sum(
+                  (p - int(i == actual)) ** 2
+                  for i, p in enumerate(probs)
+              )
+
+          def kraken(symbol):
+              params = urllib.parse.urlencode({
+                  "pair": symbol,
+                  "interval": 240
+              })
+
+              req = urllib.request.Request(
+                  "https://api.kraken.com/0/public/OHLC?"
+                  + params,
+                  headers={"User-Agent": "JARVIS-V4"}
+              )
+
+              with urllib.request.urlopen(
+                  req, timeout=45
+              ) as response:
+                  data = json.load(response)
+
+              if data.get("error"):
+                  raise RuntimeError(
+                      str(data["error"])
+                  )
+
+              rows = next(
+                  v for k, v in data["result"].items()
+                  if k != "last"
+              )
+
+              now = int(time.time() * 1000)
+              result = []
+
+              for r in rows[:-1]:
+                  row = (
+                      int(r[0]) * 1000,
+                      *map(float, r[1:5])
+                  )
+
+                  if row[0] + STEP <= now and valid(row):
+                      result.append(row)
+
+              return sorted(result)
+
+          query("""
+              CREATE TABLE IF NOT EXISTS
+              jarvis_ai_forward_v4 (
+                  pair TEXT NOT NULL,
+                  pattern_end INTEGER NOT NULL,
+                  target_time INTEGER NOT NULL,
+                  predicted_at INTEGER NOT NULL,
+                  reference_close REAL NOT NULL,
+                  neighbors INTEGER NOT NULL,
+                  knn_probs TEXT NOT NULL,
+                  baseline_probs TEXT NOT NULL,
+                  actual_return REAL,
+                  actual_direction TEXT,
+                  knn_correct INTEGER,
+                  baseline_correct INTEGER,
+                  knn_brier REAL,
+                  baseline_brier REAL,
+                  PRIMARY KEY (pair, pattern_end)
+              )
+          """)
+
+          errors = []
+
+          for pair, symbol in PAIRS.items():
+              print("\nMARKT:", pair, flush=True)
+
+              try:
+                  live = kraken(symbol)
+
+                  if len(live) < 12:
+                      raise RuntimeError(
+                          "Zu wenige aktuelle Kerzen"
+                      )
+
+                  by_time = {
+                      row[0]: row for row in live
+                  }
+
+                  pending = query("""
+                      SELECT *
+                      FROM jarvis_ai_forward_v4
+                      WHERE pair = ?
+                      AND actual_return IS NULL
+                  """, [pair])
+
+                  resolved = 0
+
+                  for old in pending:
+                      target = int(old["target_time"])
+                      end = int(old["pattern_end"])
+
+                      if not all(
+                          end + j * STEP in by_time
+                          for j in [1, 2, 3]
+                      ):
+                          continue
+
+                      future = by_time[target][4]
+
+                      ret = 100 * (
+                          future /
+                          float(old["reference_close"])
+                          - 1
+                      )
+
+                      actual = direction(ret)
+
+                      kp = json.loads(old["knn_probs"])
+                      bp = json.loads(
+                          old["baseline_probs"]
+                      )
+
+                      kpred = prediction(kp)
+                      bpred = prediction(bp)
+
+                      kc = (
+                          ""
+                          if kpred is None
+                          else int(kpred == actual)
+                      )
+
+                      bc = (
+                          ""
+                          if bpred is None
+                          else int(bpred == actual)
+                      )
+
+                      query("""
+                          UPDATE jarvis_ai_forward_v4
+                          SET actual_return = ?,
+                              actual_direction = ?,
+                              knn_correct = NULLIF(?, ''),
+                              baseline_correct = NULLIF(?, ''),
+                              knn_brier = ?,
+                              baseline_brier = ?
+                          WHERE pair = ?
+                          AND pattern_end = ?
+                          AND actual_return IS NULL
+                      """, [
+                          ret, LABELS[actual],
+                          kc, bc,
+                          brier(kp, actual),
+                          brier(bp, actual),
+                          pair, end
+                      ])
+
+                      resolved += 1
+
+                  print(
+                      "Ausgewertete Prognosen:",
+                      resolved,
+                      flush=True
+                  )
+
+                  current = live[-12:]
+
+                  if not continuous(current):
+                      print("Datenluecke im aktuellen Muster")
+                      continue
+
+                  end = current[-1][0]
+                  target = end + 3 * STEP
+
+                  now = int(time.time() * 1000)
+
+                  if now >= end + 2 * STEP:
+                      print("Aktuelle Kerzen zu alt")
+                      continue
+
+                  existing = query("""
+                      SELECT pattern_end
+                      FROM jarvis_ai_forward_v4
+                      WHERE pair = ?
+                      AND pattern_end = ?
+                  """, [pair, end])
+
+                  if existing:
+                      print("Prognose bereits vorhanden")
+                      continue
+
+                  candles = {}
+                  cursor = -1
+
+                  while True:
+                      rows = query("""
+                          SELECT timestamp, open,
+                              high, low, close
+                          FROM trading_candles_extended
+                          WHERE pair = ?
+                          AND timeframe = 240
+                          AND timestamp > CAST(? AS INTEGER)
+                          ORDER BY timestamp
+                          LIMIT 500
+                      """, [pair, cursor])
+
+                      if not rows:
+                          break
+
+                      cursor = int(rows[-1]["timestamp"])
+
+                      for r in rows:
+                          try:
+                              row = (
+                                  int(r["timestamp"]),
+                                  *[
+                                      float(r[k])
+                                      for k in [
+                                          "open", "high",
+                                          "low", "close"
+                                      ]
+                                  ]
+                              )
+
+                              if valid(row):
+                                  candles[row[0]] = row
+
+                          except (ValueError, TypeError):
+                              continue
+
+                      if len(rows) < 500:
+                          break
+
+                  candles.update(by_time)
+
+                  history = sorted(
+                      row for row in candles.values()
+                      if row[0] < current[0][0]
+                  )
+
+                  reference = features(current)
+                  distances = []
+                  baseline = [0, 0, 0]
+
+                  for i in range(len(history)-14):
+                      block = history[i:i+15]
+
+                      if not continuous(block):
+                          continue
+
+                      ret = 100 * (
+                          block[14][4] /
+                          block[11][4] - 1
+                      )
+
+                      label = direction(ret)
+                      baseline[label] += 1
+
+                      f = features(block[:12])
+
+                      dist = sum(
+                          abs(a-b)
+                          for a, b in zip(
+                              reference, f
+                          )
+                      ) / len(reference)
+
+                      distances.append((
+                          dist,
+                          -block[11][0],
+                          label
+                      ))
+
+                  distances.sort()
+                  neighbors = distances[:K]
+
+                  if len(neighbors) < K:
+                      print("Zu wenige Vergleichsmuster")
+                      continue
+
+                  votes = [0, 0, 0]
+
+                  for _, _, label in neighbors:
+                      votes[label] += 1
+
+                  kp = [v / K for v in votes]
+
+                  bp = [
+                      v / sum(baseline)
+                      for v in baseline
+                  ]
+
+                  now = int(time.time() * 1000)
+
+                  if now >= target + STEP:
+                      print("Prognoseziel bereits erreicht")
+                      continue
+
+                  query("""
+                      INSERT OR IGNORE INTO
+                      jarvis_ai_forward_v4 (
+                          pair, pattern_end,
+                          target_time, predicted_at,
+                          reference_close, neighbors,
+                          knn_probs, baseline_probs
+                      )
+                      VALUES (?, ?, ?, ?, ?, ?, ?, ?)
+                  """, [
+                      pair, end, target, now,
+                      current[-1][4],
+                      len(neighbors),
+                      json.dumps(kp),
+                      json.dumps(bp)
+                  ])
+
+                  print(
+                      "Historische Muster:",
+                      len(distances)
+                  )
+
+                  for label, prob in zip(LABELS, kp):
+                      print(
+                          label,
+                          round(prob * 100, 2),
+                          "%"
+                      )
+
+                  pred = prediction(kp)
+
+                  print(
+                      "PROGNOSE GESPEICHERT:",
+                      LABELS[pred]
+                      if pred is not None
+                      else "UNENTSCHIEDEN",
+                      flush=True
+                  )
+
+              except Exception as error:
+                  errors.append(pair)
+                  print(
+                      "FEHLER:",
+                      pair,
+                      type(error).__name__,
+                      flush=True
+                  )
+
+          print("\nZUKUNFTSTRAINING GESAMT")
+
+          results = query("""
+              SELECT
+                  pair,
+                  COUNT(*) AS gespeichert,
+                  COUNT(actual_return) AS ausgewertet,
+                  COUNT(*) - COUNT(actual_return)
+                      AS offen,
+                  COUNT(knn_correct) AS prognosen,
+                  ROUND(AVG(knn_correct)*100, 2)
+                      AS ki_trefferquote,
+                  ROUND(AVG(baseline_correct)*100, 2)
+                      AS basis_trefferquote,
+                  ROUND(AVG(knn_brier), 6)
+                      AS ki_brier,
+                  ROUND(AVG(baseline_brier), 6)
+                      AS basis_brier
+              FROM jarvis_ai_forward_v4
+              GROUP BY pair
+          """)
+
+          for row in results:
+              print(row)
+
+          if errors:
+              raise RuntimeError(
+                  "Fehler bei: " + ", ".join(errors)
+              )
+
+          PY
