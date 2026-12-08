@@ -1,0 +1,464 @@
+name: JARVIS KI Aktientraining
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 18 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-ai-stock-training
+  cancel-in-progress: false
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: KI Bibliotheken installieren
+        run: pip install numpy scikit-learn TA-Lib
+
+      - name: Aktien und ETFs trainieren
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+          ALPACA_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET_KEY }}
+
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import urllib.request
+          import urllib.parse
+          import numpy as np
+          import talib
+
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          from sklearn.neighbors import KNeighborsClassifier
+          from sklearn.ensemble import RandomForestClassifier
+          from sklearn.ensemble import GradientBoostingClassifier
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+
+          LIMIT = 20
+          STAKE = 100
+          RUN = "STOCK-" + os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"]
+
+          NY = ZoneInfo("America/New_York")
+
+          end = datetime.now(NY).date() - timedelta(days=1)
+          start = end - timedelta(days=1095)
+
+          endpoint = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + os.environ["CF_ACCOUNT"]
+              + "/d1/database/"
+              + os.environ["CF_DATABASE"]
+              + "/query"
+          )
+
+          def d1(sql, params=None):
+              req = urllib.request.Request(
+                  endpoint,
+                  data=json.dumps({
+                      "sql": sql,
+                      "params": params or []
+                  }, allow_nan=False).encode(),
+                  headers={
+                      "Authorization": "Bearer " + os.environ["CF_TOKEN"],
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  data = json.loads(response.read())
+
+              if not data.get("success"):
+                  raise RuntimeError(data)
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError(result)
+
+              return result.get("results", [])
+
+          def alpaca(url, params):
+              url += "?" + urllib.parse.urlencode(params)
+
+              req = urllib.request.Request(
+                  url,
+                  headers={
+                      "APCA-API-KEY-ID": os.environ["ALPACA_KEY"],
+                      "APCA-API-SECRET-KEY": os.environ["ALPACA_SECRET"]
+                  }
+              )
+
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  return json.loads(response.read())
+
+          calendar = alpaca(
+              "https://paper-api.alpaca.markets/v2/calendar",
+              {
+                  "start": str(start),
+                  "end": str(end)
+              }
+          )
+
+          sessions = {
+              row["date"]: i
+              for i, row in enumerate(calendar)
+          }
+
+          assets = d1("""
+              SELECT s.symbol
+              FROM jarvis_stock_import_state s
+              LEFT JOIN jarvis_stock_training_state t
+                ON s.symbol = t.symbol
+              WHERE s.last_success IS NOT NULL
+              ORDER BY COALESCE(t.last_attempt,0),
+                       s.symbol
+              LIMIT ?
+          """, [LIMIT])
+
+          pattern_names = talib.get_function_groups()[
+              "Pattern Recognition"
+          ]
+
+          def models():
+              return {
+                  "KNN": make_pipeline(
+                      StandardScaler(),
+                      KNeighborsClassifier(
+                          n_neighbors=15,
+                          weights="distance"
+                      )
+                  ),
+                  "RANDOM_FOREST":
+                      RandomForestClassifier(
+                          n_estimators=100,
+                          max_depth=6,
+                          min_samples_leaf=5,
+                          random_state=42,
+                          n_jobs=2
+                      ),
+                  "GRADIENT_BOOSTING":
+                      GradientBoostingClassifier(
+                          n_estimators=80,
+                          max_depth=2,
+                          learning_rate=0.03,
+                          random_state=42
+                      )
+              }
+
+          total_profit = 0.0
+          total_trades = 0
+          total_windows = 0
+          total_assets = 0
+
+          for asset in assets:
+              symbol = asset["symbol"]
+
+              d1("""
+                  INSERT INTO jarvis_stock_training_state
+                  (symbol,last_attempt)
+                  VALUES (?,unixepoch())
+                  ON CONFLICT(symbol) DO UPDATE SET
+                  last_attempt=unixepoch()
+              """, [symbol])
+
+              params = {
+                  "timeframe": "1Day",
+                  "start": str(start),
+                  "end": str(end + timedelta(days=1)),
+                  "feed": "sip",
+                  "adjustment": "split",
+                  "limit": 1000
+              }
+
+              bars = []
+
+              while True:
+                  data = alpaca(
+                      "https://data.alpaca.markets/v2/stocks/"
+                      + urllib.parse.quote(symbol,safe="")
+                      + "/bars",
+                      params
+                  )
+
+                  bars.extend(data.get("bars") or [])
+
+                  token = data.get("next_page_token")
+
+                  if not token:
+                      break
+
+                  params["page_token"] = token
+                  time.sleep(1)
+
+              valid = {}
+
+              for b in bars:
+                  dt = datetime.fromisoformat(
+                      b["t"].replace("Z","+00:00")
+                  )
+
+                  day = str(dt.astimezone(NY).date())
+
+                  if day not in sessions:
+                      continue
+
+                  values = [
+                      float(b[k])
+                      for k in ["o","h","l","c","v"]
+                  ]
+
+                  if not np.all(np.isfinite(values)):
+                      continue
+
+                  o1,h1,l1,c1,v1 = values
+
+                  if min(o1,h1,l1,c1) <= 0 or v1 < 0:
+                      continue
+
+                  if h1 < max(o1,c1) or l1 > min(o1,c1):
+                      continue
+
+                  valid[sessions[day]] = (
+                      int(dt.timestamp()*1000),
+                      values
+                  )
+
+              keys = sorted(valid)
+
+              if len(keys) < 291:
+                  print(symbol,"Zu wenige Kursdaten")
+                  continue
+
+              segments = np.split(
+                  np.array(keys),
+                  np.where(np.diff(keys)!=1)[0]+1
+              )
+
+              X = []
+              y = []
+              profits = []
+              dates = []
+              targets = []
+
+              for segment in segments:
+
+                  if len(segment) < 62:
+                      continue
+
+                  ts = np.array([
+                      valid[k][0] for k in segment
+                  ])
+
+                  o,h,l,c,v = np.array([
+                      valid[k][1] for k in segment
+                  ],dtype=float).T
+
+                  rsi = talib.RSI(c,14)
+                  ema9 = talib.EMA(c,9)
+                  ema21 = talib.EMA(c,21)
+                  ema50 = talib.EMA(c,50)
+
+                  macd,signal,hist = talib.MACD(c)
+
+                  atr = talib.ATR(h,l,c,14)
+                  adx = talib.ADX(h,l,c,14)
+
+                  upper,middle,lower = talib.BBANDS(c)
+
+                  patterns = [
+                      getattr(talib,p)(o,h,l,c)
+                      for p in pattern_names
+                  ]
+
+                  for i in range(60,len(c)-1):
+
+                      features = [
+                          c[i]/c[i-1]-1,
+                          c[i]/c[i-3]-1,
+                          c[i]/c[i-5]-1,
+                          c[i]/c[i-10]-1,
+                          c[i]/c[i-20]-1,
+                          rsi[i]/100,
+                          c[i]/ema9[i]-1,
+                          c[i]/ema21[i]-1,
+                          c[i]/ema50[i]-1,
+                          macd[i]/c[i],
+                          signal[i]/c[i],
+                          hist[i]/c[i],
+                          atr[i]/c[i],
+                          adx[i]/100,
+                          (h[i]-l[i])/o[i],
+                          (c[i]-o[i])/o[i],
+                          (upper[i]-lower[i])/c[i],
+                          np.log1p(v[i]) -
+                          np.log1p(v[i-1])
+                      ]
+
+                      features.extend([
+                          float(p[i])/100
+                          for p in patterns
+                      ])
+
+                      if not np.all(np.isfinite(features)):
+                          continue
+
+                      net = STAKE * (
+                          c[i+1]*0.999*0.996 /
+                          (o[i+1]*1.001*1.004)-1
+                      )
+
+                      X.append(features)
+                      y.append(int(net>0))
+                      profits.append(net)
+                      dates.append(ts[i])
+                      targets.append(ts[i+1])
+
+              X = np.array(X)
+              y = np.array(y)
+              profits = np.array(profits)
+              dates = np.array(dates)
+              targets = np.array(targets)
+
+              windows = 0
+
+              for s in range(200,len(X)-29,30):
+
+                  train = np.where(
+                      targets < dates[s-60]
+                  )[0]
+
+                  val = np.where(
+                      (dates >= dates[s-60]) &
+                      (targets < dates[s])
+                  )[0]
+
+                  test = np.arange(s,s+30)
+
+                  if len(train)<139 or len(val)<10:
+                      continue
+
+                  if len(np.unique(y[train]))<2:
+                      continue
+
+                  best = None
+                  best_name = "NO_TRADE"
+                  best_profit = 0.0
+                  best_threshold = 1.01
+
+                  for name,model in models().items():
+
+                      model.fit(X[train],y[train])
+
+                      p = model.predict_proba(X[val])[
+                          :,list(model.classes_).index(1)
+                      ]
+
+                      for threshold in [
+                          0.45,0.50,0.55,
+                          0.60,0.65,0.70
+                      ]:
+
+                          mask = p>=threshold
+
+                          if np.sum(mask)<10:
+                              continue
+
+                          result = float(
+                              np.sum(profits[val][mask])
+                          )
+
+                          if result>best_profit:
+                              best_profit=result
+                              best=model
+                              best_name=name
+                              best_threshold=threshold
+
+                  trades = np.array([],dtype=float)
+
+                  if best is not None:
+
+                      p = best.predict_proba(X[test])[
+                          :,list(best.classes_).index(1)
+                      ]
+
+                      trades = profits[test][
+                          p>=best_threshold
+                      ]
+
+                  net = float(np.sum(trades))
+
+                  d1("""
+                      INSERT INTO jarvis_walkforward_results (
+                          run_id,pair,model,
+                          test_start,test_end,
+                          training_samples,
+                          validation_samples,
+                          test_samples,threshold,
+                          trades,wins,losses,
+                          net_profit,trained_at
+                      )
+                      VALUES (
+                          ?,?,?,?,?,?,?,?,?,?,?,?,?,?
+                      )
+                      ON CONFLICT(run_id,pair,test_start)
+                      DO NOTHING
+                  """,[
+                      RUN,
+                      "ALPACA:SPLIT:"+symbol,
+                      best_name,
+                      int(targets[test[0]]),
+                      int(targets[test[-1]]),
+                      len(train),
+                      len(val),
+                      len(test),
+                      best_threshold,
+                      len(trades),
+                      int(np.sum(trades>0)),
+                      int(np.sum(trades<0)),
+                      net,
+                      int(time.time())
+                  ])
+
+                  windows += 1
+                  total_windows += 1
+                  total_trades += len(trades)
+                  total_profit += net
+
+                  print(
+                      symbol,best_name,
+                      "TRADES:",len(trades),
+                      "ERGEBNIS:",round(net,2)
+                  )
+
+              if windows:
+                  total_assets += 1
+
+              time.sleep(1)
+
+          print("AKTIENTRAINING ABGESCHLOSSEN")
+          print("Wertpapiere:",total_assets)
+          print("Testabschnitte:",total_windows)
+          print("Trades:",total_trades)
+          print("Nettoergebnis USD:",round(total_profit,2))
+
+          if total_windows == 0:
+              raise RuntimeError("Keine auswertbaren Daten")
+          PY
