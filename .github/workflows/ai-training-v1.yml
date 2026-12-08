@@ -1,0 +1,319 @@
+name: JARVIS KI Training V1
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-ai-training
+  cancel-in-progress: false
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: KI Mustertraining
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import math
+          import urllib.request
+          import time
+
+          PAIRS = [
+              "BTC/EUR", "ETH/EUR",
+              "SOL/EUR", "XRP/EUR",
+              "DOGE/EUR", "ADA/EUR"
+          ]
+
+          MODEL = "KNN_V1"
+          STEP = 14400000
+          K = 20
+
+          account = os.environ["CF_ACCOUNT"]
+          database = os.environ["CF_DATABASE"]
+          token = os.environ["CF_TOKEN"]
+
+          if not all([account, database, token]):
+              raise RuntimeError("GitHub Secrets fehlen")
+
+          url = (
+              "https://api.cloudflare.com/client/v4"
+              f"/accounts/{account}/d1/database/"
+              f"{database}/query"
+          )
+
+          def query(sql, params=()):
+              body = json.dumps({
+                  "sql": sql,
+                  "params": [str(x) for x in params]
+              }).encode()
+
+              request = urllib.request.Request(
+                  url,
+                  data=body,
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(
+                  request, timeout=60
+              ) as response:
+                  data = json.load(response)
+
+              if not data.get("success"):
+                  raise RuntimeError(data.get("errors"))
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError("D1 Abfrage fehlgeschlagen")
+
+              return result.get("results", [])
+
+          def direction(value):
+              if value > 0.5:
+                  return "STEIGEND"
+              if value < -0.5:
+                  return "FALLEND"
+              return "SEITWAERTS"
+
+          for pair in PAIRS:
+              print(f"\nTraining: {pair}", flush=True)
+
+              candles = []
+              cursor = -1
+              now = int(time.time() * 1000)
+
+              while True:
+                  rows = query("""
+                      SELECT timestamp, close
+                      FROM trading_candles_extended
+                      WHERE pair = ?
+                      AND timeframe = 240
+                      AND timestamp > CAST(? AS INTEGER)
+                      ORDER BY timestamp
+                      LIMIT 500
+                  """, [pair, cursor])
+
+                  if not rows:
+                      break
+
+                  candles.extend(rows)
+                  cursor = int(rows[-1]["timestamp"])
+
+                  if len(rows) < 500:
+                      break
+
+              samples = []
+
+              for i in range(len(candles) - 14):
+                  block = candles[i:i+15]
+
+                  ts = [
+                      int(x["timestamp"])
+                      for x in block
+                  ]
+
+                  if ts[-1] + STEP > now:
+                      continue
+
+                  if any(
+                      ts[j+1] - ts[j] != STEP
+                      for j in range(14)
+                  ):
+                      continue
+
+                  try:
+                      prices = [
+                          float(x["close"])
+                          for x in block
+                      ]
+                  except (ValueError, TypeError):
+                      continue
+
+                  if any(
+                      not math.isfinite(p) or p <= 0
+                      for p in prices
+                  ):
+                      continue
+
+                  features = [
+                      p / prices[0]
+                      for p in prices[:12]
+                  ]
+
+                  samples.append({
+                      "start": ts[0],
+                      "end": ts[11],
+                      "target": ts[14],
+                      "features": features,
+                      "return": 100 * (
+                          prices[14] / prices[11] - 1
+                      )
+                  })
+
+              existing = {
+                  int(x["pattern_end"])
+                  for x in query("""
+                      SELECT pattern_end
+                      FROM jarvis_ai_predictions
+                      WHERE pair = ?
+                      AND timeframe = 240
+                      AND model_version = ?
+                  """, [pair, MODEL])
+              }
+
+              tests = list(reversed(samples))[15::15]
+
+              tests = [
+                  r for r in tests
+                  if r["end"] not in existing
+              ][:20]
+
+              for r in tests:
+                  distances = []
+
+                  for s in samples:
+                      if s["target"] >= r["start"]:
+                          continue
+
+                      distance = sum(
+                          abs(a-b)
+                          for a, b in zip(
+                              r["features"],
+                              s["features"]
+                          )
+                      ) / 12
+
+                      distances.append((
+                          distance,
+                          -s["end"],
+                          s["return"]
+                      ))
+
+                  distances.sort()
+                  neighbors = distances[:K]
+                  count = len(neighbors)
+
+                  up = side = down = expected = None
+                  prediction = correct = None
+                  actual = direction(r["return"])
+
+                  if count == K:
+                      returns = [x[2] for x in neighbors]
+
+                      votes = {
+                          "STEIGEND": 0,
+                          "SEITWAERTS": 0,
+                          "FALLEND": 0
+                      }
+
+                      for value in returns:
+                          votes[direction(value)] += 1
+
+                      up = votes["STEIGEND"] * 5
+                      side = votes["SEITWAERTS"] * 5
+                      down = votes["FALLEND"] * 5
+
+                      expected = sum(returns) / K
+
+                      highest = max(votes.values())
+
+                      winners = [
+                          key for key in votes
+                          if votes[key] == highest
+                      ]
+
+                      if len(winners) == 1:
+                          prediction = winners[0]
+                          correct = int(
+                              prediction == actual
+                          )
+
+                  values = [
+                      pair, 240, MODEL,
+                      r["start"], r["end"],
+                      r["target"], count,
+                      up, side, down,
+                      prediction, expected,
+                      actual, r["return"], correct
+                  ]
+
+                  query("""
+                      INSERT OR IGNORE INTO
+                      jarvis_ai_predictions (
+                          pair, timeframe, model_version,
+                          pattern_start, pattern_end,
+                          target_time, neighbors,
+                          probability_up,
+                          probability_sideways,
+                          probability_down,
+                          predicted_direction,
+                          predicted_return,
+                          actual_direction,
+                          actual_return,
+                          correct
+                      )
+                      VALUES (
+                          ?, ?, ?, ?, ?, ?, ?,
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          ?, ?,
+                          NULLIF(?, '')
+                      )
+                  """, [
+                      "" if v is None else v
+                      for v in values
+                  ])
+
+                  print(
+                      f"{pair}: {prediction} | "
+                      f"Real: {actual} | "
+                      f"Richtig: {correct}",
+                      flush=True
+                  )
+
+              print(
+                  f"Muster: {len(samples)} | "
+                  f"Neue Tests: {len(tests)}",
+                  flush=True
+              )
+
+          print("\nGESAMTERGEBNIS")
+
+          results = query("""
+              SELECT
+                  pair,
+                  COUNT(*) AS tests,
+                  COUNT(correct) AS prognosen,
+                  SUM(correct) AS richtig,
+                  ROUND(AVG(correct)*100, 2)
+                      AS trefferquote
+              FROM jarvis_ai_predictions
+              WHERE model_version = 'KNN_V1'
+              GROUP BY pair
+          """)
+
+          for row in results:
+              print(row)
+
+          PY
