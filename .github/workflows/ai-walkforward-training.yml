@@ -1,0 +1,405 @@
+name: JARVIS Fortlaufendes KI Training
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 16 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-walkforward
+  cancel-in-progress: false
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Python vorbereiten
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: KI Bibliotheken installieren
+        run: pip install numpy scikit-learn TA-Lib
+
+      - name: Fortlaufendes Mustertraining
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import urllib.request
+          import numpy as np
+          import talib
+
+          from sklearn.neighbors import KNeighborsClassifier
+          from sklearn.ensemble import RandomForestClassifier
+          from sklearn.ensemble import GradientBoostingClassifier
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+
+          LIMIT = 20
+          STAKE = 100
+          DAY = 86400000
+          VALIDATION = 60
+          TEST = 30
+          MIN_TRAIN = 140
+
+          RUN = (
+              os.environ["GITHUB_RUN_ID"] + "-" +
+              os.environ["GITHUB_RUN_ATTEMPT"]
+          )
+
+          endpoint = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + os.environ["CF_ACCOUNT"]
+              + "/d1/database/"
+              + os.environ["CF_DATABASE"]
+              + "/query"
+          )
+
+          def d1(sql, params=None):
+              req = urllib.request.Request(
+                  endpoint,
+                  data=json.dumps({
+                      "sql": sql,
+                      "params": params or []
+                  }, allow_nan=False).encode(),
+                  headers={
+                      "Authorization": "Bearer " + os.environ["CF_TOKEN"],
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  data = json.loads(response.read())
+
+              if not data.get("success"):
+                  raise RuntimeError(data)
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError(result)
+
+              return result.get("results", [])
+
+          assets = d1("""
+              SELECT c.pair, COUNT(*) AS n
+              FROM trading_candles c
+              WHERE c.timeframe = 1440
+                AND c.pair LIKE '%/%'
+              GROUP BY c.pair
+              HAVING COUNT(*) >= 261
+              ORDER BY COALESCE((
+                  SELECT MAX(r.trained_at)
+                  FROM jarvis_walkforward_results r
+                  WHERE r.pair = c.pair
+              ), 0), c.pair
+              LIMIT ?
+          """, [LIMIT])
+
+          pattern_names = talib.get_function_groups()[
+              "Pattern Recognition"
+          ]
+
+          def create_models():
+              return {
+                  "KNN": make_pipeline(
+                      StandardScaler(),
+                      KNeighborsClassifier(
+                          n_neighbors=15,
+                          weights="distance"
+                      )
+                  ),
+
+                  "RANDOM_FOREST":
+                      RandomForestClassifier(
+                          n_estimators=100,
+                          max_depth=6,
+                          min_samples_leaf=5,
+                          random_state=42,
+                          n_jobs=2
+                      ),
+
+                  "GRADIENT_BOOSTING":
+                      GradientBoostingClassifier(
+                          n_estimators=80,
+                          max_depth=2,
+                          learning_rate=0.03,
+                          random_state=42
+                      )
+              }
+
+          total_profit = 0.0
+          total_trades = 0
+          total_wins = 0
+          total_losses = 0
+          total_windows = 0
+
+          for asset in assets:
+              pair = asset["pair"]
+
+              rows = d1("""
+                  SELECT timestamp, open, high,
+                         low, close, volume
+                  FROM trading_candles
+                  WHERE pair = ?
+                    AND timeframe = 1440
+                  ORDER BY timestamp
+              """, [pair])
+
+              ts_all = np.array([
+                  int(r["timestamp"]) for r in rows
+              ], dtype=np.int64)
+
+              values = np.array([
+                  [
+                      float(r[k]) for k in [
+                          "open","high","low",
+                          "close","volume"
+                      ]
+                  ]
+                  for r in rows
+              ], dtype=float)
+
+              X = []
+              y = []
+              profits = []
+              dates = []
+              targets = []
+
+              # Datenluecken trennen
+              segments = np.split(
+                  np.arange(len(rows)),
+                  np.where(np.diff(ts_all) != DAY)[0] + 1
+              )
+
+              for segment in segments:
+
+                  if len(segment) < 62:
+                      continue
+
+                  ts = ts_all[segment]
+
+                  o,h,l,c,v = values[segment].T
+
+                  if not np.all(np.isfinite([o,h,l,c,v])):
+                      continue
+
+                  if np.any(np.minimum.reduce([o,h,l,c]) <= 0):
+                      continue
+
+                  if np.any(v < 0):
+                      continue
+
+                  rsi = talib.RSI(c, timeperiod=14)
+                  ema9 = talib.EMA(c, timeperiod=9)
+                  ema21 = talib.EMA(c, timeperiod=21)
+                  ema50 = talib.EMA(c, timeperiod=50)
+
+                  macd, signal, hist = talib.MACD(c)
+
+                  atr = talib.ATR(h,l,c,timeperiod=14)
+                  adx = talib.ADX(h,l,c,timeperiod=14)
+                  mfi = talib.MFI(h,l,c,v,timeperiod=14)
+                  upper, middle, lower = talib.BBANDS(c)
+
+                  patterns = [
+                      getattr(talib, name)(o,h,l,c)
+                      for name in pattern_names
+                  ]
+
+                  for i in range(60, len(c)-1):
+
+                      features = [
+                          c[i]/c[i-1]-1,
+                          c[i]/c[i-3]-1,
+                          c[i]/c[i-5]-1,
+                          c[i]/c[i-10]-1,
+                          c[i]/c[i-20]-1,
+                          (c[i]-o[i])/o[i],
+                          (h[i]-l[i])/o[i],
+                          rsi[i]/100,
+                          c[i]/ema9[i]-1,
+                          c[i]/ema21[i]-1,
+                          c[i]/ema50[i]-1,
+                          macd[i]/c[i],
+                          signal[i]/c[i],
+                          hist[i]/c[i],
+                          atr[i]/c[i],
+                          adx[i]/100,
+                          mfi[i]/100,
+                          (upper[i]-lower[i])/c[i],
+                          np.log1p(v[i]) -
+                          np.log1p(v[i-1])
+                      ]
+
+                      features.extend([
+                          float(p[i])/100
+                          for p in patterns
+                      ])
+
+                      if not np.all(np.isfinite(features)):
+                          continue
+
+                      net = STAKE * (
+                          (c[i+1]*0.999*0.996) /
+                          (o[i+1]*1.001*1.004)-1
+                      )
+
+                      X.append(features)
+                      y.append(int(net > 0))
+                      profits.append(net)
+                      dates.append(int(ts[i]))
+                      targets.append(int(ts[i+1]))
+
+              X = np.array(X)
+              y = np.array(y)
+              profits = np.array(profits)
+              dates = np.array(dates)
+              targets = np.array(targets)
+
+              start = MIN_TRAIN + VALIDATION
+
+              if len(X) < start + TEST:
+                  print(pair, "Zu wenig Daten")
+                  continue
+
+              for test_start in range(
+                  start, len(X)-TEST+1, TEST
+              ):
+
+                  test_end = test_start + TEST
+                  val_start = test_start - VALIDATION
+
+                  train = np.where(
+                      targets < dates[val_start]
+                  )[0]
+
+                  val = np.where(
+                      (dates >= dates[val_start]) &
+                      (targets < dates[test_start])
+                  )[0]
+
+                  test = np.arange(
+                      test_start, test_end
+                  )
+
+                  if len(train) < MIN_TRAIN-1:
+                      continue
+
+                  if len(np.unique(y[train])) < 2:
+                      continue
+
+                  best_profit = 0.0
+                  best_model = None
+                  best_name = "NO_TRADE"
+                  best_threshold = 1.01
+
+                  # Modelle nur anhand der
+                  # Validierungsdaten auswaehlen
+                  for name, model in create_models().items():
+
+                      model.fit(X[train], y[train])
+
+                      pv = model.predict_proba(X[val])[
+                          :,list(model.classes_).index(1)
+                      ]
+
+                      for threshold in [
+                          0.45,0.50,0.55,
+                          0.60,0.65,0.70
+                      ]:
+
+                          mask = pv >= threshold
+
+                          if np.sum(mask) < 10:
+                              continue
+
+                          result = float(
+                              np.sum(profits[val][mask])
+                          )
+
+                          if result > best_profit:
+                              best_profit = result
+                              best_model = model
+                              best_name = name
+                              best_threshold = threshold
+
+                  # Unabhaengigen Test auswerten
+                  if best_model is None:
+                      trades = np.array([], dtype=float)
+                  else:
+                      pt = best_model.predict_proba(X[test])[
+                          :,list(best_model.classes_).index(1)
+                      ]
+
+                      trades = profits[test][
+                          pt >= best_threshold
+                      ]
+
+                  wins = int(np.sum(trades > 0))
+                  losses = int(np.sum(trades < 0))
+                  net_profit = float(np.sum(trades))
+
+                  d1("""
+                      INSERT INTO jarvis_walkforward_results (
+                          run_id,pair,model,
+                          test_start,test_end,
+                          training_samples,
+                          validation_samples,
+                          test_samples,threshold,
+                          trades,wins,losses,
+                          net_profit,trained_at
+                      )
+                      VALUES (
+                          ?,?,?,?,?,?,?,?,?,?,?,?,?,?
+                      )
+                      ON CONFLICT(run_id,pair,test_start)
+                      DO NOTHING
+                  """,[
+                      RUN,pair,best_name,
+                      int(targets[test[0]]),
+                      int(targets[test[-1]]),
+                      len(train),len(val),len(test),
+                      best_threshold,
+                      len(trades),wins,losses,
+                      net_profit,int(time.time())
+                  ])
+
+                  total_windows += 1
+                  total_trades += len(trades)
+                  total_wins += wins
+                  total_losses += losses
+                  total_profit += net_profit
+
+                  print(
+                      pair,best_name,
+                      "TRAINING:",len(train),
+                      "TRADES:",len(trades),
+                      "ERGEBNIS:",round(net_profit,2)
+                  )
+
+          print("WALK FORWARD ABGESCHLOSSEN")
+          print("Testabschnitte:",total_windows)
+          print("Trades:",total_trades)
+          print("Gewinne:",total_wins)
+          print("Verluste:",total_losses)
+          print("Gesamtergebnis:",round(total_profit,2))
+
+          if total_windows == 0:
+              raise RuntimeError(
+                  "Keine ausreichenden Trainingsdaten"
+              )
+          PY
