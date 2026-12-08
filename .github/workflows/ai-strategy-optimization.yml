@@ -1,0 +1,595 @@
+name: JARVIS Automatische KI Optimierung
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 20 * * 0'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-ai-optimization
+  cancel-in-progress: false
+
+jobs:
+  optimization:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: KI Bibliotheken installieren
+        run: pip install numpy scikit-learn TA-Lib exchange-calendars
+
+      - name: Strategien automatisch optimieren
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+          ALPACA_KEY: ${{ secrets.ALPACA_API_KEY }}
+          ALPACA_SECRET: ${{ secrets.ALPACA_SECRET_KEY }}
+
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import urllib.request
+          import urllib.parse
+          import urllib.error
+          import numpy as np
+          import talib
+          import exchange_calendars as xcals
+
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          from sklearn.neighbors import KNeighborsClassifier
+          from sklearn.ensemble import RandomForestClassifier
+          from sklearn.ensemble import GradientBoostingClassifier
+          from sklearn.preprocessing import StandardScaler
+          from sklearn.pipeline import make_pipeline
+
+          LIMIT = 5
+          STAKE = 100
+          DAY = 86400000
+
+          RUN = (
+              "OPT-" +
+              os.environ["GITHUB_RUN_ID"] + "-" +
+              os.environ["GITHUB_RUN_ATTEMPT"]
+          )
+
+          endpoint = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + os.environ["CF_ACCOUNT"]
+              + "/d1/database/"
+              + os.environ["CF_DATABASE"]
+              + "/query"
+          )
+
+          def d1(sql,params=None):
+              req = urllib.request.Request(
+                  endpoint,
+                  data=json.dumps({
+                      "sql":sql,
+                      "params":params or []
+                  },allow_nan=False).encode(),
+                  headers={
+                      "Authorization":"Bearer "+os.environ["CF_TOKEN"],
+                      "Content-Type":"application/json"
+                  },
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(req,timeout=60) as response:
+                  data=json.loads(response.read())
+
+              if not data.get("success"):
+                  raise RuntimeError(data)
+
+              result=data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError(result)
+
+              return result.get("results",[])
+
+          d1("""
+              CREATE TABLE IF NOT EXISTS
+              jarvis_optimization_state (
+                  pair TEXT PRIMARY KEY,
+                  last_attempt INTEGER NOT NULL
+              )
+          """)
+
+          crypto=d1("""
+              SELECT c.pair
+              FROM trading_candles c
+              LEFT JOIN jarvis_optimization_state s
+                  ON c.pair=s.pair
+              WHERE c.timeframe=1440
+                  AND c.pair LIKE '%/%'
+              GROUP BY c.pair
+              HAVING COUNT(*)>=291
+              ORDER BY COALESCE(MAX(s.last_attempt),0),
+                       c.pair
+              LIMIT ?
+          """,[LIMIT])
+
+          stocks=d1("""
+              SELECT a.symbol
+              FROM jarvis_stock_import_state a
+              LEFT JOIN jarvis_optimization_state s
+                  ON s.pair='ALPACA:SPLIT:'||a.symbol
+              WHERE a.last_success IS NOT NULL
+              ORDER BY COALESCE(s.last_attempt,0),
+                       a.symbol
+              LIMIT ?
+          """,[LIMIT])
+
+          NY=ZoneInfo("America/New_York")
+          now=datetime.now(NY)
+          end=now.date()-timedelta(days=1)
+          start=end-timedelta(days=1095)
+
+          end_time=min(
+              datetime.combine(
+                  end,datetime.max.time(),tzinfo=NY
+              ).replace(microsecond=0),
+              now-timedelta(minutes=20)
+          )
+
+          calendar=xcals.get_calendar("XNYS")
+
+          sessions={
+              str(day.date()):i
+              for i,day in enumerate(
+                  calendar.sessions_in_range(
+                      str(start),str(end)
+                  )
+              )
+          }
+
+          def stock_rows(symbol):
+
+              params={
+                  "timeframe":"1Day",
+                  "start":datetime.combine(
+                      start,datetime.min.time(),tzinfo=NY
+                  ).isoformat(),
+                  "end":end_time.isoformat(),
+                  "feed":"sip",
+                  "adjustment":"split",
+                  "limit":1000
+              }
+
+              rows={}
+
+              while True:
+                  url=(
+                      "https://data.alpaca.markets/v2/stocks/"
+                      +urllib.parse.quote(symbol,safe="")
+                      +"/bars?"
+                      +urllib.parse.urlencode(params)
+                  )
+
+                  req=urllib.request.Request(
+                      url,
+                      headers={
+                          "APCA-API-KEY-ID":os.environ["ALPACA_KEY"],
+                          "APCA-API-SECRET-KEY":os.environ["ALPACA_SECRET"]
+                      }
+                  )
+
+                  with urllib.request.urlopen(req,timeout=60) as response:
+                      data=json.loads(response.read())
+
+                  for b in data.get("bars") or []:
+
+                      dt=datetime.fromisoformat(
+                          b["t"].replace("Z","+00:00")
+                      )
+
+                      day=str(dt.astimezone(NY).date())
+
+                      if day not in sessions:
+                          continue
+
+                      rows[sessions[day]]=(
+                          int(dt.timestamp()*1000),
+                          sessions[day],
+                          float(b["o"]),
+                          float(b["h"]),
+                          float(b["l"]),
+                          float(b["c"]),
+                          float(b["v"])
+                      )
+
+                  token=data.get("next_page_token")
+
+                  if not token:
+                      break
+
+                  params["page_token"]=token
+
+              return [rows[k] for k in sorted(rows)]
+
+          def crypto_rows(pair):
+
+              data=d1("""
+                  SELECT timestamp,open,high,
+                         low,close,volume
+                  FROM trading_candles
+                  WHERE pair=?
+                      AND timeframe=1440
+                  ORDER BY timestamp
+              """,[pair])
+
+              return [
+                  (
+                      int(r["timestamp"]),
+                      int(r["timestamp"])//DAY,
+                      float(r["open"]),
+                      float(r["high"]),
+                      float(r["low"]),
+                      float(r["close"]),
+                      float(r["volume"])
+                  )
+                  for r in data
+              ]
+
+          patterns=talib.get_function_groups()[
+              "Pattern Recognition"
+          ]
+
+          def features_from(rows):
+
+              X={5:[],10:[],20:[]}
+              y=[]
+              profits=[]
+              dates=[]
+              targets=[]
+
+              if not rows:
+                  return X,y,profits,dates,targets
+
+              ts=np.array(
+                  [r[0] for r in rows],dtype=np.int64
+              )
+
+              keys=np.array(
+                  [r[1] for r in rows],dtype=np.int64
+              )
+
+              values=np.array(
+                  [r[2:] for r in rows],dtype=float
+              )
+
+              segments=np.split(
+                  np.arange(len(rows)),
+                  np.where(np.diff(keys)!=1)[0]+1
+              )
+
+              for segment in segments:
+
+                  if len(segment)<62:
+                      continue
+
+                  o,h,l,c,v=values[segment].T
+
+                  if not np.all(np.isfinite([o,h,l,c,v])):
+                      continue
+
+                  if np.any(np.minimum.reduce([o,h,l,c])<=0):
+                      continue
+
+                  if np.any(v<0):
+                      continue
+
+                  if np.any(h<np.maximum(o,c)):
+                      continue
+
+                  if np.any(l>np.minimum(o,c)):
+                      continue
+
+                  rsi=talib.RSI(c,14)
+                  ema9=talib.EMA(c,9)
+                  ema21=talib.EMA(c,21)
+                  ema50=talib.EMA(c,50)
+
+                  macd,signal,hist=talib.MACD(c)
+
+                  atr=talib.ATR(h,l,c,14)
+                  adx=talib.ADX(h,l,c,14)
+
+                  upper,middle,lower=talib.BBANDS(c)
+
+                  candles=[
+                      getattr(talib,p)(o,h,l,c)
+                      for p in patterns
+                  ]
+
+                  for i in range(60,len(c)-1):
+
+                      common=[
+                          rsi[i]/100,
+                          c[i]/ema9[i]-1,
+                          c[i]/ema21[i]-1,
+                          c[i]/ema50[i]-1,
+                          macd[i]/c[i],
+                          signal[i]/c[i],
+                          hist[i]/c[i],
+                          atr[i]/c[i],
+                          adx[i]/100,
+                          (h[i]-l[i])/o[i],
+                          (c[i]-o[i])/o[i],
+                          (upper[i]-lower[i])/c[i],
+                          np.log1p(v[i])-
+                          np.log1p(v[i-1])
+                      ]
+
+                      common.extend([
+                          float(p[i])/100
+                          for p in candles
+                      ])
+
+                      if not np.all(np.isfinite(common)):
+                          continue
+
+                      for length in X:
+
+                          history=list(
+                              np.diff(
+                                  np.log(c[i-length:i+1])
+                              )
+                          )
+
+                          X[length].append(
+                              common+history
+                          )
+
+                      net=STAKE*(
+                          c[i+1]*0.999*0.996 /
+                          (o[i+1]*1.001*1.004)-1
+                      )
+
+                      y.append(int(net>0))
+                      profits.append(net)
+                      dates.append(ts[segment[i]])
+                      targets.append(ts[segment[i+1]])
+
+              return (
+                  {k:np.array(v) for k,v in X.items()},
+                  np.array(y),
+                  np.array(profits),
+                  np.array(dates),
+                  np.array(targets)
+              )
+
+          def candidates():
+
+              for k in [7,15,25]:
+
+                  yield (
+                      "KNN",
+                      {"neighbors":k},
+                      make_pipeline(
+                          StandardScaler(),
+                          KNeighborsClassifier(
+                              n_neighbors=k,
+                              weights="distance"
+                          )
+                      )
+                  )
+
+              for depth in [3,6,9]:
+
+                  yield (
+                      "RANDOM_FOREST",
+                      {"max_depth":depth},
+                      RandomForestClassifier(
+                          n_estimators=60,
+                          max_depth=depth,
+                          min_samples_leaf=5,
+                          random_state=42,
+                          n_jobs=2
+                      )
+                  )
+
+              for depth in [1,2,3]:
+
+                  yield (
+                      "GRADIENT_BOOSTING",
+                      {"max_depth":depth},
+                      GradientBoostingClassifier(
+                          n_estimators=60,
+                          max_depth=depth,
+                          learning_rate=0.03,
+                          random_state=42
+                      )
+                  )
+
+          assets=[
+              (a["pair"],None)
+              for a in crypto
+          ]
+
+          assets.extend([
+              ("ALPACA:SPLIT:"+a["symbol"],a["symbol"])
+              for a in stocks
+          ])
+
+          total_windows=0
+          total_trades=0
+
+          for pair,symbol in assets:
+
+              print("Bearbeite:",pair,flush=True)
+
+              d1("""
+                  INSERT INTO jarvis_optimization_state
+                  (pair,last_attempt)
+                  VALUES (?,unixepoch())
+                  ON CONFLICT(pair) DO UPDATE SET
+                  last_attempt=unixepoch()
+              """,[pair])
+
+              try:
+                  rows=(
+                      stock_rows(symbol)
+                      if symbol is not None
+                      else crypto_rows(pair)
+                  )
+
+              except urllib.error.HTTPError as error:
+
+                  print(pair,"HTTP",error.code)
+
+                  if symbol is None:
+                      raise
+
+                  if error.code in (401,403,429):
+                      raise
+
+                  continue
+
+              X,y,profits,dates,targets=features_from(rows)
+
+              if len(y)<230:
+                  print(pair,"Zu wenige Muster")
+                  continue
+
+              windows=list(
+                  range(200,len(y)-29,30)
+              )[-4:]
+
+              for s in windows:
+
+                  train=np.where(
+                      targets<dates[s-60]
+                  )[0]
+
+                  val=np.where(
+                      (dates>=dates[s-60]) &
+                      (targets<dates[s])
+                  )[0]
+
+                  test=np.arange(s,s+30)
+
+                  if len(train)<139 or len(val)<10:
+                      continue
+
+                  if len(np.unique(y[train]))<2:
+                      continue
+
+                  best_model=None
+                  best_name="NO_TRADE"
+                  best_params={}
+                  best_length=0
+                  best_threshold=1.01
+                  best_profit=0.0
+
+                  for length in [5,10,20]:
+
+                      for name,params,model in candidates():
+
+                          model.fit(
+                              X[length][train],y[train]
+                          )
+
+                          probability=model.predict_proba(
+                              X[length][val]
+                          )[:,list(model.classes_).index(1)]
+
+                          for threshold in [
+                              0.45,0.50,0.55,
+                              0.60,0.65,0.70
+                          ]:
+
+                              mask=probability>=threshold
+
+                              if np.sum(mask)<10:
+                                  continue
+
+                              result=float(
+                                  np.sum(profits[val][mask])
+                              )
+
+                              if result>best_profit:
+
+                                  best_profit=result
+                                  best_model=model
+                                  best_name=name
+                                  best_params=params
+                                  best_length=length
+                                  best_threshold=threshold
+
+                  trades=np.array([],dtype=float)
+
+                  if best_model is not None:
+
+                      probability=best_model.predict_proba(
+                          X[best_length][test]
+                      )[:,list(best_model.classes_).index(1)]
+
+                      trades=profits[test][
+                          probability>=best_threshold
+                      ]
+
+                  net=float(np.sum(trades))
+
+                  d1("""
+                      INSERT INTO jarvis_ai_optimization (
+                          run_id,pair,model,parameters,
+                          pattern_length,threshold,
+                          validation_profit,test_profit,
+                          training_samples,
+                          validation_samples,test_samples,
+                          test_start,test_end,
+                          trades,wins,losses,trained_at
+                      )
+                      VALUES (
+                          ?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?
+                      )
+                      ON CONFLICT(run_id,pair,test_start)
+                      DO NOTHING
+                  """,[
+                      RUN,pair,best_name,
+                      json.dumps(best_params),
+                      best_length,best_threshold,
+                      best_profit,net,
+                      len(train),len(val),len(test),
+                      int(targets[test[0]]),
+                      int(targets[test[-1]]),
+                      len(trades),
+                      int(np.sum(trades>0)),
+                      int(np.sum(trades<0)),
+                      int(time.time())
+                  ])
+
+                  total_windows+=1
+                  total_trades+=len(trades)
+
+                  print(
+                      pair,best_name,
+                      "MUSTER:",best_length,
+                      "PARAMETER:",best_params,
+                      "SIGNALGRENZE:",best_threshold,
+                      "TRADES:",len(trades),
+                      "ERGEBNIS:",round(net,2),
+                      flush=True
+                  )
+
+          print("OPTIMIERUNG ABGESCHLOSSEN")
+          print("Testabschnitte:",total_windows)
+          print("Simulierte Trades:",total_trades)
+
+          if total_windows==0:
+              raise RuntimeError(
+                  "Keine auswertbaren Trainingsdaten"
+              )
+          PY
