@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:52:32.318778+00:00",
+  "updated": "2026-12-08T18:09:09.473402+00:00",
   "articles": [
     {
       "title": "Live hören: Die Konferenz | Fußball Champions League",
@@ -26,8 +26,64 @@
       "title": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
       "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
       "text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
-      "date": "Tue, 08 Dec 2026 17:50:51 +0100",
+      "date": "Tue, 08 Dec 2026 19:03:26 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Canva bündelt Gestaltungs-KI im Assistenten Cora",
+      "uri": "https://www.heise.de/news/Canva-buendelt-Gestaltungs-KI-im-Assistenten-Cora-11552851.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der KI-Assistent Cora soll in der Design-App Canva aus Vorgaben Präsentationen, Webseiten und Werbematerial erstellen, die sich anschließend bearbeiten lassen.",
+      "date": "2026-12-08T19:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Kommentar zum ersten AfD-Ministerpräsidenten: Eine Katastrophe",
+      "uri": "https://www.tagesschau.de/kommentar/afd-regierung-sachsen-anhalt-100.html",
+      "text": "Die Bundespolitik reagiert mit Schock auf die Wahl des ersten AfD-Ministerpräsidenten. Dabei hat sie ihren Anteil an der Katastrophe. Schwarz-Rot müsste endlich ordentlich regieren, meint Sabine Henkel.",
+      "date": "Tue, 08 Dec 2026 18:48:46 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "KI-Agenten: OpenAI, Nvidia und Microsoft fordern Standards für Datenaustausch",
+      "uri": "https://www.heise.de/news/KI-Agenten-OpenAI-Nvidia-und-Microsoft-fordern-Standards-fuer-Datenaustausch-11553699.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "OpenAI, Microsoft, Nvidia und Notion wollen Standards etablieren, damit KI-Agenten gelernten Kontext nahtlos austauschen können.",
+      "date": "2026-12-08T18:33:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: DAX driftet erneut ins Minus",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+      "text": "Wieder konnte der DAX heute frühe Gewinne nicht halten. Angesichts schwacher Konjunkturdaten und des in den USA anstehenden Zinsentscheids hielten sich die Anleger mit Käufen zurück.",
+      "date": "Tue, 08 Dec 2026 18:16:45 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "„Gothic 2“ für iOS: Rollenspielklassiker samt Add-on erschienen",
+      "uri": "https://www.heise.de/news/Gothic-2-fuer-iOS-Rollenspielklassiker-samt-Add-on-erschienen-11553687.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "THQ Nordic bringt den zweiten Teil der beliebten Rollenspielreihe „Gothic“ auf Apples Mobilgeräte und bietet ihn günstiger an als auf Konsolen.",
+      "date": "2026-12-08T18:07:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Flex-Platine für 18650: Ladestandsanzeige direkt auf der Akkuzelle",
+      "uri": "https://www.heise.de/news/Flex-Platine-fuer-18650-Ladestandsanzeige-direkt-auf-der-Akkuzelle-11553669.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Eine 5 mm schmale Flex-Platine verhilft einer 18650-Zelle zu ihrem eigenen Ladestandanzeiger. Mittels Taster, vier LEDs und einem einzigen Chip.",
+      "date": "2026-12-08T17:53:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Slowakei gegen Deutschland",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000302/slowakei_deutschland/liveticker",
+      "text": "Die deutschen Frauen sind traumhaft in die EM gestartet und haben die Hauptrunde schon gebucht. Im dritten Gruppenspiel geht es jetzt noch gegen die Slowakei.",
+      "date": "Tue, 08 Dec 2026 17:52:03 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Tencent will mit offenem KI-Modell 52 mathematische Probleme gelöst haben",
+      "uri": "https://www.heise.de/news/Tencent-will-mit-offenem-KI-Modell-52-mathematische-Probleme-geloest-haben-11553581.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Tencent will mit einer Untersuchung zeigen, dass mathematische Entdeckungen auch mit öffentlich verfügbaren KI-Modellen und begrenztem Budget möglich sind.",
+      "date": "2026-12-08T17:46:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
@@ -37,7 +93,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "EU-Kommission: Amazons und Microsofts Clouddienste sind „Gatekeeper“",
+      "title": "Cloudriesen unter Aufsicht: AWS und Azure müssen sich öffnen",
       "uri": "https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Erstmals unterfallen Cloudangebote dem Digital Markets Act. AWS und Azure sollen Kunden den Anbieterwechsel erleichtern.",
       "date": "2026-12-08T17:40:00+01:00",
@@ -233,6 +289,13 @@
       "category": "Technik"
     },
     {
+      "title": "Champions League: SC Magdeburg zu Gast beim FC Barcelona",
+      "uri": "https://www.sportschau.de/regional/mdr/champions-league-fc-barcelona-sc-magdeburg,vorschau-fcb-scm-100.html",
+      "text": "Es ist das Topduell in der Hauptrunde der Champions League und könnte auch das Endspiel sein. Der SC Magdeburg kämpft am Mittwoch beim FC Barcelona um Punkte.",
+      "date": "Tue, 08 Dec 2026 14:38:57 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Franz Wagner weiter in Allstar-Form",
       "uri": "https://www.sportschau.de/basketball/nba/franz-wagner-weiter-in-allstar-form,franz-wagner-saison-orlando-100.html",
       "text": "Franz Wagner ist bei den Orlando Magic in der NBA zum unumstrittenen Anführer aufgestiegen und steuert auf seine erste Allstar-Nominierung zu.",
@@ -352,13 +415,6 @@
       "category": "Technik"
     },
     {
-      "title": "Google beendet Support für Pixel 6 und 6 Pro endgültig",
-      "uri": "https://www.heise.de/news/Google-beendet-Support-fuer-Pixel-6-und-6-Pro-endgueltig-11552985.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Google beendet den Support für Pixel 6 und 6 Pro: Es gibt weder Android- noch Sicherheitsupdates mehr. Das Pixel 6a wird noch bis Juli 2027 versorgt.",
-      "date": "2026-12-08T12:31:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Arbeit Remscheid bittet Stadt um finanzielle Hilfe - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWQySlJneFNFYzBaVE94QjVkYUhSUXNCSENBYzhKREotcEtHNmFaRFZYV0lNVS1QY1ozSmFRZnFIZXdJV2l4WllNZGFiQWc5akYyc3FRd2xhTlJzQWtIbVJ0NWVWbmtEUUF1OFZmMklNNVRuMzhoZUZfZE14QTFJQ3Vyb2R2M3VDRVFMQURNcVhxNEhE?oc=5",
       "text": "Arbeit Remscheid bittet Stadt um finanzielle Hilfe  Radio RSG",
@@ -373,20 +429,6 @@
       "category": "Sport"
     },
     {
-      "title": "Jugendschutz: Reddit schätzt Alter anhand von Nutzeraktivitäten",
-      "uri": "https://www.heise.de/news/Jugendschutz-Reddit-schaetzt-Alter-anhand-von-Nutzeraktivitaeten-11552997.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Reddit weitet seinen Jugendschutz weltweit aus. Anhand von Kontodaten und Aktivitäten schätzt die Plattform das Alter ihrer Nutzenden.",
-      "date": "2026-12-08T12:01:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: Product Owner Days 2027: 20 Vorträge und zwei Workshops in Köln",
-      "uri": "https://www.heise.de/news/Product-Owner-Days-2027-20-Vortraege-und-zwei-Workshops-in-Koeln-11551294.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Konferenz in Köln zeigt am 10. und 11. März 2027, wie zeitgemäßes Produktmanagement geht – von User Research über Strategie bis KI.",
-      "date": "2026-12-08T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "TBR sollen Überschüsse künftig selbst behalten - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQzFCSlRaTGd6Y2NlYTllMk5sdGM2UEhrN2JYalBzVzIzQmpvWlM0cS1Hb0c5Vl9VazRPc3ROdUhNVERSWkhrTk1YUjBZOERFd1JFMjRnWGJqVHhrSEFjTGktY0NQZ2gxMXFYQzY3M1d4d1dFT1RIZnFCaW8zbnE5YXRPZHpfZlFaY0VrRGZOaWhKeTg?oc=5",
       "text": "TBR sollen Überschüsse künftig selbst behalten  Radio RSG",
@@ -394,25 +436,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Studie: Selbst 1000 Starship-Starts im Jahr zu wenig für KI-Rechenzentren im All",
-      "uri": "https://www.heise.de/news/Studie-Selbst-1000-Starship-Starts-im-Jahr-zu-wenig-fuer-KI-Rechenzentren-im-All-11552748.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Weil KI-Rechenzentren auf der Erde unbeliebt sind, wollen immer mehr Tech-Konzerne sie ins All verlegen. Das sei aber ein Irrweg, warnt eine Forschungsgruppe.",
-      "date": "2026-12-08T11:58:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html",
       "text": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt hat es im ersten Wahlgang noch keine Entscheidung gegeben. AfD-Kandidat Siegmund erhielt 41 Stimmen - zwei mehr, als die AfD Abgeordnete stellt.",
       "date": "Tue, 08 Dec 2026 11:54:04 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Apple Watch mit Audio Intelligence: Juristischer Ärger droht in den USA",
-      "uri": "https://www.heise.de/news/Mithoerende-Apple-Watch-US-Bundesstaat-beaeugt-Apples-KI-Funktion-11552881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Apple Watches können bald Zusammenfassungen von Gesprächen in der Umgebung liefern. Ein US-Bundesstaat prüft die viel diskutierte Funktion juristisch.",
-      "date": "2026-12-08T11:43:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Monoski-Queen Anna-Lena Forster: \"Beweisen, dass man da oben bleiben kann\"",
@@ -440,13 +468,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/tschechien-regierung-babis-100.html",
       "text": "Ukraine-Hilfen gestrichen, Medien und Kulturschaffende unter Druck gesetzt: Seit knapp einem Jahr regiert in Tschechien wieder der Rechtspopulist Babis. Kritiker werfen seiner Koalition vor, ein illiberales System aufzubauen. Von Marianne Allweiss.",
       "date": "Tue, 08 Dec 2026 11:18:52 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Marktbericht: DAX trotzt schwacher Industrieproduktion",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
-      "text": "Der DAX startet heute einen Erholungsversuch. Dabei sind die Voraussetzungen nicht ideal: Die deutsche Industrieproduktion schrumpft, und in den USA steht am Mittwoch der Zinsentscheid der Notenbank an.",
-      "date": "Tue, 08 Dec 2026 10:54:15 +0100",
       "category": "Allgemein"
     },
     {
@@ -497,13 +518,6 @@
       "text": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
       "date": "Tue, 08 Dec 2026 08:17:33 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Slowakei gegen Deutschland",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000302/slowakei_deutschland/liveticker",
-      "text": "Die deutschen Frauen sind traumhaft in die EM gestartet und haben die Hauptrunde schon gebucht. Im dritten Gruppenspiel geht es jetzt noch gegen die Slowakei.",
-      "date": "Tue, 08 Dec 2026 08:12:24 +0100",
-      "category": "Sport"
     },
     {
       "title": "RB bei Man United - Rückkehr an den Ort einer Lehrstunde",
@@ -588,13 +602,6 @@
       "text": "Titelverteidiger Gukesh Dommaraju hat sich bei der Schach-WM mit seinem ersten Sieg überraschend zurückgemeldet und bringt damit Spannung in die Finalserie.",
       "date": "Mon, 07 Dec 2026 21:47:57 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Sechs moderne Kirchenfenster in Notre-Dame trotz Kritik einweiht",
-      "uri": "https://www.tagesschau.de/kultur/kirchenfenster-notre-dame-100.html",
-      "text": "Rund zwei Jahre nach der Wiedereröffnung der Kathedrale Notre-Dame hat Frankreichs Präsident Macron sechs neue Kirchenfenster enthüllt. Die Scheiben ernteten Lob, aber auch Kritik - unter anderem von Denkmalschützern. Von Cai Rienäcker.",
-      "date": "Mon, 07 Dec 2026 21:42:50 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "DFB-Frauen in Brasilien: Alle Infos zur Auslosung der Frauen-WM 2027",
@@ -697,15 +704,8 @@
     {
       "title": "Livestream - Handball-EM der Frauen: Slowakei gegen Deutschland",
       "uri": "https://www.sportschau.de/handball/em/slowakei-gegen-deutschland,livestream-handball-em-slowakei-deutschland-100.html",
-      "text": "Die deutschen Frauen sind traumhaft in die EM gestartet und haben die Hauptrunde schon gebucht. Im dritten Gruppenspiel geht es jetzt noch gegen die Slowakei.",
+      "text": "Die deutschen Handballerinnen haben gegen Außenseiter Slowakei alles im Griff. Dem Raketenstart folgte ein ausgeruhter Auftritt. So oder so steht eine komfortable Führung.",
       "date": "Mon, 07 Dec 2026 16:17:39 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Göttlich: \"Scheitern der Regionalliga-Reform wäre Katastrophe\"",
-      "uri": "https://www.sportschau.de/fussball/goettlich-scheitern-waere-eine-katastrophe,regionalliga-reform-oke-goettlich-100.html",
-      "text": "Oke Göttlich, Präsident des FC St. Pauli und Vizepräsident des DFB, hat vor einem Scheitern der Regionalliga-Reform gewarnt: \"Das wäre eine Katastrophe für den deutschen Fußball.\"",
-      "date": "Mon, 07 Dec 2026 14:58:16 +0100",
       "category": "Sport"
     },
     {
@@ -812,6 +812,13 @@
       "text": "Die Wartezeit für einen Termin beim Facharzt hat sich für gesetzlich Versicherte verlängert: von im Schnitt zehn auf 14 Tage. Das ist das Ergebnis einer Umfrage der gesetzlichen Krankenkassen. Diese fordern Reformen.",
       "date": "Mon, 07 Dec 2026 08:44:34 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHdkZWlRUExOVk52NlViMzZoazdvQk5zcGM1RXZneVhWMjJZb2MxdHRMTEd2T3dZYkVFM09ocm4wQ1BXVE9sLVdINVo0NmxyaWNETWVkS2dmdmpGd1ZUTU5TbEhHUUFYaHVIOEthMXB0OEUtaGZhVW80bE5wWXBKVTBCWGM?oc=5",
+      "text": "IGR Herren siegen in der Verlängerung  Radio RSG",
+      "date": "Mon, 07 Dec 2026 07:23:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
@@ -1045,6 +1052,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "RSG-Sport am Wochenende - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yWmNyTmdCRUVFYWlTR1Azc0xqdFNGVmE4NDlJZEk0M3l0R1hGTW84N05qdTJaazR2RkxMNTJqQ3VLNFRiMkxsY0V4cFB0cW9xbE5BcVYtRUJtNTZ1Z0dwbnlvXzdtdjBhNWtHck5pRDA?oc=5",
+      "text": "RSG-Sport am Wochenende  Radio RSG",
+      "date": "Sat, 05 Dec 2026 08:26:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Adventskalender 4: Remscheid-Kremenholl - WDR",
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmRLcjA0N0VzMW9hQUkyR0R5ZzNJZ0ZMTHk5NnE0cXBjdzMxb3FtaG91UnlJb0JDd2J4VVdPSkdxRGtEczU4ZHo2Zy1xZ25Zc1VBakc0NVhoTm9EWUUxcmhERzhpaHkxeXJQMkZlR0hOUUYyd3ZmZ2NwYVVaZDFiN3cxMFNvTl84NUNSVUdkcHlpdzNfbmlSZjEwemtYRV9tNVhrNmRNMldxZEFXNW1OMmFVY9IBsgFBVV95cUxOZFhMdmZOOThJekNYMTJwOUtGUUU1Y2ZtVzdUd0hmLWp5ajVSZ1Q2T0xGcUhONDJQUGExTFotT0NzV3VnTXJDOGsyVHN1Wmh3RVRmcmltczQ3WHFxMFA2Z0pWZzZ5TmxBUmJKNUVGMEthcFBISV91VloydEFRaEF4Q2VqNndtdjVqazNDTjRsbUJVb0N3TDd5dlA1V3o4bnplbDZDcm4ycHppWXlkRWFIamFR?oc=5",
       "text": "Adventskalender 4: Remscheid-Kremenholl  WDR",
@@ -1227,13 +1241,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Weihnachtsbus in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVl0SXNPcjNVNGhhRUF1VkR3SnM4X24xeVFTNXpXN2tDMm05WmpxY3hBbjNodFR4V1o4cUJyd05kbXh3TDh2NVl0S2Q0cVFZTHFVektXenAtdXdtOWtPcldGR0l6aHBpUmd3SGcwY0xQVE5a?oc=5",
-      "text": "Weihnachtsbus in Remscheid  Radio RSG",
-      "date": "Fri, 27 Nov 2026 16:30:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
       "uri": "https://www.tagesschau.de/wissen/waffendepots-orbit-100.html",
       "text": "Angesichts der globalen Bedrohungslage gewinnt der Weltraum beim Thema Verteidigung an Bedeutung. Eine neue Technologie aus Deutschland soll den schnellen Transport von Waffen aus dem Orbit auf die Erde ermöglichen. Von U. Gradwohl und L.Wager.",
@@ -1295,13 +1302,6 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort - DerWesten",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFZOTmxxZGJzeEtUcEZDYnNrOEFpdWN4TW1RdFVPLW9iNVFWcHBtWHNnX3UyemVzaGIyTWg3Mkx4LXZPeHJFcm5xcEo2XzBCQm1ZNWxvMnV5MnJEZmJsbVBmS1pIeG1XZ2IzODJfTDJZa3AwTEFFbF84RGlRdXhHMFBvVi1iVUg3?oc=5",
-      "text": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort  DerWesten",
-      "date": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen - Stadt Remscheid",
