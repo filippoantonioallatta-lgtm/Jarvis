@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T08:40:46.358692+00:00",
+  "updated": "2026-12-08T09:53:05.305315+00:00",
   "articles": [
     {
       "title": "Live hören: Die Konferenz | Fußball Champions League",
@@ -23,10 +23,73 @@
       "category": "Sport"
     },
     {
-      "title": "Liveblog: ++ BSW hat nach eigenen Angaben weiter überparteilichen Kandidaten \"in petto\" ++",
+      "title": "Zahlungsrückstand bei iPhone-Finanzierung: iOS kann Apps und Funktionen sperren",
+      "uri": "https://www.heise.de/news/Zahlungsrueckstand-bei-iPhone-Finanzierung-iOS-kann-Apps-und-Funktionen-sperren-11552686.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Kreditgeber können finanzierte iPhones bei Zahlungsrückstand künftig aus der Ferne in der Funktionalität einschränken. Diese neue Option führt Apple gerade ein.",
+      "date": "2026-12-08T10:43:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Keine absolute Mehrheit im ersten Wahlgang für AfD-Kandidat Siegmund",
+      "uri": "https://www.tagesschau.de/inland/sachsen-anhalt-erster-wahlgang-100.html",
+      "text": "Bei der Ministerpräsidentenwahl in Sachsen-Anhalt hat es im ersten Wahlgang noch keine Entscheidung gegeben. AfD-Kandidat Siegmund erhielt 41 Stimmen - zwei mehr, als die AfD Abgeordnete stellt.",
+      "date": "Tue, 08 Dec 2026 10:41:30 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Liveblog: ++ Sitzung des Landtags für 90 Minuten unterbrochen ++",
       "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-      "text": "Das BSW behält sich vor, bei der Ministerpräsidentenwahl in Sachsen-Anhalt doch noch einen überparteilichen Kandidaten ins Rennen zu schicken. SPD-Bundestagsfraktionschef Miersch drängt hingegen auf Stimmen für die CDU-Kandidatin Zieschang.",
-      "date": "Tue, 08 Dec 2026 09:39:09 +0100",
+      "text": "Die Sitzung im Magdeburger Landtag wurde unterbrochen, um den Fraktionen nach dem ersten Wahlgang Zeit für Beratungen zu geben. Vor Beginn der Wahl hatte Linken-Fraktionschefin von Angern an die Opfer der Nationalsozialisten erinnert.",
+      "date": "Tue, 08 Dec 2026 10:40:11 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Neue Befugnisse: BND rüstet für Cyberoperationen in der Ukraine",
+      "uri": "https://www.heise.de/news/Neue-Befugnisse-BND-ruestet-fuer-Cyberoperationen-in-der-Ukraine-11552728.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bald darf der BND selbst operativ tätig werden. Dafür plant der Auslandsgeheimdienst laut einem Bericht Einsätze mit ukrainischen Cyber- und Drohneneinheiten.",
+      "date": "2026-12-08T10:36:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | UV-Druck für zu Hause: EufyMake E1 im Test",
+      "uri": "https://www.heise.de/ratgeber/UV-Druck-fuer-zu-Hause-EufyMake-E1-im-Test-11534299.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Der EufyMake E1 bringt bislang eher gewerblich genutzte Technik auf den Schreibtisch. Im Test zeigt er hervorragende Druckqualität, aber komplizierte Software.",
+      "date": "2026-12-08T10:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Die fetten Jahre in Stuttgart sind vorbei",
+      "uri": "https://www.sportschau.de/regional/swr/swr-die-fetten-jahre-des-vfb-stuttgart-sind-vorbei-woran-liegts-100.html",
+      "text": "Der VfB Stuttgart ist wieder Bundesliga-Mittelmaß. Die fetten Jahre beim Champions-League-Teilnehmer sind vorerst vorbei - und das hat verschiedenste Gründe, findet SWR-Sportredakteur Martin Bromber.",
+      "date": "Tue, 08 Dec 2026 10:10:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Interview mit Instrumentenbauer: Okarinas aus dem 3D-Drucker und mehr",
+      "uri": "https://www.heise.de/hintergrund/Interview-mit-Instrumentenbauer-Okarinas-aus-dem-3D-Drucker-und-mehr-11550034.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lust auf Okarina? Dafür braucht es nicht Zelda, ein 3D-Drucker reicht. Doch nicht jedes gedruckte Instrument klingt gut. Nicolas Bras erklärt, warum.",
+      "date": "2026-12-08T10:03:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise-Angebot: c’t-Workshop: Cybersicherheit für KMU",
+      "uri": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-fuer-KMU-11551310.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "KMU stehen vor wachsenden IT-Sicherheitsanforderungen. Der Workshop hilft, Risiken einzuschätzen und die richtigen Schritte zu planen.",
+      "date": "2026-12-08T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Android-Patchday: Kritische Lücke – Angriff über gekoppelte Geräte möglich",
+      "uri": "https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mehrere Sicherheitslücken gefährden Geräte mit Android 14, 15, 16 und 17. Updates schaffen Abhilfe.",
+      "date": "2026-12-08T09:54:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
+      "text": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
+      "date": "Tue, 08 Dec 2026 09:45:55 +0100",
       "category": "Allgemein"
     },
     {
@@ -44,7 +107,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "Flug MH370: Suche nach über zwölf Jahre verschollenem Flugzeug geht weiter",
+      "title": "Roboterschiff Armada 86-05 sucht nach Wrack von Flug MH370",
       "uri": "https://www.heise.de/news/Flug-MH370-Suche-nach-ueber-zwoelf-Jahre-verschollenem-Flugzeug-geht-weiter-11552472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Das Robotikunternehmen Ocean Infinity hat eine neue Suche mit dem Roboterschiff „Armada 86-05“ begonnen, um die Passagiermaschine des Flugs MH370 zu finden.",
       "date": "2026-12-08T09:12:00+01:00",
@@ -422,7 +485,7 @@
       "category": "Sport"
     },
     {
-      "title": "Sachsen-Anhalt: Einigt sich die demokratische Mitte noch?",
+      "title": "Sachsen-Anhalt: Einigen sich CDU, SPD, Grüne und Linke noch?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
       "text": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, wer gegen ihn antritt.",
       "date": "Mon, 07 Dec 2026 17:38:47 +0100",
@@ -499,27 +562,6 @@
       "category": "Sport"
     },
     {
-      "title": "Blaupunkt DAB’n’Play 550 im Test: DAB+-Adapter erlaubt auch verdeckte Montage",
-      "uri": "https://www.heise.de/bestenlisten/testbericht/blaupunkt-dabnplay-550-im-test-dab-adapter-erlaubt-auch-verdeckte-montage/e8lswvp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Kabelsalat ade: Blaupunkts DAB’n’Play 550 versteckt die Technik im Handschuhfach. Wer will, baut sie aufwendig hinter das Radio. Lohnt sich der teure Adapter?",
-      "date": "2026-12-07T16:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Raptor Lake Next: Spezifikationen Intels neuer alter DDR4-Prozessoren",
-      "uri": "https://www.heise.de/news/Raptor-Lake-Next-Spezifikationen-Intels-neuer-alter-DDR4-Prozessoren-11551987.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der Core 7 2700 führt offenbar Intels Neu-Neuauflage von Raptor Lake an. Zusammen mit DDR4-RAM sollen günstige PC-Preise möglich sein.",
-      "date": "2026-12-07T15:35:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Fortnite: Drake-Konzert lockt mehr als 19 Millionen an",
-      "uri": "https://www.heise.de/news/Fortnite-Drake-Konzert-lockt-mehr-als-19-Millionen-an-11551977.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mehr als 19 Millionen nahmen am Fortnite-Event mit Drake teil. Das virtuelle Konzert markierte zugleich den Übergang zu Fortnite Infinite.",
-      "date": "2026-12-07T15:22:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Historisch gut: DSV-Starter überzeugen im Riesenslalom",
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/historisch-gut-dsv-starter-im-aufschwung,ski-alpin-dsv-story-100.html",
       "text": "Jahrelang waren Erfolge im Riesenslalom Mangelware. In Beaver Creek schafften die DSV-Starter aber Historisches. Der Erfolg kommt nicht von ungefähr.",
@@ -527,32 +569,11 @@
       "category": "Sport"
     },
     {
-      "title": "40C3-Fahrplan online: Über 200 Vorträge vom WLAN-Treiber bis zur Stickerei",
-      "uri": "https://www.heise.de/news/40C3-Fahrplan-online-Ueber-200-Vortraege-vom-WLAN-Treiber-bis-zur-Stickerei-11551969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der CCC hat den Fahrplan für den 40C3 veröffentlicht. An vier Tagen gibt es Vorträge von KI-Kritik bis Funkhacking. Tickets gibt es nochmals am 8. Dezember.",
-      "date": "2026-12-07T15:15:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
       "uri": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
       "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
       "date": "Mon, 07 Dec 2026 15:12:47 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "15.000 Gäste, keine zweite Chance: Folge # 77 „Hochzeitsfotografie weltweit“",
-      "uri": "https://www.heise.de/news/15-000-Gaeste-keine-zweite-Chance-Folge-77-Hochzeitsfotografie-weltweit-11551531.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "„Die meisten Paare suchen keinen Fotografen, der ihren Glauben teilt. Sie suchen einen, der ihn respektiert“, sagt Hochzeitsfotograf Arjun Kamath aus Indien.",
-      "date": "2026-12-07T15:08:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Monatlich kündbar: Der beste Handyvertrag im Dezember – 45 GB Vodafone für 7 €",
-      "uri": "https://www.heise.de/bestenlisten/ratgeber/monatlich-kuendbar-der-beste-handyvertrag-im-dezember-45-gb-vodafone-fuer-7-euro/6r7pf35?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "20 GB im O2-Netz für 5 Euro, 45 GB im Vodafone-Netz für 70 Euro oder 400 GB für 22 Euro? Das sind die besten monatlich kündbaren Handytarife im Dezember.",
-      "date": "2026-12-07T15:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Göttlich: \"Scheitern der Regionalliga-Reform wäre Katastrophe\"",
@@ -660,25 +681,11 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Stuttgarts Deniz Undav: \"Fällt mir sehr schwer, zu lachen\"",
-      "uri": "https://www.sportschau.de/regional/swr/swr-deniz-undav-mit-beichte-es-faellt-mir-sehr-schwer-zu-lachen-100.html",
-      "text": "Nach der deutlichen Pleite des VfB Stuttgart bei der SV Elversberg zeigt sich Deniz Undav niedergeschlagen und erstaunlich offen.",
-      "date": "Mon, 07 Dec 2026 11:09:10 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Verschollenes Passagierflugzeug: Neue Suche nach Flug MH370",
-      "uri": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html",
-      "text": "Es ist eines der größten Mysterien der Luftfahrt: Im März 2014 verschwand Flug MH370 mit 239 Menschen an Bord vom Radar - bis heute sind nur wenige Wrackteile des Flugzeugs gefunden worden. Jetzt haben Experten eine neue Suchaktion gestartet.",
-      "date": "Mon, 07 Dec 2026 11:04:58 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/flixtrain-deutsche-bahn-tickets-100.html",
       "text": "Ab heute können Bahnreisende auch auf Plattformen der Deutschen Bahn Tickets von FlixTrain kaufen. Außerdem lassen sich Verbindungen beider Anbieter künftig miteinander kombinieren.",
       "date": "Mon, 07 Dec 2026 10:57:42 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Update Wirtschaft vom 07.12.2026",
@@ -982,6 +989,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "RSG-Sport am Wochenende - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yWmNyTmdCRUVFYWlTR1Azc0xqdFNGVmE4NDlJZEk0M3l0R1hGTW84N05qdTJaazR2RkxMNTJqQ3VLNFRiMkxsY0V4cFB0cW9xbE5BcVYtRUJtNTZ1Z0dwbnlvXzdtdjBhNWtHck5pRDA?oc=5",
+      "text": "RSG-Sport am Wochenende  Radio RSG",
+      "date": "Sat, 05 Dec 2026 08:26:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Wie die AfD gegen NGOs vorgeht",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-ngos-strategie-100.html",
       "text": "Mit KI, bundesweiten Rechercheteams und Hinweisen an Finanzämter will die AfD gegen zivilgesellschaftliche Organisationen vorgehen. Unterstützung holt sich die Partei aus den USA. Von Ottilie Wied.",
@@ -1015,13 +1029,6 @@
       "text": "Kriva Palanka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
       "date": "Fri, 04 Dec 2026 19:51:08 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "25 Jahre PiSA-Studie: Das Auf und Ab bei Deutschlands Bildung",
-      "uri": "https://www.tagesschau.de/inland/gesellschaft/pisa-studie-schule-100.html",
-      "text": "Nach dem \"PiSA-Schock\" vor 25 Jahren verbesserte sich das deutsche Bildungssystem deutlich. Doch seit einigen Jahren werden die Leistungen wieder schlechter. Wie gelingt eine nachhaltige Trendumkehr? Von Anja Braun.",
-      "date": "Fri, 04 Dec 2026 18:27:28 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Alles zum Tor des Monats November",
@@ -1232,13 +1239,6 @@
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "date": "Wed, 25 Nov 2026 15:05:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
