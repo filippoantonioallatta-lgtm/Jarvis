@@ -11,17 +11,128 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Cloudflare Verbindung pruefen
+      - name: Vollstaendige Fehlerdiagnose
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
 
         run: |
-          curl -sS --fail-with-body \
-            -X POST \
-            "https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT}/d1/database/${CF_DATABASE}/query" \
-            -H "Authorization: Bearer ${CF_TOKEN}" \
-            -H "Content-Type: application/json" \
-            --data '{"sql":"SELECT 1 AS verbindung"}' \
-            -w '\nHTTP-Status: %{http_code}\n'
+          python3 - <<'PY'
+          import os
+          import re
+          import json
+          import urllib.request
+          import urllib.error
+
+          token = os.environ["CF_TOKEN"].strip()
+          account = os.environ["CF_ACCOUNT"].strip()
+          database = os.environ["CF_DATABASE"].strip()
+
+          base = "https://api.cloudflare.com/client/v4"
+
+          def api(path, body=None):
+              req = urllib.request.Request(
+                  base + path,
+                  data=json.dumps(body).encode()
+                      if body is not None else None,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Content-Type": "application/json",
+                      "User-Agent": "JARVIS-Diagnostics"
+                  }
+              )
+              try:
+                  with urllib.request.urlopen(
+                      req, timeout=30
+                  ) as response:
+                      return json.load(response)
+              except urllib.error.HTTPError as e:
+                  print("HTTP-Fehler:", e.code)
+                  data = json.loads(e.read())
+                  print("Cloudflare-Fehlercodes:",
+                        [x.get("code") for x in
+                         data.get("errors", [])])
+                  return {"success": False}
+
+          print("1. SECRET-PRUEFUNG")
+
+          print("Token vorhanden:", bool(token))
+          account_ok = bool(re.fullmatch(
+              r"[a-fA-F0-9]{32}", account
+          ))
+
+          print("Account-ID korrektes Format:",
+                account_ok)
+
+          print("Account-ID Laenge:", len(account))
+
+          db_ok = bool(re.fullmatch(
+              r"[a-fA-F0-9]{8}"
+              r"(-[a-fA-F0-9]{4}){3}"
+              r"-[a-fA-F0-9]{12}", database
+          ))
+
+          print("Datenbank-ID korrektes Format:", db_ok)
+          print("Datenbank-ID Laenge:", len(database))
+
+          print("\n2. TOKEN-PRUEFUNG")
+
+          result = api("/user/tokens/verify")
+
+          status = (result.get("result") or {}).get(
+              "status", "UNBEKANNT"
+          )
+
+          print("Token-Status:", status)
+
+          if not account_ok:
+              raise SystemExit("ACCOUNT-ID FEHLERHAFT")
+
+          print("\n3. DATENBANK AUTOMATISCH SUCHEN")
+
+          path = f"/accounts/{account}/d1/database"
+
+          result = api(path + "?name=jarvis-trading-db")
+
+          if not result.get("success"):
+              raise SystemExit(
+                  "KONTO ODER BERECHTIGUNG FEHLERHAFT"
+              )
+
+          matches = [
+              db for db in result.get("result", [])
+              if db.get("name") == "jarvis-trading-db"
+          ]
+
+          if len(matches) != 1:
+              raise SystemExit(
+                  "DATENBANK NICHT EINDEUTIG GEFUNDEN"
+              )
+
+          actual_id = matches[0]["uuid"]
+
+          print("JARVIS-Datenbank gefunden: JA")
+          print("Gespeicherte ID stimmt:",
+                database == actual_id)
+
+          print("\n4. DIREKTER DATENBANKTEST")
+
+          result = api(
+              path + "/" + actual_id + "/query",
+              {"sql": "SELECT COUNT(*) AS tests "
+                      "FROM jarvis_ai_predictions"}
+          )
+
+          if not result.get("success"):
+              raise SystemExit("SQL-ZUGRIFF FEHLERHAFT")
+
+          row = result["result"][0]
+
+          if not row.get("success"):
+              raise SystemExit("SQL-ABFRAGE FEHLERHAFT")
+
+          print("Gespeicherte Tests:", row["results"])
+          print("DATENBANKVERBINDUNG ERFOLGREICH")
+
+          PY
