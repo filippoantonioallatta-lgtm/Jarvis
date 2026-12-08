@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-08T02:45:50.073600+00:00",
+  "updated": "2026-12-08T03:47:33.362371+00:00",
   "articles": [
+    {
+      "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+      "uri": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+      "text": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
+      "date": "Tue, 08 Dec 2026 04:36:10 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ehrenamt in der Krise: Sportvereine kämpfen ums Überleben",
+      "uri": "https://www.ardsounds.de/sendung/sport-inside-dein-deep-dive-in-den-sport/urn:ard:show:3ee924fa40060d39/",
+      "text": "30 Millionen Mitgliedschaften zählt der DOSB - so viele wie noch nie. Gleichzeitig schlagen viele Vereine Alarm: Es fehlt an Menschen, die ein Ehrenamt übernehmen wollen.",
+      "date": "Tue, 08 Dec 2026 04:30:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+      "text": "Heute wird im Landtag von Sachsen-Anhalt ein neuer Ministerpräsident gewählt. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
+      "date": "Tue, 08 Dec 2026 04:00:21 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Medienberichte: Rentenpaket offenbar verschoben",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+      "text": "Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt.",
+      "date": "Tue, 08 Dec 2026 03:47:30 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
@@ -14,13 +42,6 @@
       "text": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
       "date": "Tue, 08 Dec 2026 01:48:33 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Deutliche Niederlage für Ulm gegen Bamberg",
-      "uri": "https://www.sportschau.de/regional/swr/swr-deutliche-niederlage-fuer-ulm-gegen-bamberg-100.html",
-      "text": "Die Basketballer von ratiopharm Ulm haben in der BBL deutlich gegen die Bamberg Baskets verloren. In heimischer Halle unterlagen die Schwaben mit 84:105.",
-      "date": "Mon, 07 Dec 2026 22:49:28 +0100",
-      "category": "Sport"
     },
     {
       "title": "Handball-Champions-League: Nur ein Bundesligist auf Kurs",
@@ -310,13 +331,6 @@
       "category": "Technik"
     },
     {
-      "title": "Monatlich kündbar: Der beste Handyvertrag im Dezember – 45 GB Vodafone für 7 €",
-      "uri": "https://www.heise.de/bestenlisten/ratgeber/monatlich-kuendbar-der-beste-handyvertrag-im-dezember-45-gb-vodafone-fuer-7-euro/6r7pf35?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "20 GB im O2-Netz für 5 Euro, 45 GB im Vodafone-Netz für 70 Euro oder 400 GB für 22 Euro? Das sind die besten monatlich kündbaren Handytarife im Dezember.",
-      "date": "2026-12-07T15:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "heise+ | c’t-Story: Kauzige Intelligenz",
       "uri": "https://www.heise.de/hintergrund/c-t-Story-Kauzige-Intelligenz-11483719.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
       "text": "Wenn alle Welt in winterlicher Kälte innehält, sollte es auch dort, wo kybernetische Wunderwesen wohnen, mal ein bisschen Ruhe geben dürfen – doch weit gefehlt!",
@@ -324,9 +338,9 @@
       "category": "Technik"
     },
     {
-      "title": "KI-Update kompakt: dots im Test, Kryptografie, OpenAI vs. Apple, Samsung Heavy",
-      "uri": "https://www.heise.de/news/KI-Update-kompakt-dots-im-Test-Kryptografie-OpenAI-vs-Apple-Samsung-Heavy-11547356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
+      "title": "Monatlich kündbar: Der beste Handyvertrag im Dezember – 45 GB Vodafone für 7 €",
+      "uri": "https://www.heise.de/bestenlisten/ratgeber/monatlich-kuendbar-der-beste-handyvertrag-im-dezember-45-gb-vodafone-fuer-7-euro/6r7pf35?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "20 GB im O2-Netz für 5 Euro, 45 GB im Vodafone-Netz für 70 Euro oder 400 GB für 22 Euro? Das sind die besten monatlich kündbaren Handytarife im Dezember.",
       "date": "2026-12-07T15:00:00+01:00",
       "category": "Technik"
     },
@@ -334,6 +348,13 @@
       "title": "Naza-Doku frei verfügbar: Der Streit um KI und Verantwortung im Krieg",
       "uri": "https://www.heise.de/hintergrund/Naza-Doku-frei-verfuegbar-Der-Streit-um-KI-und-Verantwortung-im-Krieg-11542386.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Kann eine Kriegsführung technisch immer präziser und zugleich moralisch immer fragwürdiger werden? Zwei Dokumentarfilme über Gaza geben Anlass zur Analyse.",
+      "date": "2026-12-07T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "KI-Update kompakt: dots im Test, Kryptografie, OpenAI vs. Apple, Samsung Heavy",
+      "uri": "https://www.heise.de/news/KI-Update-kompakt-dots-im-Test-Kryptografie-OpenAI-vs-Apple-Samsung-Heavy-11547356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
       "date": "2026-12-07T15:00:00+01:00",
       "category": "Technik"
     },
@@ -615,7 +636,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
       "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
       "date": "Mon, 07 Dec 2026 07:11:24 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Warum Unternehmen aus Tarifverträgen aussteigen",
@@ -625,24 +646,10 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Russischer Angriffskrieg - BND bereitet sich auf Ukraine-Einsatz vor",
-      "uri": "https://www.tagesschau.de/investigativ/wdr/bnd-ukraine-108.html",
-      "text": "Ein neues Gesetz soll dem Bundesnachrichtendienst ab Januar erlauben, operativer tätig zu werden. Nach WDR-Recherchen werden im Dienst schon konkrete Vorbereitungen getroffen, um die Ukraine-Unterstützung auszuweiten. Von Florian Flade.",
-      "date": "Mon, 07 Dec 2026 06:00:18 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
       "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
       "date": "Mon, 07 Dec 2026 05:02:00 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Jordanien will Helfer besser schützen - hochrangige Konferenz",
-      "uri": "https://www.tagesschau.de/ausland/asien/jordanien-konferenz-voelkerrecht-100.html",
-      "text": "In Konflikten versorgen Rotes Kreuz oder Roter Halbmond die Verletzten. Doch immer wieder werden Helfer selbst zum Ziel. Um den Angriffen etwas entgegenzusetzen, richtet Jordanien nun eine Konferenz aus. Von M. Behrendt.",
-      "date": "Mon, 07 Dec 2026 05:01:45 +0100",
       "category": "Allgemein"
     },
     {
@@ -982,6 +989,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Adventskalender 4: Remscheid-Kremenholl - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmRLcjA0N0VzMW9hQUkyR0R5ZzNJZ0ZMTHk5NnE0cXBjdzMxb3FtaG91UnlJb0JDd2J4VVdPSkdxRGtEczU4ZHo2Zy1xZ25Zc1VBakc0NVhoTm9EWUUxcmhERzhpaHkxeXJQMkZlR0hOUUYyd3ZmZ2NwYVVaZDFiN3cxMFNvTl84NUNSVUdkcHlpdzNfbmlSZjEwemtYRV9tNVhrNmRNMldxZEFXNW1OMmFVY9IBsgFBVV95cUxOZFhMdmZOOThJekNYMTJwOUtGUUU1Y2ZtVzdUd0hmLWp5ajVSZ1Q2T0xGcUhONDJQUGExTFotT0NzV3VnTXJDOGsyVHN1Wmh3RVRmcmltczQ3WHFxMFA2Z0pWZzZ5TmxBUmJKNUVGMEthcFBISV91VloydEFRaEF4Q2VqNndtdjVqazNDTjRsbUJVb0N3TDd5dlA1V3o4bnplbDZDcm4ycHppWXlkRWFIamFR?oc=5",
+      "text": "Adventskalender 4: Remscheid-Kremenholl  WDR",
+      "date": "Fri, 04 Dec 2026 18:53:58 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
       "uri": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
       "text": "Kriva Palanka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
@@ -1003,25 +1017,11 @@
       "category": "Sport"
     },
     {
-      "title": "Hells-Angels-Rocker wegen Mordes an V-Mann schuldig gesprochen",
-      "uri": "https://www.tagesschau.de/inland/schuldspruch-mord-v-mann-100.html",
-      "text": "In Spanien ist ein deutscher Hells-Angels-Rocker wegen des Mordes an einem Mann aus Hessen schuldig gesprochen worden. Das Opfer war ein V-Mann der Frankfurter Polizei, der im Kokain-Geschäft eingesetzt wurde. Von F. Flade, R. Pinkert und J. Schreijäg.",
-      "date": "Fri, 04 Dec 2026 17:04:03 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Droht dem Bitcoin jetzt der Crash?",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
       "text": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
       "date": "Fri, 04 Dec 2026 15:57:25 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Innenminister fassen Beschlüsse zu Drohnenabwehr und Schutzräumen",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/beschluesse-innenministerkonferenz-hamburg-100.html",
-      "text": "Bund und Länder sollen künftig bei der Drohnenabwehr zusammenarbeiten. Das beschlossen die Innenminister auf ihrer Herbsttagung. Uneinig blieben sie hingegen beim Thema Böllerverbot.",
-      "date": "Fri, 04 Dec 2026 15:41:17 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "EU zahlt Ukraine weitere Hilfsgelder",
@@ -1225,13 +1225,6 @@
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "date": "Wed, 25 Nov 2026 15:05:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Drei Supermonde in Folge: Was macht einen Mond super?",
