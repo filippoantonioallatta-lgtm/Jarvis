@@ -1,0 +1,260 @@
+name: JARVIS Globaler Kursdatenimport
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 6 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-global-candle-import
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Historische Tageskerzen importieren
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 <<'PY'
+          import os
+          import json
+          import time
+          import math
+          import urllib.request
+          import urllib.parse
+
+          LIMIT = 20
+          INTERVAL = 1440
+
+          endpoint = (
+              "https://api.cloudflare.com/client/v4/accounts/"
+              + os.environ["CF_ACCOUNT"]
+              + "/d1/database/"
+              + os.environ["CF_DATABASE"]
+              + "/query"
+          )
+
+          def d1(sql, params=None):
+              payload = json.dumps({
+                  "sql": sql,
+                  "params": params or []
+              }).encode()
+
+              req = urllib.request.Request(
+                  endpoint,
+                  data=payload,
+                  headers={
+                      "Authorization": "Bearer " + os.environ["CF_TOKEN"],
+                      "Content-Type": "application/json"
+                  },
+                  method="POST"
+              )
+
+              with urllib.request.urlopen(req, timeout=60) as response:
+                  data = json.loads(response.read())
+
+              if not data.get("success"):
+                  raise RuntimeError(data)
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError(result)
+
+              return result
+
+          today = int(time.time()) // 86400 * 86400
+
+          used = d1("""
+              SELECT COUNT(*) AS n
+              FROM jarvis_market_import_state
+              WHERE last_attempt >= ?
+          """, [today])["results"][0]["n"]
+
+          remaining = max(0, LIMIT - used)
+
+          if remaining == 0:
+              print("Tageslimit bereits erreicht.")
+              raise SystemExit(0)
+
+          assets = d1("""
+              SELECT a.symbol, a.name
+              FROM jarvis_market_assets a
+              LEFT JOIN jarvis_market_import_state s
+                  ON a.symbol = s.symbol
+              WHERE a.provider = 'KRAKEN'
+              AND LOWER(a.status) = 'online'
+              AND a.name LIKE '%/%'
+              AND COALESCE(s.last_attempt, 0) < ?
+              ORDER BY COALESCE(s.last_attempt, 0),
+                       a.symbol
+              LIMIT ?
+          """, [today, remaining])["results"]
+
+          insert_sql = """
+          INSERT OR IGNORE INTO trading_candles (
+              pair, timeframe, timestamp,
+              open, high, low, close,
+              volume, trades
+          )
+          SELECT
+              json_extract(value, '$[0]'),
+              json_extract(value, '$[1]'),
+              json_extract(value, '$[2]'),
+              json_extract(value, '$[3]'),
+              json_extract(value, '$[4]'),
+              json_extract(value, '$[5]'),
+              json_extract(value, '$[6]'),
+              json_extract(value, '$[7]'),
+              json_extract(value, '$[8]')
+          FROM json_each(?)
+          """
+
+          total = 0
+          successful = 0
+
+          for asset in assets:
+              symbol = asset["symbol"]
+              pair = asset["name"]
+
+              d1("""
+                  INSERT INTO jarvis_market_import_state
+                  (symbol, last_attempt)
+                  VALUES (?, unixepoch())
+                  ON CONFLICT(symbol) DO UPDATE SET
+                  last_attempt = unixepoch()
+              """, [symbol])
+
+              try:
+                  query = urllib.parse.urlencode({
+                      "pair": symbol,
+                      "interval": INTERVAL
+                  })
+
+                  url = (
+                      "https://api.kraken.com/0/public/OHLC?"
+                      + query
+                  )
+
+                  req = urllib.request.Request(
+                      url,
+                      headers={
+                          "User-Agent": "JARVIS-Training/1.0"
+                      }
+                  )
+
+                  with urllib.request.urlopen(
+                      req, timeout=60
+                  ) as response:
+                      data = json.loads(response.read())
+
+                  if data.get("error"):
+                      raise RuntimeError(data["error"])
+
+                  result = data["result"]
+
+                  keys = [
+                      k for k in result
+                      if k != "last"
+                  ]
+
+                  if len(keys) != 1:
+                      raise RuntimeError("Ungueltige OHLC-Antwort")
+
+                  candles = result[keys[0]]
+
+                  rows = []
+
+                  # Unfertige letzte Kerze ausschliessen
+                  for c in candles[:-1]:
+                      values = [
+                          float(c[1]),
+                          float(c[2]),
+                          float(c[3]),
+                          float(c[4]),
+                          float(c[6])
+                      ]
+
+                      if not all(
+                          math.isfinite(v) for v in values
+                      ):
+                          continue
+
+                      o, h, l, close, volume = values
+
+                      if min(o, h, l, close) <= 0:
+                          continue
+
+                      if volume < 0:
+                          continue
+
+                      if l > min(o, close) or h < max(o, close):
+                          continue
+
+                      rows.append([
+                          pair,
+                          INTERVAL,
+                          int(c[0]) * 1000,
+                          o, h, l, close,
+                          volume,
+                          int(c[7])
+                      ])
+
+                  if not rows:
+                      raise RuntimeError("Keine gueltigen Kerzen")
+
+              except Exception as error:
+                  print(pair, "FEHLER:", str(error))
+
+                  d1("""
+                      UPDATE jarvis_market_import_state
+                      SET last_error = ?
+                      WHERE symbol = ?
+                  """, [str(error)[:500], symbol])
+
+                  time.sleep(2)
+                  continue
+
+              inserted = 0
+
+              for start in range(0, len(rows), 100):
+                  batch = rows[start:start + 100]
+
+                  result = d1(
+                      insert_sql,
+                      [json.dumps(batch, allow_nan=False)]
+                  )
+
+                  inserted += result["meta"]["changes"]
+
+              d1("""
+                  UPDATE jarvis_market_import_state
+                  SET last_success = unixepoch(),
+                      last_error = NULL
+                  WHERE symbol = ?
+              """, [symbol])
+
+              total += inserted
+              successful += 1
+
+              print(pair, "Neue Kerzen:", inserted)
+
+              time.sleep(2)
+
+          print("IMPORT ABGESCHLOSSEN")
+          print("Erfolgreiche Handelspaare:", successful)
+          print("Neue Kurskerzen:", total)
+
+          if assets and successful == 0:
+              raise RuntimeError("Kein Handelspaar importiert")
+          PY
