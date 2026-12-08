@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:45:00.963204+00:00",
+  "updated": "2026-12-08T16:52:32.318778+00:00",
   "articles": [
     {
       "title": "Live hören: Die Konferenz | Fußball Champions League",
@@ -26,8 +26,50 @@
       "title": "Liveblog Sachsen-Anhalt: ++ Acht Minister im Landtag vereidigt ++",
       "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
       "text": "Die Minister im Kabinett von Ulrich Siegmund haben ihren Amtseid im Landtag abgelegt. Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen.",
-      "date": "Tue, 08 Dec 2026 16:36:55 +0100",
+      "date": "Tue, 08 Dec 2026 17:50:51 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+      "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Der CDU-Bundesvorstand will offenbar noch heute über einen Parteiausschluss beraten.",
+      "date": "Tue, 08 Dec 2026 17:45:13 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "EU-Kommission: Amazons und Microsofts Clouddienste sind „Gatekeeper“",
+      "uri": "https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Erstmals unterfallen Cloudangebote dem Digital Markets Act. AWS und Azure sollen Kunden den Anbieterwechsel erleichtern.",
+      "date": "2026-12-08T17:40:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Autonome Dokumentenscanner mit Touchbedienung im Test: Scannen ohne PC-Hilfe",
+      "uri": "https://www.heise.de/tests/Autonome-Dokumentenscanner-mit-Touchbedienung-im-Test-Scannen-ohne-PC-Hilfe-11492310.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Abends schnell noch scannen, obwohl der PC schon runtergefahren ist? Autonome Dokumentenscanner digitalisieren direkt aufs NAS, sogar mit Texterkennung.",
+      "date": "2026-12-08T17:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
+      "uri": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html",
+      "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
+      "date": "Tue, 08 Dec 2026 17:11:12 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Nothing bringt erstes KI-natives Gadget mit Aufnahme- und Transkriptionsfunktion",
+      "uri": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr.",
+      "date": "2026-12-08T17:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Mobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
+      "uri": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.",
+      "date": "2026-12-08T17:00:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Spätupdate am Dienstag",
@@ -72,7 +114,7 @@
       "category": "Technik"
     },
     {
-      "title": "Sachsen-Anhalt: Was eine AfD-Regierung verändern könnte",
+      "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
       "text": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
       "date": "Tue, 08 Dec 2026 16:03:52 +0100",
@@ -109,7 +151,7 @@
     {
       "title": "Größtes Team und eine Olympiasiegerin: Skicrosser starten in Saison",
       "uri": "https://www.sportschau.de/wintersport/freestyle/groesstes-team-und-eine-olympiasiegerin-skicrosser-starten-in-saison,skicross-vor-saison-100.html",
-      "text": "In der Quali für den ersten Weltcup haben die Deutschen schon mal überzeugt: Zwei zweite Plätze und insgesamt neun Final-Tickets sprangen für Daniela Maier, Florian Wilsmann und Co. heraus.",
+      "text": "In der Quali für den ersten Weltcup haben die deutschen Skicrosser schon mal überzeugt: Zwei zweite Plätze und insgesamt neun Final-Tickets sprangen für Daniela Maier, Florian Wilsmann und Co. heraus.",
       "date": "Tue, 08 Dec 2026 15:41:19 +0100",
       "category": "Sport"
     },
@@ -117,7 +159,7 @@
       "title": "NRW setzt Versprechen um - auch drittes Kitajahr wird kostenlos",
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html",
       "text": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht.",
-      "date": "Tue, 08 Dec 2026 15:39:22 +0100",
+      "date": "Tue, 08 Dec 2026 15:28:00 +0100",
       "category": "Allgemein"
     },
     {
@@ -338,13 +380,6 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | Smarter Feldstecher: Augmented-Reality-Fernglas Unistellar Envision im Test",
-      "uri": "https://www.heise.de/tests/Smarter-Feldstecher-Augmented-Reality-Fernglas-Unistellar-Envision-im-Test-11498190.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Das Augmented-Reality-Fernglas Unistellar Envision blendet Namen von Sternen, Galaxien und Berggipfeln direkt ins Sichtfeld ein. Was bringt das in der Praxis?",
-      "date": "2026-12-08T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "heise-Angebot: Product Owner Days 2027: 20 Vorträge und zwei Workshops in Köln",
       "uri": "https://www.heise.de/news/Product-Owner-Days-2027-20-Vortraege-und-zwei-Workshops-in-Koeln-11551294.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die Konferenz in Köln zeigt am 10. und 11. März 2027, wie zeitgemäßes Produktmanagement geht – von User Research über Strategie bis KI.",
@@ -422,13 +457,6 @@
       "category": "Sport"
     },
     {
-      "title": "heise+ | UV-Druck für zu Hause: EufyMake E1 im Test",
-      "uri": "https://www.heise.de/ratgeber/UV-Druck-fuer-zu-Hause-EufyMake-E1-im-Test-11534299.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Der EufyMake E1 bringt bislang eher gewerblich genutzte Technik auf den Schreibtisch. Im Test zeigt er hervorragende Druckqualität, aber komplizierte Software.",
-      "date": "2026-12-08T10:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Die fetten Jahre in Stuttgart sind vorbei",
       "uri": "https://www.sportschau.de/regional/swr/swr-die-fetten-jahre-des-vfb-stuttgart-sind-vorbei-woran-liegts-100.html",
       "text": "Der VfB Stuttgart ist wieder Bundesliga-Mittelmaß. Die fetten Jahre beim Champions-League-Teilnehmer sind vorerst vorbei - und das hat verschiedenste Gründe, findet SWR-Sportredakteur Martin Bromber.",
@@ -457,13 +485,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise+ | Finder-Alternativen: Sechs Dateimanager für den Mac im Test",
-      "uri": "https://www.heise.de/tests/Finder-Alternativen-Sechs-Dateimanager-fuer-den-Mac-im-Test-11550451.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Wem der Finder zu beschränkt ist, der benötigt eine Alternative – oder zumindest eine gute Ergänzung. Wir haben sechs Dateimanager für macOS getestet.",
-      "date": "2026-12-08T09:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Wadephul in China - Putin, Handel und viel Schnee",
       "uri": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
       "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
@@ -478,7 +499,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "Ab 18 Uhr live - Deutsche Handballerinnen treffen auf Slowakei",
+      "title": "Slowakei gegen Deutschland",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000302/slowakei_deutschland/liveticker",
       "text": "Die deutschen Frauen sind traumhaft in die EM gestartet und haben die Hauptrunde schon gebucht. Im dritten Gruppenspiel geht es jetzt noch gegen die Slowakei.",
       "date": "Tue, 08 Dec 2026 08:12:24 +0100",
@@ -497,13 +518,6 @@
       "text": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt. Von O. Soos.",
       "date": "Tue, 08 Dec 2026 07:53:42 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise+ | openDECTcell: So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
-      "uri": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.",
-      "date": "2026-12-08T07:30:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
@@ -604,13 +618,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Emily Vogel - \"Wichtig, dass man den Fokus behält\"",
-      "uri": "https://www.sportschau.de/handball/frauen-em/emily-vogel-wichtig-dass-man-fokus-behaelt,video-handball-interview-vogel-100.html",
-      "text": "Emily Vogel spricht im Interview mit der Sportschau über den starken Auftakt der deutschen Handballerinnen bei der EM.",
-      "date": "Mon, 07 Dec 2026 20:19:38 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - WDR",
       "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWlGdllCNGdGd2tDeFNrakZubENBTGlkMW1VQW5ubTREaXQxQ1habVluTWdESjg1YVI2TDB2Vk9JTTdlUm85REk3RWlSaS1vVkZJeDV4LU9URFJTek9lY0x3TnM3Q1ZvbTI1OGJFaUtScXNVbm1FWEliSDI1Y3hmdWJNcDViN0ww0gGHAUFVX3lxTE1yaE1aVXl6VGpGb3Z4Xzk0RDM0Y3VHcWxpcHJIazdUODVoWVNTNzFWTHVoREJoZFU2TTU3Yko1VGwxcjFzWmlraGxpTHdsajVZa0hOMXFheVdQdV9mZlEtOFhFN3FuUzgwTEhQNHQwSzZoSFhPOUF5Q21XUy1xX1FxOEtuUEVwbw?oc=5",
       "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  WDR",
@@ -636,14 +643,14 @@
       "uri": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
       "text": "Die Deutschen nehmen das Parteienspektrum im Land zunehmend polarisiert wahr. Sich selbst verorten sie im Schnitt genau in der Mitte, wie eine repräsentative Umfrage im Auftrag der ARD zeigt. Das war zuletzt noch anders. Von Jörg Schönenborn.",
       "date": "Mon, 07 Dec 2026 19:20:32 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
       "text": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen.",
       "date": "Mon, 07 Dec 2026 19:09:17 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
@@ -651,13 +658,6 @@
       "text": "Verkehrsunfälle auf glatten Straßen und Stürze von Fußgängern: Der Deutsche Wetterdienst mahnt in einigen Teilen Deutschlands zur Vorsicht, weil Regen und Schnee auf gefrorene Böden fallen können.",
       "date": "Mon, 07 Dec 2026 17:47:55 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Neun Tore und ein Wörterbuch: Farrelle Njinkeu begeistert bei EM-Debüt",
-      "uri": "https://www.sportschau.de/handball/nationalmannschaft/neun-tore-und-ein-woerterbuch-farrelle-njinkeu-begeistert-bei-em-debuet,dhb-frauen-farelle-njinkeu-100.html",
-      "text": "Bei ihrem EM-Debüt begeistert Farrelle Njinkeu mit neun Toren. Auf dem Spielfeld versteht sie sich mit dem DHB-Team blind. In der Kabine braucht es dafür noch ein GenZ-Lexikon.",
-      "date": "Mon, 07 Dec 2026 17:41:56 +0100",
-      "category": "Sport"
     },
     {
       "title": "Sachsen-Anhalt: Einigen sich CDU, SPD, Grüne und Linke noch?",
@@ -671,6 +671,13 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
       "text": "Einen so großen Rückstand aufs rettende Ufer zu einem so frühen Zeitpunkt hat es seit Einführung der Drei-Punkte-Regel in der Bundesliga noch nicht gegeben. Union, Schalke und Gladbach stehen vor einer Mammutaufgabe.",
       "date": "Mon, 07 Dec 2026 17:33:25 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "SPORT IM OSTEN: BC Neptunas Klaipeda gegen Niners Chemnitz",
+      "uri": "https://www.sportschau.de/regional/mdr/audiostream-neptunas-niners-100.html",
+      "text": "Für die Niners Chemnitz geht es am 9. Spieltag in der Basketball EuroCup Gruppenphase gegen den litauischen Vertreter BC Neptunas Klaipeda. Die Partie wird übertragen im Audiostream.",
+      "date": "Mon, 07 Dec 2026 16:39:49 +0100",
       "category": "Sport"
     },
     {
@@ -690,7 +697,7 @@
     {
       "title": "Livestream - Handball-EM der Frauen: Slowakei gegen Deutschland",
       "uri": "https://www.sportschau.de/handball/em/slowakei-gegen-deutschland,livestream-handball-em-slowakei-deutschland-100.html",
-      "text": "Am dritten Gruppenspieltag der Handball-EM der Frauen trifft die Slowakei in Bratislava auf Deutschland. Das Spiel live im Livestream.",
+      "text": "Die deutschen Frauen sind traumhaft in die EM gestartet und haben die Hauptrunde schon gebucht. Im dritten Gruppenspiel geht es jetzt noch gegen die Slowakei.",
       "date": "Mon, 07 Dec 2026 16:17:39 +0100",
       "category": "Sport"
     },
@@ -714,6 +721,13 @@
       "text": "Schon jetzt steht fest: Dieses Jahr ist das teuerste Tankjahr seit Beginn der Aufzeichnungen. Auch der Tankrabatt, der zu Beginn des neuen Jahres endet, konnte daran nur wenig ändern.",
       "date": "Mon, 07 Dec 2026 14:16:12 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "DFB-Boss kritisiert Hoeneß im Umgang mit Musiala",
+      "uri": "https://www.sportschau.de/regional/br/br-rettig-kritisiert-hoeness-im-umgang-mit-musiala-empathielos-102.html",
+      "text": "Der Umgang des FC Bayern mit Jamal Musiala sorgt für Kritik. Der scheidende DFB-Boss Andreas Rettig nimmt besonders Uli Hoeneß in die Pflicht. Zudem berichtet er von einem \"Zwischenfall\" bei Musiala während der WM.",
+      "date": "Mon, 07 Dec 2026 14:13:57 +0100",
+      "category": "Sport"
     },
     {
       "title": "Für die Stadt Düsseldorf, die Stadt Remscheid und weitere Gebiete: Warnung vor leichtem Frost - tixio - Nachrichten",
@@ -798,13 +812,6 @@
       "text": "Die Wartezeit für einen Termin beim Facharzt hat sich für gesetzlich Versicherte verlängert: von im Schnitt zehn auf 14 Tage. Das ist das Ergebnis einer Umfrage der gesetzlichen Krankenkassen. Diese fordern Reformen.",
       "date": "Mon, 07 Dec 2026 08:44:34 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHdkZWlRUExOVk52NlViMzZoazdvQk5zcGM1RXZneVhWMjJZb2MxdHRMTEd2T3dZYkVFM09ocm4wQ1BXVE9sLVdINVo0NmxyaWNETWVkS2dmdmpGd1ZUTU5TbEhHUUFYaHVIOEthMXB0OEUtaGZhVW80bE5wWXBKVTBCWGM?oc=5",
-      "text": "IGR Herren siegen in der Verlängerung  Radio RSG",
-      "date": "Mon, 07 Dec 2026 07:23:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
@@ -1036,20 +1043,6 @@
       "text": "Kurz vor der parlamentarischen Winterpause droht der Zeitplan bei der Einkommensteuerreform zu scheitern. Jetzt appelliert Finanzminister Klingbeil an die Union, den Widerstand aufzugeben.",
       "date": "Sat, 05 Dec 2026 10:57:56 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bsw-grossspender-treten-aus-100.html",
-      "text": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
-      "date": "Sat, 05 Dec 2026 10:44:55 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "RSG-Sport am Wochenende - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yWmNyTmdCRUVFYWlTR1Azc0xqdFNGVmE4NDlJZEk0M3l0R1hGTW84N05qdTJaazR2RkxMNTJqQ3VLNFRiMkxsY0V4cFB0cW9xbE5BcVYtRUJtNTZ1Z0dwbnlvXzdtdjBhNWtHck5pRDA?oc=5",
-      "text": "RSG-Sport am Wochenende  Radio RSG",
-      "date": "Sat, 05 Dec 2026 08:26:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Adventskalender 4: Remscheid-Kremenholl - WDR",
@@ -1304,16 +1297,23 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
-      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
-      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "title": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort - DerWesten",
+      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFZOTmxxZGJzeEtUcEZDYnNrOEFpdWN4TW1RdFVPLW9iNVFWcHBtWHNnX3UyemVzaGIyTWg3Mkx4LXZPeHJFcm5xcEo2XzBCQm1ZNWxvMnV5MnJEZmJsbVBmS1pIeG1XZ2IzODJfTDJZa3AwTEFFbF84RGlRdXhHMFBvVi1iVUg3?oc=5",
+      "text": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort  DerWesten",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
       "title": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen - Stadt Remscheid",
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmxMU0UwLTdyMGRhXzZRVWVBTjZDdFp6MjBtZlZ3QTZOZkRmaElQRUQzY0lkWlVDUDNnb3pDSzhoUDhkN0pBUEo3cThiOVNKXy1lWXNrb1VYX0xVRGR6OFo4bVFQSFktOTJKVzZnbnowcjg1eldNbHlsaFd3eTBiX3lyc0VOMUVEUEMtNEtRLU5wWDdWMlFBdlJzX1NhazQ?oc=5",
       "text": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen  Stadt Remscheid",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
+      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
       "date": "Thu, 19 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
@@ -1392,6 +1392,13 @@
       "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hyeTN1OERiX1FzSmcxQVVYNU94SFFwUHM2X01qeUkzNnk2MkRJM3MxbmxSZ2RIbXVFaHNXNFRQYjJaN1RBcHRBZXBOdTNUSjdybDdGT04tV0FvazJJU2RhNmQ0UmJJMWY3dmJOUVNHb29YM3dGRmE4ZGxGUDI3M1BlQjlTS2hDRC1LVmdjYjVnd1Y3ZkJVQVZhSHpaaFdIalhkcjVOY3JDR0NMNHYzZFh2bjRFQ2pXQkhxVG5VMkNtZ09PWEFTX0lDbG9DTFc5dlpnYkIxdHdOb2s?oc=5",
       "text": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft  Spiegel",
       "date": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
+      "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
+      "date": "Sun, 11 Oct 2026 10:12:09 GMT",
       "category": "Remscheid"
     },
     {
