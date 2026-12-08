@@ -1,12 +1,61 @@
 {
-  "updated": "2026-12-08T05:26:04.191788+00:00",
+  "updated": "2026-12-08T06:48:21.888520+00:00",
   "articles": [
     {
-      "title": "Liveblog: ++ Zwei Frauen treten gegen AfD-Kandidat Siegmund an ++",
+      "title": "Liveblog: ++ Erste Protestaktionen in Magdeburg gestartet ++",
       "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-      "text": "Der AfD-Politiker Siegmund will sich heute zum ersten AfD-Ministerpräsidenten Deutschlands wählen lassen. Doch es gibt auch Gegenkandidatinnen: Linken-Fraktionschefin von Angern und CDU-Kandidatin Zieschang.",
-      "date": "Tue, 08 Dec 2026 06:20:35 +0100",
+      "text": "Vor der Ministerpräsidentenwahl haben in Sachsen-Anhalts Hauptstadt Magdeburg erste Proteste begonnen. Erst gestern Abend haben SPD und Grüne angekündigt, bei der Wahl CDU-Kandidatin Zieschang unterstützen zu wollen.",
+      "date": "Tue, 08 Dec 2026 07:46:31 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
+      "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett beschlossen werden - so der Plan von Kanzler Merz. Doch dieser Zeitplan ist offenbar gekippt. Der Start der Kapitalrente zum 1. Januar 2028 soll aber sichergestellt sein.",
+      "date": "Tue, 08 Dec 2026 07:41:08 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | openDECTcell: So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
+      "uri": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.",
+      "date": "2026-12-08T07:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Netz- und Systemdiagnose: Neue Major-Versionen von Wireshark und Stratoshark",
+      "uri": "https://www.heise.de/news/Netz-und-Systemdiagnose-Neue-Major-Versionen-von-Wireshark-und-Stratoshark-11552256.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wireshark kann in Version 5.0 Netzwerkverkehr Prozessen zuordnen und verbessert die Arbeit mit Profilen. Stratoshark 1.0 kennt mehr Log-Quellen.",
+      "date": "2026-12-08T07:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: Tech-Verluste bringen DAX nicht aus dem Tritt",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
+      "text": "In den USA bleibt die KI-Branche unter Druck, aber der DAX stemmt sich gegen die negative Stimmung. Die Aktien von Tesla und Nvidia fallen weit zurück und der Fed-Zinsentscheid sorgt für Spannung.",
+      "date": "Tue, 08 Dec 2026 07:29:48 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Galaxien, Sterne und so viele Farben: Erste Bilder des Weltraumteleskops Roman",
+      "uri": "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das Nancy Grace Roman Space Telescope ist das jüngste große Weltraumteleskop der NASA. Die ersten Aufnahmen unterstreichen jetzt, wozu es in der Lage ist.",
+      "date": "2026-12-08T07:05:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+      "uri": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+      "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
+      "date": "Tue, 08 Dec 2026 07:03:14 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGZKNVhpa1dXS3UwdGtoNEVPVjdSc0ZjY3luMC14aUpkMGZQLUJQVm9HOF84Vi1vYnFVVGFoc1ExZzY2MEloWklsWHFMOVdmZlRTTl90UktveFJMYkg3bzNoY0xKTzRMcExMUDg5Rkh3WkdSQ2ZmeWs1cmtHUUtFWU81VWd0b3FLcnlKbFkzbkh6QlgyS1E0X0lTUGNkQQ?oc=5",
+      "text": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei  Radio RSG",
+      "date": "Tue, 08 Dec 2026 05:21:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Dienstag: Fusion von SpaceX und Tesla vom Tisch, Datendiebstahl bei DoorDash",
@@ -44,15 +93,8 @@
       "category": "Technik"
     },
     {
-      "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
-      "uri": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
-      "text": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
-      "date": "Tue, 08 Dec 2026 04:36:10 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Ehrenamt in der Krise: Sportvereine kämpfen ums Überleben",
-      "uri": "https://www.ardsounds.de/sendung/sport-inside-dein-deep-dive-in-den-sport/urn:ard:show:3ee924fa40060d39/",
+      "uri": "https://www.ardsounds.de/episode/urn:ard:episode:7920b4ebabe2a1eb/",
       "text": "30 Millionen Mitgliedschaften zählt der DOSB - so viele wie noch nie. Gleichzeitig schlagen viele Vereine Alarm: Es fehlt an Menschen, die ein Ehrenamt übernehmen wollen.",
       "date": "Tue, 08 Dec 2026 04:30:00 +0100",
       "category": "Sport"
@@ -62,13 +104,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
       "text": "Heute wird im Landtag von Sachsen-Anhalt ein neuer Ministerpräsident gewählt. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
       "date": "Tue, 08 Dec 2026 04:00:21 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Medienberichte: Zeitplan für Rentenpaket gekippt",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-      "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett abgesegnet werden - so der Wunsch von Kanzler Merz. Doch dieser Zeitplan ist offenbar gekippt. Der Start der Kapitalrente zum 1. Januar 2028 soll aber sichergestellt sein.",
-      "date": "Tue, 08 Dec 2026 03:47:30 +0100",
       "category": "Allgemein"
     },
     {
@@ -492,27 +527,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Rückschlag für Elon Musk: Tesla und SpaceX beenden abrupt Fusionsgespräche",
-      "uri": "https://www.heise.de/news/Rueckschlag-fuer-Elon-Musk-Tesla-und-SpaceX-beenden-abrupt-Fusionsgespraeche-11551829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Seit Wochen haben Tesla und SpaceX über eine Fusion verhandelt, es sollte schnell gehen. Jetzt sind die Gespräche beendet, die Hürden waren zu hoch.",
-      "date": "2026-12-07T13:40:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "E-Auto-Zulassungszahlen: Model Y wieder vorn, Fiat 500 verdrängt Dacia Spring",
-      "uri": "https://www.heise.de/news/E-Auto-Zulassungszahlen-Model-Y-wieder-vorn-Fiat-500-verdraengt-Dacia-Spring-11551487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Im November legten E-Autos in Deutschland um 78,3 Prozent zu, der Gesamtmarkt nur um 4,4 Prozent. Bei den BEV liegt Tesla vorn, bei den „Minis“ ein Fiat.",
-      "date": "2026-12-07T13:35:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | Datenprodukte als Fundament der Data Democracy",
-      "uri": "https://www.heise.de/hintergrund/Datenprodukte-als-Fundament-der-Data-Democracy-11546021.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Datenprodukte schaffen Vertrauen, Zugriff und Wert und sind damit ein zentraler Baustein auf dem Weg zur Data Democracy im Unternehmen.",
-      "date": "2026-12-07T13:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Siege für die Bundesligisten sind fast schon Pflicht",
       "uri": "https://www.sportschau.de/fussball/championsleague/siege-fuer-die-bundesligisten-sind-fast-schon-pflicht,vorschau-cl-spieltag-sechs-100.html",
       "text": "Am sechsten Spieltag der Champions League sollten die vier Bundesligisten unter allen Umständen Niederlagen vermeiden, um die Ziele nicht zu gefährden. Für die Bayern wäre sogar ein Unentschieden schon fatal.",
@@ -622,7 +636,7 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/umfrage-facharzttermine-wartezeit-krankenversicherungen-100.html",
       "text": "Die Wartezeit für einen Termin beim Facharzt hat sich für gesetzlich Versicherte verlängert: von im Schnitt zehn auf 14 Tage. Das ist das Ergebnis einer Umfrage der gesetzlichen Krankenkassen. Diese fordern Reformen.",
       "date": "Mon, 07 Dec 2026 08:44:34 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
@@ -1364,13 +1378,6 @@
       "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
       "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
       "date": "Sun, 11 Oct 2026 10:12:09 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Aktuell im Rat - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE56cDFFMzBqV210QngtN0hPUlZPZEx0cjNRazRqUnhfLTdVMVZOUmVWR2VYWXVJM2dGQ2ZqeS1veHdfMUE2bnpxekJlNEdwOXpHVkhwVnhLdHFyV3NPWTd1dHc2U3BBX1otempaQXVzUGd2Zw?oc=5",
-      "text": "Remscheid: Aktuell im Rat  Radio RSG",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
     {
