@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T12:52:02.214050+00:00",
+  "updated": "2026-12-08T14:35:08.373620+00:00",
   "articles": [
     {
       "title": "Live hören: Die Konferenz | Fußball Champions League",
@@ -23,11 +23,137 @@
       "category": "Sport"
     },
     {
-      "title": "Liveblog: ++ Vereidigung trotz Feueralarms im Magdeburger Landtag ++",
+      "title": "Liveblog: ++ Merz sieht \"Demokratie nicht abgewählt\" ++",
       "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-      "text": "Die Sitzung im Magdeburger Landtag wurde durch einen Feueralarm gestört. Ob es wirklich einen Brand gab, ist unklar. Laut Veranstaltern haben in der Stadt mindestens 2.000 Demonstrierende gegen die AfD und einen Ministerpräsidenten aus deren Reihen demonstriert.",
-      "date": "Tue, 08 Dec 2026 13:44:49 +0100",
+      "text": "Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen. Bayerns Ministerpräsident Söder fordert mögliche Abweichler zum Austritt aus der CDU auf, sollten sie für Siegmund gestimmt haben.",
+      "date": "Tue, 08 Dec 2026 15:31:37 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Steinmeier mahnt Siegmund zur Verfassungstreue",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+      "text": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen.",
+      "date": "Tue, 08 Dec 2026 15:25:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Verdacht auf Femizid: Leichtathletin stirbt mit nur 20 Jahren",
+      "uri": "https://www.sportschau.de/leichtathletik/leichtathletin-gesese-stirbt-mit-nur-20-jahren,femizid-frehiwot-gesese-100.html",
+      "text": "Der mutmaßliche Femizid an der erst 20 Jahre alten Hindernisläuferin Frehiwot Gesese erschüttert die internationale Leichtathletik.",
+      "date": "Tue, 08 Dec 2026 15:25:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Airbag-Fehlauslösung möglich: Rückruf für Porsche 911 und Panamera",
+      "uri": "https://www.heise.de/news/Airbag-Fehlausloesung-moeglich-Rueckruf-fuer-Porsche-911-und-Panamera-11553341.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein bei der Lenkradmontage eingeklemmtes Kabel kann den Fahrerairbag zur Unzeit auslösen. Porsche ruft weltweit über 51.000 Fahrzeuge zurück.",
+      "date": "2026-12-08T15:17:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Viele Konzernteile betroffen: So massiv war der Cyberangriff auf Ionos",
+      "uri": "https://www.heise.de/news/Viele-Konzernteile-betroffen-So-massiv-war-der-Cyberangriff-auf-Ionos-11550329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Eine Pressemitteilung ließ bereits das Ausmaß der Attacke erahnen, Stück für Stück kommen neue Details ans Licht.",
+      "date": "2026-12-08T15:10:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Satelliten könnten Nachthimmel extrem verändern",
+      "uri": "https://www.heise.de/news/Satelliten-koennten-Nachthimmel-extrem-veraendern-11553331.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein Satellitenunternehmen will nachts Sonnenlicht auf die Erde lenken und SpaceX darf eine Million weitere Satelliten ins All senden. Forschende warnen.",
+      "date": "2026-12-08T15:07:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html",
+      "text": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F. Siegel.",
+      "date": "Tue, 08 Dec 2026 15:05:57 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Prozessor-Leistung richtig messen: Was CPU-Benchmarks wirklich verraten",
+      "uri": "https://www.heise.de/hintergrund/Prozessor-Leistung-richtig-messen-Was-CPU-Benchmarks-wirklich-verraten-11532718.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Viele Kerne und hoher Takt sind nicht alles: Wir erklären anhand unserer Benchmarks, wie Caches, Power-Limits und Architekturen die Rechenleistung beeinflussen.",
+      "date": "2026-12-08T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Prag ist für den FC Bayern kein Selbstläufer",
+      "uri": "https://www.sportschau.de/regional/br/br-bammel-vor-den-kleinen-prag-ist-fuer-fc-bayern-kein-selbstlaeufer-104.html",
+      "text": "Der FC Bayern steht gegen Slavia Prag unter Druck. Trotz Verletzungssorgen ist ein Sieg Pflicht, damit die direkte Qualifikation für das Champions-League-Achtelfinale nicht außer Reichweite gerät.",
+      "date": "Tue, 08 Dec 2026 14:57:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
+      "uri": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.",
+      "date": "2026-12-08T14:49:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "WhatsApp soll Betrugsversuche per KI direkt auf dem Smartphone erkennen",
+      "uri": "https://www.heise.de/news/WhatsApp-soll-Betrugsversuche-per-KI-direkt-auf-dem-Smartphone-erkennen-11553353.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "WhatsApp soll Betrugsversuche mithilfe eines KI-Modells erkennen. Die Nachrichtenanalyse erfolgt laut dem Unternehmen ausschließlich auf dem Smartphone.",
+      "date": "2026-12-08T14:48:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Franz Wagner weiter in Allstar-Form",
+      "uri": "https://www.sportschau.de/basketball/nba/franz-wagner-weiter-in-allstar-form,franz-wagner-saison-orlando-100.html",
+      "text": "Franz Wagner ist bei den Orlando Magic in der NBA zum unumstrittenen Anführer aufgestiegen und steuert auf seine erste Allstar-Nominierung zu.",
+      "date": "Tue, 08 Dec 2026 14:31:48 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
+      "uri": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+      "text": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera Rudolph.",
+      "date": "Tue, 08 Dec 2026 14:26:32 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Video: Mehr Reichweite im Winter: 5 Tipps fürs E-Auto",
+      "uri": "https://www.heise.de/ratgeber/Video-Mehr-Reichweite-im-Winter-5-Tipps-fuers-E-Auto-11553103.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Tipps für E-Autos im Winter: So spart Ihr Energie und schont die Reichweite trotz Kälte. Ein Videobeitrag.",
+      "date": "2026-12-08T14:25:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Nvidia-Skandal: Schmuggel von KI-Chips nach China angeblich nun über Europa",
+      "uri": "https://www.heise.de/news/Schmuggel-von-KI-Chips-nach-China-angeblich-verstaerkt-ueber-Europa-11553161.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Seit Wochen wird immer deutlicher, dass China offenbar lange über Südostasien an Nvidia-Chips gelangen konnte. Angeblich verschieben sich die Schmuggelrouten.",
+      "date": "2026-12-08T14:07:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "KI-Boom treibt Chinas Handelsüberschuss",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-china-handel-100.html",
+      "text": "Weltweit treibt der KI-Boom die Nachfrage nach Elektronik und deren Preise nach oben. China profitiert davon enorm und steuert auf einen Rekordwert beim Handelsüberschuss zu.",
+      "date": "Tue, 08 Dec 2026 14:06:03 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "So läuft der Wintersport ab Donnerstag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Hier gibt es den Überblick über alle Events.",
+      "date": "Tue, 08 Dec 2026 14:00:25 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise-Angebot:  iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+      "uri": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11546663.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.",
+      "date": "2026-12-08T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "3D-Druck bei Lego: Uhrturm erscheint mit additiv gefertigtem Bauteil",
+      "uri": "https://www.heise.de/news/3D-Druck-bei-Lego-Uhrturm-erscheint-mit-additiv-gefertigtem-Bauteil-11553249.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach einer Lokomotive und einem Miniaturklavier druckt Lego nun ein Zeigerwerk. Dahinter steht eine langfristige Fertigungsstrategie.",
+      "date": "2026-12-08T13:56:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt",
@@ -44,9 +170,16 @@
       "category": "Allgemein"
     },
     {
+      "title": "Zahlen, bitte! 8.12. und der doppelte Meilenstein der Sonnenfleckenforschung",
+      "uri": "https://www.heise.de/hintergrund/Zahlen-bitte-8-12-und-der-doppelte-Meilenstein-der-Sonnenfleckenforschung-11551797.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zwei dunkle Flecken auf der Sonne hielt ein Mönch 1128 zeichnerisch fest. Seine Beobachtung liefert noch heute Hinweise auf die damalige Sonnenaktivität.",
+      "date": "2026-12-08T13:37:00+01:00",
+      "category": "Technik"
+    },
+    {
       "title": "Eiskunstlauf-Paar Hocke/Kunkel freut sich auf Grand-Prix-Finale",
       "uri": "https://www.sportschau.de/wintersport/eiskunstlauf/eiskunstlauf-paar-hocke-kunkel-freut-sich-auf-grand-prix-finale,hocke-kunkel-eiskunstlauf-102.html",
-      "text": "Mit der Saison-Bestleistung haben Annika Hocke und Robert Kunkel den Gran Prix in Finnland gewonnen. Mit ihrer Kür setzten sie sich vor den USA durch. Jetzt dürfen sie zum Finale.",
+      "text": "Mit der Saison-Bestleistung haben Annika Hocke und Robert Kunkel den Grand Prix in Finnland gewonnen. Mit ihrer Kür setzten sie sich vor den USA durch. Jetzt dürfen sie zum Finale.",
       "date": "Tue, 08 Dec 2026 13:31:19 +0100",
       "category": "Sport"
     },
@@ -86,13 +219,6 @@
       "category": "Technik"
     },
     {
-      "title": "Prag ist für den FC Bayern kein Selbstläufer",
-      "uri": "https://www.sportschau.de/regional/br/br-bammel-vor-den-kleinen-prag-ist-fuer-fc-bayern-kein-selbstlaeufer-104.html",
-      "text": "Der FC Bayern steht gegen Slavia Prag unter Druck. Trotz Verletzungssorgen ist ein Sieg Pflicht, damit die direkte Qualifikation für das Champions-League-Achtelfinale nicht außer Reichweite gerät.",
-      "date": "Tue, 08 Dec 2026 12:56:27 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Virtualisierung: Neue VMware-Alternative für kleinere Umgebungen von Nutanix",
       "uri": "https://www.heise.de/news/Virtualisierung-Neue-VMware-Alternative-fuer-kleinere-Umgebungen-von-Nutanix-11552830.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Nutanix Element ist eine abgespeckte Variante der Virtualisierungsplattform für bis zu vier Nodes und 200 Kerne. Parallel öffnet Nutanix sein Partnerprogramm.",
@@ -114,7 +240,7 @@
       "category": "Remscheid"
     },
     {
-      "title": "Biathlon: Drei Änderungen im deutschen Team",
+      "title": "Drei Änderungen im deutschen Team",
       "uri": "https://www.sportschau.de/wintersport/biathlon/biathlon-drei-aenderungen-im-deutschen-team,biathlon-438.html",
       "text": "Im deutschen Biathlon-Team wird rotiert. Zumindest ein wenig: Zwei Männer und eine Frau kommen neu in den Weltcup.",
       "date": "Tue, 08 Dec 2026 12:24:53 +0100",
@@ -282,13 +408,6 @@
       "category": "Technik"
     },
     {
-      "title": "Android-Patchday: Kritische Lücke – Angriff über gekoppelte Geräte möglich",
-      "uri": "https://www.heise.de/news/Android-Patchday-Kritische-Luecke-Angriff-ueber-gekoppelte-Geraete-moeglich-11552616.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mehrere Sicherheitslücken gefährden Geräte mit Android 14, 15, 16 und 17. Updates schaffen Abhilfe.",
-      "date": "2026-12-08T09:54:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
       "text": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
@@ -303,13 +422,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Roboterschiff Armada 86-05 sucht nach Wrack von Flug MH370",
-      "uri": "https://www.heise.de/news/Flug-MH370-Suche-nach-ueber-zwoelf-Jahre-verschollenem-Flugzeug-geht-weiter-11552472.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Robotikunternehmen Ocean Infinity hat eine neue Suche mit dem Roboterschiff „Armada 86-05“ begonnen, um die Passagiermaschine des Flugs MH370 zu finden.",
-      "date": "2026-12-08T09:12:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
       "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-social-media-verbot-100.html",
       "text": "Pläne gibt es schon länger, nun will die britische Regierung ein Gesetz für ein Social-Media-Verbot für unter 16-Jährige einbringen. Es soll ab Mai 2027 gelten - mit Ausnahmen.",
@@ -317,39 +429,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise+ | Finder-Alternativen: Sechs Dateimanager für den Mac im Test",
-      "uri": "https://www.heise.de/tests/Finder-Alternativen-Sechs-Dateimanager-fuer-den-Mac-im-Test-11550451.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Wem der Finder zu beschränkt ist, der benötigt eine Alternative – oder zumindest eine gute Ergänzung. Wir haben sechs Dateimanager für macOS getestet.",
-      "date": "2026-12-08T09:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Google verteilt Dezember-Update für Play-Systemdienste – inklusive Tap to Share",
-      "uri": "https://www.heise.de/news/Google-verteilt-Dezember-Update-fuer-Play-Systemdienste-inklusive-Tap-to-Share-11552522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Google verteilt mit dem ersten Dezember-Update der Play-Systemdienste neue Features für Android-Geräte. Unter anderem landet Tap to Share auf weiteren Modellen.",
-      "date": "2026-12-08T08:57:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Wadephul in China - Putin, Handel und viel Schnee",
       "uri": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html",
       "text": "Kurzbesuch in Peking: Bei Gesprächen von Außenminister Wadephul ging es um Chinas Einfluss auf Russland im Krieg gegen die Ukraine. Themen außerdem: Das Ungleichgewicht im Handel - und der Schnee. Von Nicole Markwald.",
       "date": "Tue, 08 Dec 2026 08:55:55 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "software-architektur.tv: Prompt oder Praxis – Wer hats gesagt? Das KI-Quiz",
-      "uri": "https://www.heise.de/news/software-architektur-tv-Prompt-oder-Praxis-Wer-hats-gesagt-Das-KI-Quiz-11549092.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mensch oder KI? Eine kritische Meta-Diskussion über die Zukunft der Softwareentwicklung, live von den IT-Tagen in Frankfurt.",
-      "date": "2026-12-08T08:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "DOSB: Sportvereine sollen bei E-Sport-Angeboten auf Shooter verzichten",
-      "uri": "https://www.heise.de/news/DOSB-Sportvereine-sollen-bei-E-Sport-Angeboten-auf-Shooter-verzichten-11552480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der Deutsche Olympische Sportbund hat seine E-Sport-Position erneuert und rät Sportvereinen von Shootern ab. Viel ändern dürfte das nicht.",
-      "date": "2026-12-08T08:24:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
@@ -373,46 +457,11 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Schritt für Schritt – VMware zu Proxmox VE",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schritt-fuer-Schritt-VMware-zu-Proxmox-VE-11546877.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Praktische Schritte, Fallstricke vermeiden: Lernen Sie, wie Sie Ihre VMware-Infrastruktur effizient und sicher auf Proxmox VE umstellen.",
-      "date": "2026-12-08T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Albaniens schwieriger Kampf gegen die Mafia",
       "uri": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
       "text": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt. Von O. Soos.",
       "date": "Tue, 08 Dec 2026 07:53:42 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Sorgen um Verschlüsselung: Bitcoin massenhaft auf neue Adressen verschoben",
-      "uri": "https://www.heise.de/news/Sorgen-um-Verschluesselung-Bitcoin-massenhaft-auf-neue-Adressen-verschoben-11552440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach den vagen Andeutungen über angeblich per KI entdeckte Schwächen in Verschlüsselungsverfahren werden massenhaft Bitcoin transferiert – um sie zu schützen.",
-      "date": "2026-12-08T07:41:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | openDECTcell: So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
-      "uri": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.",
-      "date": "2026-12-08T07:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Wireshark Foundation veröffentlicht Wireshark 5.0 und Stratoshark 1.0",
-      "uri": "https://www.heise.de/news/Netz-und-Systemdiagnose-Neue-Major-Versionen-von-Wireshark-und-Stratoshark-11552256.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wireshark kann in Version 5.0 Netzwerkverkehr Prozessen zuordnen und verbessert die Arbeit mit Profilen. Stratoshark 1.0 kennt mehr Log-Quellen.",
-      "date": "2026-12-08T07:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Galaxien, Sterne und so viele Farben: Erste Bilder des Weltraumteleskops Roman",
-      "uri": "https://www.heise.de/news/Riesige-Aufnahmen-unzaehlige-Details-Erste-Bilder-des-Weltraumteleskops-Roman-11552428.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Nancy Grace Roman Space Telescope ist das jüngste große Weltraumteleskop der NASA. Die ersten Aufnahmen unterstreichen jetzt, wozu es in der Lage ist.",
-      "date": "2026-12-08T07:05:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
@@ -461,13 +510,6 @@
       "uri": "https://www.sportschau.de/handball/championsleague/drei-bundesligisten-im-rennen-nur-einer-auf-kurs,bericht-deutsche-teams-100.html",
       "text": "Drei deutsche Teams, drei unterschiedliche Saisonverläufe: Während Magdeburg souverän auf Kurs bleibt, müssen Berlin und Melsungen um ihre Ziele bangen.",
       "date": "Mon, 07 Dec 2026 22:35:04 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Deutliche Niederlage für Ulm gegen Bamberg",
-      "uri": "https://www.sportschau.de/regional/swr/swr-deutliche-niederlage-fuer-ulm-gegen-bamberg-100.html",
-      "text": "Die Basketballer von ratiopharm Ulm haben in der BBL deutlich gegen die Bamberg Baskets verloren. In heimischer Halle unterlagen die Schwaben mit 84:105.",
-      "date": "Mon, 07 Dec 2026 22:26:57 +0100",
       "category": "Sport"
     },
     {
@@ -594,27 +636,13 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-wahl-reaktionen-bundespolitik-100.html",
       "text": "Am Dienstagvormittag steht die Ministerpräsidentenwahl in Sachsen-Anhalt an. Unionsfraktionschef Frei ist überzeugt: Kein CDU-Abgeordneter wird für den AfD-Kandidaten Siegmund stimmen. Bislang ist aber noch nicht klar, wer gegen ihn antritt.",
       "date": "Mon, 07 Dec 2026 17:38:47 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Schalke, Union und Gladbach: Platz 15 historisch weit weg",
       "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-union-und-gladbach-platz-15-so-weit-weg-wie-nie-zuvor,abstiegskampf-bundesliga-106.html",
       "text": "Einen so großen Rückstand aufs rettende Ufer zu einem so frühen Zeitpunkt hat es seit Einführung der Drei-Punkte-Regel in der Bundesliga noch nicht gegeben. Union, Schalke und Gladbach stehen vor einer Mammutaufgabe.",
       "date": "Mon, 07 Dec 2026 17:33:25 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
-      "uri": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html",
-      "text": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das Helden-Epos \"The Odyssey\" ins Rennen.",
-      "date": "Mon, 07 Dec 2026 17:29:49 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "So läuft der Wintersport ab Donnerstag in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Hier gibt es den Überblick über alle Events.",
-      "date": "Mon, 07 Dec 2026 16:58:47 +0100",
       "category": "Sport"
     },
     {
@@ -639,13 +667,6 @@
       "category": "Sport"
     },
     {
-      "title": "Israel: Eisenkots wackeliges Regierungskonstrukt",
-      "uri": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html",
-      "text": "Er hat nach wie vor keine Mehrheit im israelischen Parlament, glaubt aber, dass er eine Vertrauensabstimmung übersteht: Ex-General Eisenkot will Premier Netanjahu mit einer Minderheitsregierung ablösen. Gelingt das Manöver? Von Meret Reh.",
-      "date": "Mon, 07 Dec 2026 15:12:47 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Göttlich: \"Scheitern der Regionalliga-Reform wäre Katastrophe\"",
       "uri": "https://www.sportschau.de/fussball/goettlich-scheitern-waere-eine-katastrophe,regionalliga-reform-oke-goettlich-100.html",
       "text": "Oke Göttlich, Präsident des FC St. Pauli und Vizepräsident des DFB, hat vor einem Scheitern der Regionalliga-Reform gewarnt: \"Das wäre eine Katastrophe für den deutschen Fußball.\"",
@@ -657,7 +678,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html",
       "text": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
       "date": "Mon, 07 Dec 2026 14:57:08 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Tanken war noch nie so teuer wie in diesem Jahr",
@@ -1024,13 +1045,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Bundesparteitag: Grüne wählen Parteivorsitz neu",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteivorsitz-wahl-100.html",
-      "text": "Die Grünen setzen ihren Bundesparteitag fort, heute steht die Wahl des Vorstands auf dem Programm. Die Vorsitzenden Brantner und Banaszak kandidieren erneut. Eine Bestätigung gilt als sicher.",
-      "date": "Sat, 05 Dec 2026 06:31:23 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Adventskalender 4: Remscheid-Kremenholl - WDR",
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmRLcjA0N0VzMW9hQUkyR0R5ZzNJZ0ZMTHk5NnE0cXBjdzMxb3FtaG91UnlJb0JDd2J4VVdPSkdxRGtEczU4ZHo2Zy1xZ25Zc1VBakc0NVhoTm9EWUUxcmhERzhpaHkxeXJQMkZlR0hOUUYyd3ZmZ2NwYVVaZDFiN3cxMFNvTl84NUNSVUdkcHlpdzNfbmlSZjEwemtYRV9tNVhrNmRNMldxZEFXNW1OMmFVY9IBsgFBVV95cUxOZFhMdmZOOThJekNYMTJwOUtGUUU1Y2ZtVzdUd0hmLWp5ajVSZ1Q2T0xGcUhONDJQUGExTFotT0NzV3VnTXJDOGsyVHN1Wmh3RVRmcmltczQ3WHFxMFA2Z0pWZzZ5TmxBUmJKNUVGMEthcFBISV91VloydEFRaEF4Q2VqNndtdjVqazNDTjRsbUJVb0N3TDd5dlA1V3o4bnplbDZDcm4ycHppWXlkRWFIamFR?oc=5",
       "text": "Adventskalender 4: Remscheid-Kremenholl  WDR",
@@ -1078,13 +1092,6 @@
       "text": "Mit Anthropic steigt nach SpaceX ein weiterer Tech-Riese in den US-Auswahlindex Nasdaq 100 auf. OpenAI ist auf dem Sprung, musste aber zuletzt Rückschläge hinnehmen.",
       "date": "Fri, 04 Dec 2026 14:26:01 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Der Kick von Streamern und Fußballern kämpft ums Überleben",
-      "uri": "https://www.sportschau.de/fussball/der-kick-von-streamern-und-fussballern-kaempft-ums-ueberleben,hallenfussball-ligen-100.html",
-      "text": "Der Hype um Hallen-Fußballligen ist vorbei. Von ursprünglich drei solcher Ligen ist hierzulande mittlerweile nur noch die Icon League von Toni Kroos und Elias Nerlich übrig. Und auch dort gibt es Probleme.",
-      "date": "Fri, 04 Dec 2026 10:37:30 +0100",
-      "category": "Sport"
     },
     {
       "title": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid - RGA",
@@ -1211,13 +1218,6 @@
       "text": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
       "date": "Tue, 01 Dec 2026 08:04:17 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Nach Anschlägen: Estland schließt die Grenze zu Russland",
-      "uri": "https://www.tagesschau.de/ausland/europa/estland-russland-grenzschliessung-100.html",
-      "text": "Geschlossene Tore und neue Absperrungen - ab sofort sind alle Grenzübergänge zwischen Estland und Russland geschlossen. Die Maßnahme soll in sechs Monaten überprüft werden. Hintergrund sind mutmaßlich russische Anschläge in Estland. Von A. Beckmann.",
-      "date": "Tue, 01 Dec 2026 05:09:12 +0100",
-      "category": "Welt"
     },
     {
       "title": "Wieder Probleme bei der Postzustellung in Remscheid - Radio RSG",
