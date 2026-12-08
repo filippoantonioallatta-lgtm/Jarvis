@@ -1,0 +1,396 @@
+name: JARVIS KI Training V2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-ai-training
+  cancel-in-progress: false
+
+jobs:
+  training:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Erweiterte KI Mustererkennung
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import math
+          import time
+          import urllib.request
+
+          MODEL = "KNN_V2"
+          STEP = 14400000
+          K = 20
+
+          PAIRS = [
+              "BTC/EUR", "ETH/EUR",
+              "SOL/EUR", "XRP/EUR",
+              "DOGE/EUR", "ADA/EUR"
+          ]
+
+          LABELS = [
+              "STEIGEND",
+              "SEITWAERTS",
+              "FALLEND"
+          ]
+
+          account = os.environ["CF_ACCOUNT"].strip()
+          database = os.environ["CF_DATABASE"].strip()
+          token = os.environ["CF_TOKEN"].strip()
+
+          url = (
+              "https://api.cloudflare.com/client/v4"
+              f"/accounts/{account}/d1/database/"
+              f"{database}/query"
+          )
+
+          def query(sql, params=()):
+              body = json.dumps({
+                  "sql": sql,
+                  "params": [
+                      "" if x is None else str(x)
+                      for x in params
+                  ]
+              }).encode()
+
+              req = urllib.request.Request(
+                  url,
+                  data=body,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Content-Type": "application/json"
+                  }
+              )
+
+              with urllib.request.urlopen(
+                  req, timeout=60
+              ) as response:
+                  data = json.load(response)
+
+              if not data.get("success"):
+                  raise RuntimeError(data.get("errors"))
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError("D1 Fehler")
+
+              return result.get("results", [])
+
+          def direction(value):
+              if value > 0.5:
+                  return "STEIGEND"
+              if value < -0.5:
+                  return "FALLEND"
+              return "SEITWAERTS"
+
+          for pair in PAIRS:
+              print(f"\nTRAINING: {pair}", flush=True)
+
+              candles = []
+              cursor = -1
+              now = int(time.time() * 1000)
+
+              while True:
+                  rows = query("""
+                      SELECT timestamp, open, high,
+                          low, close, volume
+                      FROM trading_candles_extended
+                      WHERE pair = ?
+                      AND timeframe = 240
+                      AND timestamp > CAST(? AS INTEGER)
+                      ORDER BY timestamp
+                      LIMIT 500
+                  """, [pair, cursor])
+
+                  if not rows:
+                      break
+
+                  candles.extend(rows)
+                  cursor = int(rows[-1]["timestamp"])
+
+                  if len(rows) < 500:
+                      break
+
+              samples = []
+
+              for i in range(len(candles) - 14):
+                  block = candles[i:i+15]
+
+                  ts = [
+                      int(x["timestamp"])
+                      for x in block
+                  ]
+
+                  if ts[-1] + STEP > now:
+                      continue
+
+                  if any(
+                      ts[j+1] - ts[j] != STEP
+                      for j in range(14)
+                  ):
+                      continue
+
+                  try:
+                      prices = [
+                          [
+                              float(x[k])
+                              for k in (
+                                  "open", "high",
+                                  "low", "close"
+                              )
+                          ]
+                          for x in block[:12]
+                      ]
+
+                      volumes = [
+                          float(x["volume"])
+                          for x in block[:12]
+                      ]
+
+                      future = float(
+                          block[14]["close"]
+                      )
+
+                  except (ValueError, TypeError):
+                      continue
+
+                  if any(
+                      p <= 0 or not math.isfinite(p)
+                      for row in prices for p in row
+                  ):
+                      continue
+
+                  if any(
+                      v < 0 or not math.isfinite(v)
+                      for v in volumes
+                  ):
+                      continue
+
+                  if future <= 0 or not math.isfinite(future):
+                      continue
+
+                  base = prices[0][3]
+                  avg_volume = sum(volumes) / 12
+
+                  features = []
+
+                  for row, volume in zip(
+                      prices, volumes
+                  ):
+                      features.extend([
+                          100 * math.log(p / base)
+                          for p in row
+                      ])
+
+                      relative_volume = (
+                          volume / avg_volume
+                          if avg_volume > 0 else 0
+                      )
+
+                      features.append(
+                          2 * math.log1p(
+                              relative_volume
+                          )
+                      )
+
+                  samples.append({
+                      "start": ts[0],
+                      "end": ts[11],
+                      "target": ts[14],
+                      "features": features,
+                      "return": 100 * (
+                          future / prices[-1][3] - 1
+                      )
+                  })
+
+              v1 = query("""
+                  SELECT pattern_end, actual_return
+                  FROM jarvis_ai_predictions
+                  WHERE pair = ?
+                  AND timeframe = 240
+                  AND model_version = 'KNN_V1'
+              """, [pair])
+
+              v1_tests = {
+                  int(x["pattern_end"]):
+                  float(x["actual_return"])
+                  for x in v1
+                  if x["actual_return"] is not None
+              }
+
+              existing = {
+                  int(x["pattern_end"])
+                  for x in query("""
+                      SELECT pattern_end
+                      FROM jarvis_ai_predictions
+                      WHERE pair = ?
+                      AND timeframe = 240
+                      AND model_version = ?
+                  """, [pair, MODEL])
+              }
+
+              tests = [
+                  r for r in samples
+                  if r["end"] in v1_tests
+                  and r["end"] not in existing
+                  and abs(
+                      r["return"]
+                      - v1_tests[r["end"]]
+                  ) < 0.000001
+              ]
+
+              for r in tests:
+                  distances = []
+
+                  for s in samples:
+                      if s["target"] >= r["start"]:
+                          continue
+
+                      distance = sum(
+                          abs(a-b)
+                          for a, b in zip(
+                              r["features"],
+                              s["features"]
+                          )
+                      ) / len(r["features"])
+
+                      distances.append((
+                          distance,
+                          -s["end"],
+                          s["return"]
+                      ))
+
+                  distances.sort()
+                  neighbors = distances[:K]
+                  count = len(neighbors)
+
+                  up = side = down = expected = None
+                  prediction = correct = None
+                  actual = direction(r["return"])
+
+                  if count == K:
+                      votes = {
+                          label: 0.0
+                          for label in LABELS
+                      }
+
+                      total = 0.0
+                      weighted_return = 0.0
+
+                      for distance, _, value in neighbors:
+                          weight = 1 / (distance + 0.1)
+
+                          votes[direction(value)] += weight
+                          weighted_return += value * weight
+                          total += weight
+
+                      up = 100 * votes["STEIGEND"] / total
+
+                      side = (
+                          100 * votes["SEITWAERTS"]
+                          / total
+                      )
+
+                      down = 100 * votes["FALLEND"] / total
+                      expected = weighted_return / total
+
+                      ranked = sorted(
+                          votes,
+                          key=votes.get,
+                          reverse=True
+                      )
+
+                      if not math.isclose(
+                          votes[ranked[0]],
+                          votes[ranked[1]]
+                      ):
+                          prediction = ranked[0]
+                          correct = int(prediction == actual)
+
+                  query("""
+                      INSERT OR IGNORE INTO
+                      jarvis_ai_predictions (
+                          pair, timeframe, model_version,
+                          pattern_start, pattern_end,
+                          target_time, neighbors,
+                          probability_up,
+                          probability_sideways,
+                          probability_down,
+                          predicted_direction,
+                          predicted_return,
+                          actual_direction,
+                          actual_return,
+                          correct
+                      )
+                      VALUES (
+                          ?, ?, ?, ?, ?, ?, ?,
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          NULLIF(?, ''),
+                          ?, ?,
+                          NULLIF(?, '')
+                      )
+                  """, [
+                      pair, 240, MODEL,
+                      r["start"], r["end"],
+                      r["target"], count,
+                      up, side, down,
+                      prediction, expected,
+                      actual, r["return"], correct
+                  ])
+
+              print(
+                  f"Muster: {len(samples)} | "
+                  f"Neue V2-Tests: {len(tests)}",
+                  flush=True
+              )
+
+          print("\nMODELLVERGLEICH V1 GEGEN V2")
+
+          results = query("""
+              SELECT
+                  a.pair,
+                  COUNT(*) AS gemeinsame_tests,
+                  COUNT(a.correct) AS prognosen_v1,
+                  COUNT(b.correct) AS prognosen_v2,
+                  ROUND(AVG(a.correct)*100, 2)
+                      AS treffer_v1,
+                  ROUND(AVG(b.correct)*100, 2)
+                      AS treffer_v2,
+                  ROUND(AVG(
+                      CASE WHEN b.correct IS NOT NULL
+                      THEN a.correct END
+                  )*100, 2) AS direktvergleich_v1,
+                  ROUND(AVG(
+                      CASE WHEN a.correct IS NOT NULL
+                      THEN b.correct END
+                  )*100, 2) AS direktvergleich_v2
+              FROM jarvis_ai_predictions a
+              JOIN jarvis_ai_predictions b
+                  ON a.pair = b.pair
+                  AND a.timeframe = b.timeframe
+                  AND a.pattern_end = b.pattern_end
+              WHERE a.model_version = 'KNN_V1'
+              AND b.model_version = 'KNN_V2'
+              GROUP BY a.pair
+          """)
+
+          for row in results:
+              print(row)
+
+          PY
