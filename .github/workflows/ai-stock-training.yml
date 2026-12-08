@@ -23,7 +23,7 @@ jobs:
           python-version: '3.12'
 
       - name: KI Bibliotheken installieren
-        run: pip install numpy scikit-learn TA-Lib
+        run: pip install numpy scikit-learn TA-Lib exchange-calendars
 
       - name: Aktien und ETFs trainieren
         env:
@@ -40,8 +40,10 @@ jobs:
           import time
           import urllib.request
           import urllib.parse
+          import urllib.error
           import numpy as np
           import talib
+          import exchange_calendars as xcals
 
           from datetime import datetime, timedelta
           from zoneinfo import ZoneInfo
@@ -53,12 +55,26 @@ jobs:
 
           LIMIT = 20
           STAKE = 100
-          RUN = "STOCK-" + os.environ["GITHUB_RUN_ID"] + "-" + os.environ["GITHUB_RUN_ATTEMPT"]
+
+          RUN = (
+              "STOCK-" +
+              os.environ["GITHUB_RUN_ID"] + "-" +
+              os.environ["GITHUB_RUN_ATTEMPT"]
+          )
 
           NY = ZoneInfo("America/New_York")
-
-          end = datetime.now(NY).date() - timedelta(days=1)
+          now = datetime.now(NY)
+          end = now.date() - timedelta(days=1)
           start = end - timedelta(days=1095)
+
+          end_time = min(
+              datetime.combine(
+                  end,
+                  datetime.max.time(),
+                  tzinfo=NY
+              ).replace(microsecond=0),
+              now - timedelta(minutes=20)
+          )
 
           endpoint = (
               "https://api.cloudflare.com/client/v4/accounts/"
@@ -82,8 +98,13 @@ jobs:
                   method="POST"
               )
 
-              with urllib.request.urlopen(req, timeout=60) as response:
-                  data = json.loads(response.read())
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as response:
+                      data = json.loads(response.read())
+              except urllib.error.HTTPError as error:
+                  raise RuntimeError(
+                      "CLOUDFLARE HTTP " + str(error.code)
+                  ) from None
 
               if not data.get("success"):
                   raise RuntimeError(data)
@@ -93,45 +114,61 @@ jobs:
               if not result.get("success"):
                   raise RuntimeError(result)
 
-              return result.get("results", [])
+              return result.get("results",[])
 
-          def alpaca(url, params):
-              url += "?" + urllib.parse.urlencode(params)
+          def alpaca(symbol,params):
+              url = (
+                  "https://data.alpaca.markets/v2/stocks/"
+                  + urllib.parse.quote(symbol,safe="")
+                  + "/bars?"
+                  + urllib.parse.urlencode(params)
+              )
 
               req = urllib.request.Request(
                   url,
                   headers={
-                      "APCA-API-KEY-ID": os.environ["ALPACA_KEY"],
-                      "APCA-API-SECRET-KEY": os.environ["ALPACA_SECRET"]
+                      "APCA-API-KEY-ID":
+                          os.environ["ALPACA_KEY"],
+                      "APCA-API-SECRET-KEY":
+                          os.environ["ALPACA_SECRET"]
                   }
               )
 
-              with urllib.request.urlopen(req, timeout=60) as response:
-                  return json.loads(response.read())
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as response:
+                      return json.loads(response.read())
+              except urllib.error.HTTPError as error:
+                  print(
+                      "ALPACA FEHLER:",
+                      symbol,
+                      "HTTP",error.code,
+                      flush=True
+                  )
+                  raise
 
-          calendar = alpaca(
-              "https://paper-api.alpaca.markets/v2/calendar",
-              {
-                  "start": str(start),
-                  "end": str(end)
-              }
-          )
+          print("Boersenkalender vorbereiten")
+
+          calendar = xcals.get_calendar("XNYS")
 
           sessions = {
-              row["date"]: i
-              for i, row in enumerate(calendar)
+              str(day.date()):i
+              for i,day in enumerate(
+                  calendar.sessions_in_range(
+                      str(start),str(end)
+                  )
+              )
           }
 
           assets = d1("""
               SELECT s.symbol
               FROM jarvis_stock_import_state s
               LEFT JOIN jarvis_stock_training_state t
-                ON s.symbol = t.symbol
+                ON s.symbol=t.symbol
               WHERE s.last_success IS NOT NULL
               ORDER BY COALESCE(t.last_attempt,0),
                        s.symbol
               LIMIT ?
-          """, [LIMIT])
+          """,[LIMIT])
 
           pattern_names = talib.get_function_groups()[
               "Pattern Recognition"
@@ -139,13 +176,14 @@ jobs:
 
           def models():
               return {
-                  "KNN": make_pipeline(
+                  "KNN":make_pipeline(
                       StandardScaler(),
                       KNeighborsClassifier(
                           n_neighbors=15,
                           weights="distance"
                       )
                   ),
+
                   "RANDOM_FOREST":
                       RandomForestClassifier(
                           n_estimators=100,
@@ -154,6 +192,7 @@ jobs:
                           random_state=42,
                           n_jobs=2
                       ),
+
                   "GRADIENT_BOOSTING":
                       GradientBoostingClassifier(
                           n_estimators=80,
@@ -169,7 +208,52 @@ jobs:
           total_assets = 0
 
           for asset in assets:
+
               symbol = asset["symbol"]
+
+              print("Bearbeite:",symbol,flush=True)
+
+              params = {
+                  "timeframe":"1Day",
+                  "start":str(start)+"T00:00:00",
+                  "end":end_time.isoformat(),
+                  "feed":"sip",
+                  "adjustment":"split",
+                  "limit":1000
+              }
+
+              params["start"] = datetime.combine(
+                  start,
+                  datetime.min.time(),
+                  tzinfo=NY
+              ).isoformat()
+
+              bars = []
+
+              try:
+                  while True:
+
+                      data = alpaca(symbol,params)
+
+                      bars.extend(
+                          data.get("bars") or []
+                      )
+
+                      token = data.get("next_page_token")
+
+                      if not token:
+                          break
+
+                      params["page_token"] = token
+                      time.sleep(1)
+
+              except urllib.error.HTTPError as error:
+
+                  if error.code in (401,403,429):
+                      raise
+
+                  print(symbol,"Uebersprungen")
+                  continue
 
               d1("""
                   INSERT INTO jarvis_stock_training_state
@@ -177,40 +261,12 @@ jobs:
                   VALUES (?,unixepoch())
                   ON CONFLICT(symbol) DO UPDATE SET
                   last_attempt=unixepoch()
-              """, [symbol])
-
-              params = {
-                  "timeframe": "1Day",
-                  "start": str(start),
-                  "end": str(end + timedelta(days=1)),
-                  "feed": "sip",
-                  "adjustment": "split",
-                  "limit": 1000
-              }
-
-              bars = []
-
-              while True:
-                  data = alpaca(
-                      "https://data.alpaca.markets/v2/stocks/"
-                      + urllib.parse.quote(symbol,safe="")
-                      + "/bars",
-                      params
-                  )
-
-                  bars.extend(data.get("bars") or [])
-
-                  token = data.get("next_page_token")
-
-                  if not token:
-                      break
-
-                  params["page_token"] = token
-                  time.sleep(1)
+              """,[symbol])
 
               valid = {}
 
               for b in bars:
+
                   dt = datetime.fromisoformat(
                       b["t"].replace("Z","+00:00")
                   )
@@ -230,10 +286,10 @@ jobs:
 
                   o1,h1,l1,c1,v1 = values
 
-                  if min(o1,h1,l1,c1) <= 0 or v1 < 0:
+                  if min(o1,h1,l1,c1)<=0 or v1<0:
                       continue
 
-                  if h1 < max(o1,c1) or l1 > min(o1,c1):
+                  if h1<max(o1,c1) or l1>min(o1,c1):
                       continue
 
                   valid[sessions[day]] = (
@@ -243,8 +299,10 @@ jobs:
 
               keys = sorted(valid)
 
-              if len(keys) < 291:
-                  print(symbol,"Zu wenige Kursdaten")
+              print(symbol,"Kurskerzen:",len(keys))
+
+              if len(keys)<291:
+                  print("Zu wenig historische Daten")
                   continue
 
               segments = np.split(
@@ -260,7 +318,7 @@ jobs:
 
               for segment in segments:
 
-                  if len(segment) < 62:
+                  if len(segment)<62:
                       continue
 
                   ts = np.array([
@@ -308,7 +366,7 @@ jobs:
                           (h[i]-l[i])/o[i],
                           (c[i]-o[i])/o[i],
                           (upper[i]-lower[i])/c[i],
-                          np.log1p(v[i]) -
+                          np.log1p(v[i])-
                           np.log1p(v[i-1])
                       ]
 
@@ -320,7 +378,7 @@ jobs:
                       if not np.all(np.isfinite(features)):
                           continue
 
-                      net = STAKE * (
+                      net = STAKE*(
                           c[i+1]*0.999*0.996 /
                           (o[i+1]*1.001*1.004)-1
                       )
@@ -342,12 +400,12 @@ jobs:
               for s in range(200,len(X)-29,30):
 
                   train = np.where(
-                      targets < dates[s-60]
+                      targets<dates[s-60]
                   )[0]
 
                   val = np.where(
-                      (dates >= dates[s-60]) &
-                      (targets < dates[s])
+                      (dates>=dates[s-60]) &
+                      (targets<dates[s])
                   )[0]
 
                   test = np.arange(s,s+30)
@@ -386,6 +444,7 @@ jobs:
                           )
 
                           if result>best_profit:
+
                               best_profit=result
                               best=model
                               best_name=name
@@ -459,6 +518,8 @@ jobs:
           print("Trades:",total_trades)
           print("Nettoergebnis USD:",round(total_profit,2))
 
-          if total_windows == 0:
-              raise RuntimeError("Keine auswertbaren Daten")
+          if total_windows==0:
+              raise RuntimeError(
+                  "Keine auswertbaren Trainingsdaten"
+              )
           PY
