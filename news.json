@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-08T19:26:02.777066+00:00",
+  "updated": "2026-12-08T20:37:08.558366+00:00",
   "articles": [
+    {
+      "title": "Jetzt live - Barca führt gegen City, Goretzka trifft gegen PSG",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/spiele-und-ergebnisse",
+      "text": "Am 6. Gruppenspieltag der Champions League empfängt der FC Barcelona Manchester City, Paris Saint-Germain ist zu Gast bei Aston Villa und Galatasaray gastiert bei Athen.",
+      "date": "Tue, 08 Dec 2026 21:34:45 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Liveblog Sachsen-Anhalt: ++ Siegmund will Migrationspolitik schnell ändern ++",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+      "text": "Der erste AfD-Ministerpräsident Deutschlands, Siegmund, spricht im ARD-Brennpunkt über die Prioritäten seiner neuen Regierung. Ganz oben auf der Liste stehen die Migrationspolitik und die Innere Sicherheit.",
+      "date": "Tue, 08 Dec 2026 21:26:27 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jetzt live - Kölner Haie liegen überraschend gegen Krefeld zurück",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189835/koelner-haie_krefeld-pinguine/liveticker",
+      "text": "Die Krefelder Pinguine führen im Derby bei den Kölner Haien kurz vor Schluss mit 3:1. Gelingt dem Vizemeister noch der Ausgleich?",
+      "date": "Tue, 08 Dec 2026 21:20:52 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Aus dem Nichts! Prag gleicht gegen Bayern aus",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/ma12517821/bayern-muenchen_slavia-praha/liveticker",
+      "text": "Der FC Bayern ist perfekt ins so wichtige Champions-League-Spiel gegen Slavia Prag gestartet. Doch trotz hoher Dominanz ist die Führung dahin.",
+      "date": "Tue, 08 Dec 2026 21:20:15 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Urheberrechtsverletzung: New York Times verklagt die KI-Sparte von SpaceX",
+      "uri": "https://www.heise.de/news/Urheberrechtsverletzung-New-York-Times-verklagt-die-KI-Sparte-von-SpaceX-11553919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die New York Times wirkft SpaceX „systematische“ Rechtsverletzungen im Zusammenhang mit KI-Training vor und sieht die Nachrichtenbranche insgesamt bedroht.",
+      "date": "2026-12-08T21:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Jetzt live - Cunha trifft gegen seinen Ex-Verein Leipzig",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league/ma12517926/manchester-united_rb-leipzig/liveticker",
+      "text": "Für RB Leipzig ist die direkte Qualifikation in der Champions League kaum noch möglich. Dennoch wollen die Sachsen im Old Trafford gegen Manchester United mutig aufspielen.",
+      "date": "Tue, 08 Dec 2026 20:51:08 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Champions League: Bayern spielt ohne klassischen Mittelstürmer gegen Prag",
+      "uri": "https://www.sportschau.de/fussball/championsleague/bayern-spielt-ohne-klassischen-mittelstuermer-gegen-prag,spielbericht-bayern-muenchen-slavia-prag-100.html",
+      "text": "Mit Torhüter Sven Ulreich und Dayot Upamecano, aber ohne zentralen Angreifer startet der FC Bayern in sein Champions-League-Spiel gegen Slavia Prag.",
+      "date": "Tue, 08 Dec 2026 20:48:36 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+      "text": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur Verfassungstreue.",
+      "date": "Tue, 08 Dec 2026 20:46:52 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Live hören: Die Konferenz | Fußball Champions League",
       "uri": "https://www.sportschau.de/fussball/championsleague/champions-league-die-konferenz,audiostream-champions-league-die-konferenz-192.html",
@@ -23,10 +79,10 @@
       "category": "Sport"
     },
     {
-      "title": "Liveblog Sachsen-Anhalt: ++ Hunderte bei Andacht im Magdeburger Dom ++",
-      "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
-      "text": "Nach der Wahl von Siegmund zum ersten AfD-Ministerpräsidenten formiert sich bundesweit Protest. In zahlreichen deutschen Städten demonstrieren Menschen, Hunderte waren bei einer Andacht im Magdeburger Dom.",
-      "date": "Tue, 08 Dec 2026 20:07:12 +0100",
+      "title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
+      "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz hat der Bundesvorstand bereits den Parteiausschluss in die Wege geleitet.",
+      "date": "Tue, 08 Dec 2026 20:41:21 +0100",
       "category": "Allgemein"
     },
     {
@@ -37,18 +93,18 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Jetzt live - Kölner Haie empfangen Pinguine",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189835/koelner-haie_krefeld-pinguine/liveticker",
-      "text": "In der DEL sind die Krefelder Pinguine zu Gast in Köln. Die Haie sind zuhause Favorit gegen den Aufsteiger.",
-      "date": "Tue, 08 Dec 2026 20:02:43 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Top 7: Der beste DAB+-Adapter fürs Autoradio im Test – Digitalradio nachrüsten",
       "uri": "https://www.heise.de/bestenlisten/testsieger/top-7-der-beste-dab-adapter-fuers-autoradio-im-test-digitalradio-nachruesten/zdvfb4v?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "So rüstet man DAB+ im alten Auto nach: Wir zeigen die besten Adapter mit und ohne Bluetooth – das Originalradio bleibt.",
       "date": "2026-12-08T20:00:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Ida Petzold - \"Gehen mit gutem Gefühl in die Hauptrunde\"",
+      "uri": "https://www.sportschau.de/handball/frauen-em/deutschlands-petzold-mit-gutem-gefuehl-in-die-hauptrunde,slowakei-deutschland-int-petzold-100.html",
+      "text": "Deutschlands Geburtstagskind Ida Petzold spricht nach dem Sieg gegen die Slowakei über die Leistung ihrer Mannschaft, wie zufrieden sie mit der Vorrunde ist und was sie von der Hauptrunde erwartet.",
+      "date": "Tue, 08 Dec 2026 19:52:01 +0100",
+      "category": "Sport"
     },
     {
       "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
@@ -76,13 +132,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-ministerpraesident-sachsen-anhalt-folgen-102.html",
       "text": "Die AfD stellt erstmals eine Landesregierung. Der Politikwissenschaftler Oliver Lembcke sieht darin einen Einschnitt für die politische Kultur. Eine Staatskrise sei es aber nicht. Die CDU sei nach dem Machtverlust unter besonderem Druck.",
       "date": "Tue, 08 Dec 2026 19:14:05 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Posten in AfD-Landesregierung: CDU will Parteiausschluss Mohrings",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
-      "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz will der Bundesvorstand noch heute den Parteiausschluss in die Wege leiten.",
-      "date": "Tue, 08 Dec 2026 19:13:51 +0100",
       "category": "Allgemein"
     },
     {
@@ -170,16 +219,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise+ | Mobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
-      "uri": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.",
+      "title": "Nothing bringt erstes KI-natives Gadget mit Aufnahme- und Transkriptionsfunktion",
+      "uri": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr.",
       "date": "2026-12-08T17:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Nothing bringt erstes KI-natives Gadget mit Aufnahme- und Transkriptionsfunktion",
-      "uri": "https://www.heise.de/news/Nothing-Ear-Note-KI-Ohrhoerer-zeichnen-Gespraeche-auf-und-transkribieren-sie-11553482.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nothing hat mit dem Ear (Note) sein erstes „KI-natives“ Gadget vorgestellt. Case und Ohrstöpsel zeichnen Gespräche auf, transkribieren sie und mehr.",
+      "title": "heise+ | Mobiles Bezahlen oder Google Pay: Sparkassen-Kunden haben die Wahl",
+      "uri": "https://www.heise.de/news/Girocard-der-Sparkassen-jetzt-im-Google-Wallet-nutzbar-11550044.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Sparkassen-Kunden können ihre Girocard jetzt im Google Wallet hinterlegen. Wir zeigen die Einrichtung und erklären, warum der Schritt überrascht.",
       "date": "2026-12-08T17:00:00+01:00",
       "category": "Technik"
     },
@@ -240,6 +289,13 @@
       "category": "Technik"
     },
     {
+      "title": "IG Metall ruft Beschäftigte von Senseca zum Warnstreik auf - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnNOSi1nX3BYV0FqZ1c1UGItMDJuMU1qdWFCRTdTZ1VzUVZVTnFZQXpBdmc2ZmppbmU0dUsyQkRwRHE3cXp6cjBiWHBNT0EyU1FqZjlFNEJxYUNvZ2RMQlRFWnVzYk9YamZ1dUpVYTFlci13OTBSaHhTRkU3bHpGQjd2NFdNYWhFeVlTZXRQZTlsWk1TVnRtelFTdXNDNnFq?oc=5",
+      "text": "IG Metall ruft Beschäftigte von Senseca zum Warnstreik auf  Radio RSG",
+      "date": "Tue, 08 Dec 2026 14:48:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Atari Gamestation Go: Arcade-Handheld mit Trackball startet in Europa",
       "uri": "https://www.heise.de/news/Atari-Gamestation-Go-Arcade-Handheld-mit-Trackball-startet-in-Europa-11553423.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "My Arcade liefert seinen Atari-Handheld mit Spezialsteuerung nun auch in weiteren Teilen der EU und Großbritannien aus.",
@@ -265,13 +321,6 @@
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html",
       "text": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht.",
       "date": "Tue, 08 Dec 2026 15:28:00 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Steinmeier mahnt Siegmund zur Verfassungstreue",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
-      "text": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen.",
-      "date": "Tue, 08 Dec 2026 15:25:37 +0100",
       "category": "Allgemein"
     },
     {
@@ -317,13 +366,6 @@
       "category": "Technik"
     },
     {
-      "title": "Prag ist für den FC Bayern kein Selbstläufer",
-      "uri": "https://www.sportschau.de/regional/br/br-bammel-vor-den-kleinen-prag-ist-fuer-fc-bayern-kein-selbstlaeufer-104.html",
-      "text": "Der FC Bayern steht gegen Slavia Prag unter Druck. Trotz Verletzungssorgen ist ein Sieg Pflicht, damit die direkte Qualifikation für das Champions-League-Achtelfinale nicht außer Reichweite gerät.",
-      "date": "Tue, 08 Dec 2026 14:57:04 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau",
       "uri": "https://www.heise.de/news/Angriff-auf-Nestle-Zwei-Erpresserbanden-reklamieren-Datenklau-11553317.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die relativ neuen Gruppen Emperador und Cabal haben offenbar Zugangsdaten und weitere Informationen abgezogen; womöglich mit KI-Hilfe.",
@@ -336,13 +378,6 @@
       "text": "WhatsApp soll Betrugsversuche mithilfe eines KI-Modells erkennen. Die Nachrichtenanalyse erfolgt laut dem Unternehmen ausschließlich auf dem Smartphone.",
       "date": "2026-12-08T14:48:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Champions League: SC Magdeburg zu Gast beim FC Barcelona",
-      "uri": "https://www.sportschau.de/regional/mdr/champions-league-fc-barcelona-sc-magdeburg,vorschau-fcb-scm-100.html",
-      "text": "Es ist das Topduell in der Hauptrunde der Champions League und könnte auch das Endspiel sein. Der SC Magdeburg kämpft am Mittwoch beim FC Barcelona um Punkte.",
-      "date": "Tue, 08 Dec 2026 14:38:57 +0100",
-      "category": "Sport"
     },
     {
       "title": "Franz Wagner weiter in Allstar-Form",
@@ -413,13 +448,6 @@
       "text": "Wer Aktien mit Verlust verkauft, kann diesen steuerlich nur eingeschränkt verrechnen. Das Bundesverfassungsgericht hält dies für grundgesetzwidrig und verlangt Nachbesserungen. Von Klaus Hempel.",
       "date": "Tue, 08 Dec 2026 13:38:02 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Zahlen, bitte! 8.12. und der doppelte Meilenstein der Sonnenfleckenforschung",
-      "uri": "https://www.heise.de/hintergrund/Zahlen-bitte-8-12-und-der-doppelte-Meilenstein-der-Sonnenfleckenforschung-11551797.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Zwei dunkle Flecken auf der Sonne hielt ein Mönch 1128 zeichnerisch fest. Seine Beobachtung liefert noch heute Hinweise auf die damalige Sonnenaktivität.",
-      "date": "2026-12-08T13:37:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Skispringen: Ex-Weltmeister Kubacki zieht Reißleine",
@@ -541,13 +569,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "RB bei Man United - Rückkehr an den Ort einer Lehrstunde",
-      "uri": "https://www.sportschau.de/regional/mdr/vorschau-manchester-united-rb-leipzig,vorschau-manu-rbl-100.html",
-      "text": "Manchester war für RB Leipzig bislang keine Reise wert: Viermal gastierten die Sachsen in der englischen Fußballmetropole, viermal setzte es eine Niederlage. Diesmal stehen die Chancen aber gut.",
-      "date": "Tue, 08 Dec 2026 08:04:49 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Albaniens schwieriger Kampf gegen die Mafia",
       "uri": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
       "text": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt. Von O. Soos.",
@@ -601,20 +622,6 @@
       "uri": "https://www.sportschau.de/podcasts/sportschau-update/frueh-update-am-dienstag,audio-frueh-update-am-dienstag-268.html",
       "text": "Skispringen: DSV-Adler wollen Wende beim Heim-Weltcup+++Schach: Gukesh nach Sieg gegen Sindarow wieder mit Chancen+++Darts: Littler Favorit bei der anstehenden WM+++Handball: So Delgado bricht EM-Torrekord",
       "date": "Mon, 07 Dec 2026 23:07:16 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Handball-Champions-League: Nur ein Bundesligist auf Kurs",
-      "uri": "https://www.sportschau.de/handball/championsleague/drei-bundesligisten-im-rennen-nur-einer-auf-kurs,bericht-deutsche-teams-100.html",
-      "text": "Drei deutsche Teams, drei unterschiedliche Saisonverläufe: Während Magdeburg souverän auf Kurs bleibt, müssen Berlin und Melsungen um ihre Ziele bangen.",
-      "date": "Mon, 07 Dec 2026 22:35:04 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Spanierin So Delgado wirft 22 Tore und bricht Rekord",
-      "uri": "https://www.sportschau.de/handball/frauen-em/spanierin-so-delgado-wirft-22-tore-und-bricht-rekord,delgado-106.html",
-      "text": "Die Spanierin Daniela So Delgado hat bei der Handball-EM für einen Torrekord gesorgt. Die Rückraumspielerin erzielte beim Sieg gegen die Türkei 22 Treffer.",
-      "date": "Mon, 07 Dec 2026 22:14:07 +0100",
       "category": "Sport"
     },
     {
@@ -1052,13 +1059,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Adventskalender 4: Remscheid-Kremenholl - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmRLcjA0N0VzMW9hQUkyR0R5ZzNJZ0ZMTHk5NnE0cXBjdzMxb3FtaG91UnlJb0JDd2J4VVdPSkdxRGtEczU4ZHo2Zy1xZ25Zc1VBakc0NVhoTm9EWUUxcmhERzhpaHkxeXJQMkZlR0hOUUYyd3ZmZ2NwYVVaZDFiN3cxMFNvTl84NUNSVUdkcHlpdzNfbmlSZjEwemtYRV9tNVhrNmRNMldxZEFXNW1OMmFVY9IBsgFBVV95cUxOZFhMdmZOOThJekNYMTJwOUtGUUU1Y2ZtVzdUd0hmLWp5ajVSZ1Q2T0xGcUhONDJQUGExTFotT0NzV3VnTXJDOGsyVHN1Wmh3RVRmcmltczQ3WHFxMFA2Z0pWZzZ5TmxBUmJKNUVGMEthcFBISV91VloydEFRaEF4Q2VqNndtdjVqazNDTjRsbUJVb0N3TDd5dlA1V3o4bnplbDZDcm4ycHppWXlkRWFIamFR?oc=5",
-      "text": "Adventskalender 4: Remscheid-Kremenholl  WDR",
-      "date": "Fri, 04 Dec 2026 18:53:58 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
       "uri": "https://www.tagesschau.de/ausland/nordmazedonien-kuehe-100.html",
       "text": "Kriva Palanka hatte über Jahre ein tierisches Problem: Hunderte herrenlose Kühe streiften durch die nordmazedonische Stadt - zum Leidwesen der Einwohner. Jetzt werden sie in einer großen Aktion eingefangen. Von Oliver Soos.",
@@ -1234,6 +1234,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Weihnachtsbus in Remscheid - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVl0SXNPcjNVNGhhRUF1VkR3SnM4X24xeVFTNXpXN2tDMm05WmpxY3hBbjNodFR4V1o4cUJyd05kbXh3TDh2NVl0S2Q0cVFZTHFVektXenAtdXdtOWtPcldGR0l6aHBpUmd3SGcwY0xQVE5a?oc=5",
+      "text": "Weihnachtsbus in Remscheid  Radio RSG",
+      "date": "Fri, 27 Nov 2026 16:30:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
       "uri": "https://www.tagesschau.de/wissen/waffendepots-orbit-100.html",
       "text": "Angesichts der globalen Bedrohungslage gewinnt der Weltraum beim Thema Verteidigung an Bedeutung. Eine neue Technologie aus Deutschland soll den schnellen Transport von Waffen aus dem Orbit auf die Erde ermöglichen. Von U. Gradwohl und L.Wager.",
@@ -1297,16 +1304,16 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmxMU0UwLTdyMGRhXzZRVWVBTjZDdFp6MjBtZlZ3QTZOZkRmaElQRUQzY0lkWlVDUDNnb3pDSzhoUDhkN0pBUEo3cThiOVNKXy1lWXNrb1VYX0xVRGR6OFo4bVFQSFktOTJKVzZnbnowcjg1eldNbHlsaFd3eTBiX3lyc0VOMUVEUEMtNEtRLU5wWDdWMlFBdlJzX1NhazQ?oc=5",
-      "text": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen  Stadt Remscheid",
+      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
+      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
       "date": "Thu, 19 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
-      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
-      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
+      "title": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmxMU0UwLTdyMGRhXzZRVWVBTjZDdFp6MjBtZlZ3QTZOZkRmaElQRUQzY0lkWlVDUDNnb3pDSzhoUDhkN0pBUEo3cThiOVNKXy1lWXNrb1VYX0xVRGR6OFo4bVFQSFktOTJKVzZnbnowcjg1eldNbHlsaFd3eTBiX3lyc0VOMUVEUEMtNEtRLU5wWDdWMlFBdlJzX1NhazQ?oc=5",
+      "text": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen  Stadt Remscheid",
       "date": "Thu, 19 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
@@ -1392,13 +1399,6 @@
       "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
       "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
       "date": "Fri, 16 Oct 2026 04:19:27 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
-      "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
-      "date": "Sun, 11 Oct 2026 10:12:09 GMT",
       "category": "Remscheid"
     },
     {
