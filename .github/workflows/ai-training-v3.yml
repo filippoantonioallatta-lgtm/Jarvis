@@ -1,0 +1,514 @@
+name: JARVIS KI Optimierung V3
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-ai-training
+  cancel-in-progress: false
+
+jobs:
+  optimization:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Automatische Modelloptimierung
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+
+        run: |
+          python3 - <<'PY'
+          import os
+          import json
+          import math
+          import itertools
+          import urllib.request
+
+          account = os.environ["CF_ACCOUNT"].strip()
+          database = os.environ["CF_DATABASE"].strip()
+          token = os.environ["CF_TOKEN"].strip()
+
+          url = (
+              "https://api.cloudflare.com/client/v4"
+              f"/accounts/{account}/d1/database/"
+              f"{database}/query"
+          )
+
+          def query(sql, params=()):
+              body = json.dumps({
+                  "sql": sql,
+                  "params": [str(x) for x in params]
+              }).encode()
+
+              req = urllib.request.Request(
+                  url,
+                  data=body,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Content-Type": "application/json"
+                  }
+              )
+
+              with urllib.request.urlopen(
+                  req, timeout=60
+              ) as response:
+                  data = json.load(response)
+
+              if not data.get("success"):
+                  raise RuntimeError(data.get("errors"))
+
+              result = data["result"][0]
+
+              if not result.get("success"):
+                  raise RuntimeError("D1 Fehler")
+
+              return result.get("results", [])
+
+          def direction(value):
+              if value > 0.5:
+                  return 0
+              if value < -0.5:
+                  return 2
+              return 1
+
+          def features(candles, length, mode):
+              candles = candles[-length:]
+              base = candles[0][3]
+              avg_volume = sum(
+                  c[4] for c in candles
+              ) / length
+
+              result = []
+
+              for c in candles:
+                  if mode == "CLOSE":
+                      result.append(
+                          100 * math.log(c[3] / base)
+                      )
+                  else:
+                      result.extend(
+                          100 * math.log(p / base)
+                          for p in c[:4]
+                      )
+
+                  if mode == "OHLCV":
+                      volume = (
+                          c[4] / avg_volume
+                          if avg_volume > 0 else 0
+                      )
+                      result.append(
+                          2 * math.log1p(volume)
+                      )
+
+              return result
+
+          configs = list(itertools.product(
+              [6, 12],
+              ["CLOSE", "OHLC", "OHLCV"],
+              [5, 10, 20],
+              ["GLEICH", "DISTANZ"]
+          ))
+
+          scores = {
+              c: {
+                  "tests": 0,
+                  "prognosen": 0,
+                  "richtig": 0,
+                  "brier": 0.0
+              }
+              for c in configs
+          }
+
+          baseline = {
+              "tests": 0,
+              "prognosen": 0,
+              "richtig": 0,
+              "brier": 0.0
+          }
+
+          def evaluate(score, probs, actual):
+              score["tests"] += 1
+
+              score["brier"] += sum(
+                  (
+                      probs[i] -
+                      int(i == actual)
+                  ) ** 2
+                  for i in range(3)
+              )
+
+              ranked = sorted(
+                  range(3),
+                  key=lambda i: probs[i],
+                  reverse=True
+              )
+
+              if not math.isclose(
+                  probs[ranked[0]],
+                  probs[ranked[1]]
+              ):
+                  score["prognosen"] += 1
+                  score["richtig"] += int(
+                      ranked[0] == actual
+                  )
+
+          cases = query("""
+              SELECT pair, pattern_end, actual_return
+              FROM jarvis_ai_predictions
+              WHERE model_version = 'KNN_V1'
+              AND timeframe = 240
+              ORDER BY id
+              LIMIT 97
+          """)
+
+          if len(cases) != 97:
+              raise RuntimeError(
+                  "97 Entwicklungstests erforderlich"
+              )
+
+          pairs = sorted({
+              row["pair"] for row in cases
+          })
+
+          excluded = 0
+
+          for pair in pairs:
+              print("OPTIMIERUNG:", pair, flush=True)
+
+              samples = []
+              cursor = -1
+
+              while True:
+                  rows = query("""
+                      SELECT pattern_start,
+                          pattern_end, target_time,
+                          candles, current_close,
+                          future_close
+                      FROM jarvis_pattern_samples
+                      WHERE pair = ?
+                      AND pattern_end > CAST(? AS INTEGER)
+                      ORDER BY pattern_end
+                      LIMIT 250
+                  """, [pair, cursor])
+
+                  if not rows:
+                      break
+
+                  cursor = int(
+                      rows[-1]["pattern_end"]
+                  )
+
+                  for row in rows:
+                      try:
+                          candles = [
+                              list(map(float, c))
+                              for c in json.loads(
+                                  row["candles"]
+                              )
+                          ]
+
+                          current = float(
+                              row["current_close"]
+                          )
+
+                          future = float(
+                              row["future_close"]
+                          )
+
+                          if len(candles) != 12:
+                              continue
+
+                          if any(
+                              len(c) != 5
+                              for c in candles
+                          ):
+                              continue
+
+                          if any(
+                              not math.isfinite(x)
+                              for c in candles
+                              for x in c
+                          ):
+                              continue
+
+                          if any(
+                              p <= 0
+                              for c in candles
+                              for p in c[:4]
+                          ):
+                              continue
+
+                          if any(
+                              c[4] < 0 for c in candles
+                          ):
+                              continue
+
+                          if not (
+                              math.isfinite(current)
+                              and math.isfinite(future)
+                              and current > 0
+                              and future > 0
+                          ):
+                              continue
+
+                      except (
+                          ValueError, TypeError
+                      ):
+                          continue
+
+                      ret = 100 * (
+                          future / current - 1
+                      )
+
+                      samples.append({
+                          "start": int(
+                              row["pattern_start"]
+                          ),
+                          "end": int(
+                              row["pattern_end"]
+                          ),
+                          "target": int(
+                              row["target_time"]
+                          ),
+                          "return": ret,
+                          "label": direction(ret),
+                          "features": {
+                              (length, mode): features(
+                                  candles, length, mode
+                              )
+                              for length in [6, 12]
+                              for mode in [
+                                  "CLOSE",
+                                  "OHLC",
+                                  "OHLCV"
+                              ]
+                          }
+                      })
+
+                  if len(rows) < 250:
+                      break
+
+              by_end = {
+                  s["end"]: s for s in samples
+              }
+
+              tested = 0
+
+              for case in cases:
+                  if case["pair"] != pair:
+                      continue
+
+                  r = by_end.get(
+                      int(case["pattern_end"])
+                  )
+
+                  if r is None:
+                      excluded += 1
+                      continue
+
+                  if abs(
+                      r["return"] -
+                      float(case["actual_return"])
+                  ) > 0.000001:
+                      excluded += 1
+                      continue
+
+                  history = [
+                      s for s in samples
+                      if s["target"] < r["start"]
+                  ]
+
+                  if len(history) < 20:
+                      excluded += 1
+                      continue
+
+                  actual = r["label"]
+                  tested += 1
+
+                  base_probs = [
+                      sum(
+                          s["label"] == i
+                          for s in history
+                      ) / len(history)
+                      for i in range(3)
+                  ]
+
+                  evaluate(
+                      baseline, base_probs, actual
+                  )
+
+                  distances = {}
+
+                  for length in [6, 12]:
+                      for mode in [
+                          "CLOSE", "OHLC", "OHLCV"
+                      ]:
+                          key = (length, mode)
+                          a = r["features"][key]
+                          ranked = []
+
+                          for s in history:
+                              b = s["features"][key]
+
+                              dist = sum(
+                                  abs(x-y)
+                                  for x, y in zip(a, b)
+                              ) / len(a)
+
+                              ranked.append((
+                                  dist,
+                                  -s["end"],
+                                  s["label"]
+                              ))
+
+                          distances[key] = sorted(
+                              ranked
+                          )[:20]
+
+                  for config in configs:
+                      length, mode, k, weighting = config
+
+                      neighbors = distances[
+                          (length, mode)
+                      ][:k]
+
+                      votes = [0.0, 0.0, 0.0]
+
+                      for dist, _, label in neighbors:
+                          weight = (
+                              1 / (dist + 0.1)
+                              if weighting == "DISTANZ"
+                              else 1.0
+                          )
+
+                          votes[label] += weight
+
+                      total = sum(votes)
+
+                      probs = [
+                          v / total for v in votes
+                      ]
+
+                      evaluate(
+                          scores[config],
+                          probs,
+                          actual
+                      )
+
+              print(
+                  "Muster:", len(samples),
+                  "| Tests:", tested,
+                  flush=True
+              )
+
+          def summarize(score):
+              n = score["tests"]
+              p = score["prognosen"]
+              r = score["richtig"]
+
+              return {
+                  "tests": n,
+                  "prognosen": p,
+                  "richtig": r,
+                  "treffer_pct": round(
+                      100 * r / p, 2
+                  ) if p else None,
+                  "gesamt_pct": round(
+                      100 * r / n, 2
+                  ) if n else None,
+                  "brier": round(
+                      score["brier"] / n, 6
+                  ) if n else None
+              }
+
+          if baseline["tests"] == 0:
+              raise RuntimeError(
+                  "Keine vergleichbaren Tests"
+              )
+
+          results = []
+
+          for config, score in scores.items():
+              length, mode, k, weighting = config
+
+              results.append({
+                  "kerzen": length,
+                  "merkmale": mode,
+                  "nachbarn": k,
+                  "gewichtung": weighting,
+                  **summarize(score)
+              })
+
+          results.sort(
+              key=lambda r: (
+                  r["brier"],
+                  -r["gesamt_pct"]
+              )
+          )
+
+          query("""
+              CREATE TABLE IF NOT EXISTS
+              jarvis_ai_optimization (
+                  run_id TEXT PRIMARY KEY,
+                  model_version TEXT NOT NULL,
+                  configurations INTEGER NOT NULL,
+                  tests INTEGER NOT NULL,
+                  excluded INTEGER NOT NULL,
+                  results_json TEXT NOT NULL,
+                  baseline_json TEXT NOT NULL,
+                  created_at INTEGER DEFAULT (
+                      unixepoch() * 1000
+                  )
+              )
+          """)
+
+          run_id = (
+              os.environ["GITHUB_RUN_ID"] + "-" +
+              os.environ["GITHUB_RUN_ATTEMPT"]
+          )
+
+          query("""
+              INSERT OR IGNORE INTO
+              jarvis_ai_optimization (
+                  run_id, model_version,
+                  configurations, tests,
+                  excluded, results_json,
+                  baseline_json
+              )
+              VALUES (?, ?, ?, ?, ?, ?, ?)
+          """, [
+              run_id,
+              "KNN_V3",
+              len(configs),
+              baseline["tests"],
+              excluded,
+              json.dumps(results),
+              json.dumps(summarize(baseline))
+          ])
+
+          print("\nERGEBNIS DER KI OPTIMIERUNG")
+          print("Konfigurationen:", len(configs))
+          print("Vergleichbare Tests:",
+                baseline["tests"])
+          print("Ausgeschlossene Tests:", excluded)
+          print("BASISMODELL:", summarize(baseline))
+
+          print("\nTOP 5 KONFIGURATIONEN")
+
+          for rank, result in enumerate(
+              results[:5], 1
+          ):
+              print(rank, result)
+
+          print("\nBESTE KONFIGURATION")
+          print(results[0])
+
+          print("\nOPTIMIERUNG GESPEICHERT")
+
+          PY
