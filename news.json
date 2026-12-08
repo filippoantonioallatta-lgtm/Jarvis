@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-08T03:47:33.362371+00:00",
+  "updated": "2026-12-08T05:26:04.191788+00:00",
   "articles": [
+    {
+      "title": "Liveblog: ++ Zwei Frauen treten gegen AfD-Kandidat Siegmund an ++",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+      "text": "Der AfD-Politiker Siegmund will sich heute zum ersten AfD-Ministerpräsidenten Deutschlands wählen lassen. Doch es gibt auch Gegenkandidatinnen: Linken-Fraktionschefin von Angern und CDU-Kandidatin Zieschang.",
+      "date": "Tue, 08 Dec 2026 06:20:35 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Dienstag: Fusion von SpaceX und Tesla vom Tisch, Datendiebstahl bei DoorDash",
+      "uri": "https://www.heise.de/news/Dienstag-Fusion-von-SpaceX-und-Tesla-vom-Tisch-Datendiebstahl-bei-DoorDash-11552352.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rückschlag für Elon Musk + DoorDash mit Datenleck + KI-Agent Muse startet in Deutschland + New York Times kauft Letterboxd + USA sperren Netzbetreiber RETN",
+      "date": "2026-12-08T06:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+      "text": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel.",
+      "date": "Tue, 08 Dec 2026 06:00:07 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Soziale Netze und Livestreaming im Vereinigten Königreich nur mit Altersnachweis",
+      "uri": "https://www.heise.de/news/Soziale-Netze-und-Livestreaming-im-Vereinigten-Koenigreich-nur-mit-Altersnachweis-11552412.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Soziale Netze und Livestreaming-Dienste müssen das Alter fast jeden Nutzers im Vereinigten Königreich feststellen. Ein VPN-Verbot wird vorbereitet.",
+      "date": "2026-12-08T05:59:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "YouTube-Videos auf KI-Wasserzeichen prüfen",
+      "uri": "https://www.heise.de/news/YouTube-Videos-auf-KI-Wasserzeichen-pruefen-11552400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Seit August 2026 müssen KI-generierte Inhalte gekennzeichnet werden. Nicht alle halten sich daran. Ein YouTube-Script legt nun Wasserzeichen offen.",
+      "date": "2026-12-08T05:44:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "EU-Rat einigt sich auf digitalen Sozialversicherungsausweis Esspass",
+      "uri": "https://www.heise.de/news/EU-Rat-einigt-sich-auf-digitalen-Sozialversicherungsausweis-Esspass-11552378.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bürger und Firmen sollen Nachweise wie die Europäische Krankenversicherungskarte künftig in der Brieftasche für die digitale Identität (EUDI) speichern können.",
+      "date": "2026-12-08T05:15:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
       "uri": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
@@ -23,9 +65,9 @@
       "category": "Allgemein"
     },
     {
-      "title": "Medienberichte: Rentenpaket offenbar verschoben",
+      "title": "Medienberichte: Zeitplan für Rentenpaket gekippt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html",
-      "text": "Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt.",
+      "text": "Bis Weihnachten sollte das Rentenpaket vom Kabinett abgesegnet werden - so der Wunsch von Kanzler Merz. Doch dieser Zeitplan ist offenbar gekippt. Der Start der Kapitalrente zum 1. Januar 2028 soll aber sichergestellt sein.",
       "date": "Tue, 08 Dec 2026 03:47:30 +0100",
       "category": "Allgemein"
     },
@@ -331,16 +373,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | c’t-Story: Kauzige Intelligenz",
-      "uri": "https://www.heise.de/hintergrund/c-t-Story-Kauzige-Intelligenz-11483719.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Wenn alle Welt in winterlicher Kälte innehält, sollte es auch dort, wo kybernetische Wunderwesen wohnen, mal ein bisschen Ruhe geben dürfen – doch weit gefehlt!",
+      "title": "Monatlich kündbar: Der beste Handyvertrag im Dezember – 45 GB Vodafone für 7 €",
+      "uri": "https://www.heise.de/bestenlisten/ratgeber/monatlich-kuendbar-der-beste-handyvertrag-im-dezember-45-gb-vodafone-fuer-7-euro/6r7pf35?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "20 GB im O2-Netz für 5 Euro, 45 GB im Vodafone-Netz für 70 Euro oder 400 GB für 22 Euro? Das sind die besten monatlich kündbaren Handytarife im Dezember.",
       "date": "2026-12-07T15:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Monatlich kündbar: Der beste Handyvertrag im Dezember – 45 GB Vodafone für 7 €",
-      "uri": "https://www.heise.de/bestenlisten/ratgeber/monatlich-kuendbar-der-beste-handyvertrag-im-dezember-45-gb-vodafone-fuer-7-euro/6r7pf35?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "20 GB im O2-Netz für 5 Euro, 45 GB im Vodafone-Netz für 70 Euro oder 400 GB für 22 Euro? Das sind die besten monatlich kündbaren Handytarife im Dezember.",
+      "title": "heise+ | c’t-Story: Kauzige Intelligenz",
+      "uri": "https://www.heise.de/hintergrund/c-t-Story-Kauzige-Intelligenz-11483719.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Wenn alle Welt in winterlicher Kälte innehält, sollte es auch dort, wo kybernetische Wunderwesen wohnen, mal ein bisschen Ruhe geben dürfen – doch weit gefehlt!",
       "date": "2026-12-07T15:00:00+01:00",
       "category": "Technik"
     },
@@ -471,13 +513,6 @@
       "category": "Technik"
     },
     {
-      "title": "Cyberangriff: LG-Batteriesparte fährt Produktion wieder hoch",
-      "uri": "https://www.heise.de/news/Cyberangriff-LG-Batteriesparte-faehrt-Produktion-wieder-hoch-11551415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der südkoreanische LG-Konzern hat nach einem Cyberangriff die Akkuproduktion gestoppt. Sie läuft inzwischen langsam wieder an.",
-      "date": "2026-12-07T13:26:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Siege für die Bundesligisten sind fast schon Pflicht",
       "uri": "https://www.sportschau.de/fussball/championsleague/siege-fuer-die-bundesligisten-sind-fast-schon-pflicht,vorschau-cl-spieltag-sechs-100.html",
       "text": "Am sechsten Spieltag der Champions League sollten die vier Bundesligisten unter allen Umständen Niederlagen vermeiden, um die Ziele nicht zu gefährden. Für die Bayern wäre sogar ein Unentschieden schon fatal.",
@@ -490,27 +525,6 @@
       "text": "Noch nie dauerte die Suche nach einem UN-Generalsekretär so lange: Zehn Probeabstimmungen gab es schon, ohne Ergebnis. Diese Woche könnte der Durchbruch kommen - doch die Favoritin aus den Emiraten ist umstritten. Von G. Ucar.",
       "date": "Mon, 07 Dec 2026 13:21:18 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "USA sperren Netzbetreiber RETN: Experten fürchten Spaltung des Internets",
-      "uri": "https://www.heise.de/news/USA-sperren-Netzbetreiber-RETN-Experten-fuerchten-Spaltung-des-Internets-11550954.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die USA untersagen RETN erstmals auch Peering und Transit. Der Netzbetreiber wehrt sich vor Gericht, Experten warnen vor einer Fragmentierung des Netzes.",
-      "date": "2026-12-07T13:07:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Frankreich: Apple steht 2027 wegen „geplanter Obsoleszenz“ vor Gericht",
-      "uri": "https://www.heise.de/news/Apple-vor-Gericht-Frankreich-verhandelt-2027-ueber-geplante-Obsoleszenz-11539883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Pariser Staatsanwaltschaft wirft Apple vor, Reparaturen durch freie Werkstätten zu behindern. Im Juni 2027 wird verhandelt.",
-      "date": "2026-12-07T13:06:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "iPhone 20: Was Apple planen könnte",
-      "uri": "https://www.heise.de/news/iPhone-20-Was-Apple-planen-koennte-11539871.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Im kommenden Jahr wird das iPhone zwei Jahrzehnte alt. Zum Jubiläum ist angeblich ein besonderes Modell geplant – mit neuem Formfaktor und mehr.",
-      "date": "2026-12-07T12:49:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Neuneinhalb Jahre Haft für Pädokriminellen im \"White Tiger\"-Prozess",
@@ -618,13 +632,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Wadephul fordert von China mehr Einsatz für Ukraine-Frieden",
-      "uri": "https://www.tagesschau.de/ausland/asien/wadephul-fordert-mehr-einsatz-fuer-ukraine-von-china-100.html",
-      "text": "Außenminister Wadephul ist erneut auf heikler Mission in China. Das deutsche Verhältnis zur Volksrepublik ist immer wieder von Spannungen geprägt. Der Deutsche will Peking zu mehr Einsatz für Diplomatie bewegen.",
-      "date": "Mon, 07 Dec 2026 07:42:11 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Schalke 04 und die Torbilanz des Grauens",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-schalke-04-und-die-torbilanz-des-grauens-100.html",
       "text": "Der FC Schalke 04 hat auch im Revierderby gegen Borussia Dortmund keinen Treffer erzielt. So ist der Abstieg nicht zu verhindern.",
@@ -644,13 +651,6 @@
       "text": "Steigende Kosten und Konkurrenz aus dem Ausland setzen Unternehmen unter Druck. Immer mehr steigen aus der Tarifbindung aus. Für Beschäftigte wächst die Unsicherheit. Von J. Gräfe und S. Marcinkowski.",
       "date": "Mon, 07 Dec 2026 06:27:48 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Was die \"Gen Z\" über Israel und die Palästinenser denkt",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/umfrage-gen-z-israel-palaestina-7-oktober-terror-100.html",
-      "text": "Die Lage in Nahost war auf den \"Gen Z\"-Demos ein wichtiges Thema. Eine WDR-Umfrage zeigt, wie die 18- bis 30-Jährigen insgesamt zum Beispiel über den 7. Oktober, Gaza und die deutsche Staatsräson denken.",
-      "date": "Mon, 07 Dec 2026 05:02:00 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Augenzeuge zu Pearl Harbor: \"Der Himmel war voller Flugzeuge\"",
@@ -1129,13 +1129,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVJZOG00Q3pkbnpGSG16dGo2bTFlQWNva3JNLUhFRTZhZUFxMEtFQ2ZCV1NELUVYWHg5WWI4NTR4WnYzZllLS2JJN21Ea2s2ZktUR0hMTndubWlsVDlXVEc0WE5qdDFCSG1xbnh6QWI2R25Sc3Z1Y0tFbk5VN0FUVHpVX2ZMakhYdEloUVhLcV9aVlhSZVJUTFl3?oc=5",
-      "text": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin  FuPa ⚽️",
-      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Einigung in Brüssel: Digitale Fahrzeugscheine sollen EU-weit gelten",
       "uri": "https://www.tagesschau.de/ausland/europa/digitaler-fahrzeugschein-102.html",
       "text": "Wer mit dem Auto in andere EU-Staaten reist, muss bislang den Fahrzeugschein in Papierform dabei haben. Das soll sich künftig ändern. Damit soll auch der Betrug mit Gebrauchtwagen schwerer werden.",
@@ -1148,13 +1141,6 @@
       "text": "Rund 22.500 Haushalte stehen derzeit allein in Sofia ohne Heizung und Warmwasser da - inmitten eisiger Temperaturen und Schneechaos. Bulgariens Strom- und Fernwärmenetz ist marode und müsste dringend saniert werden. Von Silke Hahne",
       "date": "Wed, 02 Dec 2026 18:09:04 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Remscheider Spendenlauf der Aidshilfe - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQajJkWFdwbFdxLXB0d2lLM3E3Z0JfU2FJZGhBWExGbUQ5eEtaZ0gtTWVWSWNBYUVodEdsYy0wNjMtUTA0cHJ5dlpjWFJjYmk0U3RtdzZVRmdaWFZRYXRGYTJzN191TTc5RHFxQWg0Y0ExU0E3ZC1kSDJzR0xQV1hkbU1UTQ?oc=5",
-      "text": "Remscheider Spendenlauf der Aidshilfe  Radio RSG",
-      "date": "Wed, 02 Dec 2026 11:07:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Lösung der Riemannschen Vermutung: Bedroht KI die Mathematik?",
@@ -1204,6 +1190,13 @@
       "text": "Die Abtreibungsgesetze in Polen zählen zu den strengsten in Europa. Die Tusk-Regierung hatte zuletzt eine Lockerung durch das Parlament gebracht. Doch Präsident Nawrocki legte sein Veto gegen die Liberalisierung ein.",
       "date": "Mon, 30 Nov 2026 21:15:22 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Wieder Probleme bei der Postzustellung in Remscheid - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDB2OHp3OXpTYm0xQzAzOWtHREYyWk1MWmpuTmRDeXFmMFNaMmRLV0xaUEdodkRWcEpSa0YwU0M3MzBEQVROa1ZhdlhaMWM5cFlRUHN4Y3BCMlFFTkY1MVdPT0R5SUNDLVNPUEEzdl9TWnpMN2YxQW0xOEFHM2diaDhOVkgzZ0lCVXNpQWtHamxVUzlUMFE?oc=5",
+      "text": "Wieder Probleme bei der Postzustellung in Remscheid  Radio RSG",
+      "date": "Mon, 30 Nov 2026 05:36:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Deutsche Firmen forschen an Technik für Waffendepots im Weltraum",
@@ -1364,6 +1357,13 @@
       "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
       "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
       "date": "Fri, 16 Oct 2026 04:19:27 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
+      "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
+      "date": "Sun, 11 Oct 2026 10:12:09 GMT",
       "category": "Remscheid"
     },
     {
