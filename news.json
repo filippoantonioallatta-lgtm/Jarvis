@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:58:23.818586+00:00",
+  "updated": "2026-12-09T18:32:45.155006+00:00",
   "articles": [
     {
       "title": "Live hören: Die Konferenz | Fußball Champions League",
@@ -23,18 +23,88 @@
       "category": "Sport"
     },
     {
+      "title": "Liveblog Sachsen-Anhalt: + AfD-Regierung will  Rundfunkstaatsverträge kündigen +",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+      "text": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\".",
+      "date": "Wed, 09 Dec 2026 19:30:26 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jetzt live - München will gegen Mannheim die Tabellenspitze ausbauen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189853/adler-mannheim_ehc-muenchen/liveticker",
+      "text": "In der Deutschen Eishockey Liga empfangen die Adler aus Mannheim den Tabellenführer aus München, der die Führung ausbauen möchte.",
+      "date": "Wed, 09 Dec 2026 19:24:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Melsungen macht Aalborg das Leben schwer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-champions-league/ma12618356/mt-melsungen_aalborg-handbold/liveticker",
+      "text": "Die MT Melsungen hat weiter Chancen aufs Viertelfinale in der Champions League. Ein Sieg gegen Aalborg Handbold würde enorm weiterhelfen.",
+      "date": "Wed, 09 Dec 2026 19:16:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
+      "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
+      "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt wurde es beim Auktionshaus Sotheby's für einen Rekordpreis versteigert. Von Giselle Ucar.",
+      "date": "Wed, 09 Dec 2026 18:51:57 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Europäische Patente: Deutschland führt in Europa, Asien holt stark auf",
+      "uri": "https://www.heise.de/news/Europaeische-Patente-Deutschland-fuehrt-in-Europa-Asien-holt-stark-auf-11555303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Laut einer Auswertung der IFA belegt Deutschland bei erteilten europäischen Patenten weltweit Platz 2 hinter den USA, verliert aber bei Neuanmeldungen an Boden.",
+      "date": "2026-12-09T18:49:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Samsungs teuerstes Übernahmeziel ist ein Kühlungsspezialist",
+      "uri": "https://www.heise.de/news/Samsungs-teuerstes-Uebernahmeziel-ist-ein-Kuehlungsspezialist-11555307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "14,5 Milliarden US-Dollar lässt sich Samsung die Übernahme von Modexus kosten. Der Konzern könnte damit stärker am Bau von Rechenzentren verdienen.",
+      "date": "2026-12-09T18:42:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "DSV sieht Wintersport bis 2040 gesichert",
+      "uri": "https://www.sportschau.de/wintersport/dsv-sieht-wintersport-bis-2040-gesichert,zukunfstkonzept-dsv-100.html",
+      "text": "Der Klimawandel ist für den Wintersport ein großes Problem. Der DSV blickt positiv voraus und setzt auf Nachhaltigkeit und smarte Lösungen.",
+      "date": "Wed, 09 Dec 2026 18:16:38 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Großeinsatz: Kinder nach Schulbus-Unfall in Bayern teils schwer verletzt",
+      "uri": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
+      "text": "Bei einem Unfall mit einem Schulbus im niederbayerischen Obernzell sind 19 Kinder verletzt worden, einige von ihnen schwer. Laut Polizei kam der Bus von der Straße ab und kippte in einen Straßengraben. Die Unfallursache ist noch unklar.",
+      "date": "Wed, 09 Dec 2026 18:14:11 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Marktbericht: DAX auf Klettertour",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+      "text": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen.",
+      "date": "Wed, 09 Dec 2026 18:06:50 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "V-Leute in Sachsen-Anhalt - Operation Quellenschutz",
+      "uri": "https://www.tagesschau.de/investigativ/ndr-wdr/sachsen-anhalt-afd-verfassungsschutz-100.html",
+      "text": "Das Bundesamt für Verfassungsschutz hat nach Recherchen von WDR und NDR bereits vor Wochen V-Leute aus der rechtsextremen Szene Sachsen-Anhalts übernommen - um sie vor einer möglichen Enttarnung durch die neue AfD-Landesregierung zu schützen.",
+      "date": "Wed, 09 Dec 2026 18:03:53 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Datenschutzvorfall bei Parteitag der Grünen",
+      "uri": "https://www.heise.de/news/Datenschutzvorfall-bei-Parteitag-der-Gruenen-11555297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Grünen melden einen Vorfall bei ihrem Bundesparteitag, bei dem sich ein Delegierter Zugriff auf persönliche Daten Dritter verschafft hat.",
+      "date": "2026-12-09T17:55:00+01:00",
+      "category": "Technik"
+    },
+    {
       "title": "DLR lässt Tragschrauber automatisch landen",
       "uri": "https://www.heise.de/news/DLR-laesst-Tragschrauber-automatisch-landen-11555225.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Das DLR hat einen unbemannten Tragschrauber vollautomatisch landen lassen. Auf Basis des Prototyps will das DLR einen vielseitigen Tragschrauber entwickeln.",
       "date": "2026-12-09T17:43:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
-      "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-      "text": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
-      "date": "Wed, 09 Dec 2026 17:33:34 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Russland ist zurück am Tisch und die IOC-Präsidentin teilt aus",
@@ -63,13 +133,6 @@
       "text": "Waveshares ESP32-S3-Board kombiniert ein rundes Farb-E-Paper mit zwei Mikrofonen, einem Bewegungssensor und einer Echtzeituhr.",
       "date": "2026-12-09T17:28:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Großeinsatz: Kinder nach Schulbus-Unfall in Bayern teils schwer verletzt",
-      "uri": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
-      "text": "Bei einem Unfall mit einem Schulbus im niederbayerischen Obernzell sind 19 Kinder verletzt worden, einige von ihnen schwer. Laut Polizei kam der Bus von der Straße ab und kippte in einen Straßengraben. Die Unfallursache ist noch unklar.",
-      "date": "Wed, 09 Dec 2026 17:20:40 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "EPI tritt Fido Alliance bei und will agentisches Zahlen mitgestalten",
@@ -107,7 +170,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "Skispringen: Skispringer mit gleichem Aufgebot in Titisee",
+      "title": "Skispringen: DSV-Springer mit gleichem Aufgebot in Titisee",
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "date": "Wed, 09 Dec 2026 16:57:39 +0100",
@@ -422,34 +485,6 @@
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: Public IT 2027: Vortragseinreichung endet am Sonntag",
-      "uri": "https://www.heise.de/news/Public-IT-2027-Vortragseinreichung-endet-am-Sonntag-11554465.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wer im öffentlichen Sektor IT-Projekte umsetzt, kann noch bis zum 13. Dezember einen Vortrag für die c’t-Konferenz Public IT einreichen.",
-      "date": "2026-12-09T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Unternehmen in Radevormwald: Firma Gira feiert ihre langjährigen Mitarbeiter - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONVVFa1l5Z3hfMzZIclFOcDdrLTR2allNRlhVRWk4eU9UVDAxVVNzVG1ib2lkbEptblU2QjJncjhGVWJfYW9fMUpGbVVtSG9UWHpPTW5pTzAtbkJTZi1IMldDUUdRTGtVMHpYdzg4R3NKd2loSk1BbU10dmJkdDJYSllvaG5aSEd0b1J6ZXNKNHMxanNnX3V5enBTYThFMEhKSlUzM0k5SUVHZw?oc=5",
-      "text": "Unternehmen in Radevormwald: Firma Gira feiert ihre langjährigen Mitarbeiter  RP Online",
-      "date": "Wed, 09 Dec 2026 11:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Union und SPD wollen Tankstellen-Preisregel kippen: Was Autofahrer wissen müssen",
-      "uri": "https://www.heise.de/news/Spritpreise-Koalition-will-12-Uhr-Regel-an-Tankstellen-wieder-abschaffen-11554557.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Seit April dürfen Tankstellen Preise nur einmal täglich um 12 Uhr anheben. Union und SPD wollen das Gesetz zum Jahreswechsel wieder kippen.",
-      "date": "2026-12-09T11:46:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Softwaretests: Die häufigsten Testfehler – und wie man sie vermeidet",
-      "uri": "https://www.heise.de/hintergrund/Softwaretests-Die-haeufigsten-Testfehler-und-wie-man-sie-vermeidet-11542928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Schlechte Softwaretests sind fatal, denn sie vermitteln eine falsche Sicherheit. Entwickler sollten klare Regeln beachten, um typische Fehler zu umgehen.",
-      "date": "2026-12-09T11:31:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Wirtschaftsministerin Reiche plant Pachtpreisdeckel bei Windkraft",
       "uri": "https://www.tagesschau.de/wirtschaft/energie/pachtpreisdeckel-windkraft-100.html",
       "text": "Für den Boden, auf dem Windkraftanlagen stehen, zahlen ihre Betreiber Pacht - und damit auch die Stromkunden. Doch die Pachtpreise steigen immer weiter. Nun will die Bundesregierung gegensteuern, erhält aber Gegenwind. Von J. Sonnenholzner.",
@@ -485,27 +520,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Ab 19.30 Uhr live - München will gegen Mannheim die Tabellenspitze ausbauen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189853/adler-mannheim_ehc-muenchen/liveticker",
-      "text": "In der Deutschen Eishockey Liga empfangen die Adler aus Mannheim den Tabellenführer aus München, der die Führung ausbauen möchte.",
-      "date": "Wed, 09 Dec 2026 10:38:28 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Prinzessin Dianas \"Rachekleid\" wird versteigert",
-      "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
-      "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt kommt es bei Sotheby’s unter den Hammer. Von Giselle Ucar.",
-      "date": "Wed, 09 Dec 2026 10:34:04 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Marktbericht: Die Aktienkurse steigen wieder",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
-      "text": "Der DAX nimmt wieder Kurs auf die 26.000-Punkte-Marke. Eine bessere Stimmung in New York gibt den Ausschlag. Sogar die VW-Aktie steigt trotz einer erneuten Prognosesenkung.",
-      "date": "Wed, 09 Dec 2026 10:31:20 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Volkswagen korrigiert Umsatzprognose nach unten",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-prognose-kosten-konzernumbau-100.html",
       "text": "Deutschlands größter Autobauer hat erneut seine Konzernprognose angepasst. Vor allem hohe Kosten für den Personalabbau belasten. Ein Lichtblick ist der geplante Verkauf des Großmotorenbauers Everllence.",
@@ -525,13 +539,6 @@
       "text": "Update Wirtschaft vom 09.12.2026",
       "date": "Wed, 09 Dec 2026 10:05:54 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Ab 18.45 Uhr live - Melsungen fordert Aalborg",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-champions-league/ma12618356/mt-melsungen_aalborg-handbold/liveticker",
-      "text": "In der Hauptrunde der Handball-Champions-League muss die MT Melsungen wichtige Punkte gegen die Gäste aus Dänemark holen. Die Chancen aufs Viertelfinale sind weiter da.",
-      "date": "Wed, 09 Dec 2026 09:22:24 +0100",
-      "category": "Sport"
     },
     {
       "title": "Ab 20.45 Uhr live - Magdeburg will gegen Barcelona die Tabellenspitze",
@@ -573,7 +580,7 @@
       "uri": "https://www.tagesschau.de/ausland/pakistan-wassermangel-karatschi-100.html",
       "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
       "date": "Wed, 09 Dec 2026 06:51:00 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Vodafone-Internet-Kunden haben Chance auf Rückzahlungen",
@@ -688,13 +695,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Der VfB Stuttgart steht gegen OSC Lille unter Druck",
-      "uri": "https://www.sportschau.de/regional/swr/swr-vom-debakel-zur-koenigsklasse-der-vfb-steht-gegen-lille-unter-druck-100.html",
-      "text": "Der VfB Stuttgart will nach der 2:5-Pleite in Elversberg Wiedergutmachung betreiben. Sebastian Hoeneß spricht vor dem Champions-League-Spiel über die komplizierte Situation und seinen Führungsstil.",
-      "date": "Tue, 08 Dec 2026 18:16:56 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Warum die Produktion der deutschen Chemieindustrie zurückgeht",
       "uri": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html",
       "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
@@ -723,10 +723,10 @@
       "category": "Remscheid"
     },
     {
-      "title": "Größtes Team und eine Olympiasiegerin: Skicrosser starten in Saison",
-      "uri": "https://www.sportschau.de/wintersport/freestyle/groesstes-team-und-eine-olympiasiegerin-skicrosser-starten-in-saison,skicross-vor-saison-100.html",
-      "text": "In der Quali für den ersten Weltcup haben die deutschen Skicrosser schon mal überzeugt: Zwei zweite Plätze und insgesamt neun Final-Tickets sprangen für Daniela Maier, Florian Wilsmann und Co. heraus.",
-      "date": "Tue, 08 Dec 2026 15:41:19 +0100",
+      "title": "Der VfB Stuttgart steht gegen OSC Lille unter Druck",
+      "uri": "https://www.sportschau.de/regional/swr/swr-vom-debakel-zur-koenigsklasse-der-vfb-steht-gegen-lille-unter-druck-100.html",
+      "text": "Der VfB Stuttgart will nach der 2:5-Pleite in Elversberg Wiedergutmachung betreiben. Sebastian Hoeneß spricht vor dem Champions-League-Spiel über die komplizierte Situation und seinen Führungsstil.",
+      "date": "Tue, 08 Dec 2026 15:33:31 +0100",
       "category": "Sport"
     },
     {
@@ -1087,6 +1087,13 @@
       "category": "Welt"
     },
     {
+      "title": "Alles zum Tor des Monats November",
+      "uri": "https://www.sportschau.de/tor-des-monats/abstimmung",
+      "text": "Die Wahl zum Tor des Monats November 2026: Wie immer stehen fünf tolle Treffer zur Auswahl. Hier geht's zu allen Videos und zur Abstimmung.",
+      "date": "Fri, 04 Dec 2026 18:00:22 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Droht dem Bitcoin jetzt der Crash?",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/bitcoin-absturz-verschluesselung-kryptografie-100.html",
       "text": "Der Bitcoin bleibt auch nach dem jüngsten heftigen Kursrutsch unter Druck. Risiken bei der Datenverschlüsselung sorgen für viel Verunsicherung. Sind Kryptowährungen insgesamt bedroht? Die wichtigsten Fragen und Antworten.",
@@ -1248,13 +1255,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Ab 18 Uhr - Färöer gegen Polen",
-      "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/vorrunde-3-spieltag-faeroer-polen-9-dezember-2026-livestream-100",
-      "text": "Am dritten Spieltag der Frauen-Handball-EM treffen die Färöer Inseln auf Polen. Das Spiel im Livestream des ZDF.",
-      "date": "Thu, 26 Nov 2026 09:28:24 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Asteroiden-Abwehr - einfach schießen und hoffen reicht nicht",
       "uri": "https://www.tagesschau.de/wissen/sonde-hera-asteroid-100.html",
       "text": "Was tun, wenn ein Asteroid auf die Erde zusteuert? Die Sonde \"Hera\" untersucht einen Asteroiden, an dem so ein Abwehrversuch getestet wurde. Noch fehlen viele Informationen, klar ist aber: Einfach wird das nicht. Von David Beck.",
@@ -1309,13 +1309,6 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort - DerWesten",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFZOTmxxZGJzeEtUcEZDYnNrOEFpdWN4TW1RdFVPLW9iNVFWcHBtWHNnX3UyemVzaGIyTWg3Mkx4LXZPeHJFcm5xcEo2XzBCQm1ZNWxvMnV5MnJEZmJsbVBmS1pIeG1XZ2IzODJfTDJZa3AwTEFFbF84RGlRdXhHMFBvVi1iVUg3?oc=5",
-      "text": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort  DerWesten",
-      "date": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
@@ -1409,6 +1402,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“ - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
+      "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
+      "date": "Fri, 16 Oct 2026 04:19:27 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
       "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
       "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
@@ -1454,6 +1454,13 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
