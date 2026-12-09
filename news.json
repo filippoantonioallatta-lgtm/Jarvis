@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:28:48.897235+00:00",
+  "updated": "2026-12-09T13:09:07.635734+00:00",
   "articles": [
     {
       "title": "Live hören: Die Konferenz | Fußball Champions League",
@@ -23,11 +23,102 @@
       "category": "Sport"
     },
     {
+      "title": "Weltgesundheitsorganisation: Malaria breitet sich immer stärker aus",
+      "uri": "https://www.tagesschau.de/ausland/europa/who-weltmalariareport-100.html",
+      "text": "Die WHO meldet einen starken Anstieg der Malaria-Fälle, besonders in Äthiopien und Nigeria. Trotz Fortschritten bleibt Malaria eine Haupttodesursache im globalen Süden. Es fehlt an Medikamenten und Präventionsmaßnahmen.",
+      "date": "Wed, 09 Dec 2026 13:53:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Dänemarks Rekordspieler Christian Eriksen beendet Fußball-Karriere",
+      "uri": "https://www.sportschau.de/christian-eriksen-beendet-fussball-karriere,christian-eriksen-ruecktritt-100.html",
+      "text": "Der ehemalige Wolfsburger Mittelfeldspieler Christian Eriksen macht Schluss mit Profifußball.",
+      "date": "Wed, 09 Dec 2026 13:52:32 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DIW erwartet weniger Wachstum für Deutschland",
+      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/diw-prognose-steigende-inflation-wachstum-100.html",
+      "text": "Das Deutsche Institut für Wirtschaftsforschung hat seine Wachstumsprognosen für die deutsche Wirtschaft für die kommenden Jahre gesenkt. Gründe dafür sind hohe Energiepreise und Zinsen. Die aktuelle Erholung werde vom Staat getragen.",
+      "date": "Wed, 09 Dec 2026 13:36:58 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Langlauf: Hennig Dotzler legt eine Pause ein",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Wed, 09 Dec 2026 13:31:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Open-Source-Framework ARTEX: Penetrationstests auf Autopilot",
+      "uri": "https://www.heise.de/tests/Open-Source-Framework-ARTEX-Penetrationstests-auf-Autopilot-11546509.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "ARTEX führt mithilfe von KI-Agenten weitgehend selbstständig Sicherheitsprüfungen durch. Wir schauen es uns aus der Perspektive von Penetrationstestern an.",
+      "date": "2026-12-09T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
+      "uri": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html",
+      "text": "Die Zahl der getöteten Journalisten ist weltweit stark zurückgegangen. Laut Reporter ohne Grenzen liegt das vor allem daran, dass im Gazastreifen weniger Medienschaffende starben. Insbesondere Lateinamerika bleibt für Reporter hochgefährlich.",
+      "date": "Wed, 09 Dec 2026 13:25:56 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Deutscher Wetterdienst warnt: Glatteis sorgt für zahlreiche Unfälle in Deutschland",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/glaette-deutschland-100.html",
+      "text": "Glatteis und gefrierender Regen sorgen für viele Unfälle - besonders betroffen ist der Süden Deutschlands. Der Deutsche Wetterdienst warnt vor erheblicher Glätte und rät zu Vorsicht, auch im Nordosten und Osten.",
+      "date": "Wed, 09 Dec 2026 13:17:53 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "EU-Gericht bestätigt Verbot gezielter Werbung auf Facebook und Instagram",
+      "uri": "https://www.heise.de/news/EU-Gericht-bestaetigt-Verbot-gezielter-Werbung-auf-Facebook-und-Instagram-11554753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das Gericht der EU hat Metas Klage gegen einen Dringlichkeitsbeschluss der EU-Datenschützer abgewiesen und stärkt so Eingriffe der Aufsichtsbehörden.",
+      "date": "2026-12-09T13:13:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
+      "uri": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die generierten Datenmengen steigen an, aber die Optimierung der Speicherdichte gestaltet sich schwierig. Haben japanische Forscher jetzt eine Lösung gefunden?",
+      "date": "2026-12-09T13:03:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Liveblog Sachsen-Anhalt: ++ Grüne machen Bundeskanzler Merz Vorwürfe ++",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+      "text": "Nach der Siegmund-Wahl in Sachsen-Anhalt werfen die Grünen Bundeskanzler Merz Passivität vor. AfD-Co-Chefin Weidel kündigte drastische Kürzungen für das Bundesland an. Außerdem forderte sie die anderen Parteien zur Zusammenarbeit auf.",
+      "date": "Wed, 09 Dec 2026 12:53:56 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Schwacher Konsum belastet TUI-Ergebnis",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
+      "text": "Hohe Inflation in vielen Urlaubsländern und geopolitische Spannungen haben das Geschäft des TUI-Konzerns verhagelt. Der Betriebsgewinn sank deutlich. Dennoch zeigt sich der Touristiker optimistisch.",
+      "date": "Wed, 09 Dec 2026 12:37:09 +0100",
+      "category": "Allgemein"
+    },
+    {
       "title": "Debatte um Stimmen für Siegmund aus anderen Fraktionen",
       "uri": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html",
       "text": "Wer außerhalb der AfD stimmte für Siegmund und verhalf ihm damit zum Amt des Ministerpräsidenten von Sachsen-Anhalt? Darüber wird viel spekuliert. Die CDU will's nicht gewesen sein, das BSW auch nicht. Und einer will gar nichts ausschließen.",
       "date": "Wed, 09 Dec 2026 12:26:37 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Bitkom-Umfrage: Smartphonenutzung bei 6- bis 9-Jährigen stark rückläufig",
+      "uri": "https://www.heise.de/news/Bitkom-Umfrage-Smartphonenutzung-bei-6-bis-9-Jaehrigen-stark-ruecklaeufig-11554461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach einer Umfrage des Bitkom nutzen deutlich weniger 6- bis 9-Jährige ein Smartphone als noch 2024. Warum, ist unklar.",
+      "date": "2026-12-09T12:24:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Vattenfall plant Windkraftanlage auf einem Holzturm",
+      "uri": "https://www.heise.de/news/Vattenfall-plant-Windkraftanlage-auf-einem-Holzturm-11554643.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bei der Herstellung des Stahls für den Turm von Windkraftanlagen werden Treibhausgase emittiert. Vattenfall plant den Bau eines Turms aus Holz.",
+      "date": "2026-12-09T12:23:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "heise+ | Expertentalk: Lokale KI einrichten",
@@ -44,7 +135,7 @@
       "category": "Sport"
     },
     {
-      "title": "Audible: Hörbücher lassen sich nicht mehr per Website herunterladen",
+      "title": "Lokale Sicherung: Audible streicht Download-Funktion",
       "uri": "https://www.heise.de/news/Audible-Hoerbuecher-lassen-sich-nicht-mehr-per-Website-herunterladen-11554597.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Gekaufte Hörbücher lassen sich bei Audible in Deutschland nicht mehr über die Website herunterladen. Am PC bleibt offiziell nur die Windows-App AudibleSync.",
       "date": "2026-12-09T12:06:00+01:00",
@@ -128,13 +219,6 @@
       "category": "Technik"
     },
     {
-      "title": "Liveblog Sachsen-Anhalt: ++ Weidel kündigt drastische Kürzungen an ++",
-      "uri": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
-      "text": "Nach der Siegmund-Wahl hat AfD-Co-Chefin Weidel drastische Kürzungen für Sachsen-Anhalt angekündigt. Außerdem forderte sie die anderen Parteien zur Zusammenarbeit auf. Der frühere CDU-Generalsekretär Polenz sieht diese nun vor einer Bewährungsprobe.",
-      "date": "Wed, 09 Dec 2026 11:20:31 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Hitziger Schluss: AEK gegen Galatasaray endet mit Schubserei",
       "uri": "https://www.sportschau.de/fussball/championsleague/hitzige-schlussphase-zwischen-athen-und-galatasaray,aek-athen-galatasaray-schlussphase-100.html",
       "text": "Eine kurze Berührung, ein Faller von Gala-Trainer Buruk und dann eine Rudelbildung - das Duell zwischen AEK und Galatasaray endete unschön.",
@@ -207,7 +291,7 @@
     {
       "title": "Prinzessin Dianas \"Rachekleid\" wird versteigert",
       "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
-      "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue eingestand. Jetzt kommt es bei Sotheby’s unter den Hammer. Von Giselle Ucar.",
+      "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt kommt es bei Sotheby’s unter den Hammer. Von Giselle Ucar.",
       "date": "Wed, 09 Dec 2026 10:34:04 +0100",
       "category": "Allgemein"
     },
@@ -268,16 +352,16 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "heise-Angebot: Von Legacy bis KI-Agenten: Software-Architektur zwischen Anspruch und Realität",
-      "uri": "https://www.heise.de/news/Von-Legacy-bis-KI-Agenten-Software-Architektur-zwischen-Anspruch-und-Realitaet-11552670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wie bleiben Software-Systeme wartbar, anpassungsfähig und beherrschbar? Die OOP 2027 zeigt Ansätze für Architektur-Entscheidungen, Modernisierung und KI-Einsatz",
+      "title": "Kommentar zu Sicherheitslücken: Bitte weniger Melodrama!",
+      "uri": "https://www.heise.de/meinung/Kommentar-zu-Sicherheitsluecken-Bitte-weniger-Melodrama-11532670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Es reicht mit den überzogenen Webseiten und den immer gleichen Namen für Sicherheitslücken. Der Witz hat schon einen Bart, findet Sylvester Tremmel.",
       "date": "2026-12-09T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Kommentar zu Sicherheitslücken: Bitte weniger Melodrama!",
-      "uri": "https://www.heise.de/meinung/Kommentar-zu-Sicherheitsluecken-Bitte-weniger-Melodrama-11532670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Es reicht mit den überzogenen Webseiten und den immer gleichen Namen für Sicherheitslücken. Der Witz hat schon einen Bart, findet Sylvester Tremmel.",
+      "title": "heise-Angebot: Von Legacy bis KI-Agenten: Software-Architektur zwischen Anspruch und Realität",
+      "uri": "https://www.heise.de/news/Von-Legacy-bis-KI-Agenten-Software-Architektur-zwischen-Anspruch-und-Realitaet-11552670.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wie bleiben Software-Systeme wartbar, anpassungsfähig und beherrschbar? Die OOP 2027 zeigt Ansätze für Architektur-Entscheidungen, Modernisierung und KI-Einsatz",
       "date": "2026-12-09T10:00:00+01:00",
       "category": "Technik"
     },
@@ -324,7 +408,7 @@
       "category": "Sport"
     },
     {
-      "title": "Claude entdeckt in fünf Stunden einen Himmelskörper am Rand des Sonnensystems",
+      "title": "Claude entdeckt nach fünf Stunden einen Himmelskörper am Rand des Sonnensystems",
       "uri": "https://www.heise.de/news/Anthropic-KI-sucht-Planet-9-und-findet-stattdessen-einen-neuen-Zwergplaneten-11554089.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Um eine neue KI von Anthropic zu testen, hat ein Doktorand sie nach dem neunten Planeten suchen lassen. Den hat sie zwar nicht entdeckt, aber etwas anderes.",
       "date": "2026-12-09T09:18:00+01:00",
@@ -338,39 +422,11 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | Rapid Reverse Engineering: Hard- und Software mit KI analysieren",
-      "uri": "https://www.heise.de/ratgeber/Rapid-Reverse-Engineering-Hard-und-Software-mit-KI-analysieren-11526562.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Reverse Engineering, das Untersuchen und Nachbauen von Software, ist nicht mehr nur Experten vorbehalten. KI hat ein neues Zeitalter eingeläutet.",
-      "date": "2026-12-09T09:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "„Passwort“ Folge 72: Panic! at the Crypto",
-      "uri": "https://www.heise.de/news/Passwort-Folge-72-Panic-at-the-Crypto-11484079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der Podcast analysiert die allgemeine Kryptopanik, die europäische Zertifikatslandschaft, die Gefahren windiger LLM-Anbieter und ein Gütesiegel für Signal.",
-      "date": "2026-12-09T09:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "„NemesIIS“ und „iis2bleed“: Admins müssen Microsoft IIS patchen",
-      "uri": "https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Admins von Microsofts IIS müssen rasch handeln und ihre Server mit Patches versorgen. Zwei Lücken ermöglichen Codeschmuggel.",
-      "date": "2026-12-09T09:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
       "text": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
       "date": "Wed, 09 Dec 2026 08:51:41 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Der VfB Stuttgart und das Königsklassen-Dilemma",
-      "uri": "https://www.sportschau.de/regional/swr/swr-der-vfb-stuttgart-und-das-koenigsklassen-dilemma-100.html",
-      "text": "Der VfB Stuttgart will gegen Lille Wiedergutmachung für den Auftritt in Elversberg betreiben. Doch selbst ein Sieg würde die Stimmung im Umfeld nicht automatisch verbessern.",
-      "date": "Wed, 09 Dec 2026 08:37:38 +0100",
-      "category": "Sport"
     },
     {
       "title": "Nach Siegmund-Wahl: \"AfD wird in Sachsen-Anhalt ein Modell sehen\"",
@@ -385,20 +441,6 @@
       "text": "Die Schlagzeilen bei der MT Melsungen bestimmt weiter die Wechsel-Posse um Johannes Golla. Rein sportlich steht bei den Nordhessen das letzte Königsklassen-Duell des Jahres an. Die Chancen aufs Viertelfinale sind trotz der Unruhen weiter da.",
       "date": "Wed, 09 Dec 2026 08:26:52 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "heise-Angebot: iX-Workshop MS Intune: Mobile Endgeräte und Apps sicher in der Cloud verwalten",
-      "uri": "https://www.heise.de/news/iX-Workshop-MS-Intune-Mobile-Endgeraete-und-Apps-sicher-in-der-Cloud-verwalten-11533382.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mobile Endgeräte sicher und effektiv verwalten, Sicherheitsrichtlinien festlegen und Unternehmensanwendungen verteilen.",
-      "date": "2026-12-09T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Fernseher ja, PC nein: Microsoft streamt „GTA 6“ an PC-Spielern vorbei",
-      "uri": "https://www.heise.de/news/GTA-6-in-der-Cloud-Samsung-Fernseher-ja-PC-weiterhin-nein-11554117.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "„GTA 6“ lässt sich über Xbox Cloud Gaming nun auch auf Samsung-Smart-TVs streamen. Auf dem PC bleibt das Spiel dagegen weiterhin außen vor.",
-      "date": "2026-12-09T07:59:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Champions League: SC Magdeburg zu Gast beim FC Barcelona",
@@ -506,13 +548,6 @@
       "category": "Sport"
     },
     {
-      "title": "Skispringen: Ex-Weltmeister Kubacki zieht Reißleine",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Tue, 08 Dec 2026 22:10:25 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Tausende demonstrieren bundesweit gegen AfD-Regierung in Sachsen-Anhalt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-protest-100.html",
       "text": "Nach der Wahl von Ulrich Siegmund zum ersten AfD-Ministerpräsidenten hat es bundesweit Demonstrationen gegeben. In Magdeburg kamen etwa 2.000 Menschen zusammen, in München und Frankfurt nahmen auch die Oberbürgermeister teil.",
@@ -531,7 +566,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html",
       "text": "Thüringens Ex-CDU-Chef Mohring wird trotz seiner CDU-Mitgliedschaft Staatssekretär der AfD-Landesregierung in Sachsen-Anhalt. Laut Kanzler Merz hat der Bundesvorstand bereits den Parteiausschluss in die Wege geleitet.",
       "date": "Tue, 08 Dec 2026 20:41:21 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Wirtschaft vor acht vom 08.12.2026",
@@ -576,6 +611,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Der VfB Stuttgart steht gegen OSC Lille unter Druck",
+      "uri": "https://www.sportschau.de/regional/swr/swr-vom-debakel-zur-koenigsklasse-der-vfb-steht-gegen-lille-unter-druck-100.html",
+      "text": "Der VfB Stuttgart will nach der 2:5-Pleite in Elversberg Wiedergutmachung betreiben. Sebastian Hoeneß spricht vor dem Champions-League-Spiel über die komplizierte Situation und seinen Führungsstil.",
+      "date": "Tue, 08 Dec 2026 18:16:56 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Marktbericht: DAX driftet erneut ins Minus",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-tesla-nvidia-fed-100.html",
       "text": "Wieder konnte der DAX heute frühe Gewinne nicht halten. Angesichts schwacher Konjunkturdaten und des in den USA anstehenden Zinsentscheids hielten sich die Anleger mit Käufen zurück.",
@@ -587,28 +629,21 @@
       "uri": "https://www.tagesschau.de/wirtschaft/chemieindustrie-bilanz-2026-100.html",
       "text": "Die Chemie- und Pharmaindustrie steckt im vierten schwierigen Jahr in Folge. Die Produktion ist 2026 erneut gesunken, Anlagen sind zu weniger als drei Vierteln ausgelastet - und Stellen fallen weg. Von Alexander Schmitt und Arne Bartram.",
       "date": "Tue, 08 Dec 2026 17:11:12 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Internationale Pressestimmen: \"Alte Tabus sind gefallen, alles ist möglich\"",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html",
       "text": "Medien im Ausland finden klare Worte für die Wahl des ersten AfD-Ministerpräsidenten. Tabus seien gefallen. Sie sehen einen historischen Bruch und stellen die Frage, ob das die erste Etappe auf dem Weg zur Machtübernahme im ganzen Land sei.",
       "date": "Tue, 08 Dec 2026 16:28:41 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Schauspielerin und Sängerin Cornelia Froboess gestorben",
-      "uri": "https://www.tagesschau.de/kultur/tod-cornelia-froboess-100.html",
-      "text": "Ihr Lied \"Pack die Badehose ein\" machte Cornelia Froboess zum Kinderstar. Später feierte sie als Schauspielerin Erfolge - mit Charakterrollen in Film, Fernsehen und am Theater. Froboess wurde 83 Jahre alt.",
-      "date": "Tue, 08 Dec 2026 16:22:51 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Sachsen-Anhalt: Was eine AfD-Regierung ohne eigene Mehrheit verändern könnte",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
       "text": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
       "date": "Tue, 08 Dec 2026 16:03:52 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "IG Metall ruft Beschäftigte von Senseca zum Warnstreik auf - Radio RSG",
@@ -637,6 +672,13 @@
       "text": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F. Siegel.",
       "date": "Tue, 08 Dec 2026 15:05:57 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Franz Wagner weiter in Allstar-Form",
+      "uri": "https://www.sportschau.de/basketball/nba/franz-wagner-weiter-in-allstar-form,franz-wagner-saison-orlando-100.html",
+      "text": "Franz Wagner ist bei den Orlando Magic in der NBA zum unumstrittenen Anführer aufgestiegen und steuert auf seine erste Allstar-Nominierung zu.",
+      "date": "Tue, 08 Dec 2026 14:31:48 +0100",
+      "category": "Sport"
     },
     {
       "title": "AfD-Kandidat Siegmund ist Ministerpräsident von Sachsen-Anhalt",
@@ -702,13 +744,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Infantino bekommt Unterstützung aus Ostasien",
-      "uri": "https://www.sportschau.de/fussball/infantino-bekommt-unterstuetzung-aus-ostasien,fifa-wahl-infantino-asien-100.html",
-      "text": "Gianni Infantino arbeitet weiter mit Erfolg an seiner Wiederwahl zum FIFA-Präsidenten. Acht ostasiatische Fußballverbände, darunter China und Südkorea, haben Infantino ihre Unterstützung zugesagt.",
-      "date": "Tue, 08 Dec 2026 10:52:54 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Nvidia-Chef Jensen Huang gerät weiter unter Druck",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chefjursit-widerspricht-huang-100.html",
       "text": "Nvidia-Chef Huang gerät weiter unter Druck. Dabei geht es um Spenden für den von US-Präsident Trump geplanten Ballsaal am Weißen Haus. Außerdem widersprach der Nvidia-Chefjurist Huang in wesentlichen Punkten.",
@@ -763,13 +798,6 @@
       "text": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel.",
       "date": "Tue, 08 Dec 2026 06:00:07 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Ehrenamt in der Krise: Sportvereine kämpfen ums Überleben",
-      "uri": "https://www.ardsounds.de/episode/urn:ard:episode:7920b4ebabe2a1eb/",
-      "text": "30 Millionen Mitgliedschaften zählt der DOSB - so viele wie noch nie. Gleichzeitig schlagen viele Vereine Alarm: Es fehlt an Menschen, die ein Ehrenamt übernehmen wollen.",
-      "date": "Tue, 08 Dec 2026 04:30:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
@@ -912,6 +940,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHdkZWlRUExOVk52NlViMzZoazdvQk5zcGM1RXZneVhWMjJZb2MxdHRMTEd2T3dZYkVFM09ocm4wQ1BXVE9sLVdINVo0NmxyaWNETWVkS2dmdmpGd1ZUTU5TbEhHUUFYaHVIOEthMXB0OEUtaGZhVW80bE5wWXBKVTBCWGM?oc=5",
+      "text": "IGR Herren siegen in der Verlängerung  Radio RSG",
+      "date": "Mon, 07 Dec 2026 07:23:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
       "uri": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
       "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
@@ -972,13 +1007,6 @@
       "uri": "https://www.tagesschau.de/inland/alkohol-jugendliche-106.html",
       "text": "Nach einem jahrelangen Rückgang gab es laut der DAK-Gesundheit im Jahr 2025 wieder mehr stationäre Behandlungen von Kindern und Jugendlichen wegen Alkoholvergiftungen. Besonders eine Altersgruppe fällt dabei ins Auge.",
       "date": "Sun, 06 Dec 2026 16:38:20 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
-      "text": "Für weitere zwei Jahre stehen Banaszak und Brantner an der Grünen-Spitze. Für das kommende Jahr hat sich die Partei selbstbewusste Ziele gesetzt: die demokratische Mitte erobern und sich breit aufstellen. Doch es gibt einige Hürden. Von Sabine Henkel.",
-      "date": "Sun, 06 Dec 2026 15:51:45 +0100",
       "category": "Deutschland"
     },
     {
@@ -1218,13 +1246,6 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Mehr Pflegebedürftige in Remscheid und Solingen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzZYVTVLQzZNX0lFYkFia1VSYnBLN296ZUJzb0l0UXlkWE1tTl96eUloazB2SU9YbGhxNm4yLUxPZkg3ZDVnb1lWd2R0a2ZMVnFHOWVwbEdfSDVoaVd2YWZfTWJKYzBOb3R0N05JaURHR2FoSUJRanhXWW9fbXJ5bXM3Nnd4QUNKaG9NN2wwZF9SUQ?oc=5",
-      "text": "Mehr Pflegebedürftige in Remscheid und Solingen  Radio RSG",
-      "date": "Tue, 01 Dec 2026 11:04:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Wieder Probleme bei der Postzustellung in Remscheid - Radio RSG",
