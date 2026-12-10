@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-10T02:38:44.906123+00:00",
+  "updated": "2026-12-10T04:30:27.409786+00:00",
   "articles": [
+    {
+      "title": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+      "text": "Wenn Nvidia-Chef Huang heute vor US-Abgeordneten erscheint, dürfte es auch um einen Kunden in Taiwan gehen. Um wen es geht, ist noch unklar - doch der Chipkonzern hält hohe Strafen für möglich. Zudem streicht Nvidia seinem Chef die Vergütung.",
+      "date": "Thu, 10 Dec 2026 05:22:19 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
+      "uri": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
+      "text": "Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der entscheidenden Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meier.",
+      "date": "Thu, 10 Dec 2026 05:05:59 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kodak bringt den Mikrofilm zurück",
+      "uri": "https://www.heise.de/news/Kodak-bringt-den-Mikrofilm-zurueck-11555458.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mikrofilm soll hybride Backup-Strategien unterstützen und ist vor Cyberangriffen sicher. Kodak nimmt deshalb die Produktion des analogen Mediums wieder auf.",
+      "date": "2026-12-10T05:02:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
+      "text": "Kurz nach seiner Vereidigung in Sachsen-Anhalt nimmt mit Siegmund heute erstmals ein AfD-Politiker an der Konferenz der Regierungschefs der Bundesländer teil. Für die anderen Teilnehmer wird es ein Spagat. Von Chris Berdrow.",
+      "date": "Thu, 10 Dec 2026 04:05:10 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Nachgereichte Zahlen: Nvidia zieht den Kopf vorerst aus der Schlinge",
       "uri": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -160,7 +188,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
       "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt wurde es beim Auktionshaus Sotheby's für einen Rekordpreis versteigert. Von Giselle Ucar.",
       "date": "Wed, 09 Dec 2026 18:51:57 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Europäische Patente: Deutschland führt in Europa, Asien holt stark auf",
@@ -384,7 +412,7 @@
       "uri": "https://www.tagesschau.de/inland/spritpreise-tankstellen-preiserhoehungen-100.html",
       "text": "Vom neuen Jahr an dürfen Tankstellen die Preise wieder den ganzen Tag über anheben - die 12-Uhr-Regel wird abgeschafft. Das freut vor allem Verbraucherschützer, und auch die Politik sieht die Abschaffung überwiegend positiv. Von J. Pentz.",
       "date": "Wed, 09 Dec 2026 15:10:14 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Landgericht Karlsruhe weist Klage gegen dm-med ab",
@@ -534,13 +562,6 @@
       "category": "Technik"
     },
     {
-      "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
-      "uri": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die generierten Datenmengen steigen an, aber die Optimierung der Speicherdichte gestaltet sich schwierig. Haben japanische Forscher jetzt eine Lösung gefunden?",
-      "date": "2026-12-09T13:03:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Schwacher Konsum belastet TUI-Ergebnis",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
       "text": "Hohe Inflation in vielen Urlaubsländern und geopolitische Spannungen haben das Geschäft des TUI-Konzerns verhagelt. Der Betriebsgewinn sank deutlich. Dennoch zeigt sich der Touristiker optimistisch.",
@@ -587,7 +608,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
       "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
       "date": "Wed, 09 Dec 2026 10:41:41 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Volkswagen korrigiert Umsatzprognose nach unten",
@@ -877,13 +898,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "ARD-Umfrage: Leichte Verschiebung nach rechts",
-      "uri": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
-      "text": "Die Deutschen nehmen das Parteienspektrum im Land zunehmend polarisiert wahr. Sich selbst verorten sie im Schnitt genau in der Mitte, wie eine repräsentative Umfrage im Auftrag der ARD zeigt. Das war zuletzt noch anders. Von Jörg Schönenborn.",
-      "date": "Mon, 07 Dec 2026 19:20:32 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
       "text": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen.",
@@ -917,13 +931,6 @@
       "text": "Noch nie dauerte die Suche nach einem UN-Generalsekretär so lange: Zehn Probeabstimmungen gab es schon, ohne Ergebnis. Diese Woche könnte der Durchbruch kommen - doch die Favoritin aus den Emiraten ist umstritten. Von G. Ucar.",
       "date": "Mon, 07 Dec 2026 13:21:18 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Niedriglohnsektor in Deutschland schrumpft",
-      "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/niedriglohnsektor-deutschland-gehalt-100.html",
-      "text": "Jeder achte Job in Deutschland wird noch immer mit einem sogenannten Niedriglohn bezahlt. Frauen sind davon häufiger betroffen als Männer. Trotzdem wird der Abstand zwischen Gering- und den Besserverdienenden kleiner.",
-      "date": "Mon, 07 Dec 2026 11:09:40 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Ab heute sind FlixTrain-Tickets bei der Deutschen Bahn buchbar",
@@ -986,13 +993,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-kindergaerten-100.html",
       "text": "Das Leben der Kinder in Sumy ist vom Krieg geprägt. Es gibt unentwegt Luftalarm, die Kita findet im Keller statt. Gespielt wird: Krieg. Die Erzieherinnen versuchen trotzdem, ihnen eine unbeschwerte Zeit zu ermöglichen. Von Niels Bula.",
       "date": "Sun, 06 Dec 2026 17:29:43 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "Gemälde von TV-Maler Bob Ross versteigert",
-      "uri": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
-      "text": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Sendung für einen guten Zweck versteigert. \"Mountain Splendor\" brachte mehr als 400.000 Euro.",
-      "date": "Sun, 06 Dec 2026 11:43:14 +0100",
       "category": "Welt"
     },
     {
