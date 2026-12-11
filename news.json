@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-11T00:26:49.581520+00:00",
+  "updated": "2026-12-11T02:32:37.192222+00:00",
   "articles": [
+    {
+      "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
+      "text": "Wer in der Nähe von Flughäfen wohnt, soll in Zukunft weniger durch den Lärm des Luftverkehrs beeinträchtigt werden. Das hat der Bundestag beschlossen. Airlines sollen etwa angehalten werden, leisere Flugzeuge anzuschaffen.",
+      "date": "Fri, 11 Dec 2026 03:10:00 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
       "uri": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
@@ -317,16 +324,16 @@
       "category": "Technik"
     },
     {
-      "title": "Xpanceo: Kontaktlinse mit Glukosemessung und Display",
-      "uri": "https://www.heise.de/news/Xpanceo-Kontaktlinse-mit-Glukosemessung-und-Display-11556307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Auf der Gitex Dubai zeigt Xpanceo sein Konzept einer smarten Kontaktlinse, die auch den Blutzuckerspiegel messen können soll. Ein Prototyp ist in Arbeit.",
+      "title": "Geld zurück für 1&1-Internetkunden? Sammelklage startet",
+      "uri": "https://www.heise.de/news/Geld-zurueck-fuer-1-1-Internetkunden-Sammelklage-startet-11556349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "1&1 erhöhte bei laufenden Internetverträgen 2023 und 2026 die Preise – nach Ansicht von Verbraucherschützern unzulässig. Der vzbv reicht Sammelklage ein.",
       "date": "2026-12-10T15:53:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Geld zurück für 1&1-Internetkunden? Sammelklage startet",
-      "uri": "https://www.heise.de/news/Geld-zurueck-fuer-1-1-Internetkunden-Sammelklage-startet-11556349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "1&1 erhöhte bei laufenden Internetverträgen 2023 und 2026 die Preise – nach Ansicht von Verbraucherschützern unzulässig. Der vzbv reicht Sammelklage ein.",
+      "title": "Xpanceo: Kontaktlinse mit Glukosemessung und Display",
+      "uri": "https://www.heise.de/news/Xpanceo-Kontaktlinse-mit-Glukosemessung-und-Display-11556307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Auf der Gitex Dubai zeigt Xpanceo sein Konzept einer smarten Kontaktlinse, die auch den Blutzuckerspiegel messen können soll. Ein Prototyp ist in Arbeit.",
       "date": "2026-12-10T15:53:00+01:00",
       "category": "Technik"
     },
@@ -406,13 +413,6 @@
       "text": "Wegen offener Finanzierung pausiert Nscale den Bau eines Großrechenzentrums in den USA. Erster Mieter wäre Anthropic.",
       "date": "2026-12-10T14:47:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Zwei Kracher zum Auftakt: Topspiel-Freitag in beiden Gruppen - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGdDVmJNREYwU1JNU1FMSUpJaTdTcUVoNGdKMXNmdzIxNlp1cmhhWXZaNW8yd1RCSDM3bnJOV2dscmt1QWg1SjBSVnB3eUl6RzVZM21Od2Y2VVRHZWxkTVo3Y3ktS2d4VER4M2FWZHN6TmpiZWtwS0taeDludDBsY05LZGJMaUxkQ1BDSnFxOE5QYUlMYnlOaw?oc=5",
-      "text": "Zwei Kracher zum Auftakt: Topspiel-Freitag in beiden Gruppen  FuPa ⚽️",
-      "date": "Thu, 10 Dec 2026 13:30:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Trotz OpenAI-Partnerschaft: Mattel entwickelt kein KI-Spielzeug für Kinder",
@@ -573,7 +573,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
       "text": "Der staatliche Tankrabatt und sinkende Ölpreise haben die Inflation im November gedämpft. Viele Lebensmittel verteuerten sich hingegen, vor allem Eier. Anders bei Butter. Sie wurde günstiger.",
       "date": "Thu, 10 Dec 2026 10:49:09 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Was auf Sachsen-Anhalts Beamte zukommen könnte",
@@ -658,6 +658,13 @@
       "text": "Kurz nach seiner Vereidigung in Sachsen-Anhalt nimmt mit Ministerpräsident Siegmund heute erstmals ein AfD-Politiker an der Konferenz der Regierungschefs der Bundesländer teil. Für die anderen Teilnehmer wird es ein Spagat. Von Chris Berdrow.",
       "date": "Thu, 10 Dec 2026 04:05:10 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Zwei Kracher zum Auftakt: Topspiel-Freitag in beiden Gruppen - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVGdDVmJNREYwU1JNU1FMSUpJaTdTcUVoNGdKMXNmdzIxNlp1cmhhWXZaNW8yd1RCSDM3bnJOV2dscmt1QWg1SjBSVnB3eUl6RzVZM21Od2Y2VVRHZWxkTVo3Y3ktS2d4VER4M2FWZHN6TmpiZWtwS0taeDludDBsY05LZGJMaUxkQ1BDSnFxOE5QYUlMYnlOaw?oc=5",
+      "text": "Zwei Kracher zum Auftakt: Topspiel-Freitag in beiden Gruppen  FuPa ⚽️",
+      "date": "Thu, 10 Dec 2026 01:33:35 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
@@ -856,13 +863,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Wie die AfD-Regierung in Magdeburg die Berliner Koalition belastet",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html",
-      "text": "Die AfD-Regierung in Sachsen-Anhalt wird zur Belastungsprobe für die schwarz-rote Koalition im Bund. Die Frage nach den Stimmen aus anderen Fraktionen und frühere CDU-Politiker im Regierungsteam erhöhen den Druck. Von T. Handel.",
-      "date": "Wed, 09 Dec 2026 05:22:34 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "So läuft der Wintersport ab Freitag in der Sportschau",
       "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "text": "Hier gibt es den Überblick über alle Events.",
@@ -917,20 +917,6 @@
       "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
       "date": "Tue, 08 Dec 2026 07:03:14 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGZKNVhpa1dXS3UwdGtoNEVPVjdSc0ZjY3luMC14aUpkMGZQLUJQVm9HOF84Vi1vYnFVVGFoc1ExZzY2MEloWklsWHFMOVdmZlRTTl90UktveFJMYkg3bzNoY0xKTzRMcExMUDg5Rkh3WkdSQ2ZmeWs1cmtHUUtFWU81VWd0b3FLcnlKbFkzbkh6QlgyS1E0X0lTUGNkQQ?oc=5",
-      "text": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei  Radio RSG",
-      "date": "Tue, 08 Dec 2026 05:21:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWlGdllCNGdGd2tDeFNrakZubENBTGlkMW1VQW5ubTREaXQxQ1habVluTWdESjg1YVI2TDB2Vk9JTTdlUm85REk3RWlSaS1vVkZJeDV4LU9URFJTek9lY0x3TnM3Q1ZvbTI1OGJFaUtScXNVbm1FWEliSDI1Y3hmdWJNcDViN0ww0gGHAUFVX3lxTE1yaE1aVXl6VGpGb3Z4Xzk0RDM0Y3VHcWxpcHJIazdUODVoWVNTNzFWTHVoREJoZFU2TTU3Yko1VGwxcjFzWmlraGxpTHdsajVZa0hOMXFheVdQdV9mZlEtOFhFN3FuUzgwTEhQNHQwSzZoSFhPOUF5Q21XUy1xX1FxOEtuUEVwbw?oc=5",
-      "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  WDR",
-      "date": "Mon, 07 Dec 2026 19:08:59 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - tagesschau.de",
@@ -1325,6 +1311,13 @@
       "category": "Sport"
     },
     {
+      "title": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid - Justiz NRW",
+      "uri": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UZnl6OTdvbWtWN1JNdnJvTFFtajlYZ0UwZ3Bvd18wVnN4dmE1TFRIdUhtbVJJNDVBUzd5c0t1bk8yN2ctSmF1eVZFSko1V0VIbFE?oc=5",
+      "text": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid  Justiz NRW",
+      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Wie soll das Russland-Dilemma gelöst werden?",
       "uri": "https://www.sportschau.de/eishockey/wie-soll-russland-dilemma-geloest-werden,heim-wm-2027-weitere-schritte-100.html",
       "text": "Sechs Monate vor der Eishockey-WM in Deutschland dominiert die Frage nach Russlands Rückkehr auf die sportliche Bühne die Schlagzeilen. Szenarien, wie es weitergehen könnte.",
@@ -1400,6 +1393,13 @@
       "text": "Der Algenforscher Peter Hegemann hat Grund zum Feiern: Gemeinsam mit zwei weiteren Forschern erhält er den Medizin-Nobelpreis. In den tagesthemen berichtet er vom Nutzen der Optogenetik - und fordert mehr Mut von der Politik.",
       "date": "Mon, 05 Oct 2026 21:37:30 +0200",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "FC Internationale Remscheid (Hobby-Freizeitsport) - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1pkQVFPbDRESmpXam41Y0FjVUllM2o5QzZHLVVHOVpRSUlUM1ozQjNGSXdnWl9xZWZMNG0xVVY5VEh4MUd0azJEeERLU0ZMb0p3LTlKMjd5X2EtamMyTENLNkFYc21OWjA5c1hlRUJZU1duZFB1ZVlUTkZTQlh0andGQzdNVmMtYlRzczBFV2haYV9jOVNsaTRsbFBleERDdXlDdEpGek1sT3BZZEd2MndUX001SmxuRjhZVHNfaDc0QTFoeWJsTlZYMjJzVW5WSjZGaUpRbmoxMXNJVl9tdTczeExNV3h4ZXQ2NS13?oc=5",
+      "text": "FC Internationale Remscheid (Hobby-Freizeitsport)  Fussball.de",
+      "date": "Wed, 23 Sep 2026 02:37:38 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit",
