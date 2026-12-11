@@ -1,6 +1,111 @@
 {
-  "updated": "2026-12-11T08:44:39.114089+00:00",
+  "updated": "2026-12-11T10:27:58.843582+00:00",
   "articles": [
+    {
+      "title": "Neue „Cyberpunk 2077“-Serie: Netflix bringt Keanu Reeves zurück nach Night City",
+      "uri": "https://www.heise.de/news/Neue-Cyberpunk-2077-Serie-Netflix-bringt-Keanu-Reeves-zurueck-nach-Night-City-11557628.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "CD Projekt Red baut das Erzähluniversum um „Cyberpunk 2077“ weiter aus und kündigt eine neue Netflix-Serie an.",
+      "date": "2026-12-11T10:58:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
+      "text": "Der CDU-Bundesvorstand hat den Parteiausschluss des früheren Thüringer CDU-Landeschefs Mike Mohring beschlossen. Mohring ist seit dieser Woche Mitglied der AfD-Minderheitsregierung in Sachsen-Anhalt. Nun befasst sich ein Parteigericht mit dem Fall.",
+      "date": "Fri, 11 Dec 2026 10:53:53 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "KI-Boom: Texas steht vor enormem Anstieg des Strombedarfs",
+      "uri": "https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Ausbau von Rechenzentren könnte den Strombedarf in Texas bis 2032 verdreifachen. Bei einer Überprüfung fielen 18 Projekte durch.",
+      "date": "2026-12-11T10:52:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
+      "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Mehrere Menschen wurden bei Angriffen getötet.",
+      "date": "Fri, 11 Dec 2026 10:50:15 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "China 25 Jahre nach WTO-Beitritt weiter schwieriger Handelspartner",
+      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
+      "text": "Vor 25 Jahren trat China der Welthandelsorganisation bei. Doch ausländische Unternehmen werden nach wie vor benachteiligt - und auch im internationalen Handel kämpft Peking mit harten Bandagen. Von Eva Lamby-Schmitt.",
+      "date": "Fri, 11 Dec 2026 10:49:47 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Elektromarke LiveWire ist insolvent: Notabschaltung bei Harley",
+      "uri": "https://www.heise.de/news/Stromausfall-Harley-Davidsons-Elektromarke-LiveWire-meldet-Insolvenz-an-11557492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "LiveWire, die E-Motorrad-Sparte von Harley-Davidson, ist insolvent. Rückrufe und Reparaturen übernimmt der Konzern bis 10 Millionen Dollar, Garantien nicht.",
+      "date": "2026-12-11T10:44:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Klopp-Rückkehr - Deutschland spielt gegen Belgien in Dortmund",
+      "uri": "https://www.sportschau.de/fussball/nationalmannschaft/klopp-rueckkehr-deutschland-spielt-gegen-belgien-in-dortmund,austragungsort-dortmund-deutschland-belgien-100.html",
+      "text": "Jürgen Klopp kehrt an seine alte Wirkungsstätte zurück: Die deutsche Nationalmannschaft bestreitet ihr Viertelfinal-Rückspiel in der Nations League gegen Belgien in Dortmund.",
+      "date": "Fri, 11 Dec 2026 10:38:43 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Marktbericht: KI-Ängste und Zinssorgen drücken den DAX",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
+      "text": "Der DAX gerät zum Wochenschluss ins Straucheln: Die Sorge vor weiteren Zinserhöhungen der Notenbanken belastet. Und in den USA wachsen die Bedenken bezüglich der Finanzierung der KI-Infrastruktur.",
+      "date": "Fri, 11 Dec 2026 10:36:22 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Forscher entwickeln Algorithmen für den vollautonomen Anlegevorgang von Booten",
+      "uri": "https://www.heise.de/news/Forscher-entwickeln-Algorithmen-fuer-den-vollautonomen-Anlegevorgang-von-Booten-11557218.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Boote sollen vollautonom anlegen, ohne dass ein Steuermann eingreifen muss. Das klappt mit KI-Algorithmen.",
+      "date": "2026-12-11T10:34:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Regionalliga - wie die Lösung zustande kam",
+      "uri": "https://www.sportschau.de/fussball/regionalliga-wie-die-loesung-zustande-kam,regionalliga-reform-kompromiss-100.html",
+      "text": "Das Kompassmodell kann kommen, die deutschen Verbandsfunktionäre haben sich geeinigt. Eine entscheidende Streitfrage wurde bei den Zuständigkeiten gelöst.",
+      "date": "Fri, 11 Dec 2026 10:31:08 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
+      "uri": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.",
+      "date": "2026-12-11T10:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "„The Simpsons: Hit & Run“ – Die Springfield-Version von „GTA“ kehrt zurück",
+      "uri": "https://www.heise.de/news/The-Simpsons-Hit-Run-kehrt-mit-Seitenhieben-auf-die-Game-Awards-zurueck-11557509.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Activision legt die „GTA“-Parodie der Simpsons neu auf. Im Ankündigungstrailer verspotten Homer & Co. ausgerechnet den Retrotrend der Spieleindustrie.",
+      "date": "2026-12-11T10:19:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Golla versus MT Melsungen - Gerichtstermin erst nach der WM",
+      "uri": "https://www.sportschau.de/regional/hr/hr-golla-versus-mt-melsungen-gerichtstermin-erst-nach-der-wm-100.html",
+      "text": "Johannes Golla möchte im Rechtsstreit mit der MT Melsungen am liebsten schon vor der WM Klarheit. Dazu wird es aber wohl nicht kommen, hat der hr-sport erfahren.",
+      "date": "Fri, 11 Dec 2026 10:14:15 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise-Angebot: Jetzt in der Make 7/26: Wallboxen unter der Haube",
+      "uri": "https://www.heise.de/news/Jetzt-in-der-Make-7-26-Wallboxen-unter-der-Haube-11556470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wenn die Wallbox streikt, muss man sie nicht gleich austauschen. Manchmal reicht ein günstiges Ersatzteil. Und ein Selbstbau-Tester hilft bei der Fehlersuche.",
+      "date": "2026-12-11T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Neu in .NET 11.0 [1]: Start der neuen Blogserie",
+      "uri": "https://www.heise.de/blog/Neu-in-NET-11-0-1-Start-der-neuen-Blogserie-11556381.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Auch für das aktuelle .NET-Release werde ich im Dotnet-Doktor-Blog die Neuerungen in einer Artikelserie detailliert beschreiben.",
+      "date": "2026-12-11T09:51:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
@@ -9,14 +114,14 @@
       "category": "Allgemein"
     },
     {
-      "title": "Sicherheitslücken in FortiManager, IIS, PAN-OS und TeamCity attackiert",
+      "title": "Angreifer attackieren FortiManager, IIS, PAN-OS und TeamCity",
       "uri": "https://www.heise.de/news/Sicherheitsluecken-in-FortiManager-IIS-PAN-OS-und-TeamCity-attackiert-11557204.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die US-Behörde CISA warnt vor Angriffen im Netz auf FortiManager, IIS, PAN-OS und TeamCity. Einige davon sind bereits bekannt.",
       "date": "2026-12-11T09:24:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "27.000 Menschen in Deutschland in Abschiebehaft",
+      "title": "27.000 Menschen waren 2021 bis 2025 in Deutschland in Abschiebehaft",
       "uri": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
       "text": "27.000 Menschen befanden sich zwischen 2021 und 2025 in deutscher Abschiebehaft. Europaweit waren es mehr als 600.000. Doch häufig war die Haft in Deutschland rechtswidrig. Von Adrian Bartocha und Jan Wiese.",
       "date": "Fri, 11 Dec 2026 09:18:24 +0100",
@@ -135,13 +240,6 @@
       "category": "Technik"
     },
     {
-      "title": "Marktbericht: US-Techbranche dürfte DAX tief ins Minus drücken",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
-      "text": "In den USA bleibt die Inflation hoch, ein Nvidia-Partner stoppt den Bau eines Rechenzentrums: Die Wall Street geriet ins Straucheln. Das dürfte den DAX heute ebenfalls tief in die Verlustzone ziehen.",
-      "date": "Fri, 11 Dec 2026 07:33:19 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Game Awards: „GTA 6“ räumt ab",
       "uri": "https://www.heise.de/news/Game-Awards-2026-GTA-6-ist-das-Spiel-des-Jahres-11557002.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "„GTA 6“ hat bei den Game Awards 2026 den Hauptpreis gewonnen und insgesamt acht Preise abgeräumt. Nur in einer Kategorie musste es sich geschlagen geben.",
@@ -154,20 +252,6 @@
       "text": "Der wieder eingesetzte Nvidia-CEO musste sich im US-Kongress erneut Fragen stellen. Das war zwar geheim, die Kritik aus beiden Parteien danach aber nicht.",
       "date": "2026-12-11T07:20:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-      "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Finnland verhängte vorübergehend Beschränkungen für den Luftraum.",
-      "date": "Fri, 11 Dec 2026 07:08:38 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Fußball-Bundesliga: HSV monatelang ohne Verteidiger Warmed Omari",
-      "uri": "https://www.sportschau.de/regional/ndr/omari-schock-beim-hsv-vor-schalke-spiel-verteidiger-fehlt-monatelang,hsv-2522.html",
-      "text": "Der 26-Jährige zog sich eine Sprunggelenksverletzung zu und vergrößert die Sorgen von Trainer Merlin Polzin vor der Partie heute gegen Schalke.",
-      "date": "Fri, 11 Dec 2026 07:01:39 +0100",
-      "category": "Sport"
     },
     {
       "title": "Freitag: Rechenzentren in Russlands Zechen, Feuerunfall russischer Atomforscher",
@@ -193,7 +277,7 @@
     {
       "title": "AfD Sachsen-Anhalt: Neuer Verdacht von Vetternwirtschaft",
       "uri": "https://www.tagesschau.de/investigativ/ndr-wdr/afd-sachsen-anhalt-vetternwirtschaft-102.html",
-      "text": "Nach der Affäre in der AfD Sachsen-Anhalt Anfang des Jahres gibt es erneut Vorwürfe der Vetternwirtschaft. Sie richten sich auch gegen den Europaabgeordneten, Arno Bausemer. Laut Recherchen von WDR und NDR ermitteln Behörden gegen den AfD-Politiker.",
+      "text": "Nach der Affäre in der AfD Sachsen-Anhalt Anfang des Jahres gibt es erneut Vorwürfe der Vetternwirtschaft. Sie richten sich auch gegen den Europaabgeordneten Bausemer. Laut Recherchen von WDR und NDR ermitteln Behörden gegen den AfD-Politiker.",
       "date": "Fri, 11 Dec 2026 06:00:39 +0100",
       "category": "Allgemein"
     },
@@ -261,13 +345,6 @@
       "category": "Technik"
     },
     {
-      "title": "Vorerst kein SIM-Zwang in WhatsApps größtem Markt",
-      "uri": "https://www.heise.de/news/Vorerst-kein-SIM-Zwang-in-WhatsApps-groesstem-Markt-11556922.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein kontinuierlicher SIM-Zwang für WhatsApp, Signal und Co in Indien wird aufgeweicht. Andernfalls hätte WhatsApp 750 Millionen Inder ausgeschlossen.",
-      "date": "2026-12-10T22:10:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Füchse kassieren fünf Sekunden vor Schluss den Ausgleich",
       "uri": "https://www.sportschau.de/regional/rbb/rbb-ausgleich-fuenf-sekunden-vor-ende-fuechse-verpassen-sieg-in-polen-100.html",
       "text": "Die Füchse Berlin haben in der Handball-Champions-League die Chance auf den Viertelfinaleinzug gewahrt. Der deutsche Pokalsieger holte beim polnischen Spitzenclub Wisla Plock zumindest ein Unentschieden.",
@@ -276,7 +353,7 @@
     },
     {
       "title": "Erste MPK mit AfD-Beteiligung: Bemühen um \"professionellen Umgang\" - und ein Disput",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/kanzleramt-treffe-mit-siegmund-100.html",
       "text": "Es sei eine \"unter schwierigen Umständen gute Ministerpräsidentenkonferenz\" gewesen, bilanzierte Kanzler Merz nach dem ersten Treffen in großer Runde mit AfD-Mann Siegmund. Nur bei einem Thema gab es Streit. Von Dagmar Pepping.",
       "date": "Thu, 10 Dec 2026 21:54:11 +0100",
       "category": "Allgemein"
@@ -287,13 +364,6 @@
       "text": "EU-Kommissionspräsidentin von der Leyen will nach eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen. Für eine dritte Amtszeit stehe sie nicht zur Verfügung, sagte sie. Dann wäre 2029 Schluss.",
       "date": "Thu, 10 Dec 2026 21:43:01 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "DFB meldet \"Durchbruch\" bei Regionalligareform",
-      "uri": "https://www.sportschau.de/fussball/bundesliga3/dfb-meldet-durchbruch-bei-regionalligareform,regionalliga-reform-212.html",
-      "text": "Der Deutsche Fußball-Bund berichtet, einen Kompromiss zur Regionalligareform gefunden zu haben. Demnach soll das sogenannte Kompassmodell umgesetzt werden.",
-      "date": "Thu, 10 Dec 2026 21:37:37 +0100",
-      "category": "Sport"
     },
     {
       "title": "Nach Sindarovs Krönung: Carlsen wird bei Schach-WM kaum noch vermisst",
@@ -308,13 +378,6 @@
       "text": "Gukesh ist geschlagen, der Usbeke Javokhir Sindarov hat ihm den Titel des Schach-Weltmeisters entrissen - und äußerte sich erleichtert.",
       "date": "Thu, 10 Dec 2026 21:10:39 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Sechster Toter beim Unfall in russischem Atomforschungszentrum",
-      "uri": "https://www.heise.de/news/Sechster-Toter-beim-Unfall-in-russischem-Atomforschungszentrum-11556782.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bei dem Unfall in der Atomforschungsanlage in Sarow in Russland sind laut Betreiber Rosatom sechs Menschen gestorben. Bislang war von fünf Toten die Rede.",
-      "date": "2026-12-10T20:52:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Freiburg reichen vier Minuten gegen Panathinaikos",
@@ -338,16 +401,9 @@
       "category": "Sport"
     },
     {
-      "title": "Canon, Polaroid oder Instax: Welcher Fotodrucker fürs Handy am schönsten druckt",
-      "uri": "https://www.heise.de/bestenlisten/testsieger/canon-polaroid-oder-instax-welcher-fotodrucker-fuers-handy-am-schoensten-druckt/z6575c1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein Fotodrucker fürs Handy macht aus Smartphone-Fotos wieder echte Bilder zum Anfassen. Wir haben 17 Modelle getestet und zeigen die zehn besten.",
-      "date": "2026-12-10T20:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Schnieder warnt vor Normalisierung von AfD-Ministern",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/mpk-interview-schnieder-100.html",
-      "text": "Auch Sicht des rheinland-pfälzischen Landeschefs Schnieder sollten Ministerpräsidentenkonferenzen mit AfD-Beteiligung nicht normal werden. Deshalb müsse \"ordentliche Politik für die Menschen\" gemacht werden, fordert er in den tagesthemen.",
+      "text": "Aus Sicht des rheinland-pfälzischen Landeschefs Schnieder sollten Ministerpräsidentenkonferenzen mit AfD-Beteiligung nicht normal werden. Deshalb müsse \"ordentliche Politik für die Menschen\" gemacht werden, fordert er in den tagesthemen.",
       "date": "Thu, 10 Dec 2026 19:53:39 +0100",
       "category": "Allgemein"
     },
@@ -366,13 +422,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "\"Zukunftspaket\": Mercedes-Beschäftigte stimmen Lohnverzicht zu",
-      "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/mercedes-gewerkschaft-tarifeinigung-100.html",
-      "text": "Die Mercedes-Beschäftigten haben dem \"Zukunftspaket\" zugestimmt. Auch der Aufsichtsrat gab sein \"Go\". Damit verabschiedet sich der Autobauer zumindest befristet von der 35-Stunden-Woche. Alle deutschen Werke sollen erhalten werden.",
-      "date": "Thu, 10 Dec 2026 19:33:30 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
       "uri": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html",
       "text": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher. Die Friedensnobelpreisträgerin Pillay äußerte bei der Verleihung Kritik an Israel und den USA.",
@@ -385,13 +434,6 @@
       "text": "Die AfD-Fraktion in Sachsen-Anhalt hat beantragt, mehrere Staatsverträge zum Rundfunk zu kündigen. Ein Überblick über das mögliche Verfahren, Fristen und Grenzen. Von Frank Bräutigam.",
       "date": "Thu, 10 Dec 2026 19:20:12 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "DHL meldet illegalen Zugriff auf interne Systeme",
-      "uri": "https://www.heise.de/news/DHL-meldet-illegalen-Zugriff-auf-interne-Systeme-11556848.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Pakete und Dienstleistungen sind weitergelaufen, doch Unbefugte haben auf interne Daten zugegriffen. Das Unternehmen hat den Zugriff gestoppt.",
-      "date": "2026-12-10T18:52:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "DFB-Frauen in Brasilien: Alle Infos zur Auslosung der Frauen-WM 2027",
@@ -408,32 +450,18 @@
       "category": "Sport"
     },
     {
-      "title": "Live ab 9.45 Uhr - Individual Compact der Männer im Ticker",
+      "title": "Ab 15:30 Uhr - Individual Compact der Männer: das Springen",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co816/val-di-fiemme/ma12319048/liveticker-list",
-      "text": "Gelingt Julian Schmid im Individual Compact in Val di Fiemme das nächste Podest? Den Kombinations-Weltcup gibt es hier im Ticker.",
+      "text": "Gelingt Julian Schmid im Individual Compact in Val di Fiemme das nächste Podest? Nach dem Skispringen liegt er auf einem starken 5. Platz. Den Kombinations-Weltcup gibt es hier im Ticker.",
       "date": "Thu, 10 Dec 2026 18:39:23 +0100",
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Individual Compact der Frauen im Ticker",
+      "title": "Ab 14:45 Uhr - Individual Compact: Langlauf der Frauen im Ticker",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co7129/val-di-fiemme/ma12319057/liveticker-list",
       "text": "Kommen die DSV-Frauen im Individual Compact in Val di Fiemme wieder an die Weltspitze? Den Kombinations-Weltcup gibt es hier im Ticker.",
       "date": "Thu, 10 Dec 2026 18:38:31 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Kunden- und Bezahldaten abgeflossen: Neues Leck beim Portal NIUS",
-      "uri": "https://www.heise.de/news/Neues-Leck-beim-Portal-NIUS-Kunden-und-Bezahldaten-abgeflossen-11556766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mehrere tausend Datensätze zu Kunden, dazu Kontonummern und Verträge, finden sich im Leck. Womöglich griffen Aktivisten über eine alte Sicherheitslücke an.",
-      "date": "2026-12-10T18:36:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Studie: Abschwächung des Golfstroms wird nur Teile Europas im Klimawandel kühlen",
-      "uri": "https://www.heise.de/news/Studie-Abschwaechung-des-Golfstroms-wird-nur-Teile-Europas-im-Klimawandel-kuehlen-11556222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wegen des Golfstroms ist es in Europa mild, er schwächt sich aber ab. Das reicht nicht, um die Folgen der Klimaerwärmung auf dem Kontinent auszugleichen.",
-      "date": "2026-12-10T18:18:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Marktbericht: Anleger scheuen weitere Risiken",
@@ -443,25 +471,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Wirecard-Prozess: Staatsanwaltschaft fordert 13 Jahre Haft für Markus Braun",
-      "uri": "https://www.heise.de/news/Wirecard-Prozess-Staatsanwaltschaft-fordert-13-Jahre-Haft-fuer-Markus-Braun-11556756.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Im Wirecard-Prozess fordert die Staatsanwaltschaft eine Haftstrafe von 13 Jahren für den früheren Vorstandschef Markus Braun.",
-      "date": "2026-12-10T17:59:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "DSV-Youngster überrascht: Biathletin Kink feiert bestes Weltcup-Ergebnis",
       "uri": "https://www.sportschau.de/wintersport/biathlon/biathletin-kink-feiert-bestes-weltcup-ergebnis,biathlon-le-grand-bornand-sprint-frauen-donnerstag-100.html",
       "text": "Julia Kink sorgt als einzige für Freude beim Deutschen Ski-Verband. Die 22-Jährige stürmt im Biathlon-Sprint in Le Grand Bornand zum besten Ergebnis ihrer Karriere.",
       "date": "Thu, 10 Dec 2026 17:52:48 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "MIT bekommt einen Quantencomputer von Google",
-      "uri": "https://www.heise.de/news/MIT-bekommt-einen-Quantencomputer-von-Google-11556714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Massachusetts Institute of Technology bekommt seinen ersten kommerziellen Quantencomputer. Er kommt von Google und soll 2028 in Betrieb gehen.",
-      "date": "2026-12-10T17:41:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
@@ -527,18 +541,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Skispringen: Nach Helm-Fauxpas - Prevc in Titisee gesperrt",
+      "title": "Nordische Kombination: Julian Schmid jagt das Podest in Val die Fiemme",
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "date": "Thu, 10 Dec 2026 16:13:42 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Wasser in Molkereien - Hoher Verbrauch, wenig Transparenz",
-      "uri": "https://www.tagesschau.de/investigativ/br-recherche/molkereien-wasserverbrauch-100.html",
-      "text": "Die bayerische Milchindustrie will nicht preisgeben, wie viel Wasser sie nutzt. Recherchen des BR und der SZ zeigen: Viele Betriebe entnehmen im Jahr etwa so viel Grundwasser, wie eine Kleinstadt verbraucht.",
-      "date": "Thu, 10 Dec 2026 16:00:11 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Musicalboom in Deutschland: Wenn Musicals zum Wirtschaftsfaktor werden",
@@ -566,7 +573,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/scheuer-prozess-pkw-maut-100.html",
       "text": "Wegen einer mutmaßlichen Falschaussage zur gescheiterten Pkw-Maut droht Ex-Verkehrsminister Scheuer eine Geldstrafe von 54.000 Euro. Die Staatsanwaltschaft ist überzeugt, dass er vor dem Untersuchungsausschuss gelogen hat.",
       "date": "Thu, 10 Dec 2026 14:48:29 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Livestream - Handball-EM der Frauen: Niederlande gegen Frankreich",
@@ -597,13 +604,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Marktbericht: Münchener Rück wird für 2027 etwas vorsichtiger",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-munichre-100.html",
-      "text": "In seiner Gewinnprognose für 2027 bleibt Münchener Rück zwar leicht unter dem laufenden Rekordjahr, aber weiter auf hohem Niveau. Der Rückversicherer zahlt so viel Dividende wie sonst kein DAX-Konzern.",
-      "date": "Thu, 10 Dec 2026 13:49:57 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
       "uri": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
       "text": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen. Umweltschützer haben Einwände - und auch die Opposition ist unzufrieden.",
@@ -611,24 +611,10 @@
       "category": "Deutschland"
     },
     {
-      "title": "Top-Torwart Kobel fehlt dem BVB",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-top-torwart-kobel-fehlt-dem-bvb-100.html",
-      "text": "Borussia Dortmund muss in den letzten beiden Bundesligaspielen vor Weihnachten auf Gregor Kobel verzichten.",
-      "date": "Thu, 10 Dec 2026 13:39:22 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Kriminelles Vermögen einziehen - warum ist es so schwer?",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/finanzkriminalitaet-vermoegen-100.html",
       "text": "Kriminelle Clans sind trickreich bei der Geldwäsche. Der Staat scheitert oft am Nachweis, dass Vermögen aus Straftaten stammt. Das Land Berlin will die Beweislast umdrehen, der Bund setzt auf ein neues Zollgesetz. Was hilft? Von S. Kleine.",
       "date": "Thu, 10 Dec 2026 13:17:54 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Bauern leiden unter geringen Preisen und hohen Kosten",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/bauern-landwirtschaft-gewinneinbruch-krise-100.html",
-      "text": "Harte Arbeit, bei der immer weniger rumkommt: Die deutschen Landwirte haben im vergangenen Wirtschaftsjahr deutlich weniger verdient. Dafür gibt es vor allem zwei zentrale Gründe.",
-      "date": "Thu, 10 Dec 2026 12:58:59 +0100",
       "category": "Wirtschaft"
     },
     {
@@ -660,11 +646,25 @@
       "category": "Deutschland"
     },
     {
-      "title": "Verbraucherpreise: Teure Eier, günstige Butter",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/inflation-november-endgueltig-100.html",
-      "text": "Der staatliche Tankrabatt und sinkende Ölpreise haben die Inflation im November gedämpft. Viele Lebensmittel verteuerten sich hingegen, vor allem Eier. Anders bei Butter. Sie wurde günstiger.",
-      "date": "Thu, 10 Dec 2026 10:49:09 +0100",
-      "category": "Wirtschaft"
+      "title": "Remscheid: Tagesbaustelle auf der A1 nahe Lüttringhausen heute, am 10.12.2026 - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMigANBVV95cUxQQ29IYUdMUGk3MWRRLU1xeURobzdhN1pKSmRsanNZSkhFaE1KaHNGWVg3U2lNYzlGTmo4aVpGS1RLSkh4WDRrYll6NWxQRGh2Z09yVVNrcjg4cDRISFdtYzZLLWtnNzRaMlI3U3Izc09MZlNlX2hYeEcxNWluRTF6VHJHTC1GeGlfX2E5V1F3cDNzS3p0THNfNUMyamJTNnhoZXJCVDVXZ0pnd3VYSzlodVdiU1pnRjdMZEhrbm9TY01JajM3SVB0ZGY5NG5KZkk3MW51YXFtZnVPYW80QXRBOUkwdm9YSmpsQXdoS2JMNFFKbEt0aWJsWFRiYm03NnIwRTVLR256S3JsQThpaW1EMi0yLVhQZEU5Y29SNV9yTGZvWnBDMnRBakltdFRqVzVwV1pFWFhPS0lqOTRnM3NBdGVzRV9iRy1zMW42VU1Pb1cyVjUwX1VtUXFpZTc4QVZaTjdlaTdHMkxBNEZhT3ozRFFCU25USXl2ZkVYbjQ4Zmo?oc=5",
+      "text": "Remscheid: Tagesbaustelle auf der A1 nahe Lüttringhausen heute, am 10.12.2026  News.de",
+      "date": "Thu, 10 Dec 2026 09:41:02 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Installationsarbeiten auf der A1 bei Lüttringhausen heute, am 10.12.2026 - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMigANBVV95cUxPclhXbG1ZMVFUZi1hb2ZzUDFOeDRrbW9tYVktYTdqal8xbUNfbVZERWlKMjVhVnZVUmFuSEx0RjlGOEI0bUlwaHpKZnkxSmt3U3JfdzMyaEIxSGt3NzlBZjVKVHVhMjJqM2VpRmZYcjFBR0IzcGdzZlR1d0ZNQXkzU3l0VUE3ckRrS1hmN0ZteHVYMG5xNGNkeVZRaFBGbm1RN01jOFJUZlRpRVg0ZDlhSEZWUVRuQXc2YTJ2QVdkRDBoa2hnWVVCZzB0U3ZNd05jd3pfOWx6RDFTVmg4QTE4TkR1bS12OW1OMmN0ZlY3cjdfMFhrcHo2Z1pEUFZud2NNUDN3Y2JZNTltZ3VUVXNtRnZQYnZzR3J6Q0J5R3RBXzMyU1Fqek1aOXl0dE5xWkkxcUc3TXJfeW1EY19idUhhU2JXdGRsX1NjSURKLTRyZGN1NXlMTWVrZU9RSTZyUFRlX1kxWEVOejNtTTNpa3kxVXhPeEFRLWREWWp4bWljQi0?oc=5",
+      "text": "Remscheid: Installationsarbeiten auf der A1 bei Lüttringhausen heute, am 10.12.2026  News.de",
+      "date": "Thu, 10 Dec 2026 09:40:02 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Tagesbaustelle auf der A1 bei Lüttringhausen heute, am 10.12.2026 - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNVVJhNTZLMXRHYlNuZGhwbFJDM25scER2VENzWnJtN2hKOGpJc0NFNURQSy16clczX3doalAyeWRfbmtBVktYN2dmT1dKVERidHNncHh3N0F1aGZFSWF3STBoZ0dNYmxITVBaNHZ4cUlrYm00bVI2OElWMlY0RnNHYUNGclYxZVYyZUkwazRaMlNlcGpkWFB3cHEtOHhOczNhNnZIbndIeExHSFJOVy1GMi0zazBKSk9mdkVncU1zdFl3WWItSDNWdUxxNDVwMDBiSDNEbTVIT2U3WDZIRGswazRWLWJadnB4M1VTeDBlejhOZ1hkTFkyREV4TEtNU1Y4b2hIVVNDRTJxOGswTTdZUTNIbm1CVDViWGhYcjlWLWFuNDRCdU1FXzI4V2VrekJKemd5WUs3aHVQUFFMNHRlVFM1UDlTaEtDUEN3TmJqLUF6TjExZlIxT2pfWFdNcDU4dlNGUll4WWhOQUZiR0oyMGhqTVh4V3E3WHJGZmpGUQ?oc=5",
+      "text": "Remscheid: Tagesbaustelle auf der A1 bei Lüttringhausen heute, am 10.12.2026  News.de",
+      "date": "Thu, 10 Dec 2026 09:40:02 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Was auf Sachsen-Anhalts Beamte zukommen könnte",
@@ -723,20 +723,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Ergänzung zum Bargeld: Digitaler Euro soll 2029 kommen",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html",
-      "text": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich nun auf einen Rechtsrahmen geeinigt. Damit soll Europa unabhängiger von US-Anbietern wie Visa oder PayPal werden.",
-      "date": "Thu, 10 Dec 2026 05:33:21 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
-      "text": "Wenn Nvidia-Chef Huang heute vor US-Abgeordneten erscheint, dürfte es auch um einen Kunden in Taiwan gehen. Um wen es geht, ist noch unklar - doch der Chipkonzern hält hohe Strafen für möglich. Zudem streicht Nvidia seinem Chef die Vergütung.",
-      "date": "Thu, 10 Dec 2026 05:22:19 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
       "text": "Kurz nach seiner Vereidigung in Sachsen-Anhalt nimmt mit Ministerpräsident Siegmund heute erstmals ein AfD-Politiker an der Konferenz der Regierungschefs der Bundesländer teil. Für die anderen Teilnehmer wird es ein Spagat. Von Chris Berdrow.",
@@ -774,7 +760,7 @@
     {
       "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
-      "text": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch? Merz steht eine unangenehmen Debatte bevor. Von K. Palzer.",
+      "text": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch? Merz steht eine unangenehme Debatte bevor. Von K. Palzer.",
       "date": "Wed, 09 Dec 2026 20:00:35 +0100",
       "category": "Deutschland"
     },
@@ -807,18 +793,18 @@
       "category": "Deutschland"
     },
     {
+      "title": "Remscheid: Tagesbaustelle auf der A1 auf Höhe Lüttringhausen heute, am 10.12.2026 - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcElQdHZuSFJKUkpVbzk5WHlMcTZNeXpvcEpNUlhMdTI4MVYya2ZXRnZDQ28xT211YzNweWNPcU44VnpEemZEZDNjR3dvc1h3QVlNQTFieHdZZXF0YldCRzdqWFVPZ2hjcDFkZHNPYU9LWFJiOXJlNlU4WXBVWEsxSjAxN2E4WTBEV2VZQ1lYYXU2ZTkzYkFYWGFqdFB3TXI2NndpMGd4ZHBERXBEb1RfT0ZpN1FUZlo5TTZ2cHJhTDVqSTlVM0ZDTTFqeXBEVnU0aWR6bHdzOFN3OURPSTVkSDJlQXJrWWJETFJYc0steU5rZWZXRTAwa2VXMFVQYkpUdnZ2YjM2MTBua0JEVWM2U3VVWE9hQWdNRTN3?oc=5",
+      "text": "Remscheid: Tagesbaustelle auf der A1 auf Höhe Lüttringhausen heute, am 10.12.2026  News.de",
+      "date": "Wed, 09 Dec 2026 15:36:02 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Organspende: Ist eine Widerspruchsregelung die Lösung?",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html",
       "text": "Heute wird der Bundestag entscheiden, ob für eine Organspende künftig ausreicht, dass der potenzielle Spender nicht ausdrücklich widersprochen hat. Ob das allein zu Verbesserungen führen würde, ist umstritten. Von Thomas Denzel und Jenni Rieger.",
       "date": "Wed, 09 Dec 2026 16:22:17 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Patriarch des Motorsägenherstellers: Unternehmer Hans Peter Stihl ist tot",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/unternehmer-hans-peter-stihl-tot-100.html",
-      "text": "Mit Motorsägen wurde sein Name weltweit bekannt: Jetzt ist der Unternehmer Hans Peter Stihl im Alter von 94 Jahren gestorben. Er machte aus dem Familienunternehmen Stihl einen Weltmarktführer - und konnte nie ganz loslassen.",
-      "date": "Wed, 09 Dec 2026 16:12:55 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
@@ -870,13 +856,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Schwacher Konsum belastet TUI-Ergebnis",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/reisen-tourismus-tui-konsum-100.html",
-      "text": "Hohe Inflation in vielen Urlaubsländern und geopolitische Spannungen haben das Geschäft des TUI-Konzerns verhagelt. Der Betriebsgewinn sank deutlich. Dennoch zeigt sich der Touristiker optimistisch.",
-      "date": "Wed, 09 Dec 2026 12:37:09 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Debatte um Stimmen für Siegmund aus anderen Fraktionen",
       "uri": "https://www.tagesschau.de/inland/wahl-siegmund-ministerpraesident-stimmen-100.html",
       "text": "Wer außerhalb der AfD stimmte für Siegmund und verhalf ihm damit zum Amt des Ministerpräsidenten von Sachsen-Anhalt? Darüber wird viel spekuliert. Die CDU will's nicht gewesen sein, das BSW auch nicht. Und einer will gar nichts ausschließen.",
@@ -905,20 +884,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
-      "uri": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html",
-      "text": "95 Flüge zum Mond und zurück - so viele Extra-Kilometer haben Fluggesellschaften laut einer Studie wegen des Iran-Kriegs zurücklegen müssen. Das hat auch Folgen für die Emissionen.",
-      "date": "Wed, 09 Dec 2026 10:41:41 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Neuregelung der Organspende - welche Vorschläge gibt es?",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-organspende-widerspruchsloesung-100.html",
-      "text": "Der Bundestag soll heute über neue Regelungen zur Organspende abstimmen. Die meisten Befürworter hat die sogenannte Widerspruchslösung. Was bedeutet das? Und welche Vorgaben gelten derzeit in Deutschland für die Organspende?",
-      "date": "Wed, 09 Dec 2026 10:09:11 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "EU-Parlament: Zur Halbzeit eine gemischte Bilanz",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-parlament-halbzeit-legislatur-100.html",
       "text": "Die Hälfte der Wahlperiode liegt hinter dem EU-Parlament. Geprägt wird sie von der konservativen EVP. Die betont ihren Einfluss, muss sich aber auch den Vorwurf der Annäherung an Rechtsaußen machen lassen. Von J.-M. Magro.",
@@ -931,6 +896,13 @@
       "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
       "date": "Wed, 09 Dec 2026 06:51:00 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Live ab 16.10 Uhr - Skispringen-Einzel der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co4235/titisee-neustadt/ma12107227/liveticker-list",
+      "text": "Aufschwung für die deutschen Skisprung-Männer beim Heimspiel in Titisee? Alle Infos im Ticker.",
+      "date": "Tue, 08 Dec 2026 22:52:34 +0100",
+      "category": "Sport"
     },
     {
       "title": "So läuft der Wintersport ab Freitag in der Sportschau",
@@ -1073,13 +1045,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Warum Erbschaften frühzeitig geregelt werden sollten",
-      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/erbschaft-testament-freibetraege-steuern-100.html",
-      "text": "Nur ein Drittel der Deutschen hat für den eigenen Tod vorgesorgt und ein Testament gemacht. Dabei lohnt es sich immer, Erbschaften schon im Vorfeld zu regeln - auch dann, wenn nur wenig Geld vererbt wird. Von L.-M. Hiltscher.",
-      "date": "Sun, 06 Dec 2026 08:17:02 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
       "uri": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
       "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B. Weber.",
@@ -1113,13 +1078,6 @@
       "text": "Polen drängt auf mehr Einfluss in der NATO - die Rolle des \"Musterschülers\" reicht dem Land nicht mehr. Das hat vor allem mit Russland zu tun. Polen will ein robusteres Auftreten - zur Not auch ohne die Allianz. Von Ina Ruck.",
       "date": "Sat, 05 Dec 2026 11:54:57 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Adventskalender 4: Remscheid-Kremenholl - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmRLcjA0N0VzMW9hQUkyR0R5ZzNJZ0ZMTHk5NnE0cXBjdzMxb3FtaG91UnlJb0JDd2J4VVdPSkdxRGtEczU4ZHo2Zy1xZ25Zc1VBakc0NVhoTm9EWUUxcmhERzhpaHkxeXJQMkZlR0hOUUYyd3ZmZ2NwYVVaZDFiN3cxMFNvTl84NUNSVUdkcHlpdzNfbmlSZjEwemtYRV9tNVhrNmRNMldxZEFXNW1OMmFVY9IBsgFBVV95cUxOZFhMdmZOOThJekNYMTJwOUtGUUU1Y2ZtVzdUd0hmLWp5ajVSZ1Q2T0xGcUhONDJQUGExTFotT0NzV3VnTXJDOGsyVHN1Wmh3RVRmcmltczQ3WHFxMFA2Z0pWZzZ5TmxBUmJKNUVGMEthcFBISV91VloydEFRaEF4Q2VqNndtdjVqazNDTjRsbUJVb0N3TDd5dlA1V3o4bnplbDZDcm4ycHppWXlkRWFIamFR?oc=5",
-      "text": "Adventskalender 4: Remscheid-Kremenholl  WDR",
-      "date": "Fri, 04 Dec 2026 18:53:58 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Nordmazedonien: Eine Stadt wird von den Kühen befreit",
@@ -1183,13 +1141,6 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Jetzt live: Nordische Kombi in Val di Fiemme - Springen der Männer",
-      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/skicross-in-val-thorens,livestream-noko-120.html",
-      "text": "Die Nordische Kombination der Frauen in Val di Fiemme. Torsten Püschel kommentiert die Springen der Frauen und Männer.",
-      "date": "Tue, 01 Dec 2026 12:23:32 +0100",
-      "category": "Sport"
     },
     {
       "title": "Eiskunstlauf in Chongqing",
@@ -1262,13 +1213,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Remscheid: Bewohner verhindern größere Brandausbreitung - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnBPWE5DaHpMRXdUbVJZdWtnbDVwWDZNNmwySnBVWERHb1pQMWM1UVV3bWthVUM3cFhHcF90MkYzX1RfYWtYdGozMUh5TmJMbTdPY2pORXgzNVdpU0NRYU1jZ25JLXdHay1EMWJEMjFwQzZCV0VVTk5VY2ktNEdtTC1Ld25la1p1RWh3YXo0UzZCU2tpTEJkaTJLbmU?oc=5",
-      "text": "Remscheid: Bewohner verhindern größere Brandausbreitung  Radio RSG",
-      "date": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
       "uri": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
@@ -1295,6 +1239,13 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort - DerWesten",
+      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFZOTmxxZGJzeEtUcEZDYnNrOEFpdWN4TW1RdFVPLW9iNVFWcHBtWHNnX3UyemVzaGIyTWg3Mkx4LXZPeHJFcm5xcEo2XzBCQm1ZNWxvMnV5MnJEZmJsbVBmS1pIeG1XZ2IzODJfTDJZa3AwTEFFbF84RGlRdXhHMFBvVi1iVUg3?oc=5",
+      "text": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort  DerWesten",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
@@ -1325,13 +1276,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Ärger auf deutschem Weihnachtsmarkt: Menschen verlassen Gelände – Politiker reagiert - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWFpOU3RXeGI1Ny0yTmdncVY2LVpoSHFUUHI1dzlncldpMkN5TzJKOEhpbGluQU9qa3YzV2ZNMnJtUFdsWHRfdHlJUXVnZWpnTGM0cUNwclNDTWhZbG55SzB0XzhKb0YwRUI4ZGFIbG1MOU10NFFrQjlOM0oyQlU0LVFqaGVxRFNlNDZvZHRqUUN4emZQQ2ZBM0FVZWZnbU4xZkVOV2wxQTVQeHF0Tk15c3prTFVrMlZZZlRQY3EwN3E5V09Pa1drRVJFSlNXa3d4eXdEMk5ERUJqbVQyVkdGUlljVFZBVFk?oc=5",
-      "text": "Ärger auf deutschem Weihnachtsmarkt: Menschen verlassen Gelände – Politiker reagiert  T-Online",
-      "date": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "WHO warnt vor wachsenden Antibiotika-Resistenzen",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/who-antibiotika-resistenzen-100.html",
       "text": "Die Experten der WHO warnen vor einem gefährlichen Trend: Immer mehr Medikamente verlieren aufgrund von Resistenzen ihre Wirkkraft. Zudem sieht die Weltgesundheitsorganisation Nachholbedarf beim Infektionsschutz.",
@@ -1360,13 +1304,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "\"Heizungshammer\" oder Vorteil? Wärmepumpe im 122 Jahre alten Haus - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREpYWDlXTjZ3U0pRN2R1SHplVV9ZX0VtUzNCaWVjTWdNd0k1V01KWllreFRVcHplZWh3TkJQX3pUS1UtVUFibUd1R0JDbERPdmtLS0UtRElxOUhXU18zeW5UWlhhdUhMTEpOSmQ4T0FoeFhYSWhIQ3k2aWVJOXBjOFkxX2M2bjdlb1U2aE5TbFdyVl8z?oc=5",
-      "text": "\"Heizungshammer\" oder Vorteil? Wärmepumpe im 122 Jahre alten Haus  WDR",
-      "date": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
       "uri": "https://www.tagesschau.de/video/video-1675930.html",
       "text": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
@@ -1392,13 +1329,6 @@
       "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
       "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
       "date": "Sun, 11 Oct 2026 10:12:09 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Aktuell im Rat - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE56cDFFMzBqV210QngtN0hPUlZPZEx0cjNRazRqUnhfLTdVMVZOUmVWR2VYWXVJM2dGQ2ZqeS1veHdfMUE2bnpxekJlNEdwOXpHVkhwVnhLdHFyV3NPWTd1dHc2U3BBX1otempaQXVzUGd2Zw?oc=5",
-      "text": "Remscheid: Aktuell im Rat  Radio RSG",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
     {
