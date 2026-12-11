@@ -1,11 +1,67 @@
 {
-  "updated": "2026-12-11T19:47:46.527559+00:00",
+  "updated": "2026-12-11T21:29:28.706897+00:00",
   "articles": [
     {
-      "title": "Jetzt live - Knoten geplatzt? Schalker Doppelpack beim HSV",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194176/hamburger-sv_fc-schalke-04/liveticker",
-      "text": "Auf einmal klappt's bei Schalke 04. Beim Auswärtsspiel im Hamburger Volkspark treffen die \"Königsblauen\" früh doppelt.",
-      "date": "Fri, 11 Dec 2026 20:45:11 +0100",
+      "title": "FC Bayern feiert die Herbstmeisterschaft",
+      "uri": "https://www.sportschau.de/regional/br/br-maenner-rekord-geknackt-fc-bayern-feiert-die-herbstmeisterschaft-102.html",
+      "text": "Die Fußballerinnen des FC Bayern München haben am 12. Spieltag der Frauen-Bundesliga gegen Nürnberg einen souveränen Sieg eingefahren und sind damit seit 54 Spielen ungeschlagen - ein neuer Rekord.",
+      "date": "Fri, 11 Dec 2026 22:28:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Chancenloser HSV: Schalke 04 feiert Befreiungsschlag",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-04-mit-sternstunde-beim-hsv,spielbericht-bundesliga-hamburg-schalke-100.html",
+      "text": "Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg eingefahren.",
+      "date": "Fri, 11 Dec 2026 22:28:48 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DEL: EHC München entzaubert Meister Berlin",
+      "uri": "https://www.sportschau.de/regional/br/br-gala-vor-heimischer-kulisse-muenchen-entzaubert-meister-berlin-102.html",
+      "text": "Im Spitzenspiel der Deutschen Eishockey Liga (DEL) ist Meister Eisbären Berlin bei Tabellenführer Red Bull München unter die Räder gekommen. In der Münchner Arena behielten die Hausherren mit 5:2 klar die Oberhand.",
+      "date": "Fri, 11 Dec 2026 22:19:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Auch Fortuna kann Viktoria nicht stoppen",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-auch-fortuna-kann-viktoria-nicht-stoppen-100.html",
+      "text": "Viktoria Köln bleibt das Maß aller Dinge in der 3. Liga. Gegen Fortuna Düsseldorf festigten die Kölner die Tabellenführung.",
+      "date": "Fri, 11 Dec 2026 21:33:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+      "uri": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+      "text": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
+      "date": "Fri, 11 Dec 2026 21:28:51 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Deutsche Handballerinnen lassen auch Polen keine Chance",
+      "uri": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html",
+      "text": "Die deutschen Handballerinnen haben ihren ersten Härtetest bei der Handball-EM erfolgreich gemeistert. Co-Gastgeber Polen wurde am Freitag von der Platte gefegt.",
+      "date": "Fri, 11 Dec 2026 21:22:49 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Highlights Handball-EM: Deutschland gegen Polen",
+      "uri": "https://www.sportschau.de/handball/frauen-em/daenemark-gegen-spanien-die-highlights,video-zusammenfassung-deutschland-polen-100.html",
+      "text": "Bei der Handball-EM 2026 treffen Deutschland und Polen aufeinander. Die Highlights der Partie im Video.",
+      "date": "Fri, 11 Dec 2026 21:21:48 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Pflegereform beschlossen · Was sich jetzt ändert",
+      "uri": "https://www.tagesschau.de/video/video-1699862.html",
+      "text": "Im Gesetz, das jetzt im Bundestag verabschiedet wurde, geht es darum, die Finanzen der Pflegeversicherung zu stabilisieren und weitere Beitragserhöhungen zu vermeiden. Es ist der erste Teil der Pflegereform.",
+      "date": "Fri, 11 Dec 2026 20:54:35 +0100",
+      "category": "Wissenschaft"
+    },
+    {
+      "title": "Antje Döll - \"Es war schweine-anstrengend\"",
+      "uri": "https://www.sportschau.de/video/antje-doell-es-war-schweine-anstrengend,video-interview-doell-104.html",
+      "text": "Nach ihren erzielten neun Punkten im Spiel gegen Polen spricht DHB-Spielerin Antje Döll im Interview über ihr Leistung.",
+      "date": "Fri, 11 Dec 2026 20:47:51 +0100",
       "category": "Sport"
     },
     {
@@ -16,21 +72,14 @@
       "category": "Sport"
     },
     {
-      "title": "Magdeburg und Nürnberg mit gerechtem Remis",
+      "title": "Magdeburg verpasst gegen Nürnberg siebten Heimsieg in Folge",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-und-nuernberg-mit-gerechtem-remis,spielbericht-magdeburg-nuernberg-108.html",
       "text": "Der 1.FC Magdeburg kommt gegen 1. FC Nürnberg nicht über ein Unentschieden hinaus. Die Talfahrt der Franken ist erstmal gestoppt.",
       "date": "Fri, 11 Dec 2026 20:44:11 +0100",
       "category": "Sport"
     },
     {
-      "title": "Rekord der Männer geknackt: FCB-Frauen schlagen auch Nürnberg",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306358/bayern-muenchen_1-fc-nuernberg/liveticker",
-      "text": "Die Frauen des FC Bayern München haben ihr Spiel gegen Nürnberg gewonnen und sind damit seit 54 Spielen unbesiegt. Damit haben die Münchenerinnen den Rekord der Männer geknackt.",
-      "date": "Fri, 11 Dec 2026 20:31:50 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Bielefeld und Lautern krampfen sich zu Remis",
+      "title": "2. Bundesliga: Ritter rettet - Bielefeld und FCK mit Remis",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/bielefeld-und-lautern-krampfen-sich-zum-punkt,spielbericht-arminia-bielefeld-kaiserslautern-102.html",
       "text": "Arminia Bielefeld und der 1. FC Kaiserslautern teilen sich nach einem umkämpften Spiel die Punkte. Das Bemerkenswerteste an diesem Abend: Eine große Pfütze in der Mitte des Platzes.",
       "date": "Fri, 11 Dec 2026 20:27:52 +0100",
@@ -41,6 +90,13 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga/hamburger-sv-gegen-fc-schalke-04,audiostream-hamburger-sv-gegen-fc-schalke-04-104.html",
       "text": "13. Spieltag: Anpfiff des Spiels ist am 11.12.2026 um 20:30 Uhr. FC Schalke 04 spielt in Hamburg.",
       "date": "Fri, 11 Dec 2026 20:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DHB-Trainer Gaugisch - \"Eine tolle Leistung unter diesen Voraussetzungen\"",
+      "uri": "https://www.sportschau.de/video/dhb-trainer-gaugisch-eine-tolle-leistung-unter-diesen-voraussetzungen,video-interview-gaugisch-102.html",
+      "text": "Nach dem Sieg gegen Polen spricht Bundestrainer Markus Gaugisch im Interview über die Leistung seiner Mannschaft.",
+      "date": "Fri, 11 Dec 2026 20:14:54 +0100",
       "category": "Sport"
     },
     {
@@ -93,13 +149,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Deutsche Handballerinnen lassen auch Polen keine Chance",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html",
-      "text": "Die deutschen Handballerinnen haben ihren ersten Härtetest bei der Handball-EM erfolgreich gemeistert. Co-Gastgeber Polen wurde am Freitag von der Platte gefegt.",
-      "date": "Fri, 11 Dec 2026 19:37:24 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
       "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
@@ -114,31 +163,10 @@
       "category": "Technik"
     },
     {
-      "title": "Jetzt live - Topspiel zwischen München und Eisbären",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189868/ehc-muenchen_eisbaeren-berlin/liveticker",
-      "text": "In der DEL empfängt der Spitzenreiter EHC München seinen direkten Verfolger: Den Vorjahresmeister Eisbären Berlin.",
-      "date": "Fri, 11 Dec 2026 19:30:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Regionalliga - wie die Lösung zustande kam",
       "uri": "https://www.sportschau.de/fussball/regionalliga-wie-die-loesung-zustande-kam,regionalliga-reform-kompromiss-100.html",
       "text": "Das Kompassmodell kann kommen, die deutschen Verbandsfunktionäre haben sich geeinigt. Eine entscheidende Streitfrage wurde bei den Zuständigkeiten gelöst. DFB-Präsident Bernd Neuendorf lobt den Kompromiss.",
       "date": "Fri, 11 Dec 2026 19:07:34 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-      "text": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
-      "date": "Fri, 11 Dec 2026 19:04:42 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Jetzt live - Düsseldorf zu Gast bei starker Viktoria",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242767/viktoria-koeln_fortuna-duesseldorf/liveticker",
-      "text": "Viktoria Köln ist in der 3. Liga aktuell das Maß aller Dinge. Fortuna Düsseldorf dagegen ist nicht zufrieden mit den bisherigen Leistungen.",
-      "date": "Fri, 11 Dec 2026 19:00:00 +0100",
       "category": "Sport"
     },
     {
@@ -891,13 +919,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Fechterin Britta Heidemann: Zwischen Goldmedaillen und Neuanfängen",
-      "uri": "https://www.sportschau.de/fechten/fechterin-britta-heidemann-zwischen-goldmedaillen-und-neuanfaengen,-britta-heidemann-sportschauf-100.html",
-      "text": "Britta Heidemanns Leben lässt sich nicht auf eine Rolle reduzieren. Im Podcast \"Sportschau F – Inspirierende Frauen aus dem Sport\" erzählt sie von ihrer Karriere, Krisen und der Herausforderung, immer neue Wege zu gehen.",
-      "date": "Wed, 09 Dec 2026 16:29:34 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Sachsen-Anhalt: Was die AfD-Regierung für die Wirtschaft bedeutet",
       "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/afd-sachsen-anhalt-wirtschaft-100.html",
       "text": "Weniger Migration, dafür mehr \"inländische Fachkräfte\": Die AfD will auch die Wirtschaft in Sachsen-Anhalt umkrempeln. Experten warnen vor schwerwiegenden Folgen für das ohnehin wirtschaftlich gebeutelte Bundesland. Von Alina Leimbach.",
@@ -1010,13 +1031,6 @@
       "category": "Welt"
     },
     {
-      "title": "Viktoria Köln gegen Fortuna Düsseldorf",
-      "uri": "https://www.sportschau.de/fussball/bundesliga3/viktoria-koeln-gegen-fortuna-duesseldorf,audiostream-viktoria-koeln-gegen-fortuna-duesseldorf-100.html",
-      "text": "Am 17. Spieltag der 3. Liga empfängt Viktoria Köln die Fortuna aus Düssseldorf. Das Spiel im Audiostream des WDR live hören.",
-      "date": "Mon, 07 Dec 2026 11:45:45 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
       "uri": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
       "text": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
@@ -1122,13 +1136,6 @@
       "category": "Sport"
     },
     {
-      "title": "Der Kick von Streamern und Fußballern kämpft ums Überleben",
-      "uri": "https://www.sportschau.de/fussball/der-kick-von-streamern-und-fussballern-kaempft-ums-ueberleben,hallenfussball-ligen-100.html",
-      "text": "Der Hype um Hallen-Fußballligen ist vorbei. Von ursprünglich drei solcher Ligen ist hierzulande mittlerweile nur noch die Icon League von Toni Kroos und Elias Nerlich übrig. Und auch dort gibt es Probleme.",
-      "date": "Fri, 04 Dec 2026 10:37:30 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQXZZZFdLQXdEem50Q1lrZVJOc0xJajA2eU5lMEpzZUZYanpmMEJRbFJqTDBnbkVUb2hKUXlUTEU5YVhJNTBtamdyZU5UZVN0cUFQdWpqdmw2eDBWbXBEdjctdG9YaFpRT2dOYWRTdk5qNUU2eDBycWx2U1gybWlqN00td2JQQkM2N1VUNk5BQkVDbmdJazllRmNvYThHbWdaYndjWkJ1Vm5lLUlGRTloQXZmcURfQkdSeGFua3c4WWNKaW1JRXZ6aWVZSHI5a1ZBYTJfaWhCcVBRZ9IB9gFBVV95cUxPTDFOa3dGcVBHUE5Jamd5WGpkaEhuemJza1RWYlB2RUxfdmgzcVdYNU9xaFNUaWxnTkRYMUxzYXdlUXR4bzhyRkFXWi1LejNuYllweURlUE5BSnBDcmdScDVYcFVteHFiZ3lJeXFUOUF1RjZqUlVkM2dFTlF2T3llR0RybWRqOWozWWV2S0hfZXdlSFRDZWd0eTdaVWF4bnZTaHQtX182YUlJS2ZtSV8yeW5SR1BYWlFPX2JDSTdoRXZxTnYxb0tscFNheEsxRi1XTWdCUk9OUk45aW8xdGREdnVwTXo4TkhVb3JyMFRpMW8ybEtLcVE?oc=5",
       "text": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung  RGA",
@@ -1203,13 +1210,6 @@
       "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkVrTWVUSG5WQ2xqbjBWazhzMk9oN1JaS01WclotQUxfMUlfa1EyNTR1TGRzQkVrSF9fNHlWcGI4MWlGMGc3aWVsN1ZCOGc3cmxTUm50S3NfZUw1WDJpbTdfUHMxSS0tZ3c2RkppM0lLNnVLMllwZC1Jb2RabUVDM0U5X3lWYjY4WDRkb0hqbE0?oc=5",
       "text": "Durchsuchungen in Remscheid wegen Anschlagsplan  Radio RSG",
       "date": "Thu, 26 Nov 2026 11:06:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Debatte um Alkoholverbot auf der Alleestraße in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdW8tV2Q5c2V0NEZWUFlod0dnRVNGb1JsZFQzQmZyay1zb0ozOTNFRHRmQ0Q0akJUcXRrdjI5TjJBZDFacS1HYjZQVlQtN2JUZFVyNHYzZXFWbV9QN284dDBiMUktZDhHS0VJSlZUM2F2dEs4MGNQSE92a0hZcENpcUpPSXpMNDBIZEZDWld1allyeXFuLWlIOWc5NnR2UEE?oc=5",
-      "text": "Debatte um Alkoholverbot auf der Alleestraße in Remscheid  Radio RSG",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1409,11 +1409,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Uwe Janssens, Deutsche Vereinigung für Intensiv- und Notfallmedizin, zu Investitionen in den Hitzeschutz",
-      "uri": "https://www.tagesschau.de/video/video-1605678.html",
-      "text": "Uwe Janssens, Deutsche Vereinigung für Intensiv- und Notfallmedizin, zu Investitionen in den Hitzeschutz",
-      "date": "Sat, 27 Jun 2026 20:36:05 +0200",
-      "category": "Wissenschaft"
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbEJ6Yk1XR0N1NzU5V1NEeU5OdTJaSXZBNHZKeFNCa0xrM2k5RlE5Q3ZobFNWVXVxUzh1elU2Tk9HT3ZvdHJUUWg4UGJ3dW9OUGk2U2hqRWRqTmRCLTB4cXdJa2hvdEFNeFJ5Wl9GQ19NcHVXZHNUTndKTlJWa2J5ZUFsa1BrTnVM?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
+      "date": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Visite: Süßstoffe - gesund oder gefährlich?",
