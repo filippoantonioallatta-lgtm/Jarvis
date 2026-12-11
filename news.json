@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-11T21:29:28.706897+00:00",
+  "updated": "2026-12-11T22:47:33.656106+00:00",
   "articles": [
+    {
+      "title": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-04-mit-sternstunde-beim-hsv,spielbericht-bundesliga-hamburg-schalke-100.html",
+      "text": "Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg eingefahren.",
+      "date": "Fri, 11 Dec 2026 23:45:02 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Kölner Haie schießen sich den Frust von der Seele",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-koelner-haie-schiessen-sich-den-frust-von-der-seele-100.html",
+      "text": "Die Kölner Haie haben nach der Pleite gegen Krefeld eine Reaktion gezeigt und den Augsburger Panthern keine Chance gelassen.",
+      "date": "Fri, 11 Dec 2026 23:33:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
+      "date": "Fri, 11 Dec 2026 22:53:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Keine Tour - Lipowitz startet beim Giro d’Italia",
+      "uri": "https://www.sportschau.de/radsport/keine-tour-lipowitz-startet-beim-giro-ditalia,radsport-lipowitz-giro-d-italia-100.html",
+      "text": "Florian Lipowitz, Dritter der Tour de France 2025, verzichtet nächstes Jahr auf einen Start bei der Frankreich-Rundfahrt. Der Druck dort habe ihm zuletzt nicht behagt. Beim Giro strebt er das Podium an.",
+      "date": "Fri, 11 Dec 2026 22:50:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Adler Mannheim entscheiden Spiel gegen Wild Wings spät für sich",
+      "uri": "https://www.sportschau.de/regional/swr/swr-torreiches-bw-duell-adler-mannheim-entscheiden-spiel-gegen-wild-wings-spaet-fuer-sich-100.html",
+      "text": "Die Adler Mannheim entscheiden ein packendes Baden-Württemberg-Duell für sich. In einem lange ausgeglichenen Spiel müssen sich die Wild Wings erst spät geschlagen geben.",
+      "date": "Fri, 11 Dec 2026 22:48:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Hugo Lloris beendet Profi-Karriere",
+      "uri": "https://www.sportschau.de/fussball/mehr-internationale-ligen/hugo-lloris-beendet-profi-karriere,lloris-karriereende-100.html",
+      "text": "Frankreich Rekord-Nationalspieler Hugo Lloris hat seine Profi-Karriere beendet. Mit der französischen Nationalmannschaft wurde er 2018 Weltmeister.",
+      "date": "Fri, 11 Dec 2026 22:33:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Darts-WM: Max Hopp kämpft sich in Runde zwei",
+      "uri": "https://www.sportschau.de/darts/stand-mit-dem-ruecken-zur-wand-hopp-kaempft-sich-in-runde-zwei,darts-wm-192.html",
+      "text": "Dank starker Nerven ist der deutsche Rekordteilnehmer Max Hopp erfolgreich in die Darts-WM gestartet. Bei seinem zehnten Turnier im Londoner Alexandra Palace erreichte er wie im Vorjahr die zweite Runde.",
+      "date": "Fri, 11 Dec 2026 22:33:19 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+      "uri": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
+      "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
+      "date": "Fri, 11 Dec 2026 22:31:20 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "FC Bayern feiert die Herbstmeisterschaft",
       "uri": "https://www.sportschau.de/regional/br/br-maenner-rekord-geknackt-fc-bayern-feiert-die-herbstmeisterschaft-102.html",
@@ -9,32 +65,25 @@
       "category": "Sport"
     },
     {
-      "title": "Chancenloser HSV: Schalke 04 feiert Befreiungsschlag",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-04-mit-sternstunde-beim-hsv,spielbericht-bundesliga-hamburg-schalke-100.html",
-      "text": "Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg eingefahren.",
-      "date": "Fri, 11 Dec 2026 22:28:48 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "DEL: EHC München entzaubert Meister Berlin",
       "uri": "https://www.sportschau.de/regional/br/br-gala-vor-heimischer-kulisse-muenchen-entzaubert-meister-berlin-102.html",
-      "text": "Im Spitzenspiel der Deutschen Eishockey Liga (DEL) ist Meister Eisbären Berlin bei Tabellenführer Red Bull München unter die Räder gekommen. In der Münchner Arena behielten die Hausherren mit 5:2 klar die Oberhand.",
+      "text": "Im Spitzenspiel der Deutschen Eishockey Liga (DEL) ist Meister Eisbären Berlin bei Tabellenführer Red Bull München unter die Räder gekommen.",
       "date": "Fri, 11 Dec 2026 22:19:31 +0100",
       "category": "Sport"
     },
     {
-      "title": "Auch Fortuna kann Viktoria nicht stoppen",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-auch-fortuna-kann-viktoria-nicht-stoppen-100.html",
-      "text": "Viktoria Köln bleibt das Maß aller Dinge in der 3. Liga. Gegen Fortuna Düsseldorf festigten die Kölner die Tabellenführung.",
-      "date": "Fri, 11 Dec 2026 21:33:00 +0100",
+      "title": "Werder-Profi Deman fällt bis Jahresende aus",
+      "uri": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
+      "text": "Erst kamen die Schmerzen im Fuß, dann noch ein Infekt: Olivier Deman ist schon seit Tagen nicht fit. Vor dem Leverkusen-Spiel fällt Werder nun eine Entscheidung.",
+      "date": "Fri, 11 Dec 2026 22:03:39 +0100",
       "category": "Sport"
     },
     {
-      "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
-      "text": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
-      "date": "Fri, 11 Dec 2026 21:28:51 +0100",
-      "category": "Allgemein"
+      "title": "Auch Düsseldorf kann Viktoria nicht stoppen",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-auch-duesseldorf-kann-viktoria-nicht-stoppen-100.html",
+      "text": "Viktoria Köln bleibt das Maß aller Dinge in der 3. Liga. Gegen Fortuna Düsseldorf festigten die Kölner die Tabellenführung.",
+      "date": "Fri, 11 Dec 2026 21:33:00 +0100",
+      "category": "Sport"
     },
     {
       "title": "Deutsche Handballerinnen lassen auch Polen keine Chance",
@@ -58,13 +107,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Antje Döll - \"Es war schweine-anstrengend\"",
-      "uri": "https://www.sportschau.de/video/antje-doell-es-war-schweine-anstrengend,video-interview-doell-104.html",
-      "text": "Nach ihren erzielten neun Punkten im Spiel gegen Polen spricht DHB-Spielerin Antje Döll im Interview über ihr Leistung.",
-      "date": "Fri, 11 Dec 2026 20:47:51 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Langlauf: Hoffmann/Fürstenberg holen erstes Saisonpodest",
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
@@ -83,13 +125,6 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga2/bielefeld-und-lautern-krampfen-sich-zum-punkt,spielbericht-arminia-bielefeld-kaiserslautern-102.html",
       "text": "Arminia Bielefeld und der 1. FC Kaiserslautern teilen sich nach einem umkämpften Spiel die Punkte. Das Bemerkenswerteste an diesem Abend: Eine große Pfütze in der Mitte des Platzes.",
       "date": "Fri, 11 Dec 2026 20:27:52 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Hamburger SV gegen FC Schalke 04 - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/hamburger-sv-gegen-fc-schalke-04,audiostream-hamburger-sv-gegen-fc-schalke-04-104.html",
-      "text": "13. Spieltag: Anpfiff des Spiels ist am 11.12.2026 um 20:30 Uhr. FC Schalke 04 spielt in Hamburg.",
-      "date": "Fri, 11 Dec 2026 20:15:00 +0100",
       "category": "Sport"
     },
     {
@@ -149,16 +184,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
@@ -380,13 +415,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Keine Tour de France - Lipowitz setzt alles auf den Giro",
-      "uri": "https://www.sportschau.de/regional/swr/swr-keine-tour-de-france-fuer-lipowitz-deutscher-rad-star-setzt-alles-auf-den-giro-100.html",
-      "text": "2025 wurde Deutschlands Rad-Star Dritter bei der Tour de France, im Sommer kam das schmerzhafte Sturz-Aus. Nächstes Jahr soll sich Lipowitz erst einmal beim Giro d'Italia beweisen.",
-      "date": "Fri, 11 Dec 2026 14:44:39 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Lazio gegen AS Rom: Ein historisches Derby und der kurze Frieden von Rom",
       "uri": "https://www.sportschau.de/fussball/serie-a/der-friede-von-rom-haelt-bis-sonntag,stadtderby-lazio-rom-100.html",
       "text": "Das ohnehin brisante römische Stadtderby zwischen Lazio und der AS Rom ist diesmal wegen der Tabellensituation besonders prekär. Sogar der Papst versucht im Vorfeld, die Wogen zu glätten.",
@@ -399,13 +427,6 @@
       "text": "Vernetzte Quantencomputer könnten die Kryptografie hinter Bitcoin in 21 Sekunden knacken, so ein Forschungsmanuskript. Doch die nötige Hardware gibt es nicht.",
       "date": "2026-12-11T14:39:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
-      "uri": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
-      "text": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
-      "date": "Fri, 11 Dec 2026 14:26:21 +0100",
-      "category": "Sport"
     },
     {
       "title": "Verletzungen beim BVB - Manes Chance birgt ein Risiko",
@@ -455,6 +476,13 @@
       "text": "Das Platzen einer Finanzierung für ein US-Rechenzentrum weckt an den Börsen weltweit Ängste: Ist die KI-Blase noch bezahlbar? Platzhirsch Nvidia, das Gesicht des KI-Booms, muss kräftig Federn lassen. Von Robert Minde.",
       "date": "Fri, 11 Dec 2026 13:12:34 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
+      "uri": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
+      "text": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
+      "date": "Fri, 11 Dec 2026 13:08:02 +0100",
+      "category": "Sport"
     },
     {
       "title": "iDroid: Entwickler bringt iOS 27 als App auf Android",
@@ -576,13 +604,6 @@
       "category": "Technik"
     },
     {
-      "title": "Klopp-Rückkehr - Deutschland spielt gegen Belgien in Dortmund",
-      "uri": "https://www.sportschau.de/fussball/nationalmannschaft/klopp-rueckkehr-deutschland-spielt-gegen-belgien-in-dortmund,austragungsort-dortmund-deutschland-belgien-100.html",
-      "text": "Jürgen Klopp kehrt an seine alte Wirkungsstätte zurück: Die deutsche Nationalmannschaft bestreitet ihr Viertelfinal-Rückspiel in der Nations League gegen Belgien in Dortmund.",
-      "date": "Fri, 11 Dec 2026 10:38:43 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Forscher entwickeln Algorithmen für den vollautonomen Anlegevorgang von Booten",
       "uri": "https://www.heise.de/news/Forscher-entwickeln-Algorithmen-fuer-den-vollautonomen-Anlegevorgang-von-Booten-11557218.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Boote sollen vollautonom anlegen, ohne dass ein Steuermann eingreifen muss. Das klappt mit KI-Algorithmen.",
@@ -595,13 +616,6 @@
       "text": "Activision legt die „GTA“-Parodie der Simpsons neu auf. Im Ankündigungstrailer verspotten Homer & Co. ausgerechnet den Retrotrend der Spieleindustrie.",
       "date": "2026-12-11T10:19:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Golla versus MT Melsungen - Gerichtstermin erst nach der WM",
-      "uri": "https://www.sportschau.de/regional/hr/hr-johannes-golla-versus-mt-melsungen-gerichtstermin-steht-fest-100.html",
-      "text": "Johannes Golla möchte im Rechtsstreit mit der MT Melsungen am liebsten schon vor der WM Klarheit. Dazu wird es aber wohl nicht kommen, hat der hr-sport erfahren.",
-      "date": "Fri, 11 Dec 2026 10:05:51 +0100",
-      "category": "Sport"
     },
     {
       "title": "heise-Angebot: Jetzt in der Make 7/26: Wallboxen unter der Haube",
@@ -658,13 +672,6 @@
       "text": "EU-Kommissionspräsidentin von der Leyen will nach eigener Aussage mehr Zeit mit ihren Kindern und Enkeln verbringen. Für eine dritte Amtszeit stehe sie nicht zur Verfügung, sagte sie. Dann wäre 2029 Schluss.",
       "date": "Thu, 10 Dec 2026 21:43:01 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Nach Sindarovs Krönung: Carlsen wird bei Schach-WM kaum noch vermisst",
-      "uri": "https://www.sportschau.de/schach/nach-sindarovs-kroenung-carlsen-wird-kaum-noch-vermisst,sieben-lehren-aus-der-schach-wm-100.html",
-      "text": "Javokhir Sindarov ist neuer Schach-Weltmeister. Der Usbeke hat eine spektakuläre WM verdient gewonnen – und gezeigt, dass der Schachsport auch ohne Magnus Carlsen begeistern kann.",
-      "date": "Thu, 10 Dec 2026 21:20:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "Klingbeil will offenbar Bovenschulte als möglichen Nachfolger",
@@ -756,13 +763,6 @@
       "text": "Wegen einer mutmaßlichen Falschaussage zur gescheiterten Pkw-Maut droht Ex-Verkehrsminister Scheuer eine Geldstrafe von 54.000 Euro. Die Staatsanwaltschaft ist überzeugt, dass er vor dem Untersuchungsausschuss gelogen hat.",
       "date": "Thu, 10 Dec 2026 14:48:29 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Livestream - Handball-EM der Frauen: Niederlande gegen Frankreich",
-      "uri": "https://www.sportschau.de/handball/frauen-em/niederlande-gegen-frankreich,livestream-handball-em-niederlande-frankreich-100.html",
-      "text": "In der Hauptrunde der Handball-EM der Frauen trifft die Niederlande auf Frankreich. Das Spiel im Sportschau-Livestream.",
-      "date": "Thu, 10 Dec 2026 14:28:57 +0100",
-      "category": "Sport"
     },
     {
       "title": "Mission im Weltall: Merkur-Sonde BepiColombo erfolgreich getrennt",
@@ -1129,13 +1129,6 @@
       "category": "Welt"
     },
     {
-      "title": "Alles zum Tor des Monats November",
-      "uri": "https://www.sportschau.de/tor-des-monats/abstimmung",
-      "text": "Die Wahl zum Tor des Monats November 2026: Wie immer stehen fünf tolle Treffer zur Auswahl. Hier geht's zu allen Videos und zur Abstimmung.",
-      "date": "Fri, 04 Dec 2026 18:00:22 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQXZZZFdLQXdEem50Q1lrZVJOc0xJajA2eU5lMEpzZUZYanpmMEJRbFJqTDBnbkVUb2hKUXlUTEU5YVhJNTBtamdyZU5UZVN0cUFQdWpqdmw2eDBWbXBEdjctdG9YaFpRT2dOYWRTdk5qNUU2eDBycWx2U1gybWlqN00td2JQQkM2N1VUNk5BQkVDbmdJazllRmNvYThHbWdaYndjWkJ1Vm5lLUlGRTloQXZmcURfQkdSeGFua3c4WWNKaW1JRXZ6aWVZSHI5a1ZBYTJfaWhCcVBRZ9IB9gFBVV95cUxPTDFOa3dGcVBHUE5Jamd5WGpkaEhuemJza1RWYlB2RUxfdmgzcVdYNU9xaFNUaWxnTkRYMUxzYXdlUXR4bzhyRkFXWi1LejNuYllweURlUE5BSnBDcmdScDVYcFVteHFiZ3lJeXFUOUF1RjZqUlVkM2dFTlF2T3llR0RybWRqOWozWWV2S0hfZXdlSFRDZWd0eTdaVWF4bnZTaHQtX182YUlJS2ZtSV8yeW5SR1BYWlFPX2JDSTdoRXZxTnYxb0tscFNheEsxRi1XTWdCUk9OUk45aW8xdGREdnVwTXo4TkhVb3JyMFRpMW8ybEtLcVE?oc=5",
       "text": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung  RGA",
@@ -1246,6 +1239,13 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Livestream - Bundesliga-Highlights: Die Sportschau am Freitag mit dem HSV gegen Schalke",
+      "uri": "https://www.sportschau.de/fussball/die-sportschau-am-freitag-mit-hsv-gegen-schalke,livestream-sportschau-am-freitag-184.html",
+      "text": "Im Freitagsspiel des 13. Spieltags trifft der Hamburger SV auf den FC Schalke 04. Die Highlights in der Sportschau. Dazu: die 2. Bundesliga.",
+      "date": "Thu, 19 Nov 2026 14:03:55 +0100",
+      "category": "Sport"
     },
     {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
