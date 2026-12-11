@@ -1,15 +1,22 @@
 {
-  "updated": "2026-12-10T22:58:31.998238+00:00",
+  "updated": "2026-12-11T00:26:49.581520+00:00",
   "articles": [
     {
       "title": "Israel: Eisenkot löst Netanjahu als Regierungschef ab",
       "uri": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html",
-      "text": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef und bisherige Oppositionsführer löst damit Benjamin Netanjahu als Ministerpräsident ab.",
-      "date": "Thu, 10 Dec 2026 23:53:15 +0100",
+      "text": "Gadi Eisenkot hat die Vertrauensabstimmung im israelischen Parlament mit 58 zu 50 Stimmen gewonnen. Der frühere Generalstabschef und bisherige Oppositionsführer löst damit Benjamin Netanjahu als Premierminister ab.",
+      "date": "Fri, 11 Dec 2026 01:12:56 +0100",
       "category": "Allgemein"
     },
     {
-      "title": "HTC stellt Unterstützung für Android-Entwickler ein",
+      "title": "Handball-EM: DHB-Frauen starten gegen Polen in die Hauptrunde",
+      "uri": "https://www.sportschau.de/handball/nationalmannschaft/klassenfahrt-mit-strahlkraft-dhb-team-tanzen-in-die-hauptrunde,vorbericht-gerpol-dhb-frauen-100.html",
+      "text": "Das DHB-Team tanzte bisher auf und neben dem Spielfeld durchs Turnier. Gegen Polen könnte aus Tanzsport aber eher Kampfsport werden.",
+      "date": "Thu, 10 Dec 2026 23:55:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "HTC schließt Developer-Portal, beendet Bootlader-Entsperrung",
       "uri": "https://www.heise.de/news/HTC-stellt-Unterstuetzung-fuer-Android-Entwickler-ein-11556952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "HTC sperrt sein Developer-Portal HTCdev zu. Wer Software downloaden oder Bootloader entsperren möchte, spute sich!",
       "date": "2026-12-10T23:43:00+01:00",
@@ -90,13 +97,6 @@
       "uri": "https://www.sportschau.de/regional/swr/swr-dreierpack-asllani-hoffenheim-ueberrollt-den-rsc-anderlecht-100.html",
       "text": "Mit einem furiosen Auftritt sicherte sich die TSG Hoffenheim drei Punkte beim RSC Anderlecht. Besonders Fisnik Asllani und Adam Hlozek waren von den Belgiern nicht zu halten.",
       "date": "Thu, 10 Dec 2026 20:36:38 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Highlights Handball-EM: Dänemark gegen Rumänien",
-      "uri": "https://www.sportschau.de/handball/frauen-em/daenemark-gegen-rumaenien-die-highlights,video-zusammenfassung-daenemark-rumaenien-100.html",
-      "text": "Bei der Handball-EM 2026 treffen Dänemark und Rumänien aufeinander. Die Highlights der Partie im Video.",
-      "date": "Thu, 10 Dec 2026 20:16:44 +0100",
       "category": "Sport"
     },
     {
@@ -877,13 +877,6 @@
       "category": "Welt"
     },
     {
-      "title": "IG Metall ruft Beschäftigte von Senseca zum Warnstreik auf - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUnNOSi1nX3BYV0FqZ1c1UGItMDJuMU1qdWFCRTdTZ1VzUVZVTnFZQXpBdmc2ZmppbmU0dUsyQkRwRHE3cXp6cjBiWHBNT0EyU1FqZjlFNEJxYUNvZ2RMQlRFWnVzYk9YamZ1dUpVYTFlci13OTBSaHhTRkU3bHpGQjd2NFdNYWhFeVlTZXRQZTlsWk1TVnRtelFTdXNDNnFq?oc=5",
-      "text": "IG Metall ruft Beschäftigte von Senseca zum Warnstreik auf  Radio RSG",
-      "date": "Tue, 08 Dec 2026 14:48:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Schwertransport von Radevormwald nach Halver: Transport der Rotorblätter hat begonnen - RP Online",
       "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM3RRQUd2enptNzNrNWJFeVFOWEZ4Zms0RzFqRzRwdUc5dUh0Nk1LbWxza3JjYkw4dWVjNUJYS2JMS3NnTXpUQWZqYy16Z0dSN244STFRMzJ3NVN3cWxlUkhpT0FNUHEyamRIZ2FDQi1NaW9ndXc2NHJuRUhVRkZwbzlaVlR2NUZmY0JFLVdZNlJ2aG9hMnZxempiVlFQcXh2R0VwOHY0enZrbnNJNHlkeVdNOFJJcEF3STl0ZA?oc=5",
       "text": "Schwertransport von Radevormwald nach Halver: Transport der Rotorblätter hat begonnen  RP Online",
@@ -1197,6 +1190,13 @@
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "date": "Wed, 25 Nov 2026 15:05:33 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Remscheid: Bewohner verhindern größere Brandausbreitung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnBPWE5DaHpMRXdUbVJZdWtnbDVwWDZNNmwySnBVWERHb1pQMWM1UVV3bWthVUM3cFhHcF90MkYzX1RfYWtYdGozMUh5TmJMbTdPY2pORXgzNVdpU0NRYU1jZ25JLXdHay1EMWJEMjFwQzZCV0VVTk5VY2ktNEdtTC1Ld25la1p1RWh3YXo0UzZCU2tpTEJkaTJLbmU?oc=5",
+      "text": "Remscheid: Bewohner verhindern größere Brandausbreitung  Radio RSG",
+      "date": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
