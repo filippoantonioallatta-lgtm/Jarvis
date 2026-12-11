@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-11T02:32:37.192222+00:00",
+  "updated": "2026-12-11T04:22:29.440597+00:00",
   "articles": [
+    {
+      "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-unternehmen-aufrechterhaltung-produktion-100.html",
+      "text": "Luftangriffe, Ausfall von Zulieferern, zerstörte Transportwege: Unternehmen in der Ukraine mussten sich mit ganz neuen Strategien an die Produktion unter Beschuss einstellen. Dazu zählt auch engere Kooperation untereinander. Von Florian Kellermann.",
+      "date": "Fri, 11 Dec 2026 05:15:57 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Neue Regierung Eisenkot: Israel zwischen \"Heilung\" und Kampfansage",
+      "uri": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html",
+      "text": "Der Machtwechsel in Israel ist historisch - und beginnt mit Tumulten im Parlament. Premier Eisenkot verspricht einen politischen Neuanfang, während Netanjahu sich mit der Oppositionsrolle nicht abfinden will. Von Bettina Meier.",
+      "date": "Fri, 11 Dec 2026 05:15:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
+      "text": "Der Bundestag stimmt heute über das Pflegeneuordnungsgesetz ab. Es soll ab 2027 die Beiträge der Pflegeversicherung stabilisieren und das erwartete Milliardendefizit ausgleichen. Was bedeutet das für Betroffene?",
+      "date": "Fri, 11 Dec 2026 05:15:21 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Putin bietet USA Rechenzentren in Kohlebergwerken der russischen Arktis an",
+      "uri": "https://www.heise.de/news/Putin-bietet-USA-Rechenzentren-in-Kohlebergwerken-der-russischen-Arktis-an-11556976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rechenzentren wären in Russlands Norden und unter der Erde günstiger zu betreiben, auch Strom sei dort billig. Zudem wären sie außer Reichweite von Drohnen.",
+      "date": "2026-12-11T05:04:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "\"American Pie\"-Sänger Don McLean mit 81 Jahren gestorben",
+      "uri": "https://www.tagesschau.de/kultur/tod-don-mclean-100.html",
+      "text": "Der für sein Lied \"American Pie\" bekannte Musiker Don McLean ist im Alter von 81 Jahre in Kalifornien gestorben. Er gehörte zu den berühmtesten US-Singer-Songwritern der 1970er-Jahre und wurde von Stars wie Elvis Presley und Madonna interpretiert.",
+      "date": "Fri, 11 Dec 2026 04:00:26 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
@@ -324,16 +359,16 @@
       "category": "Technik"
     },
     {
-      "title": "Geld zurück für 1&1-Internetkunden? Sammelklage startet",
-      "uri": "https://www.heise.de/news/Geld-zurueck-fuer-1-1-Internetkunden-Sammelklage-startet-11556349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "1&1 erhöhte bei laufenden Internetverträgen 2023 und 2026 die Preise – nach Ansicht von Verbraucherschützern unzulässig. Der vzbv reicht Sammelklage ein.",
+      "title": "Xpanceo: Kontaktlinse mit Glukosemessung und Display",
+      "uri": "https://www.heise.de/news/Xpanceo-Kontaktlinse-mit-Glukosemessung-und-Display-11556307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Auf der Gitex Dubai zeigt Xpanceo sein Konzept einer smarten Kontaktlinse, die auch den Blutzuckerspiegel messen können soll. Ein Prototyp ist in Arbeit.",
       "date": "2026-12-10T15:53:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Xpanceo: Kontaktlinse mit Glukosemessung und Display",
-      "uri": "https://www.heise.de/news/Xpanceo-Kontaktlinse-mit-Glukosemessung-und-Display-11556307.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Auf der Gitex Dubai zeigt Xpanceo sein Konzept einer smarten Kontaktlinse, die auch den Blutzuckerspiegel messen können soll. Ein Prototyp ist in Arbeit.",
+      "title": "Geld zurück für 1&1-Internetkunden? Sammelklage startet",
+      "uri": "https://www.heise.de/news/Geld-zurueck-fuer-1-1-Internetkunden-Sammelklage-startet-11556349.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "1&1 erhöhte bei laufenden Internetverträgen 2023 und 2026 die Preise – nach Ansicht von Verbraucherschützern unzulässig. Der vzbv reicht Sammelklage ein.",
       "date": "2026-12-10T15:53:00+01:00",
       "category": "Technik"
     },
@@ -485,13 +520,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Ab 2027: Deutsche Bahn testet Satelliteninternet per Starlink in ICE-Zügen",
-      "uri": "https://www.heise.de/news/Ab-2027-Deutsche-Bahn-testet-Satelliteninternet-per-Starlink-in-ICE-Zuegen-11556096.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Deutsche Bahn will besseres Internet in ihren Fernzügen anbieten. Ab 2027 testet der Konzern dafür Satelliteninternet ergänzend zum Mobilfunk.",
-      "date": "2026-12-10T13:43:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Schneller Wohnungen planen: Bundestag beschließt neues Baurecht",
       "uri": "https://www.tagesschau.de/inland/bauen-soll-schneller-gehen-100.html",
       "text": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen. Umweltschützer haben Einwände - und auch die Opposition ist unzufrieden.",
@@ -541,32 +569,18 @@
       "category": "Allgemein"
     },
     {
-      "title": "Familiengerichte - Teure psychologische Gutachten mit weitreichenden Folgen",
-      "uri": "https://www.tagesschau.de/investigativ/mdr/familiengerichte-psychologische-gutachten-100.html",
-      "text": "Psychologische Gutachten können das Leben von Familien maßgeblich beeinflussen. Eine Recherche von HR und MDR zeigt, dass die Justizausgaben für Gutachten in Kindschaftssachen deutlich gestiegen sind - und warum das ein Problem sein könnte.",
-      "date": "Thu, 10 Dec 2026 11:50:02 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Offenbar Attentatsversuch auf Kolumbiens Präsident",
       "uri": "https://www.tagesschau.de/ausland/amerika/kolumbien-drohnenangriff-100.html",
       "text": "In Kolumbien ist bei einem Besuch des Präsidenten eine Drohne explodiert, eine Frau soll dabei getötet worden sein. Präsident de la Espriella spricht von einem versuchten Attentat auf ihn. Verantwortlich seien ehemalige FARC-Rebellen.",
       "date": "Thu, 10 Dec 2026 11:44:22 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Mohring will auch als Teil der AfD-Regierung in CDU bleiben",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-102.html",
       "text": "Der ehemalige Thüringer CDU-Landeschef Mohring wird im Nachbarland Staatssekretär unter dem neuen AfD-Ministerpräsidenten. Die CDU will ihn deshalb ausschließen - Mohring aber will CDU-Mitglied bleiben.",
       "date": "Thu, 10 Dec 2026 11:33:00 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Nobelpreise in Stockholm: \"Das erlebt man nur einmal im Leben\"",
-      "uri": "https://www.tagesschau.de/ausland/europa/stockholm-nobelpreise-verleihung-100.html",
-      "text": "Heute werden in Oslo und Stockholm die Nobelpreise verliehen. Zusammen mit einem US-Amerikaner erhalten in diesem Jahr mit Georg Nagel und Peter Hegemann gleich zwei Deutsche die begehrteste Auszeichnung der Welt. Von Jana Sinram.",
-      "date": "Thu, 10 Dec 2026 11:23:01 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Verbraucherpreise: Teure Eier, günstige Butter",
@@ -854,13 +868,6 @@
       "text": "Wassermangel gehört zum Alltag in Pakistans Metropole Karatschi. Klimawandel, Überbevölkerung und marode Leitungen sind eine verheerende Kombination. Und auch der Nachbar Indien spielt eine Rolle. Von M. Spieker und L. Bodewein.",
       "date": "Wed, 09 Dec 2026 06:51:00 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Zahl der Anträge auf Kriegsdienstverweigerung steigt",
-      "uri": "https://www.tagesschau.de/inland/gesellschaft/kriegsdienstverweigerer-130.html",
-      "text": "Die Zahl der Kriegsdienstverweigerer in Deutschland steigt weiter steil an. Von Anfang Januar bis Ende November gingen bereits über 18.000 Anträge auf Kriegsdienstverweigerung beim zuständigen Amt ein.",
-      "date": "Wed, 09 Dec 2026 05:26:13 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "So läuft der Wintersport ab Freitag in der Sportschau",
@@ -1157,6 +1164,13 @@
       "category": "Sport"
     },
     {
+      "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlIZnNJMVM2SmowMDlsSzZsRXlXaXlQTXFOb21MUnR4aVhzSGo3a2dXbzhqdUV6N2NOODZnckFRNk5qMmRfMEQxVUNFNDNmT3dUTVV6ejZ6WXF1RVZRbmhaTklpWE4tS0RUR3VYNkZKakQxSXJOUTdKampLcWlUOWRRaTRJSVVUTElacEcyVUtzTEE?oc=5",
+      "text": "Verkaufsoffene Sonntage in Remscheid und Solingen  Radio RSG",
+      "date": "Thu, 26 Nov 2026 11:12:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Durchsuchungen in Remscheid wegen Anschlagsplan - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkVrTWVUSG5WQ2xqbjBWazhzMk9oN1JaS01WclotQUxfMUlfa1EyNTR1TGRzQkVrSF9fNHlWcGI4MWlGMGc3aWVsN1ZCOGc3cmxTUm50S3NfZUw1WDJpbTdfUHMxSS0tZ3c2RkppM0lLNnVLMllwZC1Jb2RabUVDM0U5X3lWYjY4WDRkb0hqbE0?oc=5",
       "text": "Durchsuchungen in Remscheid wegen Anschlagsplan  Radio RSG",
@@ -1230,13 +1244,6 @@
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
       "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
       "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
-      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUmxMU0UwLTdyMGRhXzZRVWVBTjZDdFp6MjBtZlZ3QTZOZkRmaElQRUQzY0lkWlVDUDNnb3pDSzhoUDhkN0pBUEo3cThiOVNKXy1lWXNrb1VYX0xVRGR6OFo4bVFQSFktOTJKVzZnbnowcjg1eldNbHlsaFd3eTBiX3lyc0VOMUVEUEMtNEtRLU5wWDdWMlFBdlJzX1NhazQ?oc=5",
-      "text": "Technische Betriebe | Neue Spielgeräte auf vier Spielplätzen  Stadt Remscheid",
       "date": "Thu, 19 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
