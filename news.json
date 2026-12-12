@@ -1,32 +1,46 @@
 {
-  "updated": "2026-12-12T20:03:53.700714+00:00",
+  "updated": "2026-12-12T21:29:29.956876+00:00",
   "articles": [
     {
-      "title": "Jetzt live - Dynamo legt nach, Cottbus' Anschluss zählt nicht",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195223/dynamo-dresden_energie-cottbus/liveticker",
-      "text": "In der 2. Liga kommt es am Samstagabend zum brisanten Aufeinandertreffen der Ost-Klubs Dynamo Dresden und Energie Cottbus.",
-      "date": "Sat, 12 Dec 2026 21:02:56 +0100",
+      "title": "2. Liga: Dresden schlägt Cottbus dank stürmischem Start",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/stuermischer-start-beschert-dresden-sieg-gegen-cottbus,spielbericht-dresden-cottbus-100.html",
+      "text": "In einer wilden Anfangsphase schießt Dynamo Dresden im Zweitliga-Duell mit Energie Cottbus die entscheidenden Tore zum Heimsieg.",
+      "date": "Sat, 12 Dec 2026 22:23:55 +0100",
       "category": "Sport"
     },
     {
-      "title": "City und Chelsea mit furiosem Unentschieden",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153592/manchester-city_chelsea-fc/liveticker",
-      "text": "Manchester City und der FC Chelsea haben in der Premier League unentschieden gespielt.",
-      "date": "Sat, 12 Dec 2026 20:54:57 +0100",
+      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+      "text": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben meist friedlich.",
+      "date": "Sat, 12 Dec 2026 21:35:34 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Premier League: Sechs Tore - Chelsea punktet bei City",
+      "uri": "https://www.sportschau.de/fussball/premier-league/sechs-tore-und-irre-wendungen-chelsea-punktet-bei-city,manchester-city-chelsea-fc-100.html",
+      "text": "Manchester City drehte das Spiel, dann lag der FC Chelsea wieder vorne - am Ende trennten sich die beiden Spitzenteams in der Premier League ohne Sieger.",
+      "date": "Sat, 12 Dec 2026 21:27:54 +0100",
       "category": "Sport"
     },
     {
-      "title": "Ski Alpin: Aicher zeigt Reaktion - große Sorgen um Mollin",
+      "title": "Barca spielt mit Schusslicht Malaga Katz und Maus",
+      "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/barca-spielt-mit-schusslicht-malaga-katz-und-maus,spielbericht-malaga-barcelona-100.html",
+      "text": "Auch ohne Lamine Yamal dominiert der FC Barcelona in La Liga beim noch sieglosen FC Malaga und fährt den zehnten Pflichtspiel-Sieg in Folge ein.",
+      "date": "Sat, 12 Dec 2026 21:19:42 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Langläuferin Carl scheitert nach starkem Prolog früh",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sat, 12 Dec 2026 21:05:34 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ski Alpin: Aicher zeigt Reaktion - Mollin stürzt schwer",
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/aicher-zeigt-reaktion-grosse-sorgen-um-mollin,ski-alpin-abfahrt-frauen-114.html",
       "text": "Emma Aicher hat bei der zweiten Abfahrt in Beaver Creek eine gute Reaktion gezeigt. Die Leistung der Deutschen rückte angesichts des schweren Sturzes von Allison Mollin aber in den Hintergrund.",
       "date": "Sat, 12 Dec 2026 20:47:15 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Barcelona fertigt Malaga ab",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188257/malaga-cf_fc-barcelona/liveticker",
-      "text": "Der FC Barcelona hat gegen Schlusslicht Malaga deutlich gewonnen.",
-      "date": "Sat, 12 Dec 2026 20:47:08 +0100",
       "category": "Sport"
     },
     {
@@ -42,20 +56,6 @@
       "text": "Apokalyptische Bilder in Serbien: Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es mehrere Todesopfer gegeben. Mehr als 1.700 Menschen wurden verletzt. Der Verteidigungsminister schließt Sabotage nicht aus.",
       "date": "Sat, 12 Dec 2026 20:18:57 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
-      "uri": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
-      "text": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben bislang friedlich.",
-      "date": "Sat, 12 Dec 2026 20:17:42 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Langläuferin Carl scheitert nach starkem Prolog früh",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sat, 12 Dec 2026 20:15:49 +0100",
-      "category": "Sport"
     },
     {
       "title": "Top 10: Die beste Heißluftfritteuse ab 50 € im Test – Cosori Airfryer vor Ninja",
@@ -373,16 +373,16 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
@@ -492,9 +492,9 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "So läuft der Wintersport ab Samstag in der Sportschau",
+      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
       "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Hier gibt es den Überblick über alle Events.",
+      "text": "Biathlon, Skispringen, Ski alpin - auch am Sonntag gibt's reichlich Wintersport im Sportschau-Programm. Hier gibt es den Überblick über alle Events.",
       "date": "Fri, 11 Dec 2026 20:09:04 +0100",
       "category": "Sport"
     },
@@ -541,16 +541,16 @@
       "category": "Deutschland"
     },
     {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
@@ -1178,13 +1178,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
       "uri": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
@@ -1304,13 +1297,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Einschränkungen Busauskunft - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWZFMDBLVzVHSGV2c08yRWVyUmlNZUtiT25od1lRcV9zeEtETDFPdmswRzEzcG1DUHI1RXBENjJkREl5T2x3YUhNeUtWdDNlUnZ2RVJldkVWOVdBaXBLUUJETmxOQUxhYzRWTWhPZVd6RnVQcERjUDNrQTMwUWVmcEpYT0Y?oc=5",
-      "text": "Remscheid: Einschränkungen Busauskunft  Radio RSG",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
       "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
       "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
@@ -1353,10 +1339,10 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkVoUFdjTWdpT1JHQ1kzNjdLV1RlVUlOd0NMZ3kwNDV4X3psV2Q5NEg1YTJ4YUhHbGF5Q1djNFZBVEg5Ny1VZW1QZ2lnOU1ic0RxOUdwWEg5RXBXM2sxd3BGNGctcVR3N2p4cG85ODY1MUJGVnlHNDF5Q3RZR2Y1ZlVLLXBMX2F6YWc?oc=5",
-      "text": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen  WDR",
-      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "title": "FC Internationale Remscheid (Hobby-Freizeitsport) - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1pkQVFPbDRESmpXam41Y0FjVUllM2o5QzZHLVVHOVpRSUlUM1ozQjNGSXdnWl9xZWZMNG0xVVY5VEh4MUd0azJEeERLU0ZMb0p3LTlKMjd5X2EtamMyTENLNkFYc21OWjA5c1hlRUJZU1duZFB1ZVlUTkZTQlh0andGQzdNVmMtYlRzczBFV2haYV9jOVNsaTRsbFBleERDdXlDdEpGek1sT3BZZEd2MndUX001SmxuRjhZVHNfaDc0QTFoeWJsTlZYMjJzVW5WSjZGaUpRbmoxMXNJVl9tdTczeExNV3h4ZXQ2NS13?oc=5",
+      "text": "FC Internationale Remscheid (Hobby-Freizeitsport)  Fussball.de",
+      "date": "Wed, 23 Sep 2026 02:37:38 GMT",
       "category": "Remscheid"
     },
     {
@@ -1385,6 +1371,20 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW9SMXM5YW1IY2FzUmxpTTlRSkY4MlUtWXBSZ0cxOVU4MkN0SjlRX0IzZmN0UW5oWVVNWWlURGVFcEc3VllpdnE3M18xRm5DV1Bpb0ROTnVqSUxCQmxheG5UMTd3Ti1YVXBYbFhzX05IaVViX3RmNU5RVTBCNnNqYkFaN0x6UmpTY3M4RnVQSThRdVnSAZIBQVVfeXFMTUgyYkk1a0NhNUw2VUplTlJZcnVoXzA3MUdoTFBBYktWdlBqOFdYTWlrcHFERmxFeUtueEphQXNOX3dEdWlBV21tY0lISFBBdVdTQXlvWElHSnpMVUhtbkwzQm9SdkRfWjA1U05TdThVV1NaV0Q0NkVjODdGTGsteWNzbTJVb2tSbXR6QkhId0pLaGc?oc=5",
+      "text": "Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "FC Remscheid 2 zg. (Herren) - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS1Fqcm14UnduN09zU1poSVNVN0RKUUZuT1NEQU4xaTh6TzUtRmJRckFFak9LTk1MZmdKc0RQRVNWYS1nZnQzRi01Z0x4Yl9YWFdqaHRYY3JaUHcyLTdqa0o1bFNfdkJiNHRKS2NSczRidXhpVTlVdURDRFFFTWFoMUlPSnpNMjJ4bUVUQlpVMHZDd2VEUEplUzlENmlXS0ptbm9ubU9YMGZxcGxhVWd2N3ZadVZ0c0VYRE9GWllpbFNMUEw4YzBwZA?oc=5",
+      "text": "FC Remscheid 2 zg. (Herren)  Fussball.de",
+      "date": "Sun, 16 Aug 2026 13:25:42 GMT",
       "category": "Remscheid"
     },
     {
