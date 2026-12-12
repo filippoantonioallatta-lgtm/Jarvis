@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T09:44:33.464235+00:00",
+  "updated": "2026-12-12T10:48:44.595696+00:00",
   "articles": [
     {
       "title": "Live hören: Borussia Mönchengladbach gegen Eintracht Frankfurt - Bundesliga",
@@ -44,11 +44,60 @@
       "category": "Sport"
     },
     {
-      "title": "Kombination: Schmid und Geiger mit Podestchancen",
+      "title": "Trotz Fehler - Deutsches Traumpaar Hase/Volodin gewinnt Gold",
+      "uri": "https://www.sportschau.de/wintersport/eiskunstlauf/trotz-fehler-deutsches-traumpaar-hase-volodin-gewinnt-gold,eiskunstlauf-chongqing-102.html",
+      "text": "Das deutsche Eislauf-Paar Minerva Hase und Nikita Volodin hat den nächsten großen Titel eingetütet. Zum ersten Mal gewinnen die Berliner das Grand-Prix-Finale.",
+      "date": "Sat, 12 Dec 2026 11:45:41 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
+      "uri": "https://www.tagesschau.de/ausland/ozeanien/australien-cyberattacken-staatliche-einrichtungen-unternehmen-100.html",
+      "text": "Hacker haben in Australien Ministerien, eine Bank, die staatliche Post und diverse Firmen attackiert und wohl Millionen Datensätze erbeutet. Viele Menschen sind verunsichert. Wer steckt dahinter? Von Christoph Kober.",
+      "date": "Sat, 12 Dec 2026 11:32:55 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Katalanischer Separatistenführer Puigdemont zurück in Spanien",
+      "uri": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html",
+      "text": "Der katalanische Separatistenführer Puigdemont ist zurück in Spanien. Nach Jahren im Exil in Belgien kehrte er nach Barcelona zurück. Dort wurde er von seinen Anhängern empfangen.",
+      "date": "Sat, 12 Dec 2026 11:31:56 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Gratz im Riesenslalom zur Halbzeit auf Podestkurs",
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sat, 12 Dec 2026 10:40:57 +0100",
+      "date": "Sat, 12 Dec 2026 11:22:48 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
+      "uri": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
+      "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
+      "date": "Sat, 12 Dec 2026 11:21:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad",
+      "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
+      "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere Hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar.",
+      "date": "Sat, 12 Dec 2026 11:13:30 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Schalke lebt, glaubt und trifft wieder",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-schalke-lebt-glaubt-und-trifft-wieder-100.html",
+      "text": "Schalke löst mit dem Sieg in Hamburg viele lästige Probleme. Nun spitzt sich alles zu auf das letzte Spiel des Jahres.",
+      "date": "Sat, 12 Dec 2026 11:12:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
+      "uri": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "OpenAIs neues Spitzenmodell soll bei Terminal-Bench vorn liegen und pro Aufgabe deutlich weniger kosten. Externe Zahlen relativieren den Kostenvorteil.",
+      "date": "2026-12-12T10:42:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Asteroid Institute findet rund 6200 Asteroiden-Kandidaten in Rubin-Daten",
@@ -72,13 +121,6 @@
       "category": "Sport"
     },
     {
-      "title": "Tote und Hunderte Verletzte bei Explosion Sprengstofffabrik nahe Belgrad",
-      "uri": "https://www.tagesschau.de/ausland/europa/eilmeldung-serbien-explosion-ruestungsfabrik-tote-hunderte-verletzte-100.html",
-      "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere Hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar.",
-      "date": "Sat, 12 Dec 2026 10:13:28 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Ungeplantes Windows-Update und Update-Probleme",
       "uri": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.",
@@ -100,16 +142,16 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
@@ -217,13 +259,6 @@
       "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
       "date": "Fri, 11 Dec 2026 22:31:20 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Werder-Profi Deman fällt bis Jahresende aus",
-      "uri": "https://www.sportschau.de/regional/rb/rb-werder-profi-deman-faellt-bis-jahresende-aus-100.html",
-      "text": "Erst kamen die Schmerzen im Fuß, dann noch ein Infekt: Olivier Deman ist schon seit Tagen nicht fit. Vor dem Leverkusen-Spiel fällt Werder nun eine Entscheidung.",
-      "date": "Fri, 11 Dec 2026 22:03:39 +0100",
-      "category": "Sport"
     },
     {
       "title": "Jetzt live - Riesenslalom der Männer in Val d'Isere",
@@ -524,7 +559,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html",
       "text": "Seit der Wahl Siegmunds zum ersten AfD-Ministerpräsidenten wird diskutiert, woher die zusätzlichen Stimmen kamen. Eine solche Debatte würde sich Landtagsvizepräsident Borchert von der CDU in Zukunft lieber sparen. Von R. Bongen und S. Friedrich.",
       "date": "Fri, 11 Dec 2026 14:21:06 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "heise+ | Googles Nano Banana 3 im Test: Bilder gezielt verändern",
@@ -553,13 +588,6 @@
       "text": "Das Samba-Entwicklerteam hat Updates für die quelloffene SMB-Software veröffentlicht. Admins sollten sie zügig anwenden.",
       "date": "2026-12-11T13:16:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Marktbericht: Ist der KI-Boom noch zu bezahlen?",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-nvidia-100.html",
-      "text": "Das Platzen einer Finanzierung für ein US-Rechenzentrum weckt an den Börsen weltweit Ängste: Ist die KI-Blase noch bezahlbar? Platzhirsch Nvidia, das Gesicht des KI-Booms, muss kräftig Federn lassen. Von Robert Minde.",
-      "date": "Fri, 11 Dec 2026 13:12:34 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
@@ -594,7 +622,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
       "text": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
       "date": "Fri, 11 Dec 2026 12:32:04 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Bundestag beschließt schwarz-rote Pflegereform",
@@ -623,13 +651,6 @@
       "text": "\"Anpassungskrise\" ist von der Gesellschaft für deutsche Sprache zum Wort des Jahres 2026 gekürt worden. Der Begriff stehe unter anderem für Sorgen und Ängste der Menschen angesichts zahlreicher aktueller Krisen.",
       "date": "Fri, 11 Dec 2026 12:00:06 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "heise-Angebot: Jetzt schon buchen und sparen: Die heise security Tour 2027 – Wissen schützt!",
-      "uri": "https://www.heise.de/news/Jetzt-schon-buchen-und-sparen-Die-heise-security-Tour-2027-Wissen-schuetzt-11554921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Termine der heise security Tour 2027 stehen bereits fest – wer jetzt schon ein Präsenz-Ticket bucht, spart 100 Euro.",
-      "date": "2026-12-11T12:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Update Wirtschaft vom 11.12.2026",
@@ -1017,32 +1038,11 @@
       "category": "Welt"
     },
     {
-      "title": "Guterres-Nachfolge: Warum die Favoritin Nusseibeh so umstritten ist",
-      "uri": "https://www.tagesschau.de/ausland/un-nusseibeh-100.html",
-      "text": "Noch nie dauerte die Suche nach einem UN-Generalsekretär so lange: Zehn Probeabstimmungen gab es schon, ohne Ergebnis. Diese Woche könnte der Durchbruch kommen - doch die Favoritin aus den Emiraten ist umstritten. Von G. Ucar.",
-      "date": "Mon, 07 Dec 2026 13:21:18 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "Gipfel in Montevideo: Mercosur-Staaten ringen um gemeinsamen Takt",
-      "uri": "https://www.tagesschau.de/ausland/amerika/mercosur-gipfel-montevideo-100.html",
-      "text": "Staaten wie Argentinien und Uruguay setzen auf individuelle Handelsabkommen - Brasilien hingegen will gemeinsame Lösungen: Auf dem Mercosur-Gipfel zeigte sich ein Richtungsstreit innerhalb des Bündnisses. Von Kai Laufen.",
-      "date": "Mon, 07 Dec 2026 08:46:13 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHdkZWlRUExOVk52NlViMzZoazdvQk5zcGM1RXZneVhWMjJZb2MxdHRMTEd2T3dZYkVFM09ocm4wQ1BXVE9sLVdINVo0NmxyaWNETWVkS2dmdmpGd1ZUTU5TbEhHUUFYaHVIOEthMXB0OEUtaGZhVW80bE5wWXBKVTBCWGM?oc=5",
       "text": "IGR Herren siegen in der Verlängerung  Radio RSG",
       "date": "Mon, 07 Dec 2026 07:23:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Arkansas: Tornado verwüstet US-Kleinstadt",
-      "uri": "https://www.tagesschau.de/ausland/amerika/tornado-arkansas-100.html",
-      "text": "Zerstörte Häuser und zahlreiche Verletzte: Durch die US-Kleinstadt Siloam Springs im US-Bundesstaat Arkansas ist ein starker Tornado gezogen. In wenigen Sekunden sorgte der Sturm für massive Schäden.",
-      "date": "Mon, 07 Dec 2026 07:11:24 +0100",
-      "category": "Welt"
     },
     {
       "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
@@ -1143,14 +1143,7 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Viererbob in Innsbruck",
-      "uri": "https://www.sportschau.de/wintersport/bob/zweierbob-in-innsbruck,livestream-viererbob-112.html",
-      "text": "Der Bob-Weltcup macht Station in Innsbruck. Eik Galley kommentiert den Viererbob der Männer auf der traditionsreichen Strecke.",
-      "date": "Tue, 01 Dec 2026 12:23:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Eiskunstlauf in Chongqing",
+      "title": "Eiskunstlauf in Chongqing - Siegerehrung Paare",
       "uri": "https://www.sportschau.de/wintersport/eiskunstlauf-in-tokio,livestream-eiskunstlauf-126.html",
       "text": "Grand-Prix-Finale in Chongqing. Daniel Weiss kommentiert die Kür der Paare, die Kür der Frauen und ab 14 Uhr das Schaulaufen.",
       "date": "Tue, 01 Dec 2026 12:23:34 +0100",
