@@ -1,13 +1,6 @@
 {
-  "updated": "2026-12-12T10:48:44.595696+00:00",
+  "updated": "2026-12-12T12:25:14.700892+00:00",
   "articles": [
-    {
-      "title": "Live hören: Borussia Mönchengladbach gegen Eintracht Frankfurt - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/borussia-moenchengladbach-gegen-eintracht-frankfurt,audiostream-borussia-moenchengladbach-gegen-eintracht-frankfurt-106.html",
-      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 18:30 Uhr. Eintracht Frankfurt spielt in Mönchengladbach.",
-      "date": "Sat, 12 Dec 2026 18:15:00 +0100",
-      "category": "Sport"
-    },
     {
       "title": "Live hören: Borussia Dortmund gegen FC Augsburg - Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-gegen-fc-augsburg,audiostream-borussia-dortmund-gegen-fc-augsburg-108.html",
@@ -44,11 +37,116 @@
       "category": "Sport"
     },
     {
+      "title": "Jetzt live - Kiel überwindet Weinkauf, Hertha führt schon wieder",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4167/",
+      "text": "Geht Herthas Serie einfach immer weiter? Die Berliner führen früh gegen die abstiegsbedrohten Darmstädter. Braunschweig führt gegen den KSC, Kiel gegen Hannover.",
+      "date": "Sat, 12 Dec 2026 13:19:01 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
+      "text": "Es verändert sich gerade etwas in der Stimmung bei der CDU. Nach der Ministerpräsidentenwahl in Sachsen-Anhalt meinen viele, dass die Union mit Merz als Kanzler nicht mehr gut beraten ist. Von Kerstin Palzer.",
+      "date": "Sat, 12 Dec 2026 13:10:28 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Serbien: Tote und mehr als 1.000 Verletzte bei Explosionen in Sprengstofffabrik",
+      "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
+      "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehr als 1.000 Menschen wurden verletzt. Die Ortschaft wurde evakuiert. Der Verteidigungsminister schließt Sabotage nicht aus.",
+      "date": "Sat, 12 Dec 2026 13:01:59 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: Horizons by heise #27: Tickets für den Digitalkongress in Hannover sind online",
+      "uri": "https://www.heise.de/news/Horizons-by-heise-27-Tickets-fuer-den-Digitalkongress-in-Hannover-sind-online-11557674.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Am 14. September 2027 trifft sich die Digitalszene im Alten Rathaus Hannover. Der Vorverkauf für die Horizons by heise #27 hat begonnen.",
+      "date": "2026-12-12T13:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
+      "text": "Die Chefsuche in der SPD geht weiter. Auch eine Sitzung des SPD-Präsidium brachte keine komplette Lösung. Allerdings wurde Manuela Schwesig nominiert und soll nun einen Vorschlag machen.",
+      "date": "Sat, 12 Dec 2026 12:59:49 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "20 Volltreffer - Norwegerin Kirkeeide verhindert französische Party",
+      "uri": "https://www.sportschau.de/wintersport/biathlon/20-volltreffer-norwegerin-kirkeeide-verhindert-franzoesische-party,biathlon-le-grand-bornand-verfolgung-frauen-samstag-100.html",
+      "text": "Maren Kirkeeide strahlte mit dem Kaiserwetter im französischen Le Grand Bornand um die Wette. Die Norwegerin lief mit einer fehlerfreien Leistung am Schießstand zum Sieg. Die Deutschen waren chancenlos.",
+      "date": "Sat, 12 Dec 2026 12:50:52 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: Die Konferenz - 15. Spieltag | Fußball 2. Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/15-spieltag-die-konferenz,audiostream-15-spieltag-die-konferenz-134.html",
+      "text": "2. Bundesliga live - alle Spiele am 12.12.2026 um 13:00 Uhr in der Konferenz.",
+      "date": "Sat, 12 Dec 2026 12:40:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: Hertha BSC gegen SV Darmstadt 98 - 2. Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/hertha-bsc-gegen-sv-darmstadt-98,audiostream-hertha-bsc-gegen-sv-darmstadt-98-104.html",
+      "text": "15. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 13:00 Uhr. SV Darmstadt 98 spielt in Berlin.",
+      "date": "Sat, 12 Dec 2026 12:40:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: Holstein Kiel gegen Hannover 96 - 2. Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/holstein-kiel-gegen-hannover-96,audiostream-holstein-kiel-gegen-hannover-96-106.html",
+      "text": "15. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 13:00 Uhr. Hannover 96 spielt in Kiel.",
+      "date": "Sat, 12 Dec 2026 12:40:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: Eintracht Braunschweig gegen Karlsruher SC - 2. Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/eintracht-braunschweig-gegen-karlsruher-sc,audiostream-eintracht-braunschweig-gegen-karlsruher-sc-108.html",
+      "text": "15. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 13:00 Uhr. Karlsruher SC spielt in Braunschweig.",
+      "date": "Sat, 12 Dec 2026 12:40:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Brasilien führt Digitalsteuer für Big-Tech-Konzerne ein",
+      "uri": "https://www.heise.de/news/Brasilien-fuehrt-Digitalsteuer-fuer-Big-Tech-Konzerne-ein-11558492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das Abgeordnetenhaus billigte den Gesetzentwurf: Ab April müssen Big-Tech-Firmen fünf Prozent ihres Umsatzes mit digitalen Diensten in Brasilien abführen.",
+      "date": "2026-12-12T12:26:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Spanien: Wer ist Vox-Chef Abascal?",
+      "uri": "https://www.tagesschau.de/ausland/spanien-vox-abascal-100.html",
+      "text": "In Spanien könnte der Gründer der rechtsnationalen Partei Vox, Abascal, dem konservativen Wahlsieger Feijóo die Mehrheit sichern. Doch wer ist der Mann, der sich als Teil der internationalen Rechten begreift? Von Julia Macher.",
+      "date": "Sat, 12 Dec 2026 12:16:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Gratz im Riesenslalom zur Halbzeit auf Podestkurs",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sat, 12 Dec 2026 12:05:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Viele Zugfahrten zwischen Hamburg und Berlin weiter unpünktlich",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/bahn-puenktlichkeit-hamburg-berlin-100.html",
+      "text": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen. Noch immer ist fast jeder zweite Zug zwischen Hanse- und Hauptstadt unpünktlich. Allerdings ist das schon eine Verbesserung.",
+      "date": "Sat, 12 Dec 2026 12:01:59 +0100",
+      "category": "Allgemein"
+    },
+    {
       "title": "Trotz Fehler - Deutsches Traumpaar Hase/Volodin gewinnt Gold",
       "uri": "https://www.sportschau.de/wintersport/eiskunstlauf/trotz-fehler-deutsches-traumpaar-hase-volodin-gewinnt-gold,eiskunstlauf-chongqing-102.html",
-      "text": "Das deutsche Eislauf-Paar Minerva Hase und Nikita Volodin hat den nächsten großen Titel eingetütet. Zum ersten Mal gewinnen die Berliner das Grand-Prix-Finale.",
-      "date": "Sat, 12 Dec 2026 11:45:41 +0100",
+      "text": "Das deutsche Eislauf-Paar Minerva Hase und Nikita Volodin hat den nächsten großen Titel eingetütet. Zum dritten Mal gewinnen die Berliner das Grand-Prix-Finale.",
+      "date": "Sat, 12 Dec 2026 11:56:24 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
+      "uri": "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
+      "text": "Die Britin Ethel Caterham ist im Alter von 117 Jahren gestorben. Sie ist damit der älteste Mensch auf der Welt gewesen. Nach Angaben von LongeviQuest wurde Caterham genau 117 Jahre und 111 Tage alt.",
+      "date": "Sat, 12 Dec 2026 11:47:04 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Cyberangriffe in Australien: Millionen Datensätze erbeutet",
@@ -65,24 +163,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Gratz im Riesenslalom zur Halbzeit auf Podestkurs",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sat, 12 Dec 2026 11:22:48 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Angeblich geleaktes Telefonat: Der Kreml und die inszenierte Bedrohung",
       "uri": "https://www.tagesschau.de/ausland/europa/russland-inszenierte-bedrohung-100.html",
       "text": "Anfang des Monats tauchte ein angeblich geleaktes Telefonat zwischen Frankreichs Präsident Macron und dem britischen Premier Burnham auf. Seitdem dient die Geschichte dem Kreml dazu, die Europäer zu diskreditieren. Von S. Laack.",
       "date": "Sat, 12 Dec 2026 11:21:24 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Tote und Hunderte Verletzte bei Explosionen in Sprengstofffabrik nahe Belgrad",
-      "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html",
-      "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere Hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar.",
-      "date": "Sat, 12 Dec 2026 11:13:30 +0100",
       "category": "Allgemein"
     },
     {
@@ -114,13 +198,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Mit TV-Übersicht: Spielplan zur Handball-EM der Frauen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html",
-      "text": "Ab dem 3. Dezember geht es für das deutsche Handball-Frauen-Nationalteam um den Europameistertitel. Alle deutschen Spiele sind live im TV zu sehen, darunter ein mögliches Finale.",
-      "date": "Sat, 12 Dec 2026 10:16:20 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Ungeplantes Windows-Update und Update-Probleme",
       "uri": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.",
@@ -132,13 +209,6 @@
       "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co816/val-di-fiemme/ma12319054/liveticker-list",
       "text": "Beim Weltcup der Nordischen Kombination im Val di Fiemme haben die DSV-Athleten vor dem 10-km-Langlauf gute Chancen auf das Podest. Der Wettbewerb im Ticker.",
       "date": "Sat, 12 Dec 2026 10:05:56 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Spielplan zur Frauen-WM 2027: Übersicht mit TV-Übertragung",
-      "uri": "https://www.sportschau.de/fussball/fifa-frauen-wm/der-spielplan-der-fifa-fussball-frauen-wm-2027,fifawm-frauen-spielplan-100.html",
-      "text": "Die Fußball-WM der Frauen findet vom 24. Juni bis 25. Juli 2027 in Brasilien statt, mit 32 Teams und 64 Spielen. Alle Spiele und Anstoßzeiten hier im übersichtlichen Spielplan.",
-      "date": "Sat, 12 Dec 2026 10:04:35 +0100",
       "category": "Sport"
     },
     {
@@ -156,7 +226,7 @@
       "category": "Technik"
     },
     {
-      "title": "Live ab 13 Uhr - Nordische Kombination: 5-km-Lauf der Frauen",
+      "title": "Jetzt live - Nordische Kombination: 5-km-Lauf der Frauen",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co7129/val-di-fiemme/ma12319060/liveticker-list",
       "text": "Beim Weltcup der Nordischen Kombination im Val di Fiemme müssen die DSV-Frauen in der 5-km-Langlauf eine Aufholjagd starten. Beste Deutsche ist Jenny Nowak als Achter, Nathalie Armbruster geht als 14. ins Rennen.",
       "date": "Sat, 12 Dec 2026 09:01:33 +0100",
@@ -261,17 +331,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Jetzt live - Riesenslalom der Männer in Val d'Isere",
+      "title": "Jetzt live - Riesenslalom der Männer, 2. Lauf",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co792/val-disere/ma12539466/liveticker-list",
       "text": "Der Riesenslalom der Männer in Val d'Isere im Live-Ticker.",
       "date": "Fri, 11 Dec 2026 21:29:43 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Deutsche Handballerinnen lassen auch Polen keine Chance",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html",
-      "text": "Die deutschen Handballerinnen haben ihren ersten Härtetest bei der Handball-EM erfolgreich gemeistert. Co-Gastgeber Polen wurde am Freitag von der Platte gefegt.",
-      "date": "Fri, 11 Dec 2026 21:22:49 +0100",
       "category": "Sport"
     },
     {
@@ -289,10 +352,10 @@
       "category": "Sport"
     },
     {
-      "title": "DHB-Trainer Gaugisch - \"Eine tolle Leistung unter diesen Voraussetzungen\"",
-      "uri": "https://www.sportschau.de/video/dhb-trainer-gaugisch-eine-tolle-leistung-unter-diesen-voraussetzungen,video-interview-gaugisch-102.html",
-      "text": "Nach dem Sieg gegen Polen spricht Bundestrainer Markus Gaugisch im Interview über die Leistung seiner Mannschaft.",
-      "date": "Fri, 11 Dec 2026 20:14:54 +0100",
+      "title": "Ritter rettet - Bielefeld und Kaiserslautern mit Remis",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/bielefeld-und-lautern-krampfen-sich-zum-punkt,spielbericht-arminia-bielefeld-kaiserslautern-102.html",
+      "text": "Arminia Bielefeld und der 1. FC Kaiserslautern teilen sich nach einem umkämpften Spiel die Punkte. Das Bemerkenswerteste an diesem Abend: eine große Pfütze auf dem Platz.",
+      "date": "Fri, 11 Dec 2026 20:27:52 +0100",
       "category": "Sport"
     },
     {
@@ -345,16 +408,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
@@ -364,13 +427,6 @@
       "text": "Neue Berichte aus der Lieferkette deuten darauf hin, dass Apple 2027 gleich vier Pro-Modelle vorstellen könnte – zwei mit gebogenem, zwei mit flachem Display.",
       "date": "2026-12-11T18:43:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Frauen-WM 2027: DFB-Frauen in Gruppe mit Norwegen, Südkorea und Haiti oder Ghana",
-      "uri": "https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html",
-      "text": "Deutschland hat bei der Weltmeisterschaft in Brasilien eine machbare Gruppe zugelost bekommen. Das hat die Auslosung am Freitag in Rio de Janeiro ergeben.",
-      "date": "Fri, 11 Dec 2026 18:40:53 +0100",
-      "category": "Sport"
     },
     {
       "title": "EU-Parlament debattiert Routerfreiheit: Was der DNA bisher vorsieht",
@@ -485,39 +541,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Kommentar zu Regierungswechsel in Israel: Noch kein Neuanfang",
-      "uri": "https://www.tagesschau.de/kommentar/israel-netanjahu-ende-aera-100.html",
-      "text": "Netanjahu ist weg, Eisenkot übernimmt. Es ist zwar das Ende einer Ära, aber noch kein Neuanfang für Israel, meint Bettina Meier. Denn Eisenkots Regierungsbündnis ist brüchig, ein echter Wandel nicht in Sicht.",
-      "date": "Fri, 11 Dec 2026 15:06:30 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Neue Minderheitsregierung: Israels wichtigste Minister unter Eisenkot",
-      "uri": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html",
-      "text": "Der neue Premierminister Gadi Eisenkot möchte die gespaltene israelische Gesellschaft wieder einen. In seinem Kabinett sind Politiker verschiedenster Ausrichtungen - ein Überblick über die wichtigsten Minister.",
-      "date": "Fri, 11 Dec 2026 15:06:08 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Bundestag: Kassenbon wird digital, ab 2028 keine Papierpflicht mehr",
       "uri": "https://www.heise.de/news/Bundestag-Kassenbon-wird-digital-ab-2028-keine-Papierpflicht-mehr-11558088.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "QR-Code statt Papierbon: Das soll künftig der Standard beim Einkaufen sein. Das Ziel ist weniger Papierkram für Bürger und Unternehmen.",
       "date": "2026-12-11T15:06:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Internationale Glückwünsche an Israels neuen Premier Eisenkot",
-      "uri": "https://www.tagesschau.de/ausland/asien/israel-regierungswechsel-eisenkot-reaktionen-100.html",
-      "text": "Der Regierungswechsel in Israel weckt vor allem bei EU-Staatschefs Hoffnungen auf einen neuen politischen Kurs und Annäherung. In Israel ruft der abgewählte Premier Netanjahu zum Protest gegen seinen Nachfolger auf.",
-      "date": "Fri, 11 Dec 2026 15:05:42 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Basquiat, Banksy, Haring - wenn Streetart zur Ware wird",
-      "uri": "https://www.tagesschau.de/kultur/basquiat-streetart-ware-100.html",
-      "text": "Jean-Michel Basquiats Karriere begann auf der Straße, ein Streetart-Künstler wollte er aber nie sein. Inzwischen erzielen seine Gemälde Millionenpreise, seine Motive sind überall. Was macht den Reiz der Streetart aus? Von F. Kiedaisch.",
-      "date": "Fri, 11 Dec 2026 15:02:34 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
@@ -538,7 +566,7 @@
       "uri": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
       "text": "Eigentlich wird das Wohngeld alle zwei Jahre erhöht - Anfang 2027 fällt die Anhebung aber einmalig aus. Der Bundestag bestätigte damit die Pläne der schwarz-roten Regierung. Grund sind Sparmaßnahmen. Auf Kürzungen wird aber verzichtet.",
       "date": "Fri, 11 Dec 2026 14:47:11 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
@@ -630,20 +658,6 @@
       "text": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
       "date": "Fri, 11 Dec 2026 12:27:09 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Ex-Microsoft-Entwickler verrät: Darum gibt es Solitär und Co. in Windows",
-      "uri": "https://www.heise.de/news/Ex-Microsoft-Entwickler-verraet-Darum-gibt-es-Solitaer-und-Co-in-Windows-11557822.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Es ging nie nur um Unterhaltung: Der ehemalige Microsoft-Mitarbeiter Dave Plummer verrät, warum Spiele wie Solitär oder Minesweeper in Windows integriert sind.",
-      "date": "2026-12-11T12:24:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Volkswagen will eigene Fahrzeugchips in Dresden entwickeln",
-      "uri": "https://www.heise.de/news/Volkswagen-will-eigene-Fahrzeugchips-in-Dresden-entwickeln-11557747.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Volkswagen entwickelt gemeinsam mit Partnern eigene Fahrzeugchips unter dem Namen Lambda 51°. Künftiges Entwicklungszentrum wird die Gläserne Manufaktur.",
-      "date": "2026-12-11T12:17:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Gesellschaft für deutsche Sprache - \"Anpassungskrise\" ist Wort des Jahres",
@@ -891,25 +905,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Pistorius stellt neue Bundeswehr-Struktur vor",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html",
-      "text": "Neue Standorte, mehr militärische Posten, moderne Waffensysteme: In Berlin hat Verteidigungsminister Pistorius die künftige Struktur der Bundeswehr vorgestellt. Ein ambitionierter Plan, der nicht alle überzeugt. Von C. Nagel.",
-      "date": "Wed, 09 Dec 2026 19:56:47 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
       "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
       "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt wurde es beim Auktionshaus Sotheby's für einen Rekordpreis versteigert. Von Giselle Ucar.",
       "date": "Wed, 09 Dec 2026 18:51:57 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
-      "text": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
-      "date": "Wed, 09 Dec 2026 17:28:00 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
@@ -947,24 +947,10 @@
       "category": "Welt"
     },
     {
-      "title": "Live ab 13.00 Uhr - Skispringen, Einzel Frauen Titisee-Neustadt",
+      "title": "Jetzt live - Skispringen, Einzel Frauen Titisee-Neustadt",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co4235/titisee-neustadt/ma12107230/liveticker-list",
       "text": "Heimspiel für die Skisprung-Frauen beim Weltcup in Titisee? Alle Infos im Ticker.",
       "date": "Tue, 08 Dec 2026 23:02:41 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live ab 14.45 Uhr - Biathlon-Verfolgung der Männer",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978429/liveticker-list",
-      "text": "Wie läuft die Biathlon-Verfolgung der Männer in Le Grand Bornand? Alle Infos im Ticker.",
-      "date": "Tue, 08 Dec 2026 22:40:42 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live ab 12.15 Uhr - Biathlon-Verfolgung der Frauen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978438/liveticker-list",
-      "text": "Wie läuft die Biathlon-Verfolgung der Frauen in Le Grand Bornand? Alle Infos im Ticker.",
-      "date": "Tue, 08 Dec 2026 22:37:24 +0100",
       "category": "Sport"
     },
     {
@@ -975,18 +961,18 @@
       "category": "Welt"
     },
     {
+      "title": "Skispringen der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/skispringen-der-frauen,livestream-skispringen-148.html",
+      "text": "Der Skisprung-Weltcup macht Station im Schwarzwald. Philipp Sohmer kommentiert den 1. Durchgang der Frauen in Titisee-Neustadt.",
+      "date": "Tue, 08 Dec 2026 14:22:48 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Monobob der Frauen in Innsbruck im Livestream",
       "uri": "https://www.sportschau.de/wintersport/bob/monobob-der-frauen,monobob-frauen-innsbruck-2lauf-100.html",
       "text": "Der Bob-Weltcup macht Station in Innsbruck. Im Livestream gibt es hier beide Läufe im Monobob der Frauen.",
       "date": "Tue, 08 Dec 2026 13:39:56 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Arbeit Remscheid bittet Stadt um finanzielle Hilfe - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWQySlJneFNFYzBaVE94QjVkYUhSUXNCSENBYzhKREotcEtHNmFaRFZYV0lNVS1QY1ozSmFRZnFIZXdJV2l4WllNZGFiQWc5akYyc3FRd2xhTlJzQWtIbVJ0NWVWbmtEUUF1OFZmMklNNVRuMzhoZUZfZE14QTFJQ3Vyb2R2M3VDRVFMQURNcVhxNEhE?oc=5",
-      "text": "Arbeit Remscheid bittet Stadt um finanzielle Hilfe  Radio RSG",
-      "date": "Tue, 08 Dec 2026 11:26:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
@@ -1045,13 +1031,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Treffen in Rom: Le Pen und Meloni suchen Schulterschluss",
-      "uri": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html",
-      "text": "Freundinnen waren die französische Rechtspopulistin Le Pen und Italiens Ministerpräsidentin Meloni bisher nicht. Doch jetzt soll die Zusammenarbeit vertieft werden. Bei einem Kongress in Rom forderte Le Pen ein neues Bündnis.",
-      "date": "Sun, 06 Dec 2026 20:40:24 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "FC Remscheid verschenkt 2 Punkte - FuPa ⚽️",
       "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTaVptSndxVGJiLVIzZElwYnNWdm1uQVUwQ2dmcjlIdE4tR3dWRVBhUVE0QUhRMXdxUXFIckhIQUstdWlzbllINUJQQXBRM29Ya3RsYmtPVWItVXlyRkw4NnJmRm9DY2Jlb0V6RzlPbmh2ZnJn?oc=5",
       "text": "FC Remscheid verschenkt 2 Punkte  FuPa ⚽️",
@@ -1071,6 +1050,13 @@
       "text": "In Norddeutschland wird Wasserstoff aus Windstrom erzeugt, in ehemaligen Gaskavernen wird er eingelagert, und auf dem Gelände früherer Atomkraftwerke entstehen Stromspeicher. Ist Deutschland auf dem Weg in ein neues Energiezeitalter? Von L.-M. Hiltscher.",
       "date": "Sun, 06 Dec 2026 14:51:20 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Tankstelle für Kultur: Remscheider Theater erobert das Einkaufszentrum - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQemVNY0psM2JpV3NKdEIzZVJldUtGbUV5MzJ3VW9FZ0NwZl9BUnBmZkkzallOaFJjbkIzYUp6dUs0TWYwUEQ5bUIzaDVaMHh3blJNdDhneFlqYlZkWEY1WXRGZWxVSUtySzVxaWZVd0E5TzBnbERRRC1YSlloaFVEbDVCaWFuV2g0R0d4ZTQ5LW16U3hCTVI1cUdubkRkeWJhdV9WTElXMml0SG5lX3pJQUJmQXJ5Y3pPTFFJQTdfUFhBVjhQTFBpdVNqbGdyRUdNY1lyY0pn0gHyAUFVX3lxTE83bGdhYmU1Rzd4UkVjaVlSbXYzT0xLaHhjZFBsLVpGRk9CS1d4S3ZINmhmNXM2Smo0dlVkVDgyaE5xS19CN19UaXNxTE13TEtoRHhacG5EcXIzTUstNTlWaVZzdHNTUksyaGVab2Z1cjZuRUMzQnpHcFVvcWR1ZjVXQTlaXzFUZnYwNnlnbVlESWJ1RTdKZm1iLS1zWVNvUlJFX2NYREpTdEFFOUt5NzBkeFU5bWVfeVdHa2hHd2JaU0l2dldSNW5hQVRQX0Y2THhLNllKcDdsNVpfMU1TdkczaVpzVW5lNTJsVGQxUjZOTTlR?oc=5",
+      "text": "Tankstelle für Kultur: Remscheider Theater erobert das Einkaufszentrum  RGA",
+      "date": "Sun, 06 Dec 2026 12:53:23 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Remscheid: Ist mein Weihnachtsbaum wirklich frisch? - RGA",
@@ -1143,9 +1129,9 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Eiskunstlauf in Chongqing - Siegerehrung Paare",
+      "title": "Eiskunstlauf in Chongqing - Kür der Frauen",
       "uri": "https://www.sportschau.de/wintersport/eiskunstlauf-in-tokio,livestream-eiskunstlauf-126.html",
-      "text": "Grand-Prix-Finale in Chongqing. Daniel Weiss kommentiert die Kür der Paare, die Kür der Frauen und ab 14 Uhr das Schaulaufen.",
+      "text": "Grand-Prix-Finale in Chongqing. Daniel Weiss kommentiert die Kür der Frauen und anschließend das Schaulaufen.",
       "date": "Tue, 01 Dec 2026 12:23:34 +0100",
       "category": "Sport"
     },
@@ -1171,17 +1157,17 @@
       "category": "Remscheid"
     },
     {
-      "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlIZnNJMVM2SmowMDlsSzZsRXlXaXlQTXFOb21MUnR4aVhzSGo3a2dXbzhqdUV6N2NOODZnckFRNk5qMmRfMEQxVUNFNDNmT3dUTVV6ejZ6WXF1RVZRbmhaTklpWE4tS0RUR3VYNkZKakQxSXJOUTdKampLcWlUOWRRaTRJSVVUTElacEcyVUtzTEE?oc=5",
-      "text": "Verkaufsoffene Sonntage in Remscheid und Solingen  Radio RSG",
-      "date": "Thu, 26 Nov 2026 11:12:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Durchsuchungen in Remscheid wegen Anschlagsplan - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkVrTWVUSG5WQ2xqbjBWazhzMk9oN1JaS01WclotQUxfMUlfa1EyNTR1TGRzQkVrSF9fNHlWcGI4MWlGMGc3aWVsN1ZCOGc3cmxTUm50S3NfZUw1WDJpbTdfUHMxSS0tZ3c2RkppM0lLNnVLMllwZC1Jb2RabUVDM0U5X3lWYjY4WDRkb0hqbE0?oc=5",
       "text": "Durchsuchungen in Remscheid wegen Anschlagsplan  Radio RSG",
-      "date": "Thu, 26 Nov 2026 11:06:00 GMT",
+      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlIZnNJMVM2SmowMDlsSzZsRXlXaXlQTXFOb21MUnR4aVhzSGo3a2dXbzhqdUV6N2NOODZnckFRNk5qMmRfMEQxVUNFNDNmT3dUTVV6ejZ6WXF1RVZRbmhaTklpWE4tS0RUR3VYNkZKakQxSXJOUTdKampLcWlUOWRRaTRJSVVUTElacEcyVUtzTEE?oc=5",
+      "text": "Verkaufsoffene Sonntage in Remscheid und Solingen  Radio RSG",
+      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1199,11 +1185,32 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
+      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
+      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Bewohner verhindern größere Brandausbreitung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnBPWE5DaHpMRXdUbVJZdWtnbDVwWDZNNmwySnBVWERHb1pQMWM1UVV3bWthVUM3cFhHcF90MkYzX1RfYWtYdGozMUh5TmJMbTdPY2pORXgzNVdpU0NRYU1jZ25JLXdHay1EMWJEMjFwQzZCV0VVTk5VY2ktNEdtTC1Ld25la1p1RWh3YXo0UzZCU2tpTEJkaTJLbmU?oc=5",
+      "text": "Remscheid: Bewohner verhindern größere Brandausbreitung  Radio RSG",
+      "date": "Tue, 24 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
       "uri": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
       "date": "Mon, 23 Nov 2026 11:28:51 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Falsche Polizisten in Remscheid und Wuppertal - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdU1vcFVMYjFmUF8taVhidHV1NDZVZ1puZjliYkdncFNUYlY5VlRzOXlnU3FvT0ZtdjVPenJhS3AxTVZWQ2hIdEtJRmpWOENQaFFvQlJPNzRoNks2OG5mQjZhbElWZFA4VDlGX0VMT3Y4UWkxS0hDczZMeDZDM1ZzekJFa0swbGJPcTN1cl93?oc=5",
+      "text": "Falsche Polizisten in Remscheid und Wuppertal  Radio RSG",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
@@ -1225,6 +1232,13 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort - DerWesten",
+      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFZOTmxxZGJzeEtUcEZDYnNrOEFpdWN4TW1RdFVPLW9iNVFWcHBtWHNnX3UyemVzaGIyTWg3Mkx4LXZPeHJFcm5xcEo2XzBCQm1ZNWxvMnV5MnJEZmJsbVBmS1pIeG1XZ2IzODJfTDJZa3AwTEFFbF84RGlRdXhHMFBvVi1iVUg3?oc=5",
+      "text": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort  DerWesten",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
@@ -1276,13 +1290,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid - Justiz NRW",
-      "uri": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UZnl6OTdvbWtWN1JNdnJvTFFtajlYZ0UwZ3Bvd18wVnN4dmE1TFRIdUhtbVJJNDVBUzd5c0t1bk8yN2ctSmF1eVZFSko1V0VIbFE?oc=5",
-      "text": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid  Justiz NRW",
-      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Jeder vierte Jugendliche bewegt sich laut WHO kaum",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/kinder-jugendliche-bewegung-100.html",
       "text": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv. Auch in Deutschland gibt es viele Bewegungsmuffel.",
@@ -1325,13 +1332,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Aktuell im Rat - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE56cDFFMzBqV210QngtN0hPUlZPZEx0cjNRazRqUnhfLTdVMVZOUmVWR2VYWXVJM2dGQ2ZqeS1veHdfMUE2bnpxekJlNEdwOXpHVkhwVnhLdHFyV3NPWTd1dHc2U3BBX1otempaQXVzUGd2Zw?oc=5",
-      "text": "Remscheid: Aktuell im Rat  Radio RSG",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
       "uri": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-kagan-soai-100.html",
       "text": "Die Forscher Henri Kagan und Kenso Soai haben ein grundlegendes Konzept der organischen Chemie entdeckt. Ihre Ergebnisse sind auch für die Entwicklung von Medikamenten wichtig. Von Veronika Simon.",
@@ -1353,13 +1353,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "FC Internationale Remscheid (Hobby-Freizeitsport) - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1pkQVFPbDRESmpXam41Y0FjVUllM2o5QzZHLVVHOVpRSUlUM1ozQjNGSXdnWl9xZWZMNG0xVVY5VEh4MUd0azJEeERLU0ZMb0p3LTlKMjd5X2EtamMyTENLNkFYc21OWjA5c1hlRUJZU1duZFB1ZVlUTkZTQlh0andGQzdNVmMtYlRzczBFV2haYV9jOVNsaTRsbFBleERDdXlDdEpGek1sT3BZZEd2MndUX001SmxuRjhZVHNfaDc0QTFoeWJsTlZYMjJzVW5WSjZGaUpRbmoxMXNJVl9tdTczeExNV3h4ZXQ2NS13?oc=5",
-      "text": "FC Internationale Remscheid (Hobby-Freizeitsport)  Fussball.de",
-      "date": "Wed, 23 Sep 2026 02:37:38 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit",
       "uri": "https://www.tagesschau.de/video/video-1653552.html",
       "text": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit",
@@ -1377,13 +1370,6 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
