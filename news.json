@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T02:37:25.658742+00:00",
+  "updated": "2026-12-12T04:18:12.196681+00:00",
   "articles": [
+    {
+      "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+      "text": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
+      "date": "Sat, 12 Dec 2026 05:00:25 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html",
+      "text": "Der von Republikanern geführte US-Senat verhinderte einen drohenden Stillstand der Regierungsgeschäfte. In letzter Sekunde wurde ein Haushaltsgesetz verabschiedet. US-Präsident Trump signalisierte, es rasch zu unterzeichnen.",
+      "date": "Sat, 12 Dec 2026 04:46:39 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
       "uri": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html",
@@ -205,16 +219,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
@@ -415,16 +429,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
-      "uri": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
+      "title": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
+      "uri": "https://www.heise.de/news/KI-Update-kompakt-everPal-Weight-Space-Labs-Stromverbrauch-Astronomie-11555554.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
       "date": "2026-12-11T15:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
-      "uri": "https://www.heise.de/news/KI-Update-kompakt-everPal-Weight-Space-Labs-Stromverbrauch-Astronomie-11555554.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
+      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
+      "uri": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
       "date": "2026-12-11T15:00:00+01:00",
       "category": "Technik"
     },
@@ -650,14 +664,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
       "text": "Eine Bund-Länder-Arbeitsgruppe soll Material für ein AfD-Verbotsverfahren sammeln. Der Antrag soll nächste Woche im Bundesrat eingebracht werden. Man könne nicht \"die Hände in den Schoß\" legen, sagte Bundesjustizministerin Hubig.",
       "date": "Fri, 11 Dec 2026 09:28:52 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "27.000 Menschen waren 2021 bis 2025 in Deutschland in Abschiebehaft",
-      "uri": "https://www.tagesschau.de/investigativ/rbb/abschiebehaft-deutschland-100.html",
-      "text": "27.000 Menschen befanden sich zwischen 2021 und 2025 in deutscher Abschiebehaft. Europaweit waren es mehr als 600.000. Doch häufig war die Haft in Deutschland rechtswidrig. Von Adrian Bartocha und Jan Wiese.",
-      "date": "Fri, 11 Dec 2026 09:18:24 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Produzieren unter Beschuss: Wirtschaft in der Ukraine",
