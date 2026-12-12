@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T04:18:12.196681+00:00",
+  "updated": "2026-12-12T06:14:15.264843+00:00",
   "articles": [
+    {
+      "title": "Googles KI-Brillen: Erste Tests sehen ernsthafte Konkurrenz für Meta",
+      "uri": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die ersten KI-Brillen von Google und Samsung überzeugen bei Design, Tragekomfort und Technik. Die Datenschutzbedenken bleiben davon unberührt.",
+      "date": "2026-12-12T07:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Was schenkt man IT-Nerds? | c’t uplink",
+      "uri": "https://www.heise.de/news/Was-schenkt-man-IT-Nerds-c-t-uplink-11557476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Im c’t uplink sprechen wir über unsere Geschenkideen für Technikfans.",
+      "date": "2026-12-12T06:30:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
@@ -38,16 +52,9 @@
     },
     {
       "title": "Überforderter HSV: Schalke 04 feiert Befreiungsschlag",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-04-mit-sternstunde-beim-hsv,spielbericht-bundesliga-hamburg-schalke-100.html",
-      "text": "Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg eingefahren.",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/schalke-schiesst-sich-gegen-hsv-frust-von-der-seele,spielbericht-bundesliga-hamburg-schalke-100.html",
+      "text": "Der FC Schalke 04 hat beim Hamburger SV ein echtes Lebenszeichen gesendet - und den zweiten Saisonsieg in der Fußball-Bundesliga eingefahren.",
       "date": "Fri, 11 Dec 2026 23:45:02 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Kölner Haie schießen sich den Frust von der Seele",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-koelner-haie-schiessen-sich-den-frust-von-der-seele-100.html",
-      "text": "Die Kölner Haie haben nach der Pleite gegen Krefeld eine Reaktion gezeigt und den Augsburger Panthern keine Chance gelassen.",
-      "date": "Fri, 11 Dec 2026 23:33:00 +0100",
       "category": "Sport"
     },
     {
@@ -62,20 +69,6 @@
       "uri": "https://www.sportschau.de/radsport/keine-tour-lipowitz-startet-beim-giro-ditalia,radsport-lipowitz-giro-d-italia-100.html",
       "text": "Florian Lipowitz, Dritter der Tour de France 2025, verzichtet nächstes Jahr auf einen Start bei der Frankreich-Rundfahrt. Der Druck dort habe ihm zuletzt nicht behagt. Beim Giro strebt er das Podium an.",
       "date": "Fri, 11 Dec 2026 22:50:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Adler Mannheim entscheiden Spiel gegen Wild Wings spät für sich",
-      "uri": "https://www.sportschau.de/regional/swr/swr-torreiches-bw-duell-adler-mannheim-entscheiden-spiel-gegen-wild-wings-spaet-fuer-sich-100.html",
-      "text": "Die Adler Mannheim entscheiden ein packendes Baden-Württemberg-Duell für sich. In einem lange ausgeglichenen Spiel müssen sich die Wild Wings erst spät geschlagen geben.",
-      "date": "Fri, 11 Dec 2026 22:48:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Hugo Lloris beendet Profi-Karriere",
-      "uri": "https://www.sportschau.de/fussball/mehr-internationale-ligen/hugo-lloris-beendet-profi-karriere,lloris-karriereende-100.html",
-      "text": "Frankreich Rekord-Nationalspieler Hugo Lloris hat seine Profi-Karriere beendet. Mit der französischen Nationalmannschaft wurde er 2018 Weltmeister.",
-      "date": "Fri, 11 Dec 2026 22:33:53 +0100",
       "category": "Sport"
     },
     {
@@ -114,10 +107,24 @@
       "category": "Sport"
     },
     {
-      "title": "Auch Düsseldorf kann Viktoria nicht stoppen",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-auch-duesseldorf-kann-viktoria-nicht-stoppen-100.html",
-      "text": "Viktoria Köln bleibt das Maß aller Dinge in der 3. Liga. Gegen Fortuna Düsseldorf festigten die Kölner die Tabellenführung.",
-      "date": "Fri, 11 Dec 2026 21:33:00 +0100",
+      "title": "Ab 9.15 Uhr live - Nordische Kombination der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co816/val-di-fiemme/ma12319054/liveticker-list",
+      "text": "Beim Weltcup der Nordischen Kombination im Val di Fiemme starten die Männer mit dem Skispringen von der Großschanze, bevor der 10-km-Langlauf folgt. Der Wettbewerb im Ticker.",
+      "date": "Fri, 11 Dec 2026 21:30:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 8.30 Uhr live - Nordische Kombination der Frauen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co7129/val-di-fiemme/ma12319060/liveticker-list",
+      "text": "Beim Weltcup der Nordischen Kombination im Val di Fiemme starten die Frauen mit dem Skispringen von der Großschanze, bevor der 5-km-Langlauf folgt. Der Wettbewerb im Ticker.",
+      "date": "Fri, 11 Dec 2026 21:29:49 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 10.00 Uhr live - Riesenslalom der Männer in Val d'Isere",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co792/val-disere/ma12539466/liveticker-list",
+      "text": "Der Riesenslalom der Männer in Val d'Isere im Live-Ticker.",
+      "date": "Fri, 11 Dec 2026 21:29:43 +0100",
       "category": "Sport"
     },
     {
@@ -129,7 +136,7 @@
     },
     {
       "title": "Highlights Handball-EM: Deutschland gegen Polen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/daenemark-gegen-spanien-die-highlights,video-zusammenfassung-deutschland-polen-100.html",
+      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-polen-die-highlights,video-zusammenfassung-deutschland-polen-100.html",
       "text": "Bei der Handball-EM 2026 treffen Deutschland und Polen aufeinander. Die Highlights der Partie im Video.",
       "date": "Fri, 11 Dec 2026 21:21:48 +0100",
       "category": "Sport"
@@ -150,8 +157,8 @@
     },
     {
       "title": "Magdeburg verpasst gegen Nürnberg siebten Heimsieg in Folge",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-und-nuernberg-mit-gerechtem-remis,spielbericht-magdeburg-nuernberg-108.html",
-      "text": "Der 1.FC Magdeburg kommt gegen 1. FC Nürnberg nicht über ein Unentschieden hinaus. Die Talfahrt der Franken ist erstmal gestoppt.",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-verpasst-gegen-nuernberg-siebten-heimsieg-in-folge,spielbericht-magdeburg-nuernberg-108.html",
+      "text": "Der 1. FC Magdeburg kommt gegen 1. FC Nürnberg nicht über ein Unentschieden hinaus. Die Talfahrt der Franken ist erstmal gestoppt.",
       "date": "Fri, 11 Dec 2026 20:44:11 +0100",
       "category": "Sport"
     },
@@ -219,13 +226,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
-      "date": "2026-12-11T19:35:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
       "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
@@ -233,11 +233,11 @@
       "category": "Technik"
     },
     {
-      "title": "Regionalliga - wie die Lösung zustande kam",
-      "uri": "https://www.sportschau.de/fussball/regionalliga-wie-die-loesung-zustande-kam,regionalliga-reform-kompromiss-100.html",
-      "text": "Das Kompassmodell kann kommen, die deutschen Verbandsfunktionäre haben sich geeinigt. Eine entscheidende Streitfrage wurde bei den Zuständigkeiten gelöst. DFB-Präsident Bernd Neuendorf lobt den Kompromiss.",
-      "date": "Fri, 11 Dec 2026 19:07:34 +0100",
-      "category": "Sport"
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "date": "2026-12-11T19:35:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Gerüchte: Apple spaltet iPhone-Pro-Reihe 2027 in zwei Varianten auf",
@@ -314,13 +314,6 @@
       "uri": "https://www.sportschau.de/wintersport/wintersport-kompakt-der-newsblock-vom-samstag,video-highlights-kompakt-1112-100.html",
       "text": "Skeletoni Felix Keisinger möchte seine Podestserie fortsetzen, die Kombinierer und Kombiniererinnen kämpfen in Val die Fiemme um gute Platzierungen. Die Wintersport-News vom Freitag im Video.",
       "date": "Fri, 11 Dec 2026 17:09:24 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "TSV Havelse geht das Geld aus - \"Arbeit des ganzen Vereins gefährdet\"",
-      "uri": "https://www.sportschau.de/regional/ndr/Dritte-Liga-VfL-Havelse-hilferuf-finanzen,havelse-258.html",
-      "text": "Dem Fußball-Drittligisten droht die Zahlungsunfähigkeit. Der Club aus Garbsen hat sich deshalb mit einem Hilferuf an die Öffentlichkeit gewandt.",
-      "date": "Fri, 11 Dec 2026 16:54:57 +0100",
       "category": "Sport"
     },
     {
@@ -429,16 +422,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
-      "uri": "https://www.heise.de/news/KI-Update-kompakt-everPal-Weight-Space-Labs-Stromverbrauch-Astronomie-11555554.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
+      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
+      "uri": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
       "date": "2026-12-11T15:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
-      "uri": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
+      "title": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
+      "uri": "https://www.heise.de/news/KI-Update-kompakt-everPal-Weight-Space-Labs-Stromverbrauch-Astronomie-11555554.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
       "date": "2026-12-11T15:00:00+01:00",
       "category": "Technik"
     },
@@ -448,13 +441,6 @@
       "text": "Eigentlich wird das Wohngeld alle zwei Jahre erhöht - Anfang 2027 fällt die Anhebung aber einmalig aus. Der Bundestag bestätigte damit die Pläne der schwarz-roten Regierung. Grund sind Sparmaßnahmen. Auf Kürzungen wird aber verzichtet.",
       "date": "Fri, 11 Dec 2026 14:47:11 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Lazio gegen AS Rom: Ein historisches Derby und der kurze Frieden von Rom",
-      "uri": "https://www.sportschau.de/fussball/serie-a/der-friede-von-rom-haelt-bis-sonntag,stadtderby-lazio-rom-100.html",
-      "text": "Das ohnehin brisante römische Stadtderby zwischen Lazio und der AS Rom ist diesmal wegen der Tabellensituation besonders prekär. Sogar der Papst versucht im Vorfeld, die Wogen zu glätten.",
-      "date": "Fri, 11 Dec 2026 14:40:52 +0100",
-      "category": "Sport"
     },
     {
       "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
@@ -643,20 +629,6 @@
       "uri": "https://www.heise.de/news/Forscher-entwickeln-Algorithmen-fuer-den-vollautonomen-Anlegevorgang-von-Booten-11557218.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Boote sollen vollautonom anlegen, ohne dass ein Steuermann eingreifen muss. Das klappt mit KI-Algorithmen.",
       "date": "2026-12-11T10:34:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "„The Simpsons: Hit & Run“ – Die Springfield-Version von „GTA“ kehrt zurück",
-      "uri": "https://www.heise.de/news/The-Simpsons-Hit-Run-kehrt-mit-Seitenhieben-auf-die-Game-Awards-zurueck-11557509.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Activision legt die „GTA“-Parodie der Simpsons neu auf. Im Ankündigungstrailer verspotten Homer & Co. ausgerechnet den Retrotrend der Spieleindustrie.",
-      "date": "2026-12-11T10:19:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: Jetzt in der Make 7/26: Wallboxen unter der Haube",
-      "uri": "https://www.heise.de/news/Jetzt-in-der-Make-7-26-Wallboxen-unter-der-Haube-11556470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wenn die Wallbox streikt, muss man sie nicht gleich austauschen. Manchmal reicht ein günstiges Ersatzteil. Und ein Selbstbau-Tester hilft bei der Fehlersuche.",
-      "date": "2026-12-11T10:00:00+01:00",
       "category": "Technik"
     },
     {
@@ -996,6 +968,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Monobob der Frauen in Innsbruck im Livestream",
+      "uri": "https://www.sportschau.de/wintersport/bob/monobob-der-frauen,monobob-frauen-innsbruck-2lauf-100.html",
+      "text": "Der Bob-Weltcup macht Station in Innsbruck. Im Livestream gibt es hier beide Läufe im Monobob der Frauen.",
+      "date": "Tue, 08 Dec 2026 13:39:56 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Arbeit Remscheid bittet Stadt um finanzielle Hilfe - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWQySlJneFNFYzBaVE94QjVkYUhSUXNCSENBYzhKREotcEtHNmFaRFZYV0lNVS1QY1ozSmFRZnFIZXdJV2l4WllNZGFiQWc5akYyc3FRd2xhTlJzQWtIbVJ0NWVWbmtEUUF1OFZmMklNNVRuMzhoZUZfZE14QTFJQ3Vyb2R2M3VDRVFMQURNcVhxNEhE?oc=5",
       "text": "Arbeit Remscheid bittet Stadt um finanzielle Hilfe  Radio RSG",
@@ -1029,6 +1008,13 @@
       "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
       "date": "Tue, 08 Dec 2026 07:03:14 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGZKNVhpa1dXS3UwdGtoNEVPVjdSc0ZjY3luMC14aUpkMGZQLUJQVm9HOF84Vi1vYnFVVGFoc1ExZzY2MEloWklsWHFMOVdmZlRTTl90UktveFJMYkg3bzNoY0xKTzRMcExMUDg5Rkh3WkdSQ2ZmeWs1cmtHUUtFWU81VWd0b3FLcnlKbFkzbkh6QlgyS1E0X0lTUGNkQQ?oc=5",
+      "text": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei  Radio RSG",
+      "date": "Tue, 08 Dec 2026 05:21:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - tagesschau.de",
@@ -1185,6 +1171,27 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Eiskunstlauf in Chongqing",
+      "uri": "https://www.sportschau.de/wintersport/eiskunstlauf-in-tokio,livestream-eiskunstlauf-126.html",
+      "text": "Grand-Prix-Finale in Chongqing. Daniel Weiss kommentiert die Kür der Paare, die Kür der Frauen und ab 14 Uhr das Schaulaufen.",
+      "date": "Tue, 01 Dec 2026 12:23:34 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Rodeln der Doppelsitzer",
+      "uri": "https://www.sportschau.de/wintersport/rodeln/rodeln-der-frauen-und-maenner,rodeln-samstag-100.html",
+      "text": "Rodel-Weltcup in Pyeongchang - hier im Livestream gibt es den 2. Lauf im Doppelsitzer der Frauen und Männer. Thomas Kunze kommentiert.",
+      "date": "Tue, 01 Dec 2026 12:23:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-118.html",
+      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin, Skispringen und der Nordischen Kombination.",
+      "date": "Tue, 01 Dec 2026 12:23:33 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Wieder Probleme bei der Postzustellung in Remscheid - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDB2OHp3OXpTYm0xQzAzOWtHREYyWk1MWmpuTmRDeXFmMFNaMmRLV0xaUEdodkRWcEpSa0YwU0M3MzBEQVROa1ZhdlhaMWM5cFlRUHN4Y3BCMlFFTkY1MVdPT0R5SUNDLVNPUEEzdl9TWnpMN2YxQW0xOEFHM2diaDhOVkgzZ0lCVXNpQWtHamxVUzlUMFE?oc=5",
       "text": "Wieder Probleme bei der Postzustellung in Remscheid  Radio RSG",
@@ -1192,17 +1199,17 @@
       "category": "Remscheid"
     },
     {
-      "title": "Abgeordneter für Solingen und Remscheid für Frauen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2YzQzBnOGt6M203akxNaDRjWXZPem1qYnZ0Rk10OUxtWkxXQTZDanBFS3daNHg3MDRKUHNaSVRmNG5PakpLZXhpY05CWGI1OVV5d0luNEN6RlgtN21td0Fsd19fQWN0anhueXF1bnUyQlpFREpZOXZXa0hhcUR4WGNjUnJqczNkVUVkeExsdWVmMk1UWTM0?oc=5",
-      "text": "Abgeordneter für Solingen und Remscheid für Frauen  Radio RSG",
-      "date": "Fri, 27 Nov 2026 16:09:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Weihnachtsbus in Remscheid - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVl0SXNPcjNVNGhhRUF1VkR3SnM4X24xeVFTNXpXN2tDMm05WmpxY3hBbjNodFR4V1o4cUJyd05kbXh3TDh2NVl0S2Q0cVFZTHFVektXenAtdXdtOWtPcldGR0l6aHBpUmd3SGcwY0xQVE5a?oc=5",
       "text": "Weihnachtsbus in Remscheid  Radio RSG",
       "date": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlIZnNJMVM2SmowMDlsSzZsRXlXaXlQTXFOb21MUnR4aVhzSGo3a2dXbzhqdUV6N2NOODZnckFRNk5qMmRfMEQxVUNFNDNmT3dUTVV6ejZ6WXF1RVZRbmhaTklpWE4tS0RUR3VYNkZKakQxSXJOUTdKampLcWlUOWRRaTRJSVVUTElacEcyVUtzTEE?oc=5",
+      "text": "Verkaufsoffene Sonntage in Remscheid und Solingen  Radio RSG",
+      "date": "Thu, 26 Nov 2026 11:12:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1379,13 +1386,6 @@
       "text": "Der Algenforscher Peter Hegemann hat Grund zum Feiern: Gemeinsam mit zwei weiteren Forschern erhält er den Medizin-Nobelpreis. In den tagesthemen berichtet er vom Nutzen der Optogenetik - und fordert mehr Mut von der Politik.",
       "date": "Mon, 05 Oct 2026 21:37:30 +0200",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "FC Internationale Remscheid (Hobby-Freizeitsport) - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1pkQVFPbDRESmpXam41Y0FjVUllM2o5QzZHLVVHOVpRSUlUM1ozQjNGSXdnWl9xZWZMNG0xVVY5VEh4MUd0azJEeERLU0ZMb0p3LTlKMjd5X2EtamMyTENLNkFYc21OWjA5c1hlRUJZU1duZFB1ZVlUTkZTQlh0andGQzdNVmMtYlRzczBFV2haYV9jOVNsaTRsbFBleERDdXlDdEpGek1sT3BZZEd2MndUX001SmxuRjhZVHNfaDc0QTFoeWJsTlZYMjJzVW5WSjZGaUpRbmoxMXNJVl9tdTczeExNV3h4ZXQ2NS13?oc=5",
-      "text": "FC Internationale Remscheid (Hobby-Freizeitsport)  Fussball.de",
-      "date": "Wed, 23 Sep 2026 02:37:38 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit",
