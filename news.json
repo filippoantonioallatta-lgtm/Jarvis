@@ -1,19 +1,131 @@
 {
-  "updated": "2026-12-12T08:02:39.371495+00:00",
+  "updated": "2026-12-12T09:44:33.464235+00:00",
   "articles": [
     {
-      "title": "Deutsche Kombinierinnen brauchen Aufholjagd",
+      "title": "Live hören: Borussia Mönchengladbach gegen Eintracht Frankfurt - Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/borussia-moenchengladbach-gegen-eintracht-frankfurt,audiostream-borussia-moenchengladbach-gegen-eintracht-frankfurt-106.html",
+      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 18:30 Uhr. Eintracht Frankfurt spielt in Mönchengladbach.",
+      "date": "Sat, 12 Dec 2026 18:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: Borussia Dortmund gegen FC Augsburg - Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-gegen-fc-augsburg,audiostream-borussia-dortmund-gegen-fc-augsburg-108.html",
+      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. FC Augsburg spielt in Dortmund.",
+      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: VfB Stuttgart gegen 1. FC Union Berlin - Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-gegen-1-fc-union-berlin,audiostream-vfb-stuttgart-gegen-1-fc-union-berlin-110.html",
+      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. 1. FC Union Berlin spielt in Stuttgart.",
+      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: 1. FC Köln gegen RB Leipzig - Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/1-fc-koeln-gegen-rb-leipzig,audiostream-1-fc-koeln-gegen-rb-leipzig-106.html",
+      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. RB Leipzig spielt in Köln.",
+      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: SC Paderborn 07 gegen SV 07 Elversberg - Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/sc-paderborn-07-gegen-sv-07-elversberg,audiostream-sc-paderborn-07-gegen-sv-07-elversberg-106.html",
+      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. SV 07 Elversberg spielt in Paderborn.",
+      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live hören: Die Konferenz - 13. Spieltag | Fußball Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/13-spieltag-die-konferenz,audiostream-13-spieltag-die-konferenz-138.html",
+      "text": "Bundesliga live - alle Spiele am 12.12.2026 um 15:30 Uhr in der Konferenz.",
+      "date": "Sat, 12 Dec 2026 15:10:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Kombination: Schmid und Geiger mit Podestchancen",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sat, 12 Dec 2026 10:40:57 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Asteroid Institute findet rund 6200 Asteroiden-Kandidaten in Rubin-Daten",
+      "uri": "https://www.heise.de/news/Asteroid-Institute-findet-rund-6200-Asteroiden-Kandidaten-in-Rubin-Daten-11558416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Software THOR hat in Aufnahmen des Rubin Observatory rund 6200 mögliche neue Objekte im Sonnensystem aufgespürt – zusätzlich zu bisherigen Funden.",
+      "date": "2026-12-12T10:26:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Prag - Sehnsuchtsort deutschsprachiger Rechtsextremisten",
+      "uri": "https://www.tagesschau.de/ausland/europa/treffen-rechtes-netzwerk-prag-100.html",
+      "text": "Am Wochenende kommen in Prag erneut zahlreiche deutsche und österreichische Querdenker und Rechtsextremisten zusammen. Hauptredner in diesem Jahr: Björn Höcke. Von André Berthold und Edgar Lopez.",
+      "date": "Sat, 12 Dec 2026 10:16:23 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Mit TV-Übersicht: Spielplan zur Handball-EM der Frauen",
+      "uri": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html",
+      "text": "Ab dem 3. Dezember geht es für das deutsche Handball-Frauen-Nationalteam um den Europameistertitel. Alle deutschen Spiele sind live im TV zu sehen, darunter ein mögliches Finale.",
+      "date": "Sat, 12 Dec 2026 10:16:20 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Tote und Hunderte Verletzte bei Explosion Sprengstofffabrik nahe Belgrad",
+      "uri": "https://www.tagesschau.de/ausland/europa/eilmeldung-serbien-explosion-ruestungsfabrik-tote-hunderte-verletzte-100.html",
+      "text": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es Todesopfer gegeben. Mehrere Hundert Menschen wurden verletzt. Die Ortschaft wurde evakuiert und der Notstand ausgerufen. Die Ursache ist unklar.",
+      "date": "Sat, 12 Dec 2026 10:13:28 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ungeplantes Windows-Update und Update-Probleme",
+      "uri": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.",
+      "date": "2026-12-12T10:10:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Live ab 13:45 Uhr - Nordische Kombination der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co816/val-di-fiemme/ma12319054/liveticker-list",
+      "text": "Beim Weltcup der Nordischen Kombination im Val di Fiemme haben die DSV-Athleten vor dem 10-km-Langlauf gute Chancen auf das Podest. Der Wettbewerb im Ticker.",
+      "date": "Sat, 12 Dec 2026 10:05:56 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Spielplan zur Frauen-WM 2027: Übersicht mit TV-Übertragung",
+      "uri": "https://www.sportschau.de/fussball/fifa-frauen-wm/der-spielplan-der-fifa-fussball-frauen-wm-2027,fifawm-frauen-spielplan-100.html",
+      "text": "Die Fußball-WM der Frauen findet vom 24. Juni bis 25. Juli 2027 in Brasilien statt, mit 32 Teams und 64 Spielen. Alle Spiele und Anstoßzeiten hier im übersichtlichen Spielplan.",
+      "date": "Sat, 12 Dec 2026 10:04:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "date": "2026-12-12T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+      "date": "2026-12-12T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Live ab 13 Uhr - Nordische Kombination: 5-km-Lauf der Frauen",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co7129/val-di-fiemme/ma12319060/liveticker-list",
       "text": "Beim Weltcup der Nordischen Kombination im Val di Fiemme müssen die DSV-Frauen in der 5-km-Langlauf eine Aufholjagd starten. Beste Deutsche ist Jenny Nowak als Achter, Nathalie Armbruster geht als 14. ins Rennen.",
       "date": "Sat, 12 Dec 2026 09:01:33 +0100",
       "category": "Sport"
     },
     {
-      "title": "Langlauf: Hoffmann/Fürstenberg holen erstes Saisonpodest",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sat, 12 Dec 2026 08:36:09 +0100",
-      "category": "Sport"
+      "title": "Stille, Abstraktion und Atmosphäre: Die Bilder der Woche 50",
+      "uri": "https://www.heise.de/news/Stille-Abstraktion-und-Atmosphaere-Die-Bilder-der-Woche-50-11557994.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Grafische Muster, abstrakte Farbwelten und atmosphärische Lichtmomente – diese Woche zeigt sich die Fotografie von ihrer experimentellen Seite.",
+      "date": "2026-12-12T09:00:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Israel: Die USA setzen auf Eisenkot - selbst Trump lobt ihn",
@@ -100,39 +212,11 @@
       "category": "Sport"
     },
     {
-      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
-      "date": "Fri, 11 Dec 2026 22:53:37 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Keine Tour - Lipowitz startet beim Giro d’Italia",
-      "uri": "https://www.sportschau.de/radsport/keine-tour-lipowitz-startet-beim-giro-ditalia,radsport-lipowitz-giro-d-italia-100.html",
-      "text": "Florian Lipowitz, Dritter der Tour de France 2025, verzichtet nächstes Jahr auf einen Start bei der Frankreich-Rundfahrt. Der Druck dort habe ihm zuletzt nicht behagt. Beim Giro strebt er das Podium an.",
-      "date": "Fri, 11 Dec 2026 22:50:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Darts-WM: Max Hopp kämpft sich in Runde zwei",
-      "uri": "https://www.sportschau.de/darts/stand-mit-dem-ruecken-zur-wand-hopp-kaempft-sich-in-runde-zwei,darts-wm-192.html",
-      "text": "Dank starker Nerven ist der deutsche Rekordteilnehmer Max Hopp erfolgreich in die Darts-WM gestartet. Bei seinem zehnten Turnier im Londoner Alexandra Palace erreichte er wie im Vorjahr die zweite Runde.",
-      "date": "Fri, 11 Dec 2026 22:33:19 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html",
       "text": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
       "date": "Fri, 11 Dec 2026 22:31:20 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "FC Bayern feiert die Herbstmeisterschaft",
-      "uri": "https://www.sportschau.de/regional/br/br-maenner-rekord-geknackt-fc-bayern-feiert-die-herbstmeisterschaft-102.html",
-      "text": "Die Fußballerinnen des FC Bayern München haben am 12. Spieltag der Frauen-Bundesliga gegen Nürnberg einen souveränen Sieg eingefahren und sind damit seit 54 Spielen ungeschlagen - ein neuer Rekord.",
-      "date": "Fri, 11 Dec 2026 22:28:53 +0100",
-      "category": "Sport"
     },
     {
       "title": "Werder-Profi Deman fällt bis Jahresende aus",
@@ -142,14 +226,7 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 9.15 Uhr live - Nordische Kombination der Männer",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co816/val-di-fiemme/ma12319054/liveticker-list",
-      "text": "Beim Weltcup der Nordischen Kombination im Val di Fiemme starten die Männer mit dem Skispringen von der Großschanze, bevor der 10-km-Langlauf folgt. Der Wettbewerb im Ticker.",
-      "date": "Fri, 11 Dec 2026 21:30:06 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 10.00 Uhr live - Riesenslalom der Männer in Val d'Isere",
+      "title": "Jetzt live - Riesenslalom der Männer in Val d'Isere",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co792/val-disere/ma12539466/liveticker-list",
       "text": "Der Riesenslalom der Männer in Val d'Isere im Live-Ticker.",
       "date": "Fri, 11 Dec 2026 21:29:43 +0100",
@@ -160,13 +237,6 @@
       "uri": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html",
       "text": "Die deutschen Handballerinnen haben ihren ersten Härtetest bei der Handball-EM erfolgreich gemeistert. Co-Gastgeber Polen wurde am Freitag von der Platte gefegt.",
       "date": "Fri, 11 Dec 2026 21:22:49 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Highlights Handball-EM: Deutschland gegen Polen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-polen-die-highlights,video-zusammenfassung-deutschland-polen-100.html",
-      "text": "Bei der Handball-EM 2026 treffen Deutschland und Polen aufeinander. Die Highlights der Partie im Video.",
-      "date": "Fri, 11 Dec 2026 21:21:48 +0100",
       "category": "Sport"
     },
     {
@@ -184,24 +254,10 @@
       "category": "Sport"
     },
     {
-      "title": "Ritter rettet - Bielefeld und Kaiserslautern mit Remis",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/bielefeld-und-lautern-krampfen-sich-zum-punkt,spielbericht-arminia-bielefeld-kaiserslautern-102.html",
-      "text": "Arminia Bielefeld und der 1. FC Kaiserslautern teilen sich nach einem umkämpften Spiel die Punkte. Das Bemerkenswerteste an diesem Abend: eine große Pfütze auf dem Platz.",
-      "date": "Fri, 11 Dec 2026 20:27:52 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "DHB-Trainer Gaugisch - \"Eine tolle Leistung unter diesen Voraussetzungen\"",
       "uri": "https://www.sportschau.de/video/dhb-trainer-gaugisch-eine-tolle-leistung-unter-diesen-voraussetzungen,video-interview-gaugisch-102.html",
       "text": "Nach dem Sieg gegen Polen spricht Bundestrainer Markus Gaugisch im Interview über die Leistung seiner Mannschaft.",
       "date": "Fri, 11 Dec 2026 20:14:54 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Mollins Zauberfahrt auf der \"Birds of Prey\" - nur Hütter besser",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/nur-huetter-besser-mollins-zauberfahrt-in-beaver-creek,beaver-creek-abfahrt-frauen-100.html",
-      "text": "Ski-Rennläuferin Allison Mollin hat für eine Überraschung bei der Abfahrt der Frauen in Beaver Creek gesorgt. Die deutschen Starterinnen verpassten das Podest.",
-      "date": "Fri, 11 Dec 2026 20:14:24 +0100",
       "category": "Sport"
     },
     {
@@ -545,7 +601,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html",
       "text": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
       "date": "Fri, 11 Dec 2026 12:27:09 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Ex-Microsoft-Entwickler verrät: Darum gibt es Solitär und Co. in Windows",
@@ -566,27 +622,13 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/wort-des-jahres-anpassungskrise-100.html",
       "text": "\"Anpassungskrise\" ist von der Gesellschaft für deutsche Sprache zum Wort des Jahres 2026 gekürt worden. Der Begriff stehe unter anderem für Sorgen und Ängste der Menschen angesichts zahlreicher aktueller Krisen.",
       "date": "Fri, 11 Dec 2026 12:00:06 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "heise-Angebot: Jetzt schon buchen und sparen: Die heise security Tour 2027 – Wissen schützt!",
       "uri": "https://www.heise.de/news/Jetzt-schon-buchen-und-sparen-Die-heise-security-Tour-2027-Wissen-schuetzt-11554921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die Termine der heise security Tour 2027 stehen bereits fest – wer jetzt schon ein Präsenz-Ticket bucht, spart 100 Euro.",
       "date": "2026-12-11T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Sicherheitsforscher deckt Datenleck bei Reisepässen Prominenter auf",
-      "uri": "https://www.heise.de/news/Passdaten-von-Politikern-und-Promis-London-prueft-moegliches-Datenleck-11557767.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein US-Sicherheitsforscher will Zugriff auf sensible Daten von Promis gehabt haben. Die britische Regierung leitet eine Untersuchung ein.",
-      "date": "2026-12-11T11:48:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Proton veröffentlicht quelloffenen KI-Programmieragenten Lumo Code",
-      "uri": "https://www.heise.de/news/Proton-veroeffentlicht-quelloffenen-KI-Programmieragenten-Lumo-Code-11557724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Proton erweitert sein KI-Angebot mit Lumo Code und der Lumo API. Die Ankündigung folgt auf eine Kontroverse um die Sicherheitskultur des Unternehmens.",
-      "date": "2026-12-11T11:30:00+01:00",
       "category": "Technik"
     },
     {
@@ -597,13 +639,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Neue „Cyberpunk 2077“-Serie: Netflix bringt Keanu Reeves zurück nach Night City",
-      "uri": "https://www.heise.de/news/Neue-Cyberpunk-2077-Serie-Netflix-bringt-Keanu-Reeves-zurueck-nach-Night-City-11557628.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "CD Projekt Red baut das Erzähluniversum um „Cyberpunk 2077“ weiter aus und kündigt eine neue Netflix-Serie an.",
-      "date": "2026-12-11T10:58:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
       "text": "Der CDU-Bundesvorstand hat den Parteiausschluss des früheren Thüringer CDU-Landeschefs Mohring beschlossen. Mohring ist seit dieser Woche Mitglied der AfD-Minderheitsregierung in Sachsen-Anhalt. Nun befasst sich ein Parteigericht mit dem Fall.",
@@ -611,25 +646,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "KI-Boom: Texas steht vor enormem Anstieg des Strombedarfs",
-      "uri": "https://www.heise.de/news/Rechenzentren-koennten-Strombedarf-in-Texas-bis-2032-verdreifachen-11557567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der Ausbau von Rechenzentren könnte den Strombedarf in Texas bis 2032 verdreifachen. Bei einer Überprüfung fielen 18 Projekte durch.",
-      "date": "2026-12-11T10:52:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "China bleibt 25 Jahre nach WTO-Beitritt ein schwieriger Handelspartner",
       "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/china-25-jahre-welthandelsorganisation-100.html",
       "text": "Vor 25 Jahren trat China der Welthandelsorganisation WTO bei. Doch ausländische Unternehmen werden nach wie vor benachteiligt - und auch im internationalen Handel kämpft Peking mit harten Bandagen. Von Eva Lamby-Schmitt.",
       "date": "Fri, 11 Dec 2026 10:49:47 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Elektromarke LiveWire ist insolvent: Notabschaltung bei Harley",
-      "uri": "https://www.heise.de/news/Stromausfall-Harley-Davidsons-Elektromarke-LiveWire-meldet-Insolvenz-an-11557492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "LiveWire, die E-Motorrad-Sparte von Harley-Davidson, ist insolvent. Rückrufe und Reparaturen übernimmt der Konzern bis 10 Millionen Dollar, Garantien nicht.",
-      "date": "2026-12-11T10:44:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
@@ -709,13 +730,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Frankfurt erwartet Biegen und Brechen bei der Borussia",
-      "uri": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-vor-gladbach-spiel-biegen-und-brechen-bei-der-borussia-100.html",
-      "text": "Adi Hütter kehrt mit Eintracht Frankfurt an seine alte Wirkungsstätte zurück. Sonderlich emotional wird der Abend aber wohl nicht, dafür erwartet Hütter einen Tabellenletzten, der eigentlich ganz woanders stehen müsste.",
-      "date": "Thu, 10 Dec 2026 17:34:34 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Sachsen-Anhalt : AfD will Medienstaatsverträge kündigen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/kuendigung-medienstaatsvertraege-sachsen-anhalt-100.html",
       "text": "Der Landtag in Magdeburg befasst sich kommende Woche mit der Kündigung der Medienstaatsverträge. Dazu hat die AfD jetzt wie angekündigt einen Antrag eingereicht. MDR und DJV kritisierten den Schritt scharf.",
@@ -763,13 +777,6 @@
       "text": "Der Wohnungsbau in Deutschland soll vereinfacht werden und schneller gehen. Die schwarz-rote Koalition hat eine entsprechende Änderung des Baurechts beschlossen. Umweltschützer haben Einwände - und auch die Opposition ist unzufrieden.",
       "date": "Thu, 10 Dec 2026 13:42:53 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "So plant Eintracht Frankfurt die Zeit ohne Laura Freigang",
-      "uri": "https://www.sportschau.de/regional/hr/hr-so-plant-eintracht-frankfurt-die-zeit-ohne-laura-freigang-100.html",
-      "text": "Nach der Länderspielpause geht es für Eintracht Frankfurt in der Bundesliga weiter - jedoch ohne Laura Freigang. Die Angreiferin fehlt den Hessinnen lange. Trainer Niko Arnautis muss umplanen.",
-      "date": "Thu, 10 Dec 2026 13:27:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "EU-Einigung: Militärtransporte haben im Krisenfall Vorfahrt",
@@ -891,6 +898,13 @@
       "category": "Welt"
     },
     {
+      "title": "Probleme mit Ticket-Apps: Das rät die Verbraucherzentrale - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRk5najhTRkVxV1BPYWNPMWdpYm5BYkFaREhQQnFPNmU4a21KZlZ0WEVkeXkwTG5tYTUxdFVuZWtOd2pVRGp5ZWs1WXRaRTZ4UVNIc0kwZXNzS1Q0aUJ4REpSeFVLRU9OUGVZVWpSNmludTduNHZKV2JaRFBXS0xzekdkSHhlNVpXVmZ0ZXlBczJFTEVoQWhkdUJsSHRLZw?oc=5",
+      "text": "Probleme mit Ticket-Apps: Das rät die Verbraucherzentrale  Radio RSG",
+      "date": "Wed, 09 Dec 2026 10:59:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse - Stadt Remscheid",
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1dHX2RRckNpNWVxZnJ1VmdiQ1hfYmVKcXpuM3VhNDBKaU5WU3d0LU5UeWh4LUNVQ2Nlc3k0Zi0zOEdYS1VmQjhYRTVFR1h1bkl1VHlaVzJILUwtbndpRnRhUVFLM2tlQ1RveVgxSURjOXhiSnpFSElKb0ptcGFmQXJndldxRm9neDdLY04td0Zpa1U2cU9MUXg4NFBLb1BzRlpHQ3FnVWREZ3hfUUc1QlpPbw?oc=5",
       "text": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse  Stadt Remscheid",
@@ -916,6 +930,13 @@
       "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co4235/titisee-neustadt/ma12107230/liveticker-list",
       "text": "Heimspiel für die Skisprung-Frauen beim Weltcup in Titisee? Alle Infos im Ticker.",
       "date": "Tue, 08 Dec 2026 23:02:41 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live ab 14.45 Uhr - Biathlon-Verfolgung der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978429/liveticker-list",
+      "text": "Wie läuft die Biathlon-Verfolgung der Männer in Le Grand Bornand? Alle Infos im Ticker.",
+      "date": "Tue, 08 Dec 2026 22:40:42 +0100",
       "category": "Sport"
     },
     {
@@ -1059,13 +1080,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Wahl in Nordzypern: Kommt Bewegung in die Zypernfrage?",
-      "uri": "https://www.tagesschau.de/ausland/europa/nordzypern-wahl-104.html",
-      "text": "Im von der Türkei gestützten Nordzypern könnte es bei der Wahl heute einen Machtwechsel geben. Auch wenn es kein Thema im Wahlkampf war: Die Opposition will eine Vereinigung mit der Republik Zypern. Kommt Bewegung in die Zypernfrage? Von B. Weber.",
-      "date": "Sun, 06 Dec 2026 08:11:31 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Krieg gegen die Ukraine: Mehr als 600.000 russische Soldaten getötet",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-krieg-russische-soldaten-opferzahl-100.html",
       "text": "Der Krieg in der Ukraine dauert nun bereits fast fünf Jahre. Nach Angaben des britischen Geheimdienstes sind seither auf russischer Seite mehr als 600.000 Soldaten getötet worden. An der Front kommt Russland demnach kaum voran.",
@@ -1078,13 +1092,6 @@
       "text": "In der kalten Jahreszeit steigt der Stromverbrauch. Wer Geld sparen will, sollte den Energieverbrauch seiner Haushaltsgeräte reduzieren. Verbraucherschützer sagen: Das ist oft ziemlich einfach. Von Philipp Wundersee.",
       "date": "Sat, 05 Dec 2026 16:10:56 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Nordische Kombination - Langlauf der Frauen",
-      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen-und-maenner,livestream-noko-118.html",
-      "text": "Die Nordische Kombination macht Station in Val di Fiemme. Linda Striebing kommentiert den Langlauf der Frauen.",
-      "date": "Sat, 05 Dec 2026 11:38:55 +0100",
-      "category": "Sport"
     },
     {
       "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
@@ -1136,6 +1143,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Viererbob in Innsbruck",
+      "uri": "https://www.sportschau.de/wintersport/bob/zweierbob-in-innsbruck,livestream-viererbob-112.html",
+      "text": "Der Bob-Weltcup macht Station in Innsbruck. Eik Galley kommentiert den Viererbob der Männer auf der traditionsreichen Strecke.",
+      "date": "Tue, 01 Dec 2026 12:23:35 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Eiskunstlauf in Chongqing",
       "uri": "https://www.sportschau.de/wintersport/eiskunstlauf-in-tokio,livestream-eiskunstlauf-126.html",
       "text": "Grand-Prix-Finale in Chongqing. Daniel Weiss kommentiert die Kür der Paare, die Kür der Frauen und ab 14 Uhr das Schaulaufen.",
@@ -1154,13 +1168,6 @@
       "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDB2OHp3OXpTYm0xQzAzOWtHREYyWk1MWmpuTmRDeXFmMFNaMmRLV0xaUEdodkRWcEpSa0YwU0M3MzBEQVROa1ZhdlhaMWM5cFlRUHN4Y3BCMlFFTkY1MVdPT0R5SUNDLVNPUEEzdl9TWnpMN2YxQW0xOEFHM2diaDhOVkgzZ0lCVXNpQWtHamxVUzlUMFE?oc=5",
       "text": "Wieder Probleme bei der Postzustellung in Remscheid  Radio RSG",
       "date": "Mon, 30 Nov 2026 05:36:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Abgeordneter für Solingen und Remscheid für Frauen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2YzQzBnOGt6M203akxNaDRjWXZPem1qYnZ0Rk10OUxtWkxXQTZDanBFS3daNHg3MDRKUHNaSVRmNG5PakpLZXhpY05CWGI1OVV5d0luNEN6RlgtN21td0Fsd19fQWN0anhueXF1bnUyQlpFREpZOXZXa0hhcUR4WGNjUnJqczNkVUVkeExsdWVmMk1UWTM0?oc=5",
-      "text": "Abgeordneter für Solingen und Remscheid für Frauen  Radio RSG",
-      "date": "Fri, 27 Nov 2026 16:09:00 GMT",
       "category": "Remscheid"
     },
     {
