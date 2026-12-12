@@ -1,12 +1,96 @@
 {
-  "updated": "2026-12-12T16:47:49.352546+00:00",
+  "updated": "2026-12-12T18:17:29.151777+00:00",
   "articles": [
+    {
+      "title": "Jetzt live - Ebnoutalib gleicht gegen indisponierte Gladbacher aus",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194173/borussia-moenchengladbach_eintracht-frankfurt/liveticker",
+      "text": "Borussia Mönchengladbach hat nur fünf Punkte in der bisherigen Bundesliga-Saison holen können. Am Samstagabend ist Frankfurt zu Gast.",
+      "date": "Sat, 12 Dec 2026 19:07:34 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
+      "uri": "https://www.heise.de/news/Reaktionsschnell-ins-All-Bund-vergibt-Auftraege-fuer-vier-Schutz-Satelliten-11558601.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bundesregierung und DLR wollen zeigen, dass Satelliten kurzfristig gebaut, gestartet und im Orbit betrieben werden können.",
+      "date": "2026-12-12T19:03:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Jetzt live - Chelsea macht das 1:0 gegen City",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153592/manchester-city_chelsea-fc/liveticker",
+      "text": "Manchester City kann mit einem Sieg gegen Chelsea einen wichtigen Schritt in Richtung Tabellenspitze gehen.",
+      "date": "Sat, 12 Dec 2026 19:01:51 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "FCU-Krise immer schlimmer: VfB Stuttgart kämpft sich gegen 1. FC Union aus der Krise",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
+      "text": "Der VfB Stuttgart hat sich mit einem knappen Heimsieg gegen den 1. FC Union aus seiner Ergebniskrise befreit. Die Berliner mussten lange in Unterzahl spielen.",
+      "date": "Sat, 12 Dec 2026 18:57:09 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Traumtor Onyeka: SV Elversberg überrollt den SC Paderborn",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
+      "text": "Klare Sache im Aufsteiger-Duell der Fußball-Bundesliga: Die SV Elversberg feierte beim SC Paderborn einen deutlichen Auswärtssieg - inklusive Traumtor.",
+      "date": "Sat, 12 Dec 2026 18:53:47 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Fermin Lopez eröffnet den Torreigen für Barca",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188257/malaga-cf_fc-barcelona/liveticker",
+      "text": "Der FC Barcelona möchte gegen Schlusslicht Málaga seine Tabellenführung weiter ausbauen.",
+      "date": "Sat, 12 Dec 2026 18:52:29 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Mit Moore und El Mala - 1. FC Köln zu schnell für RB Leipzig",
       "uri": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
       "text": "Der 1. FC Köln hat in der Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel.",
-      "date": "Sat, 12 Dec 2026 17:43:10 +0100",
+      "date": "Sat, 12 Dec 2026 18:49:18 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+      "text": "Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg.",
+      "date": "Sat, 12 Dec 2026 18:41:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Premier League: Starkes Leeds United besteht auch beim FC Liverpool",
+      "uri": "https://www.sportschau.de/fussball/premier-league/remis-im-spitzenspiel,spielbericht-liverpool-leeds-104.html",
+      "text": "Leeds United bleibt in der Premier League das Team der Stunde und entführt auch beim FC Liverpool mit einem erneut starken Florian Wirtz einen Punkt.",
+      "date": "Sat, 12 Dec 2026 18:40:51 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "3. Liga: Preußen Münster feiert Befreiungsschlag gegen Meppen",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-preussen-muenster-feiert-befreiungsschlag-gegen-meppen-100.html",
+      "text": "Nach fünf sieglosen Liga-Spielen in Folge hat sich Preußen Münster gegen den Aufsteiger SV Meppen drei Punkte erarbeitet.",
+      "date": "Sat, 12 Dec 2026 18:24:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Neues Design: Betatest von Android Auto gestartet",
+      "uri": "https://www.heise.de/news/Neues-Design-Betatest-von-Android-Auto-gestartet-11558605.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Neue Optik, flexiblere Anpassung, YouTube-Integration – wer möchte, kann das neue Android Auto schon jetzt ausprobieren.",
+      "date": "2026-12-12T18:12:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Langläuferin Carl scheitert nach starkem Prolog früh",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sat, 12 Dec 2026 17:54:03 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+      "text": "Trotz Regen und Kälte haben bundesweit Zehntausende für ein Prüfverfahren der AfD durch das Bundesverfassungsgericht demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben bislang friedlich.",
+      "date": "Sat, 12 Dec 2026 17:48:12 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Bob-Dominator Friedrich macht deutsches Gesamtpodest perfekt",
@@ -16,30 +100,9 @@
       "category": "Sport"
     },
     {
-      "title": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
-      "text": "Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg.",
-      "date": "Sat, 12 Dec 2026 17:29:54 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Traumtor Onyeka: SV Elversberg überrollt den SC Paderborn",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
-      "text": "Klare Sache im Aufsteiger-Duell der Fußball-Bundesliga: Die SV Elversberg feierte beim SC Paderborn einen deutlichen Auswärtssieg - inklusive Traumtor.",
-      "date": "Sat, 12 Dec 2026 17:26:41 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "FCU-Krise immer schlimmer: VfB Stuttgart kämpft sich gegen 1. FC Union aus der Krise",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
-      "text": "Der VfB Stuttgart hat sich mit einem knappen Heimsieg gegen den 1. FC Union aus seiner Ergebniskrise befreit. Die Berliner mussten lange in Unterzahl spielen.",
-      "date": "Sat, 12 Dec 2026 17:26:13 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Skispringen: Raimunds Auftritt beim Heimweltcup macht Hoffnung",
       "uri": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-maenner,titisee-neustadt-maenner-100.html",
-      "text": "Die deutschen Skispringer verpassen auch beim Heimweltcup in Titisee-Neustadt die Top 10. Der Auftritt von Philipp Raimund macht jedoch Hoffnung.",
+      "text": "Die deutschen Skispringer verpassen auch beim Heimweltcup in Titisee-Neustadt die Top 10. Der Auftritt von Philipp Raimund macht zwar Hoffnung, der Weg zurück in die Weltspitze bleibt aber weit.",
       "date": "Sat, 12 Dec 2026 17:24:28 +0100",
       "category": "Sport"
     },
@@ -63,6 +126,20 @@
       "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
       "date": "Sat, 12 Dec 2026 16:33:55 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "3. Liga: Essen gewinnt Pott-Derby und zieht an Duisburg vorbei",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-essen-gewinnt-pott-derby-und-zieht-an-duisburg-vorbei-100.html",
+      "text": "Rot-Weiss Essen hat das Topspiel der 3. Liga gegen den MSV Duisburg gewonnen und steht nun auf einem direkten Aufstiegsplatz.",
+      "date": "Sat, 12 Dec 2026 16:21:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "1. FC Saarbrücken fährt Heimsieg gegen Würzburg ein",
+      "uri": "https://www.sportschau.de/regional/sr/sr-1-fc-saarbruecken-faehrt-heimsieg-gegen-wuerzburg-ein-100.html",
+      "text": "Der 1. FC Saarbrücken hat sein letztes Heimspiel des Jahres gewonnen. Gegen die Würzburger Kickers siegten die Blau-Schwarzen 3:1.",
+      "date": "Sat, 12 Dec 2026 16:15:39 +0100",
+      "category": "Sport"
     },
     {
       "title": "Holstein Kiel feiert Heimsieg gegen Hannover 96 - Harres mit Hattrick",
@@ -146,13 +223,6 @@
       "uri": "https://www.sportschau.de/regional/rb/rb-anderthalb-tore-von-muehlhaus--ex-werderanerin-sorgt-fuer-bremer-pleite-100.html",
       "text": "Larissa Mühlhaus war Werders Torschützenkönigin, nun traf sie für Frankfurt gleich doppelt gegen Bremen beim 2:1-Sieg. Obwohl ihr das zweite Tor nicht zugesprochen wurde.",
       "date": "Sat, 12 Dec 2026 14:29:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Frauen-WM 2027: DFB-Frauen in Gruppe mit Norwegen, Südkorea und Haiti oder Ghana",
-      "uri": "https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html",
-      "text": "Deutschland hat bei der Weltmeisterschaft in Brasilien eine machbare Gruppe zugelost bekommen. Das hat die Auslosung am Freitag in Rio de Janeiro ergeben.",
-      "date": "Sat, 12 Dec 2026 14:09:42 +0100",
       "category": "Sport"
     },
     {
@@ -240,13 +310,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Schalke lebt, glaubt und trifft wieder",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-schalke-lebt-glaubt-und-trifft-wieder-100.html",
-      "text": "Schalke löst mit dem Sieg in Hamburg viele lästige Probleme. Nun spitzt sich alles zu auf das letzte Spiel des Jahres.",
-      "date": "Sat, 12 Dec 2026 11:12:37 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
       "uri": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "OpenAIs neues Spitzenmodell soll bei Terminal-Bench vorn liegen und pro Aufgabe deutlich weniger kosten. Externe Zahlen relativieren den Kostenvorteil.",
@@ -289,23 +352,16 @@
       "category": "Technik"
     },
     {
-      "title": "Spielplan zur Frauen-WM 2027: Übersicht mit TV-Übertragung",
-      "uri": "https://www.sportschau.de/fussball/fifa-frauen-wm/der-spielplan-der-fifa-fussball-frauen-wm-2027,fifawm-frauen-spielplan-100.html",
-      "text": "Die Fußball-WM der Frauen findet vom 24. Juni bis 25. Juli 2027 in Brasilien statt, mit 32 Teams und 64 Spielen. Alle Spiele und Anstoßzeiten hier im übersichtlichen Spielplan.",
-      "date": "Sat, 12 Dec 2026 10:04:35 +0100",
-      "category": "Sport"
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "date": "2026-12-12T10:00:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
       "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
-      "date": "2026-12-12T10:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
@@ -401,21 +457,7 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Sprint der Langläufer in Davos",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co744/davos/ma12539976/liveticker-list",
-      "text": "Die Langläufer gehen beim Weltcup in Davos im Sprint an den Start. Das Rennen im Ticker.",
-      "date": "Fri, 11 Dec 2026 21:30:18 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Sprint der Langläuferinnen in Davos",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co757/davos/ma12539985/liveticker-list",
-      "text": "Die Langläuferinnen gehen beim Weltcup in Davos im Sprint an den Start. Das Rennen im Ticker.",
-      "date": "Fri, 11 Dec 2026 21:30:12 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 19.00 Uhr live - Abfahrt der Frauen in Beaver Creek",
+      "title": "Ab 19.30 Uhr live - Abfahrt der Frauen in Beaver Creek",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co2181/beaver-creek/ma12539460/liveticker-list",
       "text": "Die Abfahrt der Frauen in Beaver Creek im Live-Ticker.",
       "date": "Fri, 11 Dec 2026 21:29:31 +0100",
@@ -478,16 +520,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
@@ -552,7 +594,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
       "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
       "date": "Fri, 11 Dec 2026 16:31:26 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Zigaretten-Freimenge aus EU-Ausland sinkt deutlich auf eine Stange",
@@ -625,13 +667,6 @@
       "category": "Technik"
     },
     {
-      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
-      "uri": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
-      "date": "2026-12-11T15:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
       "uri": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
       "text": "Eigentlich wird das Wohngeld alle zwei Jahre erhöht - Anfang 2027 fällt die Anhebung aber einmalig aus. Der Bundestag bestätigte damit die Pläne der schwarz-roten Regierung. Grund sind Sparmaßnahmen. Auf Kürzungen wird aber verzichtet.",
@@ -639,11 +674,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
-      "uri": "https://www.heise.de/news/Google-knackt-Bitcoin-in-21-Sekunden-auf-dem-Papier-11557804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Vernetzte Quantencomputer könnten die Kryptografie hinter Bitcoin in 21 Sekunden knacken, so ein Forschungsmanuskript. Doch die nötige Hardware gibt es nicht.",
-      "date": "2026-12-11T14:39:00+01:00",
-      "category": "Technik"
+      "title": "Lazio gegen AS Rom: Ein historisches Derby und der kurze Frieden von Rom",
+      "uri": "https://www.sportschau.de/fussball/serie-a/der-friede-von-rom-haelt-bis-sonntag,stadtderby-lazio-rom-100.html",
+      "text": "Das ohnehin brisante römische Stadtderby zwischen Lazio und der AS Rom ist diesmal wegen der Tabellensituation besonders prekär. Sogar der Papst versucht im Vorfeld, die Wogen zu glätten.",
+      "date": "Fri, 11 Dec 2026 14:40:52 +0100",
+      "category": "Sport"
     },
     {
       "title": "AfD-Ministerpräsident: Landtagsvize für Abschaffung der geheimen Wahl",
@@ -665,13 +700,6 @@
       "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Mehrere Menschen wurden bei Angriffen getötet.",
       "date": "Fri, 11 Dec 2026 12:48:15 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Nordrhein-Westfalen: Nach Ratsentscheidung: Enttäuschung und Angst bei Kräwi-Betreiber - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVktxcXpfNkdFVk0yWjNhbUE0RW1zSEtMTUw5ZWJ5QmVUUkQzSWVmamQzMlE3blc0aDdRbmtBVk5SWW9XdGlCRTctVjN1ZnVVZkdWVC13aS1jT0QxNWNGV2xYdG15aTB5NVBra2Y5czk3b29fR1J1TDRGU1NZRWhUdHUyNE5nNjlnOWtGbzBfal81cXFJV0YtYTByeFpWc3VJU2VTNUZpX1AtTUQtTVlIOTBYYy1VanFON2Y1eGQ1TmZGYzRVcG9kRUlxWFZBMFFmVDdRcWhJTQ?oc=5",
-      "text": "Nordrhein-Westfalen: Nach Ratsentscheidung: Enttäuschung und Angst bei Kräwi-Betreiber  tagesschau.de",
-      "date": "Fri, 11 Dec 2026 11:47:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
@@ -919,13 +947,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Schwesig will für SPD-Parteivorsitz kandidieren",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
-      "text": "Mitte Januar wird auf einem Bundesparteitag die komplette Führung der SPD neu gewählt. Nach Ex-Arbeitsminister Heil hat nun auch die Ministerpräsidentin von Mecklenburg-Vorpommern, Schwesig, ihre Kandidatur bekanntgegeben.",
-      "date": "Wed, 09 Dec 2026 20:39:49 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
       "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
       "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt wurde es beim Auktionshaus Sotheby's für einen Rekordpreis versteigert. Von Giselle Ucar.",
@@ -968,13 +989,6 @@
       "category": "Welt"
     },
     {
-      "title": "Jetzt live - Biathlon-Verfolgung der Frauen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978438/liveticker-list",
-      "text": "Wie läuft die Biathlon-Verfolgung der Frauen in Le Grand Bornand? Alle Infos im Ticker.",
-      "date": "Tue, 08 Dec 2026 22:37:24 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
       "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
@@ -982,7 +996,7 @@
       "category": "Welt"
     },
     {
-      "title": "Abfahrt der Frauen",
+      "title": "Ab 19.25 Uhr live - Abfahrt der Frauen",
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-frauen,livestream-ski-alpin-samstag-100.html",
       "text": "Alpin-Weltcup in Beaver Creek. Tobias Barnerssoi kommentiert die Abfahrt der Frauen.",
       "date": "Tue, 08 Dec 2026 10:33:34 +0100",
@@ -1080,13 +1094,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "RSG-Sport am Wochenende - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yWmNyTmdCRUVFYWlTR1Azc0xqdFNGVmE4NDlJZEk0M3l0R1hGTW84N05qdTJaazR2RkxMNTJqQ3VLNFRiMkxsY0V4cFB0cW9xbE5BcVYtRUJtNTZ1Z0dwbnlvXzdtdjBhNWtHck5pRDA?oc=5",
-      "text": "RSG-Sport am Wochenende  Radio RSG",
-      "date": "Sat, 05 Dec 2026 08:26:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQXZZZFdLQXdEem50Q1lrZVJOc0xJajA2eU5lMEpzZUZYanpmMEJRbFJqTDBnbkVUb2hKUXlUTEU5YVhJNTBtamdyZU5UZVN0cUFQdWpqdmw2eDBWbXBEdjctdG9YaFpRT2dOYWRTdk5qNUU2eDBycWx2U1gybWlqN00td2JQQkM2N1VUNk5BQkVDbmdJazllRmNvYThHbWdaYndjWkJ1Vm5lLUlGRTloQXZmcURfQkdSeGFua3c4WWNKaW1JRXZ6aWVZSHI5a1ZBYTJfaWhCcVBRZ9IB9gFBVV95cUxPTDFOa3dGcVBHUE5Jamd5WGpkaEhuemJza1RWYlB2RUxfdmgzcVdYNU9xaFNUaWxnTkRYMUxzYXdlUXR4bzhyRkFXWi1LejNuYllweURlUE5BSnBDcmdScDVYcFVteHFiZ3lJeXFUOUF1RjZqUlVkM2dFTlF2T3llR0RybWRqOWozWWV2S0hfZXdlSFRDZWd0eTdaVWF4bnZTaHQtX182YUlJS2ZtSV8yeW5SR1BYWlFPX2JDSTdoRXZxTnYxb0tscFNheEsxRi1XTWdCUk9OUk45aW8xdGREdnVwTXo4TkhVb3JyMFRpMW8ybEtLcVE?oc=5",
       "text": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung  RGA",
@@ -1136,24 +1143,10 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Snowboard in Cortina d'Ampezzo",
-      "uri": "https://www.sportschau.de/wintersport/snowboard/snowboard-in-cortina-dampezzo,livestream-snowboard-prs-100.html",
-      "text": "Der Snowboard-Weltcup macht Station in Cortina d'Ampezzo. Jan Wiecken kommentiert den Parallel-Riesenslalom der Frauen und Männer.",
-      "date": "Tue, 01 Dec 2026 12:23:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Langlauf-Sprints der Frauen und Männer",
-      "uri": "https://www.sportschau.de/wintersport/langlauf/langlauf-sprints-der-frauen-und-maenner,langlauf-sprints-102.html",
-      "text": "Der Langlauf-Weltcup macht Station in Davos in der Schweiz. Jens Jörg Rieck kommentiert die Sprints der Frauen und Männer.",
-      "date": "Tue, 01 Dec 2026 12:23:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Livestream: Wintersport im Ersten",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-118.html",
-      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin, Skispringen und der Nordischen Kombination.",
-      "date": "Tue, 01 Dec 2026 12:23:33 +0100",
+      "title": "Livestream - Bundesliga-Highlights: Die Sportschau am Samstag mit der Bundesliga",
+      "uri": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-mit-der-bundesliga,livestream-sportschau-am-samstag-206.html",
+      "text": "Die Sportschau am Samstag mit den Highlights der Nachmittagsspiele der Bundesliga, 2. Liga und 3. Liga.",
+      "date": "Tue, 01 Dec 2026 10:20:09 +0100",
       "category": "Sport"
     },
     {
@@ -1178,20 +1171,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlIZnNJMVM2SmowMDlsSzZsRXlXaXlQTXFOb21MUnR4aVhzSGo3a2dXbzhqdUV6N2NOODZnckFRNk5qMmRfMEQxVUNFNDNmT3dUTVV6ejZ6WXF1RVZRbmhaTklpWE4tS0RUR3VYNkZKakQxSXJOUTdKampLcWlUOWRRaTRJSVVUTElacEcyVUtzTEE?oc=5",
-      "text": "Verkaufsoffene Sonntage in Remscheid und Solingen  Radio RSG",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Debatte um Alkoholverbot auf der Alleestraße in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdW8tV2Q5c2V0NEZWUFlod0dnRVNGb1JsZFQzQmZyay1zb0ozOTNFRHRmQ0Q0akJUcXRrdjI5TjJBZDFacS1HYjZQVlQtN2JUZFVyNHYzZXFWbV9QN284dDBiMUktZDhHS0VJSlZUM2F2dEs4MGNQSE92a0hZcENpcUpPSXpMNDBIZEZDWld1allyeXFuLWlIOWc5NnR2UEE?oc=5",
-      "text": "Debatte um Alkoholverbot auf der Alleestraße in Remscheid  Radio RSG",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "uri": "https://www.tagesschau.de/video/video-1689712.html",
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
@@ -1199,32 +1178,11 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Bewohner verhindern größere Brandausbreitung - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnBPWE5DaHpMRXdUbVJZdWtnbDVwWDZNNmwySnBVWERHb1pQMWM1UVV3bWthVUM3cFhHcF90MkYzX1RfYWtYdGozMUh5TmJMbTdPY2pORXgzNVdpU0NRYU1jZ25JLXdHay1EMWJEMjFwQzZCV0VVTk5VY2ktNEdtTC1Ld25la1p1RWh3YXo0UzZCU2tpTEJkaTJLbmU?oc=5",
-      "text": "Remscheid: Bewohner verhindern größere Brandausbreitung  Radio RSG",
-      "date": "Tue, 24 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
       "uri": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
       "date": "Mon, 23 Nov 2026 11:28:51 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Falsche Polizisten in Remscheid und Wuppertal - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdU1vcFVMYjFmUF8taVhidHV1NDZVZ1puZjliYkdncFNUYlY5VlRzOXlnU3FvT0ZtdjVPenJhS3AxTVZWQ2hIdEtJRmpWOENQaFFvQlJPNzRoNks2OG5mQjZhbElWZFA4VDlGX0VMT3Y4UWkxS0hDczZMeDZDM1ZzekJFa0swbGJPcTN1cl93?oc=5",
-      "text": "Falsche Polizisten in Remscheid und Wuppertal  Radio RSG",
-      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
@@ -1246,6 +1204,13 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort - DerWesten",
+      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFZOTmxxZGJzeEtUcEZDYnNrOEFpdWN4TW1RdFVPLW9iNVFWcHBtWHNnX3UyemVzaGIyTWg3Mkx4LXZPeHJFcm5xcEo2XzBCQm1ZNWxvMnV5MnJEZmJsbVBmS1pIeG1XZ2IzODJfTDJZa3AwTEFFbF84RGlRdXhHMFBvVi1iVUg3?oc=5",
+      "text": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort  DerWesten",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
@@ -1297,6 +1262,20 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRDBQZ3JtNTNfaTh0Q0NZZ2RxVWJuNEZBSXpZUmthOXZDYTluQVpUM0xmbk1LU0RlaERIaXQwdmR3NnNzUDZnNmwxNThlMldKQVVVS2ZxLXQ1M0M3QmU4cDJCb0l2TlhMaDVhQ3BoZF9rZ09vWXhCd2psb3NCWnFuQmp2ZDUwVmhZTnR1aU1n?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid - Justiz NRW",
+      "uri": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UZnl6OTdvbWtWN1JNdnJvTFFtajlYZ0UwZ3Bvd18wVnN4dmE1TFRIdUhtbVJJNDVBUzd5c0t1bk8yN2ctSmF1eVZFSko1V0VIbFE?oc=5",
+      "text": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid  Justiz NRW",
+      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Jeder vierte Jugendliche bewegt sich laut WHO kaum",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/kinder-jugendliche-bewegung-100.html",
       "text": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv. Auch in Deutschland gibt es viele Bewegungsmuffel.",
@@ -1339,6 +1318,20 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid: Aktuell im Rat - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE56cDFFMzBqV210QngtN0hPUlZPZEx0cjNRazRqUnhfLTdVMVZOUmVWR2VYWXVJM2dGQ2ZqeS1veHdfMUE2bnpxekJlNEdwOXpHVkhwVnhLdHFyV3NPWTd1dHc2U3BBX1otempaQXVzUGd2Zw?oc=5",
+      "text": "Remscheid: Aktuell im Rat  Radio RSG",
+      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Pendlerfrust bei der S7: Jeder zweite Triebwagen defekt. - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEFHeE5KM3NmMUFOT2Vldk5DaWM2bUtEbXdyTXoyRENDQkFTZmxKeEZSQWxIOGRKWnAxNVJ6dWxwUGxlc0FVaDY4d3dTcUlVdDg5Rkx5V0lsWko3Rk9RN1lPcHpPaXJPWFlOZmZKa3Y2WUZjOGYxX3Y2UkZHX3B6cnROSl9TNnI1YjNpM0htZVl3VGthcGww?oc=5",
+      "text": "Pendlerfrust bei der S7: Jeder zweite Triebwagen defekt.  WDR",
+      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
       "uri": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-kagan-soai-100.html",
       "text": "Die Forscher Henri Kagan und Kenso Soai haben ein grundlegendes Konzept der organischen Chemie entdeckt. Ihre Ergebnisse sind auch für die Entwicklung von Medikamenten wichtig. Von Veronika Simon.",
@@ -1358,6 +1351,13 @@
       "text": "Der Algenforscher Peter Hegemann hat Grund zum Feiern: Gemeinsam mit zwei weiteren Forschern erhält er den Medizin-Nobelpreis. In den tagesthemen berichtet er vom Nutzen der Optogenetik - und fordert mehr Mut von der Politik.",
       "date": "Mon, 05 Oct 2026 21:37:30 +0200",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "FC Internationale Remscheid (Hobby-Freizeitsport) - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1pkQVFPbDRESmpXam41Y0FjVUllM2o5QzZHLVVHOVpRSUlUM1ozQjNGSXdnWl9xZWZMNG0xVVY5VEh4MUd0azJEeERLU0ZMb0p3LTlKMjd5X2EtamMyTENLNkFYc21OWjA5c1hlRUJZU1duZFB1ZVlUTkZTQlh0andGQzdNVmMtYlRzczBFV2haYV9jOVNsaTRsbFBleERDdXlDdEpGek1sT3BZZEd2MndUX001SmxuRjhZVHNfaDc0QTFoeWJsTlZYMjJzVW5WSjZGaUpRbmoxMXNJVl9tdTczeExNV3h4ZXQ2NS13?oc=5",
+      "text": "FC Internationale Remscheid (Hobby-Freizeitsport)  Fussball.de",
+      "date": "Wed, 23 Sep 2026 02:37:38 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Gertraud Stadler, Leitung Geschlechterforschung in der Medizin an der Charité Berlin, zur Allianz für Frauengesundheit",
@@ -1385,6 +1385,13 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "FC Remscheid 2 zg. (Herren) - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS1Fqcm14UnduN09zU1poSVNVN0RKUUZuT1NEQU4xaTh6TzUtRmJRckFFak9LTk1MZmdKc0RQRVNWYS1nZnQzRi01Z0x4Yl9YWFdqaHRYY3JaUHcyLTdqa0o1bFNfdkJiNHRKS2NSczRidXhpVTlVdURDRFFFTWFoMUlPSnpNMjJ4bUVUQlpVMHZDd2VEUEplUzlENmlXS0ptbm9ubU9YMGZxcGxhVWd2N3ZadVZ0c0VYRE9GWllpbFNMUEw4YzBwZA?oc=5",
+      "text": "FC Remscheid 2 zg. (Herren)  Fussball.de",
+      "date": "Sun, 16 Aug 2026 13:25:42 GMT",
       "category": "Remscheid"
     },
     {
