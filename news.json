@@ -1,11 +1,74 @@
 {
-  "updated": "2026-12-12T14:09:36.310812+00:00",
+  "updated": "2026-12-12T15:26:13.861551+00:00",
   "articles": [
     {
       "title": "Live hören: Borussia Mönchengladbach gegen Eintracht Frankfurt - Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga/borussia-moenchengladbach-gegen-eintracht-frankfurt,audiostream-borussia-moenchengladbach-gegen-eintracht-frankfurt-106.html",
       "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 18:30 Uhr. Eintracht Frankfurt spielt in Mönchengladbach.",
       "date": "Sat, 12 Dec 2026 18:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Dortmund erhöht auf 4:0, Union im Rückstand",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4203/",
+      "text": "In der Bundesliga ist Augsburg beim BVB zu Gast. Köln empfängt RB Leipzig und Aufsteiger Paderborn trifft auf den Aufsteiger aus Elversberg.",
+      "date": "Sat, 12 Dec 2026 16:14:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Holstein Kiel feiert Heimsieg gegen Hannover 96 - Harres mit Hattrick",
+      "uri": "https://www.sportschau.de/regional/ndr/hattrick-von-harres-holstein-kiel-demuetigt-hannover-96,nordduell-378.html",
+      "text": "Dem KSV-Torjäger gelangen in der ersten Halbzeit drei Treffer binnen 13 Minuten. Aber ein verletzter Fan nach Pyro-Vorfall trübte das Kieler Schützenfest.",
+      "date": "Sat, 12 Dec 2026 16:14:23 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "OpenWRT streicht Support-Zeiträume zusammen",
+      "uri": "https://www.heise.de/news/OpenWRT-streicht-Support-Zeitraeume-zusammen-11558534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Künftig wird nur noch die aktuellste Version gepflegt. Das Team nennt die Gründe.",
+      "date": "2026-12-12T16:12:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Wunderkind Shimada begeistert im Grand-Prix-Finale",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sat, 12 Dec 2026 16:08:59 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wirkung der Stromsteuersenkung könnte verpuffen",
+      "uri": "https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html",
+      "text": "Die Stromsteuersenkung soll Verbraucher entlasten. Experten bezweifeln, dass das dauerhaft wirkt. Denn Versorgungssicherheit hat ihren Preis. Was ist mit kostengünstigen Alternativen? Von Jörg Hommer.",
+      "date": "Sat, 12 Dec 2026 16:02:19 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Xtool O1 Omni Printer im Test: UV-Drucker sind „the next big thing“",
+      "uri": "https://www.heise.de/bestenlisten/testbericht/xtool-o1-omni-printer-im-test-uv-drucker-sind-the-next-big-thing/pd5d51k?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Keramik, Magnete, Leinwand oder Metall: UV-Drucker bedrucken fast alles – und das richtig gut. Der Xtool O1 Omni Printer zeigt im Test, was alles geht.",
+      "date": "2026-12-12T16:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Geiger mit furiosem Endspurt zum ersten Saisonpodest",
+      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/geiger-mit-furiosem-endspurt-zum-ersten-saisonpodest,weltcup-val-di-fiemme-100.html",
+      "text": "Endlich ein Happy End für den Kombinierer Vinzenz Geiger: Der Oberstdorfer hatte das Podest mehrfach in dieser Saison knapp verpasst. Am Samstag klappte es.",
+      "date": "Sat, 12 Dec 2026 15:59:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
+      "text": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
+      "date": "Sat, 12 Dec 2026 15:40:59 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Biathlon: Laegreid jubelt nach perfektem Verfolgungsrennen",
+      "uri": "https://www.sportschau.de/wintersport/biathlon/laegreid-jubelt-nach-perfektem-verfolgungsrennen,biathlon-verfolgung-maenner-128.html",
+      "text": "Sturla Holm Laegreid hat sich in der Verfolgung beim Biathlon-Weltcup in Le Grand Bornand nach einem herausragenden Rennen den Sieg gesichert. Die deutschen Biathleten verpassten die Top 10.",
+      "date": "Sat, 12 Dec 2026 15:22:52 +0100",
       "category": "Sport"
     },
     {
@@ -44,31 +107,24 @@
       "category": "Sport"
     },
     {
-      "title": "Braunschweig schießt den KSC eine Halbzeit lang sturmreif",
+      "title": "Kundendaten von Ryanair und anderen Airlines entwendet",
+      "uri": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Über den Dienstleister Apexx konnten Unbekannte Daten von über 500.000 Personen bei zwei Airlines abgreifen.",
+      "date": "2026-12-12T15:06:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Braunschweig schießt Karlsruhe eine Halbzeit lang sturmreif",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/braunschweig-schiesst-ksc-eine-halbzeit-lang-sturmreif,spielbericht-eintracht-braunschweig-karlsruher-sc-102.html",
       "text": "Mit einer ganz starken ersten Halbzeit hat Eintracht Braunschweig einen Heimsieg gegen den KSC eingefahren. Bei den Karlsruhern steht Trainer Senft vor dem Aus.",
       "date": "Sat, 12 Dec 2026 15:04:25 +0100",
       "category": "Sport"
     },
     {
-      "title": "Prevc schlägt zurück - Reisch verpasst Podest",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/prevc-schlaegt-zurueck-reisch-verpasst-podest,skispringen-titisee-frauen-100.html",
-      "text": "Nika Prevc hat sich beim Springen in Titisee-Neustadt den Sieg gesichert. Agnes Reisch verpasste als beste Deutsche das Podest.",
-      "date": "Sat, 12 Dec 2026 14:56:55 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Herbstmeister Hertha stolpert gegen Darmstadt",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/herbstmeister-hertha-stolpert-gegen-darmstadt,spielbericht-hertha-bsc-sv-darmstadt-102.html",
-      "text": "Die SV Darmstadt 98 hat einen überraschenden Punkt im verschneiten Berliner Olympiastadion geholt und der weißen Berliner-Heimweste einen ersten Schönheitsfleck zugefügt.",
+      "text": "Die SV Darmstadt 98 hat einen überraschenden Punkt im verschneiten Berliner Olympiastadion geholt und der weißen Berliner Heimweste einen ersten Schönheitsfleck zugefügt.",
       "date": "Sat, 12 Dec 2026 14:54:22 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Holstein Kiel feiert Heimsieg gegen Hannover 96 - Harres mit Hattrick",
-      "uri": "https://www.sportschau.de/regional/ndr/hattrick-harres-holstein-kiel-demuetigt-hannover-96,nordduell-378.html",
-      "text": "Der KSV-Torjäger schoss in der ersten Halbzeit drei Tore binnen 13 Minuten. Aber ein verletzter Fan nach Raketen-Irrflug trübte das Kieler Schützenfest.",
-      "date": "Sat, 12 Dec 2026 14:53:51 +0100",
       "category": "Sport"
     },
     {
@@ -83,13 +139,6 @@
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/gratz-gibt-podestplatz-aus-der-hand,riesenslalom-maenner-val-disere-100.html",
       "text": "Fabian Gratz war beim Riesenslalom nach dem ersten Lauf auf Podestkurs, doch im zweiten Durchgang patzte er. Der Sieg ging an Lucas Pinheiro Braathen.",
       "date": "Sat, 12 Dec 2026 14:39:57 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Wunderkind Shimada begeistert im Grand-Prix-Finale",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sat, 12 Dec 2026 14:22:46 +0100",
       "category": "Sport"
     },
     {
@@ -154,13 +203,6 @@
       "text": "Trotz Generalsanierung der Bahnstrecke zwischen Hamburg und Berlin kommt es weiter zu vielen Verspätungen. Noch immer ist fast jeder zweite Zug zwischen Hanse- und Hauptstadt unpünktlich. Allerdings ist das schon eine Verbesserung.",
       "date": "Sat, 12 Dec 2026 12:01:59 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Ab 15.30 Uhr live - Dortmund, Stuttgart und Köln mit Heimspielen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4203/",
-      "text": "In der Bundesliga ist Augsburg beim BVB zu Gast. Köln empfängt RB Leipzig und Aufsteiger Paderborn trifft auf den Aufsteiger aus Elversberg.",
-      "date": "Sat, 12 Dec 2026 11:50:09 +0100",
-      "category": "Sport"
     },
     {
       "title": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
@@ -240,16 +282,16 @@
       "category": "Sport"
     },
     {
-      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
@@ -366,13 +408,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "So läuft der Wintersport ab Samstag in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Hier gibt es den Überblick über alle Events.",
-      "date": "Fri, 11 Dec 2026 20:09:04 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "El-Niño-Folgen sind schon jetzt verheerend - aber noch nicht das Ende",
       "uri": "https://www.tagesschau.de/wissen/klima/el-nino-klimawandel-trockenheit-wmo-100.html",
       "text": "Dürren, Brände, Preissteigerungen: Schon jetzt sind die El-Niño-Folgen verheerend. Dabei hat das Wetterphänomen seinen Höhepunkt noch gar nicht erreicht. Womit rechnen Forscher in den kommenden Monaten? Von J. Schreiber.",
@@ -415,16 +450,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
@@ -510,7 +545,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
       "text": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
       "date": "Fri, 11 Dec 2026 16:15:00 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "OpenAI gründet erste Tochterfirma in Festlandchina",
@@ -597,13 +632,6 @@
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Mit Kubernetes zur effizienten Container-Orchestrierung",
-      "uri": "https://www.heise.de/news/iX-Workshop-Mit-Kubernetes-zur-effizienten-Container-Orchestrierung-11548517.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von der Automatisierung bis zur Wartung – ein praxisorientierter Einstieg in die Container-Orchestrierung mit Kubernetes.",
-      "date": "2026-12-11T14:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html",
       "text": "Im Januar will die SPD ihre Führung neu aufstellen. Bislang gibt es zwei offizielle Kandidaturen und ein Vielleicht. Wer ist im Rennen - und wer hat die besten Chancen? Hoffnungsträger, Angezählte und Wunschkandidaten - ein Überblick.",
@@ -611,25 +639,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Samba-Sicherheitsupdate stopft gravierende Sicherheitslücken",
-      "uri": "https://www.heise.de/news/Sicherheitsreleases-Samba-Updates-stopfen-kritische-Sicherheitsluecke-11557639.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Samba-Entwicklerteam hat Updates für die quelloffene SMB-Software veröffentlicht. Admins sollten sie zügig anwenden.",
-      "date": "2026-12-11T13:16:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
       "uri": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
       "text": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
       "date": "Fri, 11 Dec 2026 13:08:02 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "iDroid: Entwickler bringt iOS 27 als App auf Android",
-      "uri": "https://www.heise.de/news/iDroid-Entwickler-bringt-iOS-27-als-App-auf-Android-11557881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "iOS gehört auf iPhones, doch ein Entwickler lässt Apples mobiles Betriebssystem in seinem Projekt iDroid als App auf Android laufen.",
-      "date": "2026-12-11T12:52:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
@@ -898,13 +912,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
-      "text": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch? Merz steht eine unangenehme Debatte bevor. Von K. Palzer.",
-      "date": "Wed, 09 Dec 2026 20:00:35 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
       "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
       "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt wurde es beim Auktionshaus Sotheby's für einen Rekordpreis versteigert. Von Giselle Ucar.",
@@ -947,17 +954,10 @@
       "category": "Welt"
     },
     {
-      "title": "Live ab 15.40 Uhr - Skispringen, Einzel Männer Titisee-Neustadt",
+      "title": "Jetzt live - Skispringen, Einzel Männer Titisee-Neustadt",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co4235/titisee-neustadt/ma12107224/liveticker-list",
       "text": "Wie läuft das zweite Springen der deutschen Skisprung-Männer beim Heimspiel in Titisee? Alle Infos im Ticker.",
       "date": "Tue, 08 Dec 2026 22:57:55 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Biathlon-Verfolgung der Männer",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978429/liveticker-list",
-      "text": "Wie läuft die Biathlon-Verfolgung der Männer in Le Grand Bornand? Alle Infos im Ticker.",
-      "date": "Tue, 08 Dec 2026 22:40:42 +0100",
       "category": "Sport"
     },
     {
@@ -966,6 +966,13 @@
       "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
       "date": "Tue, 08 Dec 2026 19:42:12 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Abfahrt der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-frauen,livestream-ski-alpin-samstag-100.html",
+      "text": "Alpin-Weltcup in Beaver Creek. Tobias Barnerssoi kommentiert die Abfahrt der Frauen.",
+      "date": "Tue, 08 Dec 2026 10:33:34 +0100",
+      "category": "Sport"
     },
     {
       "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
@@ -1129,10 +1136,10 @@
       "category": "Sport"
     },
     {
-      "title": "Eiskunstlauf in Chongqing - Schaulaufen",
-      "uri": "https://www.sportschau.de/wintersport/eiskunstlauf-in-tokio,livestream-eiskunstlauf-126.html",
-      "text": "Grand-Prix-Finale in Chongqing. Daniel Weiss kommentiert die Kür der Frauen und anschließend das Schaulaufen.",
-      "date": "Tue, 01 Dec 2026 12:23:34 +0100",
+      "title": "Snowboard in Cortina d'Ampezzo",
+      "uri": "https://www.sportschau.de/wintersport/snowboard/snowboard-in-cortina-dampezzo,livestream-snowboard-prs-100.html",
+      "text": "Der Snowboard-Weltcup macht Station in Cortina d'Ampezzo. Jan Wiecken kommentiert den Parallel-Riesenslalom der Frauen und Männer.",
+      "date": "Tue, 01 Dec 2026 12:23:35 +0100",
       "category": "Sport"
     },
     {
