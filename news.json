@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-12T22:44:13.237905+00:00",
+  "updated": "2026-12-12T23:47:29.788848+00:00",
   "articles": [
+    {
+      "title": "Die Sportschau am Samstag in voller Länge",
+      "uri": "https://www.sportschau.de/die-sportschau-am-samstag-mit-dortmund-gegen-augsburg,sportschau-am-samstag-re-live-1212-100.html",
+      "text": "Sehen Sie hier die Sportschau am Samstag mit den Highlights vom Spiel Borussia Dortmund gegen FC Augsburg, der 2. Bundesliga und der 3. Liga.",
+      "date": "Sun, 13 Dec 2026 00:00:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Debatte über neue SPD-Führung: Heil, Jung oder Lauterbach als Co von Schwesig?",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
+      "text": "Die Sozialdemokraten suchen neue Parteichefs. Mecklenburg-Vorpommerns Ministerpräsidentin Schwesig wurde bereits nominiert. Doch wer soll mit ihr antreten: Heil, Jung oder Lauterbach? Die Namensliste wird länger.",
+      "date": "Sat, 12 Dec 2026 23:44:44 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Frauen-Bundesliga: Hoffenheim gegen den HSV früh auf Kurs",
       "uri": "https://www.sportschau.de/regional/swr/swr-naechster-heimsieg-hoffenheims-fussballerinnen-gegen-den-hsv-frueh-auf-kurs-100.html",
@@ -49,13 +63,6 @@
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "date": "Sat, 12 Dec 2026 21:05:34 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Warnung vor Windböen für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWGl1a3U4NWFQV2RSMllkRmp6alAwbjM0eXhuSXNNTnhfbERtV0E2aFVaMnFSNzVhUGpOSFlIbFN1MGNzSzB0RzZUSFhWNWNoSFlzbFJXODFGWEdWRTlfaFNRQzhsS0dYd1JHalJnX25SalF1V1E0T2FrMHJVQjJOdjJXbk5XVWt1UmVwQ2ppMXc5TGVEb05aWF9hYTlIQlJhYTFJTzBVNTZZakp1aDJqQnE4UWZvd3NpT1Nzeg?oc=5",
-      "text": "Warnung vor Windböen für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete  tixio - Nachrichten",
-      "date": "Sat, 12 Dec 2026 19:59:04 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Ski Alpin: Aicher zeigt Reaktion - Mollin stürzt schwer",
@@ -177,7 +184,7 @@
       "category": "Sport"
     },
     {
-      "title": "OpenWRT streicht Support-Zeiträume zusammen",
+      "title": "OpenWrt streicht Support-Zeiträume zusammen",
       "uri": "https://www.heise.de/news/OpenWRT-streicht-Support-Zeitraeume-zusammen-11558534.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Künftig wird nur noch die aktuellste Version gepflegt. Das Team nennt die Gründe.",
       "date": "2026-12-12T16:12:00+01:00",
@@ -373,13 +380,6 @@
       "category": "Technik"
     },
     {
-      "title": "Spielplan zur Frauen-WM 2027: Übersicht mit TV-Übertragung",
-      "uri": "https://www.sportschau.de/fussball/fifa-frauen-wm/der-spielplan-der-fifa-fussball-frauen-wm-2027,fifawm-frauen-spielplan-100.html",
-      "text": "Die Fußball-WM der Frauen findet vom 24. Juni bis 25. Juli 2027 in Brasilien statt, mit 32 Teams und 64 Spielen. Alle Spiele und Anstoßzeiten hier im übersichtlichen Spielplan.",
-      "date": "Sat, 12 Dec 2026 10:04:35 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
       "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
@@ -548,16 +548,16 @@
       "category": "Deutschland"
     },
     {
-      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
-      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
+      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
+      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Cyberangriffe in Griechenland: Millionen Bürger sollen Passwörter ändern",
-      "uri": "https://www.heise.de/news/Cyberangriffe-in-Griechenland-Millionen-Buerger-sollen-Passwoerter-aendern-11558340.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach Attacken auf griechische Ministerien und E-Government-Systeme warnt Athen vor Phishing-Fallen. Das ganze Ausmaß des Sicherheitsvorfalls ist völlig unklar.",
+      "title": "Schwarz-Rot schleift den Datenschutz – zu Lasten der Bürger",
+      "uri": "https://www.heise.de/meinung/Schwarz-Rot-schleift-den-Datenschutz-zu-Lasten-der-Buerger-11558318.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Was die Bundesregierung als Modernisierung im Interesse der Wirtschaft bezeichnet, schleift den Datenschutz zu Lasten der Bürger, analysiert Joerg Heidrich.",
       "date": "2026-12-11T19:35:00+01:00",
       "category": "Technik"
     },
@@ -587,13 +587,6 @@
       "uri": "https://www.tagesschau.de/inland/spd-kuehnert-interview-100.html",
       "text": "Der frühere SPD-Generalsekretär Kühnert geht nicht davon aus, dass ein Personalwechsel in seiner Partei allein zu etwas führt. Stattdessen müsse man lernen, die Menschen anders zu erreichen - über Emotionen. So wie die AfD das tue.",
       "date": "Fri, 11 Dec 2026 17:43:48 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Regierungswechsel in Israel: Ein anderer Ton, aber noch keine Wende",
-      "uri": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html",
-      "text": "Gadi Eisenkot hat Benjamin Netanjahu in Israel als Premierminister abgelöst. Der Ex-Generalstabschef verspricht Versöhnung, aber keinen kompletten Kurswechsel. Worauf können sich die Menschen einstellen? Von J. Segador.",
-      "date": "Fri, 11 Dec 2026 17:43:06 +0100",
       "category": "Allgemein"
     },
     {
@@ -954,25 +947,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html",
-      "text": "Im tagesthemen-Interview hat die SPD-Politikerin Schwesig ihre Kandidatur für den Parteivorsitz begründet. Sie wolle, dass die SPD wieder Orientierung gebe und Haltung zeige. Der \"Vormarsch der AfD\" müsse aufgehalten werden.",
-      "date": "Wed, 09 Dec 2026 22:12:25 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Kleid von Prinzessin Diana für 7,2 Millionen Dollar versteigert",
       "uri": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
       "text": "Prinzessin Dianas \"Rachekleid\" ist eines der berühmtesten Kleider des 20. Jahrhunderts. Sie trug es an dem Abend, als Prinz Charles öffentlich seine Untreue gestand. Jetzt wurde es beim Auktionshaus Sotheby's für einen Rekordpreis versteigert. Von Giselle Ucar.",
       "date": "Wed, 09 Dec 2026 18:51:57 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Der FC Remscheid zu Gast beim Spitzenreiter - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHhnNHFMTTB6T1RKTXhvN3g1MWNLVHEzT29ta29FNjBRRER4QUx6dkZHWDRWZGZUeTBDYnlMQWVSYVBYZlFva184OXJkM2o0M2dKYzBSaE1ENUIyU2hFUFRNc1ZFN3dnNHM3RkxFZjZ4clAyc1JjazVQNkREZWtHekNfZw?oc=5",
-      "text": "Der FC Remscheid zu Gast beim Spitzenreiter  FuPa ⚽️",
-      "date": "Wed, 09 Dec 2026 15:20:19 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
@@ -1057,6 +1036,13 @@
       "text": "Rotterdam ist der wichtigste Hafen in Europa - große Teile davon mussten abgesperrt werden. Grund ist ein Brand in einer Wasserstoff-Pipeline. Schiffe waren kaum betroffen, Lkw und Züge konnten aber keine Waren abtransportieren.",
       "date": "Mon, 07 Dec 2026 14:57:08 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHdkZWlRUExOVk52NlViMzZoazdvQk5zcGM1RXZneVhWMjJZb2MxdHRMTEd2T3dZYkVFM09ocm4wQ1BXVE9sLVdINVo0NmxyaWNETWVkS2dmdmpGd1ZUTU5TbEhHUUFYaHVIOEthMXB0OEUtaGZhVW80bE5wWXBKVTBCWGM?oc=5",
+      "text": "IGR Herren siegen in der Verlängerung  Radio RSG",
+      "date": "Mon, 07 Dec 2026 07:23:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "FC Remscheid verschenkt 2 Punkte - FuPa ⚽️",
@@ -1199,13 +1185,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort - DerWesten",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFZOTmxxZGJzeEtUcEZDYnNrOEFpdWN4TW1RdFVPLW9iNVFWcHBtWHNnX3UyemVzaGIyTWg3Mkx4LXZPeHJFcm5xcEo2XzBCQm1ZNWxvMnV5MnJEZmJsbVBmS1pIeG1XZ2IzODJfTDJZa3AwTEFFbF84RGlRdXhHMFBvVi1iVUg3?oc=5",
-      "text": "Schwerer Unfall auf der A1 bei Remscheid – Frau stirbt noch vor Ort  DerWesten",
-      "date": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
       "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
       "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
@@ -1346,6 +1325,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVkVoUFdjTWdpT1JHQ1kzNjdLV1RlVUlOd0NMZ3kwNDV4X3psV2Q5NEg1YTJ4YUhHbGF5Q1djNFZBVEg5Ny1VZW1QZ2lnOU1ic0RxOUdwWEg5RXBXM2sxd3BGNGctcVR3N2p4cG85ODY1MUJGVnlHNDF5Q3RZR2Y1ZlVLLXBMX2F6YWc?oc=5",
+      "text": "Protest war erfolgreich: Alte Bäume werden in Planung beim Outlet-Center Remscheid einbezogen  WDR",
+      "date": "Thu, 01 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "FC Internationale Remscheid (Hobby-Freizeitsport) - Fussball.de",
       "uri": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNT1pkQVFPbDRESmpXam41Y0FjVUllM2o5QzZHLVVHOVpRSUlUM1ozQjNGSXdnWl9xZWZMNG0xVVY5VEh4MUd0azJEeERLU0ZMb0p3LTlKMjd5X2EtamMyTENLNkFYc21OWjA5c1hlRUJZU1duZFB1ZVlUTkZTQlh0andGQzdNVmMtYlRzczBFV2haYV9jOVNsaTRsbFBleERDdXlDdEpGek1sT3BZZEd2MndUX001SmxuRjhZVHNfaDc0QTFoeWJsTlZYMjJzVW5WSjZGaUpRbmoxMXNJVl9tdTczeExNV3h4ZXQ2NS13?oc=5",
       "text": "FC Internationale Remscheid (Hobby-Freizeitsport)  Fussball.de",
@@ -1377,6 +1363,13 @@
       "title": "Remscheider SilberRock - Stadt Remscheid",
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
       "text": "Remscheider SilberRock  Stadt Remscheid",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYW9SMXM5YW1IY2FzUmxpTTlRSkY4MlUtWXBSZ0cxOVU4MkN0SjlRX0IzZmN0UW5oWVVNWWlURGVFcEc3VllpdnE3M18xRm5DV1Bpb0ROTnVqSUxCQmxheG5UMTd3Ti1YVXBYbFhzX05IaVViX3RmNU5RVTBCNnNqYkFaN0x6UmpTY3M4RnVQSThRdVnSAZIBQVVfeXFMTUgyYkk1a0NhNUw2VUplTlJZcnVoXzA3MUdoTFBBYktWdlBqOFdYTWlrcHFERmxFeUtueEphQXNOX3dEdWlBV21tY0lISFBBdVdTQXlvWElHSnpMVUhtbkwzQm9SdkRfWjA1U05TdThVV1NaV0Q0NkVjODdGTGsteWNzbTJVb2tSbXR6QkhId0pLaGc?oc=5",
+      "text": "Jetzt greift Remscheid durch  WDR",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
