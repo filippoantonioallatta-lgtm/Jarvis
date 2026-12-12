@@ -1,24 +1,73 @@
 {
-  "updated": "2026-12-12T15:26:13.861551+00:00",
+  "updated": "2026-12-12T16:47:49.352546+00:00",
   "articles": [
     {
-      "title": "Live hören: Borussia Mönchengladbach gegen Eintracht Frankfurt - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/borussia-moenchengladbach-gegen-eintracht-frankfurt,audiostream-borussia-moenchengladbach-gegen-eintracht-frankfurt-106.html",
-      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 18:30 Uhr. Eintracht Frankfurt spielt in Mönchengladbach.",
-      "date": "Sat, 12 Dec 2026 18:15:00 +0100",
+      "title": "Mit Moore und El Mala - 1. FC Köln zu schnell für RB Leipzig",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/koeln-kontert-leipzig-eiskalt-aus,spielbericht-koeln-rbl-100.html",
+      "text": "Der 1. FC Köln hat in der Bundesliga einen Sieg gegen RB Leipzig eingefahren - dank Torwart Ron-Robert Zieler und einem exzellenten Konterspiel.",
+      "date": "Sat, 12 Dec 2026 17:43:10 +0100",
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Dortmund erhöht auf 4:0, Union im Rückstand",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4203/",
-      "text": "In der Bundesliga ist Augsburg beim BVB zu Gast. Köln empfängt RB Leipzig und Aufsteiger Paderborn trifft auf den Aufsteiger aus Elversberg.",
-      "date": "Sat, 12 Dec 2026 16:14:50 +0100",
+      "title": "Bob-Dominator Friedrich macht deutsches Gesamtpodest perfekt",
+      "uri": "https://www.sportschau.de/wintersport/bob/friedrich-schlaegt-in-innsbruck-zurueck,viererbob-innsbruck-110.html",
+      "text": "Francesco Friedrich hat auch den zweiten Weltcup im Viererbob in Innsbruck gewonnen. Auch das restliche Podium war schwarz-rot-gold gefärbt.",
+      "date": "Sat, 12 Dec 2026 17:36:11 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Bundesliga: BVB schlägt Augsburg und verteidigt die Tabellenführung",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/veerman-flankt-bvb-richtung-wintermeisterschaft,spielbericht-borussia-dortmund-augsburg-100.html",
+      "text": "Der Tabellenführer ist plötzlich auch König des ruhenden Balles: Die Hereingaben von Joey Veerman ebneten Borussia Dortmund den Weg zum Sieg gegen den FC Augsburg.",
+      "date": "Sat, 12 Dec 2026 17:29:54 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Traumtor Onyeka: SV Elversberg überrollt den SC Paderborn",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/onyekas-traumtor-kroent-elversbergs-kantersieg-in-paderborn,spielbericht-paderborn-elversberg-100.html",
+      "text": "Klare Sache im Aufsteiger-Duell der Fußball-Bundesliga: Die SV Elversberg feierte beim SC Paderborn einen deutlichen Auswärtssieg - inklusive Traumtor.",
+      "date": "Sat, 12 Dec 2026 17:26:41 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "FCU-Krise immer schlimmer: VfB Stuttgart kämpft sich gegen 1. FC Union aus der Krise",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-kaempft-sich-gegen-1-fc-union-aus-der-krise,spielbericht-stuttgart-union-100.html",
+      "text": "Der VfB Stuttgart hat sich mit einem knappen Heimsieg gegen den 1. FC Union aus seiner Ergebniskrise befreit. Die Berliner mussten lange in Unterzahl spielen.",
+      "date": "Sat, 12 Dec 2026 17:26:13 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Skispringen: Raimunds Auftritt beim Heimweltcup macht Hoffnung",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-maenner,titisee-neustadt-maenner-100.html",
+      "text": "Die deutschen Skispringer verpassen auch beim Heimweltcup in Titisee-Neustadt die Top 10. Der Auftritt von Philipp Raimund macht jedoch Hoffnung.",
+      "date": "Sat, 12 Dec 2026 17:24:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Lex Netflix: Koalition einigt sich auf mildere Streaming-Investitionspflicht",
+      "uri": "https://www.heise.de/news/Lex-Netflix-Koalition-einigt-sich-auf-mildere-Streaming-Investitionspflicht-11558579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "CDU/CSU und SPD haben sich auf die finale Fassung des „Lex Netflix“ genannten Gesetzes geeinigt – mit mehr Vertragsfreiheit für Streamingdienste.",
+      "date": "2026-12-12T17:02:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Frauen-Bundesliga: Hoffenheim gegen den HSV früh auf Kurs",
+      "uri": "https://www.sportschau.de/regional/swr/swr-naechster-heimsieg-hoffenheims-fussballerinnen-gegen-den-hsv-frueh-auf-kurs-100.html",
+      "text": "Die Bundesliga-Fußballerinnen der TSG Hoffenheim haben gegen den Hamburger SV den vierten Heimsieg in Serie eingefahren.",
+      "date": "Sat, 12 Dec 2026 16:41:46 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Belgien: Regierung von De Wever tritt nach Haushaltsstreit zurück",
+      "uri": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html",
+      "text": "Monatelang hat die Fünf-Parteien-Koalition von Premier De Wever über ein Sparpaket gestritten, nun gibt sie auf. König Philippe nahm den Rücktritt an. Ob es Neuwahlen gibt, ist offen.",
+      "date": "Sat, 12 Dec 2026 16:33:55 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Holstein Kiel feiert Heimsieg gegen Hannover 96 - Harres mit Hattrick",
       "uri": "https://www.sportschau.de/regional/ndr/hattrick-von-harres-holstein-kiel-demuetigt-hannover-96,nordduell-378.html",
-      "text": "Dem KSV-Torjäger gelangen in der ersten Halbzeit drei Treffer binnen 13 Minuten. Aber ein verletzter Fan nach Pyro-Vorfall trübte das Kieler Schützenfest.",
+      "text": "Dem KSV-Torjäger gelangen in der ersten Halbzeit drei Treffer binnen 13 Minuten. Aber ein verletzter Fan nach einem Pyro-Vorfall trübte das Kieler Schützenfest.",
       "date": "Sat, 12 Dec 2026 16:14:23 +0100",
       "category": "Sport"
     },
@@ -28,13 +77,6 @@
       "text": "Künftig wird nur noch die aktuellste Version gepflegt. Das Team nennt die Gründe.",
       "date": "2026-12-12T16:12:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Wunderkind Shimada begeistert im Grand-Prix-Finale",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sat, 12 Dec 2026 16:08:59 +0100",
-      "category": "Sport"
     },
     {
       "title": "Wirkung der Stromsteuersenkung könnte verpuffen",
@@ -72,41 +114,6 @@
       "category": "Sport"
     },
     {
-      "title": "Live hören: Borussia Dortmund gegen FC Augsburg - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/borussia-dortmund-gegen-fc-augsburg,audiostream-borussia-dortmund-gegen-fc-augsburg-108.html",
-      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. FC Augsburg spielt in Dortmund.",
-      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: VfB Stuttgart gegen 1. FC Union Berlin - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/vfb-stuttgart-gegen-1-fc-union-berlin,audiostream-vfb-stuttgart-gegen-1-fc-union-berlin-110.html",
-      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. 1. FC Union Berlin spielt in Stuttgart.",
-      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: 1. FC Köln gegen RB Leipzig - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/1-fc-koeln-gegen-rb-leipzig,audiostream-1-fc-koeln-gegen-rb-leipzig-106.html",
-      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. RB Leipzig spielt in Köln.",
-      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: SC Paderborn 07 gegen SV 07 Elversberg - Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/sc-paderborn-07-gegen-sv-07-elversberg,audiostream-sc-paderborn-07-gegen-sv-07-elversberg-106.html",
-      "text": "13. Spieltag: Anpfiff des Spiels ist am 12.12.2026 um 15:30 Uhr. SV 07 Elversberg spielt in Paderborn.",
-      "date": "Sat, 12 Dec 2026 15:15:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Die Konferenz - 13. Spieltag | Fußball Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/13-spieltag-die-konferenz,audiostream-13-spieltag-die-konferenz-138.html",
-      "text": "Bundesliga live - alle Spiele am 12.12.2026 um 15:30 Uhr in der Konferenz.",
-      "date": "Sat, 12 Dec 2026 15:10:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Kundendaten von Ryanair und anderen Airlines entwendet",
       "uri": "https://www.heise.de/news/Datenabfluss-bei-Zahlungsdienstleister-von-Ryanair-11558540.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Über den Dienstleister Apexx konnten Unbekannte Daten von über 500.000 Personen bei zwei Airlines abgreifen.",
@@ -116,14 +123,14 @@
     {
       "title": "Braunschweig schießt Karlsruhe eine Halbzeit lang sturmreif",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/braunschweig-schiesst-ksc-eine-halbzeit-lang-sturmreif,spielbericht-eintracht-braunschweig-karlsruher-sc-102.html",
-      "text": "Mit einer ganz starken ersten Halbzeit hat Eintracht Braunschweig einen Heimsieg gegen den KSC eingefahren. Bei den Karlsruhern steht Trainer Senft vor dem Aus.",
+      "text": "Mit einer ganz starken ersten Halbzeit hat Eintracht Braunschweig einen Heimsieg gegen den KSC eingefahren. Bei den Karlsruhern steht Trainer Maximilian Senft vor dem Aus.",
       "date": "Sat, 12 Dec 2026 15:04:25 +0100",
       "category": "Sport"
     },
     {
       "title": "Herbstmeister Hertha stolpert gegen Darmstadt",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/herbstmeister-hertha-stolpert-gegen-darmstadt,spielbericht-hertha-bsc-sv-darmstadt-102.html",
-      "text": "Die SV Darmstadt 98 hat einen überraschenden Punkt im verschneiten Berliner Olympiastadion geholt und der weißen Berliner Heimweste einen ersten Schönheitsfleck zugefügt.",
+      "text": "Darmstadt 98 hat einen überraschenden Punkt im verschneiten Berliner Olympiastadion geholt und der weißen Berliner Heimweste einen ersten Schönheitsfleck zugefügt.",
       "date": "Sat, 12 Dec 2026 14:54:22 +0100",
       "category": "Sport"
     },
@@ -135,10 +142,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Gratz gibt Podestplatz aus der Hand",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/gratz-gibt-podestplatz-aus-der-hand,riesenslalom-maenner-val-disere-100.html",
-      "text": "Fabian Gratz war beim Riesenslalom nach dem ersten Lauf auf Podestkurs, doch im zweiten Durchgang patzte er. Der Sieg ging an Lucas Pinheiro Braathen.",
-      "date": "Sat, 12 Dec 2026 14:39:57 +0100",
+      "title": "Ex-Werderanerin sorgt für Bremer Pleite gegen Frankfurt",
+      "uri": "https://www.sportschau.de/regional/rb/rb-anderthalb-tore-von-muehlhaus--ex-werderanerin-sorgt-fuer-bremer-pleite-100.html",
+      "text": "Larissa Mühlhaus war Werders Torschützenkönigin, nun traf sie für Frankfurt gleich doppelt gegen Bremen beim 2:1-Sieg. Obwohl ihr das zweite Tor nicht zugesprochen wurde.",
+      "date": "Sat, 12 Dec 2026 14:29:00 +0100",
       "category": "Sport"
     },
     {
@@ -247,6 +254,13 @@
       "category": "Technik"
     },
     {
+      "title": "Netflix kauft TV-Rechte für Fußball-WM",
+      "uri": "https://www.sportschau.de/fussball/netflix-kauft-tv-rechte-fuer-maenner-wm,netflix-tv-rechte-wm-100.html",
+      "text": "Netflix hat sich nach übereinstimmenden Medienberichten die TV-Rechte in den USA für die nächsten beiden Fußball-Weltmeisterschaften der Männer gesichert.",
+      "date": "Sat, 12 Dec 2026 10:34:35 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Asteroid Institute findet rund 6200 Asteroiden-Kandidaten in Rubin-Daten",
       "uri": "https://www.heise.de/news/Asteroid-Institute-findet-rund-6200-Asteroiden-Kandidaten-in-Rubin-Daten-11558416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die Software THOR hat in Aufnahmen des Rubin Observatory rund 6200 mögliche neue Objekte im Sonnensystem aufgespürt – zusätzlich zu bisherigen Funden.",
@@ -282,16 +296,16 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
@@ -380,17 +394,31 @@
       "category": "Allgemein"
     },
     {
-      "title": "Ab 17.00 Uhr live - Sprint der Langläufer in Davos",
+      "title": "FC Bayern feiert die Herbstmeisterschaft",
+      "uri": "https://www.sportschau.de/regional/br/br-maenner-rekord-geknackt-fc-bayern-feiert-die-herbstmeisterschaft-102.html",
+      "text": "Die Fußballerinnen des FC Bayern München haben am 12. Spieltag der Frauen-Bundesliga gegen Nürnberg einen souveränen Sieg eingefahren und sind damit seit 54 Spielen ungeschlagen - ein neuer Rekord.",
+      "date": "Fri, 11 Dec 2026 22:28:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Sprint der Langläufer in Davos",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co744/davos/ma12539976/liveticker-list",
       "text": "Die Langläufer gehen beim Weltcup in Davos im Sprint an den Start. Das Rennen im Ticker.",
       "date": "Fri, 11 Dec 2026 21:30:18 +0100",
       "category": "Sport"
     },
     {
-      "title": "Ab 17.00 Uhr live - Sprint der Langläuferinnen in Davos",
+      "title": "Jetzt live - Sprint der Langläuferinnen in Davos",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co757/davos/ma12539985/liveticker-list",
       "text": "Die Langläuferinnen gehen beim Weltcup in Davos im Sprint an den Start. Das Rennen im Ticker.",
       "date": "Fri, 11 Dec 2026 21:30:12 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 19.00 Uhr live - Abfahrt der Frauen in Beaver Creek",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co2181/beaver-creek/ma12539460/liveticker-list",
+      "text": "Die Abfahrt der Frauen in Beaver Creek im Live-Ticker.",
+      "date": "Fri, 11 Dec 2026 21:29:31 +0100",
       "category": "Sport"
     },
     {
@@ -531,7 +559,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/zigaretten-freimenge-100.html",
       "text": "Wer Zigaretten im EU-Ausland kauft, kann zurzeit bis zu 800 Stück nach Deutschland mitbringen. In Zukunft soll das nicht mehr möglich sein. Das haben die EU-Finanzminister beschlossen.",
       "date": "Fri, 11 Dec 2026 16:29:35 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Jugendherbergen warnen nach Cyberangriff vor WhatsApp-Phishing",
@@ -590,16 +618,16 @@
       "category": "Technik"
     },
     {
-      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
-      "uri": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
+      "title": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
+      "uri": "https://www.heise.de/news/KI-Update-kompakt-everPal-Weight-Space-Labs-Stromverbrauch-Astronomie-11555554.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
       "date": "2026-12-11T15:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie",
-      "uri": "https://www.heise.de/news/KI-Update-kompakt-everPal-Weight-Space-Labs-Stromverbrauch-Astronomie-11555554.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
+      "title": "Lokale KI macht Tippen überflüssig | c't 3003",
+      "uri": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
       "date": "2026-12-11T15:00:00+01:00",
       "category": "Technik"
     },
@@ -625,25 +653,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "heise+ | Googles Nano Banana 3 im Test: Bilder gezielt verändern",
-      "uri": "https://www.heise.de/tests/Googles-Nano-Banana-3-im-Test-Bilder-gezielt-veraendern-11556904.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Nano Banana 3 bearbeitet einzelne Bildteile, ohne den Rest neu zu gestalten. Im Test gelingt das gut. Bei der Auflösung und bei Gesichtern hat die KI Schwächen.",
-      "date": "2026-12-11T14:20:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Bewerber für SPD-Vorsitz: Schwesig, Heil - und was ist mit Klingbeil?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-schwesig-heil-klingbeil-100.html",
       "text": "Im Januar will die SPD ihre Führung neu aufstellen. Bislang gibt es zwei offizielle Kandidaturen und ein Vielleicht. Wer ist im Rennen - und wer hat die besten Chancen? Hoffnungsträger, Angezählte und Wunschkandidaten - ein Überblick.",
       "date": "Fri, 11 Dec 2026 13:39:45 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Fünf Gründe, warum Hoffenheim den FC Bayern weiter in die Krise schießt",
-      "uri": "https://www.sportschau.de/regional/swr/swr-fuenf-gruende-warum-hoffenheim-den-fc-bayern-weiter-in-die-krise-schiesst-100.html",
-      "text": "Am 13. Spieltag der Bundesliga empfängt die TSG Hoffenheim den FC Bayern München. Selten war die Chance größer, den Rekordmeister zu schlagen. SWR Sport nennt fünf Gründe.",
-      "date": "Fri, 11 Dec 2026 13:08:02 +0100",
-      "category": "Sport"
     },
     {
       "title": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
@@ -954,10 +968,10 @@
       "category": "Welt"
     },
     {
-      "title": "Jetzt live - Skispringen, Einzel Männer Titisee-Neustadt",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co4235/titisee-neustadt/ma12107224/liveticker-list",
-      "text": "Wie läuft das zweite Springen der deutschen Skisprung-Männer beim Heimspiel in Titisee? Alle Infos im Ticker.",
-      "date": "Tue, 08 Dec 2026 22:57:55 +0100",
+      "title": "Jetzt live - Biathlon-Verfolgung der Frauen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978438/liveticker-list",
+      "text": "Wie läuft die Biathlon-Verfolgung der Frauen in Le Grand Bornand? Alle Infos im Ticker.",
+      "date": "Tue, 08 Dec 2026 22:37:24 +0100",
       "category": "Sport"
     },
     {
@@ -1122,9 +1136,9 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Viererbob in Innsbruck",
-      "uri": "https://www.sportschau.de/wintersport/bob/zweierbob-in-innsbruck,livestream-viererbob-112.html",
-      "text": "Der Bob-Weltcup macht Station in Innsbruck. Eik Galley kommentiert den Viererbob der Männer auf der traditionsreichen Strecke.",
+      "title": "Snowboard in Cortina d'Ampezzo",
+      "uri": "https://www.sportschau.de/wintersport/snowboard/snowboard-in-cortina-dampezzo,livestream-snowboard-prs-100.html",
+      "text": "Der Snowboard-Weltcup macht Station in Cortina d'Ampezzo. Jan Wiecken kommentiert den Parallel-Riesenslalom der Frauen und Männer.",
       "date": "Tue, 01 Dec 2026 12:23:35 +0100",
       "category": "Sport"
     },
@@ -1132,13 +1146,6 @@
       "title": "Langlauf-Sprints der Frauen und Männer",
       "uri": "https://www.sportschau.de/wintersport/langlauf/langlauf-sprints-der-frauen-und-maenner,langlauf-sprints-102.html",
       "text": "Der Langlauf-Weltcup macht Station in Davos in der Schweiz. Jens Jörg Rieck kommentiert die Sprints der Frauen und Männer.",
-      "date": "Tue, 01 Dec 2026 12:23:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Snowboard in Cortina d'Ampezzo",
-      "uri": "https://www.sportschau.de/wintersport/snowboard/snowboard-in-cortina-dampezzo,livestream-snowboard-prs-100.html",
-      "text": "Der Snowboard-Weltcup macht Station in Cortina d'Ampezzo. Jan Wiecken kommentiert den Parallel-Riesenslalom der Frauen und Männer.",
       "date": "Tue, 01 Dec 2026 12:23:35 +0100",
       "category": "Sport"
     },
