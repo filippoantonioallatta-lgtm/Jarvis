@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-13T20:40:14.865500+00:00",
+  "updated": "2026-12-13T21:48:02.093806+00:00",
   "articles": [
+    {
+      "title": "Premier League: Manchester United verliert gegen Crystal Palace",
+      "uri": "https://www.sportschau.de/fussball/premier-league/manchester-united-verliert-auch-beim-schlusslicht,spielbericht-crystal-palace-manchester-united-100.html",
+      "text": "Manchester United, Vorletzter der Premier League, hat gegen den Tabellenletzten Crystal Palace verloren. Palace und United sind nun punktgleich.",
+      "date": "Sun, 13 Dec 2026 22:46:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Leverkusen präsentiert sich in Bremen als echter Titelkandidat",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/leverkusen-praesentiert-sich-als-echter-titelkandidat,spielbericht-bremen-bayer-100.html",
+      "text": "\"Wenn die Bayern schwächeln, müssen wir da sein\" - dass diese oft genutzte Bundesliga-Weisheit in dieser Saison auf Bayer Leverkusen zutreffen könnte, zeigte die \"Werkself\" bei Werder Bremen.",
+      "date": "Sun, 13 Dec 2026 21:42:32 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Highlights Handball-EM: Deutschland gegen Frankreich",
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-frankreich-die-highlights,video-zusammenfassung-deutschland-frankreich-100.html",
@@ -9,10 +23,10 @@
       "category": "Sport"
     },
     {
-      "title": "Leverkusen präsentiert sich in Bremen als echter Titelkandidat",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/leverkusen-praesentiert-sich-als-echter-titelkandidat,spielbericht-bremen-bayer-100.html",
-      "text": "\"Wenn die Bayern schwächeln, müssen wir da sein\" - dass diese oft genutzte Bundesliga-Weisheit in dieser Saison auf Bayer Leverkusen zutreffen könnte, zeigte die \"Werkself\" bei Werder Bremen.",
-      "date": "Sun, 13 Dec 2026 21:24:24 +0100",
+      "title": "Interview: Handballerin Alina Grijseels nach Sieg gegen Frankreich",
+      "uri": "https://www.sportschau.de/handball/frauen-em/handballerin-grijseels-wir-sind-unausrechenbar,video-interview-handball-alisa-grijseels-100.html",
+      "text": "Bei der Handball-EM haben die DHB-Frauen gegen Frankreich gewonnen. Anschließend äußert sich Handballerin Alina Grijseels im Sportschau-Interview.",
+      "date": "Sun, 13 Dec 2026 21:20:32 +0100",
       "category": "Sport"
     },
     {
@@ -27,13 +41,6 @@
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188263/real-madrid_ca-osasuna/liveticker",
       "text": "Real Madrid trifft am 16. Spieltag der La Liga den CA Osasuna. Die Partie im Live-Ticker.",
       "date": "Sun, 13 Dec 2026 20:55:13 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Crystal Palace führt gegen ManUnited",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153577/crystal-palace_manchester-united/liveticker",
-      "text": "Mit Crystal Palace und Manchester United treffen am Sonntagabend die beiden schlechtesten Teams der Premier League aufeinander. Das Duell im Live-Ticker.",
-      "date": "Sun, 13 Dec 2026 20:36:03 +0100",
       "category": "Sport"
     },
     {
@@ -103,7 +110,7 @@
       "title": "Abgeklärte Wolfsburgerinnen eine Nummer zu groß für SC Freiburg",
       "uri": "https://www.sportschau.de/regional/swr/swr-abgeklaerte-wolfsburgerinnen-eine-nummer-zu-gross-fuer-sc-freiburg-100.html",
       "text": "Zu abgezockt und dominant: Gegen den Tabellenzweiten aus Wolfsburg findet der SC Freiburg kein Mittel und verabschiedet sich ohne Punkte von den Heimfans.",
-      "date": "Sun, 13 Dec 2026 18:20:43 +0100",
+      "date": "Sun, 13 Dec 2026 18:17:19 +0100",
       "category": "Sport"
     },
     {
@@ -160,6 +167,13 @@
       "uri": "https://www.sportschau.de/fussball/premier-league/havertz-trifft-arsenal-findet-zurueck-in-die-erfolgsspur,spielbericht-arsenal-bournemouth-104.html",
       "text": "Der FC Arsenal hat nach fünf Wochen wieder ein Pflichtspiel gewonnen. Beim Sieg gegen den AFC Bournemouth gehörte auch Kai Havertz zu den Torschützen.",
       "date": "Sun, 13 Dec 2026 17:21:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Gute Leistung und verdiente Niederlage für die HSG Wetzlar",
+      "uri": "https://www.sportschau.de/regional/hr/hr-handball-bundesliga-hsg-wetzlar-mit-guter-leistung-und-verdienter-niederlage-gegen-flensburghandewitt-100.html",
+      "text": "Die Handballer der HSG Wetzlar haben gegen Flensburg zu viele Phasen, in denen ihnen wenig gelingt. Die Niederlage gegen das Topteam fällt am Ende zwar knapp aus, verdient ist sie dennoch.",
+      "date": "Sun, 13 Dec 2026 17:02:53 +0100",
       "category": "Sport"
     },
     {
@@ -653,16 +667,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
@@ -898,13 +912,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Livestream - Handball-EM der Frauen: Niederlande gegen Schweden",
-      "uri": "https://www.sportschau.de/handball/em/niederlande-gegen-schweden,livestream-handball-em-niederlande-schweden-100.html",
-      "text": "In der Hauptrunde der Handball-EM der Frauen trifft die Niederlande auf Schweden. Das Spiel im Sportschau-Livestream.",
-      "date": "Fri, 11 Dec 2026 10:10:43 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
       "text": "Eine Bund-Länder-Arbeitsgruppe soll Material für ein AfD-Verbotsverfahren sammeln. Der Antrag soll nächste Woche im Bundesrat eingebracht werden. Man könne nicht \"die Hände in den Schoß\" legen, sagte Bundesjustizministerin Hubig.",
@@ -1127,13 +1134,6 @@
       "text": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
       "date": "Thu, 03 Dec 2026 18:14:48 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Livestream: Die Sportschau am Sonntag mit der Bundesliga",
-      "uri": "https://www.sportschau.de/die-sportschau-am-sonntag-mit-der-bundesliga,livestream-sportschau-am-sonntag-spaet-124.html",
-      "text": "Die Sportschau am Sonntag mit den Sonntagsspielen der Bundesliga.",
-      "date": "Thu, 03 Dec 2026 12:01:29 +0100",
-      "category": "Sport"
     },
     {
       "title": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge - FuPa ⚽️",
