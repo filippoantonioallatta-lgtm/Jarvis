@@ -1,18 +1,102 @@
 {
-  "updated": "2026-12-13T21:48:02.093806+00:00",
+  "updated": "2026-12-13T23:21:41.108196+00:00",
   "articles": [
     {
-      "title": "Premier League: Manchester United verliert gegen Crystal Palace",
-      "uri": "https://www.sportschau.de/fussball/premier-league/manchester-united-verliert-auch-beim-schlusslicht,spielbericht-crystal-palace-manchester-united-100.html",
-      "text": "Manchester United, Vorletzter der Premier League, hat gegen den Tabellenletzten Crystal Palace verloren. Palace und United sind nun punktgleich.",
-      "date": "Sun, 13 Dec 2026 22:46:06 +0100",
+      "title": "Stuttgart atmet gegen dezimierte Unioner auf",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/stuttgart-atmet-gegen-dezimierte-unioner-auf,video-bundesliga-vfb-stuttgart-1-fc-union-berlin-zusammenfassung-100.html",
+      "text": "Der VfB Stuttgart gewinnt das letzte Heimspiel des Jahres mit 2:1 gegen Union Berlin. Die Eisernen spielten nach einer Gelb-Roten Karte ab der 36. Minute in Unterzahl.",
+      "date": "Mon, 14 Dec 2026 00:00:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zwei Führungen reichen Gladbach gegen Frankfurt nicht",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/zwei-fuehrungen-reichen-gladbach-gegen-frankfurt-nicht,video-bundesliga-borussia-moenchengladbach-eintracht-frankfurt-zusammenfassung-100.html",
+      "text": "Borussia Mönchengladbach lieferte gegen die Frankfurter Eintracht einen großen Kampf. Doch der erhoffte Befreiungsschlag für die \"Fohlen\" blieb aus.",
+      "date": "Mon, 14 Dec 2026 00:00:35 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Hoffenheim verschärft die Bayern-Krise",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-verschaerft-die-bayern-krise,video-bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-zusammenfassung-100.html",
+      "text": "Die TSG Hoffenheim hat sich im Abstiegskampf Luft verschafft und gleichzeitig die Bayern tiefer in die Krise gestoßen. In Sinsheim war Adam Hlozek der Spieler des Abends.",
+      "date": "Mon, 14 Dec 2026 00:00:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Moore glänzt bei Kölner Offensivspektaktel",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/moore-glaenzt-bei-koelner-offensivspektaktel,video-bundesliga-1-fc-koeln-rb-leipzig-zusammenfassung-100.html",
+      "text": "Der 1. FC Köln hat Favorit RB Leipzig in der Bundesliga geschlagen. Die Gastgeber überzeugen mit exzellentem Konterspiel und einem starken Rückhalt in Torwart Ron-Robert Zieler.",
+      "date": "Mon, 14 Dec 2026 00:00:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Standards lassen Dortmund gegen Augsburg jubeln",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/standards-lassen-dortmund-gegen-augsburg-jubeln,video-bundesliga-borussia-dortmund-fc-augsburg-zusammenfassung-100.html",
+      "text": "Borussia Dortmund jubelt dank vier Toren in Halbzeit eins über den nächsten Sieg in der Fußball-Bundesliga. Die Fuggerstädter Aufholjagd kommt zu spät.",
+      "date": "Mon, 14 Dec 2026 00:00:24 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Abgezockter SC Freiburg siegt im Südwest-Duell beim FSV Mainz 05",
+      "uri": "https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html",
+      "text": "Der SC Freiburg setzt sich am 13. Bundesliga-Spieltag souverän beim 1. FSV Mainz 05 durch. Mann des Spiels auf Seiten der Breisgauer ist Stürmer Igor Matanovic.",
+      "date": "Mon, 14 Dec 2026 00:00:19 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Leverkusen nach Bremen-Sieg erster BVB-Verfolger",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
+      "text": "Bayer 04 Leverkusen hat Werder Bremen in der Bundesliga souverän besiegt. Für ihre Leistung wird die Werkself mit dem zweiten Tabellenplatz belohnt.",
+      "date": "Mon, 14 Dec 2026 00:00:19 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Hoffenheims Hlozek bestraft verunsicherte Bayern",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html",
+      "text": "Der ersatzgeschwächte FC Bayern ist derzeit ein Schatten seiner selbst. Bei der TSG Hoffenheim verloren die Münchner fahrlässig und verdient.",
+      "date": "Mon, 14 Dec 2026 00:00:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Freiburg bleibt dem BVB auf den Fersen",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
+      "text": "Der SC Freiburg behauptet sich in der Tabellenspitze der Fußball-Bundesliga und gewinnt deutlich und überzeugend in Mainz. Igor Matanovic war mit einem Doppelpack spielentscheidend.",
+      "date": "Mon, 14 Dec 2026 00:00:15 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Entfesselte Schalker drehen in Hamburg auf",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/entfesselte-schalker-drehen-in-hamburg-auf,video-bundesliga-hamburger-sv-fc-schalke-04-zusammenfassung-100.html",
+      "text": "Der FC Schalke 04 hat nach neun Spielen ohne Sieg einen Erfolg in der Bundesliga gefeiert und beim HSV hochverdient mit 3:1 gewonnen.",
+      "date": "Mon, 14 Dec 2026 00:00:08 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Onyeka-Show - Elversberg führt Paderborn vor",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/onyeka-show-elversberg-fuehrt-paderborn-vor,video-bundesliga-sc-paderborn-sv-elversberg-zusammenfassung-100.html",
+      "text": "Die SV Elversberg hat sich im Aufsteiger-Duell gegen Paderborn deutlich durchgesetzt und wichtige Punkte eingefahren. Francis Onyeka traf aus 30 Metern zum Traumtor.",
+      "date": "Mon, 14 Dec 2026 00:00:06 +0100",
       "category": "Sport"
     },
     {
       "title": "Leverkusen präsentiert sich in Bremen als echter Titelkandidat",
       "uri": "https://www.sportschau.de/fussball/bundesliga/leverkusen-praesentiert-sich-als-echter-titelkandidat,spielbericht-bremen-bayer-100.html",
       "text": "\"Wenn die Bayern schwächeln, müssen wir da sein\" - dass diese oft genutzte Bundesliga-Weisheit in dieser Saison auf Bayer Leverkusen zutreffen könnte, zeigte die \"Werkself\" bei Werder Bremen.",
-      "date": "Sun, 13 Dec 2026 21:42:32 +0100",
+      "date": "Mon, 14 Dec 2026 00:00:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Vinicius Junior meldet sich mit Traumtor zurück",
+      "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/vinicius-junior-meldet-sich-mit-traumtor-zurueck,la-liga-spielbericht-real-madrid-osasuna-100.html",
+      "text": "Zuletzt Bankdrücker, jetzt spektakulärer Torschütze gegen Osasuna: Vinicius Junior sorgt bei Real Madrids höchstem Saisonsieg für das Highlight.",
+      "date": "Sun, 13 Dec 2026 23:29:58 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Premier League: Manchester United verliert gegen Crystal Palace",
+      "uri": "https://www.sportschau.de/fussball/premier-league/manchester-united-verliert-auch-beim-schlusslicht,spielbericht-crystal-palace-manchester-united-100.html",
+      "text": "Manchester United, Vorletzter der Premier League, hat gegen den Tabellenletzten Crystal Palace verloren. Palace und United sind nun punktgleich.",
+      "date": "Sun, 13 Dec 2026 22:46:06 +0100",
       "category": "Sport"
     },
     {
@@ -37,38 +121,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Jetzt live - Real Madrid empfängt Osasuna",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188263/real-madrid_ca-osasuna/liveticker",
-      "text": "Real Madrid trifft am 16. Spieltag der La Liga den CA Osasuna. Die Partie im Live-Ticker.",
-      "date": "Sun, 13 Dec 2026 20:55:13 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Hoffenheims Hlozek bestraft verunsicherte Bayern",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-hlozek-bestraft-verunsicherte-bayern,spielbericht-hoffenheim-bayern-100.html",
-      "text": "Der ersatzgeschwächte FC Bayern ist derzeit ein Schatten seiner selbst. Bei der TSG Hoffenheim verloren die Münchner fahrlässig und verdient.",
-      "date": "Sun, 13 Dec 2026 20:26:10 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Kein Sieger im Abstiegsduell zwischen Stuttgart und Leipzig",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306352/vfb-stuttgart_rb-leipzig/liveticker",
-      "text": "Am 12. Spieltag der Frauen-Bundesliga empfängt der VfB Stuttgart den Tabellennachbarn aus Leipzig. Die Partie im Live-Ticker.",
-      "date": "Sun, 13 Dec 2026 20:25:28 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Ski Alpin: Aus im Super-G - nächster Dämpfer für Emma Aicher",
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/aus-im-super-g-naechster-daempfer-fuer-emma-aicher,ski-alpin-super-g-frauen-118.html",
       "text": "Emma Aicher hat beim Weltcup in Beaver Creek den nächsten Rückschlag kassiert. Die deutsche Hoffnungsträgerin schied im Super-G früh aus. Sofia Goggia gewann das Rennen.",
       "date": "Sun, 13 Dec 2026 20:25:16 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Gummersbach feiert souveränen Heimsieg gegen Stuttgart",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-gummersbach-feiert-souveraenen-heimsieg-gegen-stuttgart-100.html",
-      "text": "Der VfL Gummersbach eilt in der Handball-Bundesliga von Sieg zu Sieg. Auch der TVB Stuttgart konnte den VfL nicht stoppen.",
-      "date": "Sun, 13 Dec 2026 20:02:37 +0100",
       "category": "Sport"
     },
     {
@@ -97,13 +153,6 @@
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
       "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
       "date": "Sun, 13 Dec 2026 19:42:25 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Erst Schneeschippen, dann Union-Tristesse",
-      "uri": "https://www.sportschau.de/regional/rbb/rbb-00-gegen-mainz-erst-schneeschippen-dann-union-tristesse-100.html",
-      "text": "Nach der dreiwöchigen Länderspielpause wollte Union Berlin sich Luft verschaffen in der Abstiegszone. Doch Schlusslicht Mainz 05 kämpfte aufopferungsvoll und verdiente sich einen Punkt in Köpenick.",
-      "date": "Sun, 13 Dec 2026 18:32:09 +0100",
       "category": "Sport"
     },
     {
@@ -156,24 +205,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Abgezockter SC Freiburg siegt im Südwest-Duell beim FSV Mainz 05",
-      "uri": "https://www.sportschau.de/regional/swr/swr-abgezockter-sc-freiburg-siegt-im-suedwest-duell-beim-fsv-mainz-05-100.html",
-      "text": "Der SC Freiburg setzt sich am 13. Bundesliga-Spieltag souverän beim 1. FSV Mainz 05 durch. Mann des Spiels auf Seiten der Breisgauer ist Stürmer Igor Matanovic.",
-      "date": "Sun, 13 Dec 2026 17:21:55 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Havertz trifft - FC Arsenal findet zurück in die Erfolgsspur",
       "uri": "https://www.sportschau.de/fussball/premier-league/havertz-trifft-arsenal-findet-zurueck-in-die-erfolgsspur,spielbericht-arsenal-bournemouth-104.html",
       "text": "Der FC Arsenal hat nach fünf Wochen wieder ein Pflichtspiel gewonnen. Beim Sieg gegen den AFC Bournemouth gehörte auch Kai Havertz zu den Torschützen.",
       "date": "Sun, 13 Dec 2026 17:21:37 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Gute Leistung und verdiente Niederlage für die HSG Wetzlar",
-      "uri": "https://www.sportschau.de/regional/hr/hr-handball-bundesliga-hsg-wetzlar-mit-guter-leistung-und-verdienter-niederlage-gegen-flensburghandewitt-100.html",
-      "text": "Die Handballer der HSG Wetzlar haben gegen Flensburg zu viele Phasen, in denen ihnen wenig gelingt. Die Niederlage gegen das Topteam fällt am Ende zwar knapp aus, verdient ist sie dennoch.",
-      "date": "Sun, 13 Dec 2026 17:02:53 +0100",
       "category": "Sport"
     },
     {
@@ -205,13 +240,6 @@
       "category": "Sport"
     },
     {
-      "title": "Fabian Reeses Blitztor sorgt für Wolfsburgs Sieg in Fürth",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/reese-bringt-wolfsburg-mit-blitztor-auf-die-siegerstrasse,spielbericht-greuther-fuerth-vfl-wolfsburg-100.html",
-      "text": "Der VfL Wolfsburg hat in der 2. Fußball-Bundesliga einen Sieg bei der SpVgg Greuther Fürth eingefahren und damit Platz drei erobert. Fabian Reese traf schon nach zehn Sekunden.",
-      "date": "Sun, 13 Dec 2026 16:10:29 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Überwachungskamera Aosu Solarcam T2 Ultra im Test: „Lokale“ KI mit Online-Zwang",
       "uri": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-aosu-solarcam-t2-ultra-im-test-lokale-ki-mit-online-zwang/ytbsvlt?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die Solarcam T2 Ultra bietet starke 4K-Nachtsicht. Der Aosu Cortex verliert aber ohne aktive Internetverbindung seine gesamte lokale KI-Funktionalität.",
@@ -224,20 +252,6 @@
       "text": "Der kleine Ort McAdenville in North Carolina wird jedes Jahr zur Adventszeit ein Weihnachtslichtermeer aus Kitsch und Klimbim. Hunderttausende kommen, wenn die Stadt sich verwandelt. Von Samuel Jackisch",
       "date": "Sun, 13 Dec 2026 15:50:43 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Bochum begeistert mit Traumtoren bei 4:2-Sieg gegen Heidenheim",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/bochum-begeistert-fans-mit-traumtoren-gegen-heidenheim,spielbericht-bochum-heidenheim-100.html",
-      "text": "Der VfL Bochum überzeugt gegen den 1. FC Heidenheim spielerisch, trifft sehenswert und nimmt Kurs auf die Aufstiegsplätze.",
-      "date": "Sun, 13 Dec 2026 15:31:06 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "2. Liga: FC St. Pauli erkämpft in Unterzahl Punkt beim VfL Osnabrück",
-      "uri": "https://www.sportschau.de/regional/ndr/zweite-liga-fussball-vfl-osnabrueck-fc-st-pauli-spielbericht,nordduell-376.html",
-      "text": "Nach einem Platzverweis für Arkadiusz Pyrka spielen die Hamburger lange mit einem Mann weniger, holen aber einen Zähler. Der VfL wartet seit Ende Oktober auf einen Sieg.",
-      "date": "Sun, 13 Dec 2026 15:29:46 +0100",
-      "category": "Sport"
     },
     {
       "title": "Biathlon: Strelow vergibt mögliches Podest beim letzten Schießen",
@@ -324,13 +338,6 @@
       "category": "Technik"
     },
     {
-      "title": "Gladbach macht viele Fortschritte - nur in der Tabelle nicht",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-moenchengladbach-spielt-gut-aber-kommt-nicht-voran-100.html",
-      "text": "Laut Adi Hütter lügt die Tabelle. Doch wirklich weiter hilft Borussia Mönchengladbach das Lob des Frankfurt-Trainers nicht.",
-      "date": "Sun, 13 Dec 2026 12:15:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
       "uri": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
       "text": "Mindestens 13 Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer.",
@@ -357,13 +364,6 @@
       "text": "Ein parlamentarischer Kontrollbericht offenbart einen starken Anstieg bei Maßnahmen zur Terrorismusbekämpfung. Auch BND-Einzelüberwachungen legten leicht zu.",
       "date": "2026-12-13T10:43:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "BVB feiert gegen Augsburg \"niederländischen Kroos\"",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-bvb-feiert-gegen-augsburg-niederlaendischen-kroos-100.html",
-      "text": "Joey Veerman wird in seiner Heimat als \"niederländischer Kroos\" bezeichnet. Beim Sieg des BVB gegen Augsburg zeigte er, warum.",
-      "date": "Sun, 13 Dec 2026 10:42:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
@@ -667,16 +667,16 @@
       "category": "Technik"
     },
     {
-      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
+      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Agentic Engineering statt Vibe Coding",
-      "uri": "https://www.heise.de/news/iX-Workshop-Agentic-Engineering-statt-Vibe-Coding-11546853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Üben Sie praxisnah, wie Sie Coding-Agenten in einem professionellen Workflow steuern und von der Anforderung bis zur fertigen Anwendung führen.",
+      "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
+      "uri": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
       "date": "2026-12-12T10:00:00+01:00",
       "category": "Technik"
     },
