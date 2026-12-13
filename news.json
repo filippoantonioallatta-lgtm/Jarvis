@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-13T02:05:40.411132+00:00",
+  "updated": "2026-12-13T04:00:52.842659+00:00",
   "articles": [
+    {
+      "title": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
+      "uri": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
+      "text": "Elf Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer.",
+      "date": "Sun, 13 Dec 2026 04:12:04 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
       "uri": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
@@ -34,13 +41,6 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga2/stuermischer-start-beschert-dresden-sieg-gegen-cottbus,spielbericht-dresden-cottbus-100.html",
       "text": "In einer wilden Anfangsphase schießt Dynamo Dresden im Zweitliga-Duell mit Energie Cottbus die entscheidenden Tore zum Heimsieg.",
       "date": "Sat, 12 Dec 2026 23:07:43 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "3. Liga: Essen gewinnt Pott-Derby und zieht an Duisburg vorbei",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-essen-gewinnt-pott-derby-und-zieht-an-duisburg-vorbei-100.html",
-      "text": "Rot-Weiss Essen hat das Topspiel der 3. Liga gegen den MSV Duisburg gewonnen und steht nun auf einem direkten Aufstiegsplatz.",
-      "date": "Sat, 12 Dec 2026 22:51:57 +0100",
       "category": "Sport"
     },
     {
@@ -93,6 +93,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Live ab 9.15 Uhr: Mixed der Kombinierer in Val di Fiemme",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co7127/val-di-fiemme/ma12542394/liveticker-list",
+      "text": "Beim Weltcup in Val di Fiemme steht das erste Mixed-Event des Winters an. Die deutschen Kombinierer gehören zu den Mitfavoriten.",
+      "date": "Sat, 12 Dec 2026 20:15:27 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Top 10: Die beste Heißluftfritteuse ab 50 € im Test – Cosori Airfryer vor Ninja",
       "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-heissluftfritteuse-ab-50-euro-im-test-cosori-airfryer-vor-ninja/c7y04fp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Heißluftfritteusen erlauben einfaches, fettarmes Garen ab 50 Euro. Manche, wie der Testsieger Cosori, bieten sogar eine App.",
@@ -100,11 +107,25 @@
       "category": "Technik"
     },
     {
+      "title": "Ab 11 Uhr live - Massenstart der Langläufer in Davos",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co744/davos/ma12539970/liveticker-list",
+      "text": "Die Langläufe gehen beim Weltcup in Davos im Massenstart über fünf Kilometer ins Rennen. Das Rennen im Ticker.",
+      "date": "Sat, 12 Dec 2026 19:50:42 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Puigdemont will weiter für Unabhängigkeit Kataloniens kämpfen",
       "uri": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html",
       "text": "Als Regionalpräsident rief er 2017 die Unabhängigkeit Kataloniens aus, wurde dafür seines Amtes enthoben und floh nach Belgien. Jetzt ist Carles Puigdemont zurück in Spanien. Dort wurde er von Tausenden jubelnden Anhängern begrüßt. Von J. Macher.",
       "date": "Sat, 12 Dec 2026 19:36:06 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Ab 10 Uhr live - Slalom der Männer in Val d'Isere",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co792/val-disere/ma12539469/liveticker-list",
+      "text": "Schafft es Linus Straßer in Val d'Isere diesmal in die Top Ten? Der Slalom der Männer im Live-Ticker.",
+      "date": "Sat, 12 Dec 2026 19:27:21 +0100",
+      "category": "Sport"
     },
     {
       "title": "Reaktionsschnell ins All: Bund vergibt Aufträge für vier Schutz-Satelliten",
@@ -146,13 +167,6 @@
       "uri": "https://www.sportschau.de/fussball/premier-league/remis-im-spitzenspiel,spielbericht-liverpool-leeds-104.html",
       "text": "Leeds United bleibt in der Premier League das Team der Stunde und entführt auch beim FC Liverpool mit einem erneut starken Florian Wirtz einen Punkt.",
       "date": "Sat, 12 Dec 2026 18:40:51 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "3. Liga: Preußen Münster feiert Befreiungsschlag gegen Meppen",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-preussen-muenster-feiert-befreiungsschlag-gegen-meppen-100.html",
-      "text": "Nach fünf sieglosen Liga-Spielen in Folge hat sich Preußen Münster gegen den Aufsteiger SV Meppen drei Punkte erarbeitet.",
-      "date": "Sat, 12 Dec 2026 18:24:00 +0100",
       "category": "Sport"
     },
     {
@@ -212,18 +226,18 @@
       "category": "Technik"
     },
     {
-      "title": "1. FC Saarbrücken fährt Heimsieg gegen Würzburg ein",
-      "uri": "https://www.sportschau.de/regional/sr/sr-1-fc-saarbruecken-faehrt-heimsieg-gegen-wuerzburg-ein-100.html",
-      "text": "Der 1. FC Saarbrücken hat sein letztes Heimspiel des Jahres gewonnen. Gegen die Würzburger Kickers siegten die Blau-Schwarzen 3:1.",
-      "date": "Sat, 12 Dec 2026 15:58:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
       "text": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
       "date": "Sat, 12 Dec 2026 15:40:59 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Der FC Remscheid zu Gast beim Spitzenreiter - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHhnNHFMTTB6T1RKTXhvN3g1MWNLVHEzT29ta29FNjBRRER4QUx6dkZHWDRWZGZUeTBDYnlMQWVSYVBYZlFva184OXJkM2o0M2dKYzBSaE1ENUIyU2hFUFRNc1ZFN3dnNHM3RkxFZjZ4clAyc1JjazVQNkREZWtHekNfZw?oc=5",
+      "text": "Der FC Remscheid zu Gast beim Spitzenreiter  FuPa ⚽️",
+      "date": "Sat, 12 Dec 2026 14:33:47 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Biathlon: Laegreid jubelt nach perfektem Verfolgungsrennen",
@@ -244,20 +258,6 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga2/herbstmeister-hertha-stolpert-gegen-darmstadt,spielbericht-hertha-bsc-sv-darmstadt-102.html",
       "text": "Darmstadt 98 hat einen überraschenden Punkt im verschneiten Berliner Olympiastadion geholt und der weißen Berliner Heimweste einen ersten Schönheitsfleck zugefügt.",
       "date": "Sat, 12 Dec 2026 14:54:22 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ex-Werderanerin sorgt für Bremer Pleite gegen Frankfurt",
-      "uri": "https://www.sportschau.de/regional/rb/rb-anderthalb-tore-von-muehlhaus--ex-werderanerin-sorgt-fuer-bremer-pleite-100.html",
-      "text": "Larissa Mühlhaus war Werders Torschützenkönigin, nun traf sie für Frankfurt gleich doppelt gegen Bremen beim 2:1-Sieg. Obwohl ihr das zweite Tor nicht zugesprochen wurde.",
-      "date": "Sat, 12 Dec 2026 14:29:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Frauen-WM 2027: DFB-Frauen in Gruppe mit Norwegen, Südkorea und Haiti oder Ghana",
-      "uri": "https://www.sportschau.de/fussball/fifa-frauen-wm/auslosung-fifa-frauen-weltmeisterschaft-brasilien-dfb-frauen-gruppe,auslosung-fifa-frauen-wm-2027-100.html",
-      "text": "Deutschland hat bei der Weltmeisterschaft in Brasilien eine machbare Gruppe zugelost bekommen. Das hat die Auslosung am Freitag in Rio de Janeiro ergeben.",
-      "date": "Sat, 12 Dec 2026 14:09:42 +0100",
       "category": "Sport"
     },
     {
@@ -485,13 +485,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "FC Bayern feiert die Herbstmeisterschaft",
-      "uri": "https://www.sportschau.de/regional/br/br-maenner-rekord-geknackt-fc-bayern-feiert-die-herbstmeisterschaft-102.html",
-      "text": "Die Fußballerinnen des FC Bayern München haben am 12. Spieltag der Frauen-Bundesliga gegen Nürnberg einen souveränen Sieg eingefahren und sind damit seit 54 Spielen ungeschlagen - ein neuer Rekord.",
-      "date": "Fri, 11 Dec 2026 22:28:53 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Deutsche Handballerinnen lassen auch Polen keine Chance",
       "uri": "https://www.sportschau.de/handball/frauen-em/deutsche-handballerinnen-lassen-auch-polen-keine-chance,spielbericht-polen-deutschland-100.html",
       "text": "Die deutschen Handballerinnen haben ihren ersten Härtetest bei der Handball-EM erfolgreich gemeistert. Co-Gastgeber Polen wurde am Freitag von der Platte gefegt.",
@@ -602,13 +595,6 @@
       "text": "Einige finanzielle Härten hatten Union und SPD noch abgemildert. Für Gutverdienende und Menschen ohne Kinder wird die Pflegeversicherung hingegen teurer. Und auch sonst soll sich einiges ändern. Was genau geplant ist.",
       "date": "Fri, 11 Dec 2026 17:40:45 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Polizei ermittelt nach Hinweisen auf geplanten Weihnachtsmarkt-Anschlag in Köln",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/weihnachtsmarkt-koeln-verhaftung-anschlagsplanung-100.html",
-      "text": "Nach Hinweisen aus Sicherheitskreisen hat die Polizei einen Mann in Gewahrsam genommen. Er soll an Planungen für einen Anschlag auf den Kölner Weihnachtsmarkt beteiligt gewesen sein und Bezüge zum \"Islamischen Staat\" haben.",
-      "date": "Fri, 11 Dec 2026 17:40:00 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Rohöl im Überfluss, Diesel knapp: Was die IEA für 2027 erwartet",
@@ -968,13 +954,6 @@
       "category": "Welt"
     },
     {
-      "title": "Der FC Remscheid zu Gast beim Spitzenreiter - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHhnNHFMTTB6T1RKTXhvN3g1MWNLVHEzT29ta29FNjBRRER4QUx6dkZHWDRWZGZUeTBDYnlMQWVSYVBYZlFva184OXJkM2o0M2dKYzBSaE1ENUIyU2hFUFRNc1ZFN3dnNHM3RkxFZjZ4clAyc1JjazVQNkREZWtHekNfZw?oc=5",
-      "text": "Der FC Remscheid zu Gast beim Spitzenreiter  FuPa ⚽️",
-      "date": "Wed, 09 Dec 2026 15:20:19 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Reporter ohne Grenzen: Weltweit deutlich weniger Journalisten getötet",
       "uri": "https://www.tagesschau.de/ausland/amerika/pressefreiheit-weltweit-weniger-journalisten-getoetet-100.html",
       "text": "Die Zahl der getöteten Journalisten ist weltweit stark zurückgegangen. Laut Reporter ohne Grenzen liegt das vor allem daran, dass im Gazastreifen weniger Medienschaffende starben. Insbesondere Lateinamerika bleibt für Reporter hochgefährlich.",
@@ -1010,11 +989,32 @@
       "category": "Welt"
     },
     {
+      "title": "Ab 12.15 Uhr live - Biathlon-Massenstart der Frauen im Ticker",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co2593/annecy/ma11978444/liveticker-list",
+      "text": "Wie läuft der Biathlon-Massenstart der Frauen in Le Grand Bornand? Alle Infos im Ticker.",
+      "date": "Tue, 08 Dec 2026 22:44:59 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "EU-Reaktionen auf Siegmund-Wahl: \"Zweifellos die letzte Warnstufe\"",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-reaktionen-afd-100.html",
       "text": "Im EU-Parlament ist nach der Siegmund-Wahl von einem historischen Ereignis die Rede. Abgeordnete erinnern die neue AfD-Landesregierung zugleich daran, wie viel Geld das Bundesland aus dem EU-Haushalt bekommt. Von K. Schmid.",
       "date": "Tue, 08 Dec 2026 19:42:12 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Rodeln der Männer",
+      "uri": "https://www.sportschau.de/wintersport/rodeln/rodeln-der-frauen,rodeln-sonntag-maenner-100.html",
+      "text": "Rodel-Weltcup in Pyeongchang - hier im Livestream gibt es den 1. Lauf der Männer. Thomas Kunze kommentiert.",
+      "date": "Tue, 08 Dec 2026 10:25:32 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Rodeln - Mixed-Teams",
+      "uri": "https://www.sportschau.de/wintersport/rodeln/rodeln-die-mixed-teams,rodeln-sonntag-mixed-100.html",
+      "text": "Rodel-Weltcup in Pyeongchang - hier im Livestream gibt es die Mixed-Teams der Doppel- und Einzelsitzer. Thomas Kunze kommentiert.",
+      "date": "Tue, 08 Dec 2026 10:21:08 +0100",
+      "category": "Sport"
     },
     {
       "title": "Großbritannien plant Social-Verbot für unter 16-Jährige ab Mai",
@@ -1031,13 +1031,6 @@
       "category": "Welt"
     },
     {
-      "title": "Albaniens schwieriger Kampf gegen die Mafia",
-      "uri": "https://www.tagesschau.de/ausland/europa/albanien-mafia-100.html",
-      "text": "In Albanien kommt es zu einem großen Prozess gegen die Kokain-Mafia - ein Erfolg für die Sonderstaatsanwaltschaft. Doch der Kampf gegen die Mafia ist schwierig. Sie ist gut in Gesellschaft und Politik vernetzt. Von O. Soos.",
-      "date": "Tue, 08 Dec 2026 07:53:42 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
       "uri": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
       "text": "In den USA verhandeln Republikaner und Demokraten über einen neuen Haushalt. Sollte bis Freitag keine Einigung gefunden werden, könnten US-Truppen aus Europa abgezogen werden, droht Präsident Trump.",
@@ -1049,13 +1042,6 @@
       "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWRUZ1hvMDRCaUNyc0h4WUh0VU5lZGthandSeUstUXc2Mk1LNUJ3OVR6b0JURDJLVlJoSjU2VC1GSEFaSkNmZ1o3SEdtM2RaY3JtOTlJLVE1WXJPZ2ZzekxGZ1lYcDQwWXdpZl9JNkYyT2ZaMC1rU0xpNHMwU3NfdnpIT21FUUo4Y3NyVGNFT1c5T2tkNEhEVVhuYjYyRkJFZDNhV3NxYm1GMWg0cEptWEJiQVhXVE5oRGcyVUkzbGFDZUlhV3RWSzg1bEV2TS1wbzg1eA?oc=5",
       "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  tagesschau.de",
       "date": "Mon, 07 Dec 2026 18:35:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "IGR Herren siegen in der Verlängerung - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWHdkZWlRUExOVk52NlViMzZoazdvQk5zcGM1RXZneVhWMjJZb2MxdHRMTEd2T3dZYkVFM09ocm4wQ1BXVE9sLVdINVo0NmxyaWNETWVkS2dmdmpGd1ZUTU5TbEhHUUFYaHVIOEthMXB0OEUtaGZhVW80bE5wWXBKVTBCWGM?oc=5",
-      "text": "IGR Herren siegen in der Verlängerung  Radio RSG",
-      "date": "Mon, 07 Dec 2026 07:23:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1134,6 +1120,13 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-120.html",
+      "text": "Der Wintersport im Ersten unter anderem mit Eiskunstlauf, Rodeln und Langlauf.",
+      "date": "Tue, 01 Dec 2026 12:23:36 +0100",
+      "category": "Sport"
     },
     {
       "title": "Wieder Probleme bei der Postzustellung in Remscheid - Radio RSG",
@@ -1287,6 +1280,13 @@
       "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
       "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
       "date": "Fri, 16 Oct 2026 04:19:27 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Einschränkungen Busauskunft - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWZFMDBLVzVHSGV2c08yRWVyUmlNZUtiT25od1lRcV9zeEtETDFPdmswRzEzcG1DUHI1RXBENjJkREl5T2x3YUhNeUtWdDNlUnZ2RVJldkVWOVdBaXBLUUJETmxOQUxhYzRWTWhPZVd6RnVQcERjUDNrQTMwUWVmcEpYT0Y?oc=5",
+      "text": "Remscheid: Einschränkungen Busauskunft  Radio RSG",
+      "date": "Mon, 12 Oct 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
     {
