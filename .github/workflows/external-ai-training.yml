@@ -20,10 +20,12 @@ jobs:
       - name: Offizielle FreqAI KI laden
         run: |
           docker pull freqtradeorg/freqtrade:stable_freqai
+          docker image inspect freqtradeorg/freqtrade:stable_freqai \
+            --format '{{json .RepoDigests}}'
 
       - name: JARVIS Testumgebung erstellen
         run: |
-          mkdir -p user_data configs
+          mkdir -p user_data configs logs
           chmod 777 user_data
 
           cat > configs/config.json <<'JSON'
@@ -81,18 +83,14 @@ jobs:
               "identifier": "jarvis-external",
               "save_backtest_models": false,
               "feature_parameters": {
-                "include_timeframes": [
-                  "1m"
-                ],
+                "include_timeframes": ["1m"],
                 "include_corr_pairlist": [],
                 "label_period_candles": 3,
                 "include_shifted_candles": 3,
                 "DI_threshold": 0.9,
                 "weight_factor": 0.9,
                 "indicator_periods_candles": [
-                  5,
-                  10,
-                  20
+                  5, 10, 20
                 ],
                 "buffer_train_data_candles": 3
               },
@@ -110,8 +108,7 @@ jobs:
 
           models = [
               "LightGBMRegressor",
-              "XGBoostRegressor",
-              "CatboostRegressor"
+              "XGBoostRegressor"
           ]
 
           for model in models:
@@ -123,14 +120,14 @@ jobs:
               )
 
               filename = (
-                  "configs/test-config-" 
+                  "configs/test-config-"
                   + model + ".json"
               )
 
               with open(filename, "w") as f:
                   json.dump(config, f, indent=2)
 
-              print("Konfiguration erstellt:", model)
+              print("Modell vorbereitet:", model)
           PY
 
           chmod 755 configs
@@ -147,14 +144,16 @@ jobs:
             --days 16 \
             --timeframes 1m
 
-      - name: Drei originale KI Modelle vergleichen
+      - name: Originale KI Modelle vergleichen
         run: |
+          set -o pipefail
+
           START=$(date -u -d '5 days ago' +%Y%m%d)
           END=$(date -u +%Y%m%d)
 
           FAILED=0
 
-          for MODEL in LightGBMRegressor XGBoostRegressor CatboostRegressor
+          for MODEL in LightGBMRegressor XGBoostRegressor
           do
             echo "================================"
             echo "JARVIS TEST: $MODEL"
@@ -171,7 +170,8 @@ jobs:
               --freqaimodel "$MODEL" \
               --timerange "$START-$END" \
               --fee 0.005 \
-              --cache none
+              --cache none \
+              2>&1 | tee "logs/$MODEL.log"
             then
               echo "TEST ERFOLGREICH: $MODEL"
             else
@@ -182,7 +182,27 @@ jobs:
           done
 
           echo "================================"
-          echo "JARVIS MODELLVERGLEICH BEENDET"
+          echo "JARVIS GESAMTAUSWERTUNG"
+          echo "================================"
+
+          for MODEL in LightGBMRegressor XGBoostRegressor
+          do
+            echo ""
+            echo "MODELL: $MODEL"
+            echo "--------------------------------"
+
+            grep -A 15 "STRATEGY SUMMARY" \
+              "logs/$MODEL.log" || true
+
+            echo "DIAGNOSE:"
+
+            grep -Ei \
+              "outlier|discard|dropped|NaN|No trades|WARNING|ERROR" \
+              "logs/$MODEL.log" | tail -n 30 || true
+
+          done
+
+          echo "================================"
           echo "Fehlgeschlagene Modelle: $FAILED"
           echo "PAPER TRAINING ONLY"
           echo "================================"
