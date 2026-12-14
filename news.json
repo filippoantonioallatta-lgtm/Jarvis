@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14T21:00:36.748898+00:00",
+  "updated": "2026-12-14T22:34:47.586049+00:00",
   "articles": [
+    {
+      "title": "Design für die nächste Serie von Euro-Banknoten steht fest",
+      "uri": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der EZB-Rat entscheidet sich für den Entwurf eines Regensburger Designerpaars. Die ersten neuen Banknoten sollen Anfang der 2030er Jahre in Umlauf kommen.",
+      "date": "2026-12-14T22:23:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "12V-2x-6-Kabel mit Lastverteilung und Notabschaltung",
       "uri": "https://www.heise.de/news/12V-2x-6-Kabel-mit-Lastverteilung-und-Notabschaltung-11560477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -35,6 +42,13 @@
       "text": "Der US Supreme Court wird Apple im Patentstreit um eine Blutsauerstoffmessfunktion der Apple Watch nicht anhören. Die Umgehungslösung bleibt somit bestehen.",
       "date": "2026-12-14T21:07:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "2. Liga: FC St. Pauli erkämpft in Unterzahl Punkt beim VfL Osnabrück",
+      "uri": "https://www.sportschau.de/regional/ndr/zweite-liga-fussball-vfl-osnabrueck-fc-st-pauli-spielbericht,nordduell-376.html",
+      "text": "Nach einem Platzverweis für Arkadiusz Pyrka spielen die Hamburger lange mit einem Mann weniger, holen aber einen Zähler. Der VfL wartet seit Ende Oktober auf einen Sieg.",
+      "date": "Mon, 14 Dec 2026 20:46:49 +0100",
+      "category": "Sport"
     },
     {
       "title": "Holocaust-Gedenkstätte Yad Vashem errichtet Zentrum in München",
@@ -198,6 +212,13 @@
       "category": "Technik"
     },
     {
+      "title": "Remscheid: Apotheker wirbt für Hello-Kitty-Produkte und geht viral - Pharmazeutische Zeitung",
+      "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmd6TWpfZWV1ODl4ejZwZ2tqYW10WmVkbWJ6ZURqbDhQMkFYOVZ2RTZzOXp6cFZaVjZlOVRCd0VVX2JYOTh2RUw3X3k4RVJSN044aFcyMmZtQXNNS0h2bWk0cG4tb0Vld3NJbnQxb01IMHF0NXFOZ2hLLTc0X2ozN3hPTjFTaC1feVJZbUZncnBzN3oxODlsMF9xcFZIVGtJNGtZRk5R?oc=5",
+      "text": "Remscheid: Apotheker wirbt für Hello-Kitty-Produkte und geht viral  Pharmazeutische Zeitung",
+      "date": "Mon, 14 Dec 2026 16:30:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Apple klagt gegen Milliardenstrafe wegen App-Store-Regeln",
       "uri": "https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Vor dem EU-Gericht in Luxemburg wurde mündlich über Apples Klage gegen die 1,84-Milliarden-Euro-Strafe wegen App-Store-Praktiken verhandelt.",
@@ -245,6 +266,13 @@
       "text": "Die AfD in Sachsen-Anhalt will Einfluss auf den Kulturbetrieb nehmen. So sollen staatliche Zuschüsse für \"antideutsche Kunst und Kultur\" gestrichen werden. Ist das rechtlich möglich? Und was wären die Konsequenzen? Von Max Bauer.",
       "date": "Mon, 14 Dec 2026 16:50:21 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "IIHF-Boss Reindl über Russland-Streit: \"Wir versuchen alles\"",
+      "uri": "https://www.sportschau.de/regional/br/br-iihf-boss-reindl-ueber-russland-streit-wir-versuchen-alles-102.html",
+      "text": "Darf Russland bei der Eishockey-WM 2027 in Deutschland antreten? Boykottdrohungen, ein CAS-Urteil und mögliche EU-Sanktionen setzen den Weltverband unter Druck.",
+      "date": "Mon, 14 Dec 2026 16:31:41 +0100",
+      "category": "Sport"
     },
     {
       "title": "Remscheid: wie geht es mit Kremenholl weiter? - Radio RSG",
@@ -401,6 +429,13 @@
       "category": "Technik"
     },
     {
+      "title": "Ferrari und Teamchef Vasseur trennen sich nach Zoff-Saison",
+      "uri": "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html",
+      "text": "Ferrari und Teamchef Fred Vasseur haben nach einer von internem Fahrer-Zoff überschatteten und sportlich enttäuschenden Formel-1-Saison ihre Trennung bekannt gegeben.",
+      "date": "Mon, 14 Dec 2026 12:35:02 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "AWS sucht Schlupflöcher in den Regeln für KI-Agenten",
       "uri": "https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Mit Greenlight will AWS Regeln für KI-Agenten vor dem Einsatz mathematisch prüfen. Zudem erhalten Agenten eigene Identitäten in IAM.",
@@ -471,13 +506,6 @@
       "category": "Sport"
     },
     {
-      "title": "Teils kritische Lücken in Citrix NetScaler und SecurAccess gestopft",
-      "uri": "https://www.heise.de/news/Citrix-stopft-Sicherheitsluecken-in-NetScaler-und-SecurAccess-11559480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Citrix hat seinen ersten Patchday begangen und stopft diverse Sicherheitslücken in mehreren Produkten. Einige ermöglichen Codeeinschleusung.",
-      "date": "2026-12-14T11:28:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Insolvenz von Character.AI: Wenn KI-Chatverläufe verkauft werden",
       "uri": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html",
       "text": "Millionen Menschen haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nun ist der Anbieter insolvent und ein US-Gericht entscheidet über den Verkauf der Chatverläufe. Der Fall zeigt, wie wertvoll diese Daten sind. Von Pascal Kiss.",
@@ -518,6 +546,13 @@
       "text": "Update Wirtschaft vom 14.12.2026",
       "date": "Mon, 14 Dec 2026 09:47:10 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Lukas Wenig gönnt sich \"Feierabendbierchen\" nach Premierensieg",
+      "uri": "https://www.sportschau.de/regional/hr/hr-darts-wm-lukas-wenig-goennt-sich-feierabendbierchen-nach-premierensieg-100.html",
+      "text": "Lukas Wenig steht bei seiner zweiten Teilnahme bei der Darts-WM zum ersten Mal in der zweiten Runde. Der Marburger warf in Runde eins eine der wenigen Frauen aus dem Turnier.",
+      "date": "Mon, 14 Dec 2026 09:44:05 +0100",
+      "category": "Sport"
     },
     {
       "title": "Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef",
@@ -597,66 +632,24 @@
       "category": "Welt"
     },
     {
-      "title": "Stuttgart atmet gegen dezimierte Unioner auf",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/stuttgart-atmet-gegen-dezimierte-unioner-auf,video-bundesliga-vfb-stuttgart-1-fc-union-berlin-zusammenfassung-100.html",
-      "text": "Der VfB Stuttgart gewinnt das letzte Heimspiel des Jahres mit 2:1 gegen Union Berlin. Die Eisernen spielten nach einer Gelb-Roten Karte ab der 36. Minute in Unterzahl.",
-      "date": "Mon, 14 Dec 2026 00:00:37 +0100",
+      "title": "Fabian Reeses Blitztor sorgt für Wolfsburgs Sieg in Fürth",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/reese-bringt-wolfsburg-mit-blitztor-auf-die-siegerstrasse,spielbericht-greuther-fuerth-vfl-wolfsburg-100.html",
+      "text": "Der VfL Wolfsburg hat in der 2. Fußball-Bundesliga einen Sieg bei der SpVgg Greuther Fürth eingefahren und damit Platz drei erobert. Fabian Reese traf schon nach zehn Sekunden.",
+      "date": "Mon, 14 Dec 2026 00:00:39 +0100",
       "category": "Sport"
     },
     {
-      "title": "Zwei Führungen reichen Gladbach gegen Frankfurt nicht",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/zwei-fuehrungen-reichen-gladbach-gegen-frankfurt-nicht,video-bundesliga-borussia-moenchengladbach-eintracht-frankfurt-zusammenfassung-100.html",
-      "text": "Borussia Mönchengladbach lieferte gegen die Frankfurter Eintracht einen großen Kampf. Doch der erhoffte Befreiungsschlag für die \"Fohlen\" blieb aus.",
-      "date": "Mon, 14 Dec 2026 00:00:35 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Hoffenheim verschärft die Bayern-Krise",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-verschaerft-die-bayern-krise,video-bundesliga-tsg-1899-hoffenheim-fc-bayern-muenchen-zusammenfassung-100.html",
-      "text": "Die TSG Hoffenheim hat sich im Abstiegskampf Luft verschafft und gleichzeitig die Bayern tiefer in die Krise gestoßen. In Sinsheim war Adam Hlozek der Spieler des Abends.",
-      "date": "Mon, 14 Dec 2026 00:00:31 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Moore glänzt bei Kölner Offensivspektakel",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/moore-glaenzt-bei-koelner-offensivspektaktel,video-bundesliga-1-fc-koeln-rb-leipzig-zusammenfassung-100.html",
-      "text": "Der 1. FC Köln hat Favorit RB Leipzig in der Bundesliga geschlagen. Die Gastgeber überzeugen mit exzellentem Konterspiel und einem starken Rückhalt in Torwart Ron-Robert Zieler.",
-      "date": "Mon, 14 Dec 2026 00:00:27 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Standards lassen Dortmund gegen Augsburg jubeln",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/standards-lassen-dortmund-gegen-augsburg-jubeln,video-bundesliga-borussia-dortmund-fc-augsburg-zusammenfassung-100.html",
-      "text": "Borussia Dortmund jubelt dank vier Toren in Halbzeit eins über den nächsten Sieg in der Fußball-Bundesliga. Die Fuggerstädter Aufholjagd kommt zu spät.",
-      "date": "Mon, 14 Dec 2026 00:00:24 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Leverkusen nach Bremen-Sieg erster BVB-Verfolger",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/leverkusen-nach-bremen-sieg-erster-bvb-verfolger,video-bundesliga-sv-werder-bremen-bayer-leverkusen-zusammenfassung-100.html",
-      "text": "Bayer 04 Leverkusen hat Werder Bremen in der Bundesliga souverän besiegt. Für ihre Leistung wird die Werkself mit dem zweiten Tabellenplatz belohnt.",
+      "title": "Bochum begeistert mit Traumtoren bei 4:2-Sieg gegen Heidenheim",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/bochum-begeistert-fans-mit-traumtoren-gegen-heidenheim,spielbericht-bochum-heidenheim-100.html",
+      "text": "Der VfL Bochum überzeugt gegen den 1. FC Heidenheim spielerisch, trifft sehenswert und nimmt Kurs auf die Aufstiegsplätze.",
       "date": "Mon, 14 Dec 2026 00:00:19 +0100",
       "category": "Sport"
     },
     {
-      "title": "Freiburg bleibt dem BVB auf den Fersen",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/freiburg-bleibt-dem-bvb-auf-fersen,video-bundesliga-1-fsv-mainz-05-sc-freiburg-zusammenfassung-102.html",
-      "text": "Der SC Freiburg behauptet sich in der Tabellenspitze der Fußball-Bundesliga und gewinnt deutlich und überzeugend in Mainz. Igor Matanovic war mit einem Doppelpack spielentscheidend.",
-      "date": "Mon, 14 Dec 2026 00:00:15 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Entfesselte Schalker drehen in Hamburg auf",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/entfesselte-schalker-drehen-in-hamburg-auf,video-bundesliga-hamburger-sv-fc-schalke-04-zusammenfassung-100.html",
-      "text": "Der FC Schalke 04 hat nach neun Spielen ohne Sieg einen Erfolg in der Bundesliga gefeiert und beim HSV hochverdient mit 3:1 gewonnen.",
-      "date": "Mon, 14 Dec 2026 00:00:08 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Onyeka-Show - Elversberg führt Paderborn vor",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/onyeka-show-elversberg-fuehrt-paderborn-vor,video-bundesliga-sc-paderborn-sv-elversberg-zusammenfassung-100.html",
-      "text": "Die SV Elversberg hat sich im Aufsteiger-Duell gegen Paderborn deutlich durchgesetzt und wichtige Punkte eingefahren. Francis Onyeka traf aus 30 Metern zum Traumtor.",
-      "date": "Mon, 14 Dec 2026 00:00:06 +0100",
+      "title": "Bennetts-Gala gegen Köln - Ingolstadt dominiert die Fortuna",
+      "uri": "https://www.sportschau.de/regional/br/br-bennetts-gala-gegen-koeln-ingolstadt-dominiert-die-fortuna-102.html",
+      "text": "Der FC Ingolstadt 04 findet in der 3. Liga dank eines gut aufgelegten Keenan Bennetts nach drei sieglosen Spielen zurück in die Erfolgsspur. Gegen den Tabellenvorletzten Fortuna Köln dominieren die Schanzer von Beginn an.",
+      "date": "Sun, 13 Dec 2026 21:43:13 +0100",
       "category": "Sport"
     },
     {
@@ -685,6 +678,20 @@
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
       "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
       "date": "Sun, 13 Dec 2026 19:42:25 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Löwen Frankfurt gehen gegen Spitzenreiter München leer aus",
+      "uri": "https://www.sportschau.de/regional/hr/hr-del-loewen-frankfurt-gehen-gegen-spitzenreiter-muenchen-leer-aus-100.html",
+      "text": "Letzter gegen Erster: Auf dem Papier hatten die Löwen Frankfurt im Heimspiel gegen München keine Chance. Auf dem Eis war das Spiel jedoch deutlich enger als erwartet.",
+      "date": "Sun, 13 Dec 2026 18:59:12 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Eisbären mühen sich zum Arbeitssieg gegen Krefeld",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-eishockey-eisbaeren-muehen-sich-zum-arbeitssieg-gegen-krefeld-100.html",
+      "text": "Die Eisbären Berlin haben die Niederlage gegen Spitzenreiter EHC Red Bull München gut verdaut. Zwei Tage nach der 2:5-Schlappe beim Spitzenreiter besiegte das Team die Krefeld Pinguine.",
+      "date": "Sun, 13 Dec 2026 18:34:59 +0100",
       "category": "Sport"
     },
     {
@@ -1144,9 +1151,9 @@
     },
     {
       "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVWRUZ1hvMDRCaUNyc0h4WUh0VU5lZGthandSeUstUXc2Mk1LNUJ3OVR6b0JURDJLVlJoSjU2VC1GSEFaSkNmZ1o3SEdtM2RaY3JtOTlJLVE1WXJPZ2ZzekxGZ1lYcDQwWXdpZl9JNkYyT2ZaMC1rU0xpNHMwU3NfdnpIT21FUUo4Y3NyVGNFT1c5T2tkNEhEVVhuYjYyRkJFZDNhV3NxYm1GMWg0cEptWEJiQVhXVE5oRGcyVUkzbGFDZUlhV3RWSzg1bEV2TS1wbzg1eA?oc=5",
+      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVRyQzEyN0c4LXpYenl4Q25SS3BIV1BSZ2gwQmFXUjlOOHUtN0hXUzlmSjJWRHcxYVlJVml6OFZjZGw3SDFscTczeVotY2V3MUozcm1qMk8zLVNvZGNTTERuaENYYUhkQUFVcGhBTnhkeDNMZEM1YnkzR185VXFSVlhoaFVidnJOVTFEbGNON2xnU0oxTy1KXzN2TUg3MTRFbUVCeWV3ODhRR1dpQWcyNUxB?oc=5",
       "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  tagesschau.de",
-      "date": "Mon, 07 Dec 2026 18:35:00 GMT",
+      "date": "Mon, 07 Dec 2026 18:35:24 GMT",
       "category": "Remscheid"
     },
     {
@@ -1294,13 +1301,6 @@
       "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
       "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
       "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Bewohner verhindern größere Brandausbreitung - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnBPWE5DaHpMRXdUbVJZdWtnbDVwWDZNNmwySnBVWERHb1pQMWM1UVV3bWthVUM3cFhHcF90MkYzX1RfYWtYdGozMUh5TmJMbTdPY2pORXgzNVdpU0NRYU1jZ25JLXdHay1EMWJEMjFwQzZCV0VVTk5VY2ktNEdtTC1Ld25la1p1RWh3YXo0UzZCU2tpTEJkaTJLbmU?oc=5",
-      "text": "Remscheid: Bewohner verhindern größere Brandausbreitung  Radio RSG",
-      "date": "Tue, 24 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
