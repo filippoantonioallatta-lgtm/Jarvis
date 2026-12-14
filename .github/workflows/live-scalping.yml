@@ -1,0 +1,996 @@
+
+name: JARVIS Live Scalping KI
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Trainingsdauer in Minuten"
+        required: true
+        default: "60"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jarvis-live-scalping
+  cancel-in-progress: false
+
+jobs:
+  scalping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+
+    steps:
+      - name: KI Umgebung vorbereiten
+        run: |
+          python3 -m venv "$RUNNER_TEMP/jarvis-live"
+          "$RUNNER_TEMP/jarvis-live/bin/pip" install websocket-client numpy
+
+      - name: JARVIS Echtzeit Training
+        env:
+          MINUTES: ${{ inputs.minutes }}
+          OPENBLAS_NUM_THREADS: "1"
+
+        run: |
+          "$RUNNER_TEMP/jarvis-live/bin/python" -u - <<'PY'
+          import os
+          import json
+          import math
+          import time
+          import websocket
+          import numpy as np
+
+          from collections import deque
+          from datetime import datetime, timezone
+
+          CAPITAL = 1000.0
+          ORDER = 100.0
+
+          TARGET_TURNOVER = 500.0
+          TARGET_PROFIT = 500.0
+          TARGET_WINRATE = 0.75
+
+          DAY_LOSS = 20.0
+          WEEK_LOSS = 50.0
+
+          FEE = 0.004
+          SLIP = 0.001
+          SHORT_EXTRA = 0.0002
+
+          HARD_STOP = 2.0
+          MAX_HOLD = 180
+          MIN_HOLD = 5
+
+          MIN_NEIGHBORS = 20
+          MAX_DISTANCE = 2.0
+
+          LEARNING_HORIZON = 60
+          SAMPLE_INTERVAL = 15
+          MAX_SPREAD_BPS = 12
+
+          DURATION = min(
+              120,
+              max(5, int(os.environ["MINUTES"]))
+          ) * 60
+
+          PAIRS = [
+              "BTC/EUR",
+              "ETH/EUR",
+              "SOL/EUR",
+              "XRP/EUR",
+              "DOGE/EUR",
+              "ADA/EUR"
+          ]
+
+          quotes = {}
+          history = {
+              p: deque(maxlen=180)
+              for p in PAIRS
+          }
+
+          market_trades = {
+              p: deque(maxlen=10000)
+              for p in PAIRS
+          }
+
+          pending = {
+              p: deque()
+              for p in PAIRS
+          }
+
+          learning = deque(maxlen=6000)
+
+          last_sample = {
+              p: 0.0 for p in PAIRS
+          }
+
+          cooldown = {
+              p: 0.0 for p in PAIRS
+          }
+
+          position = None
+          completed = []
+
+          capital = CAPITAL
+          entry_turnover = 0.0
+          total_turnover = 0.0
+          cumulative_losses = 0.0
+          halted = False
+
+          def log(*args):
+              stamp = datetime.now(
+                  timezone.utc
+              ).strftime("%H:%M:%S")
+
+              print(stamp, *args, flush=True)
+
+          def fresh(pair, now):
+              q = quotes.get(pair)
+
+              if q is None:
+                  return False
+
+              return now-q["time"] <= 5
+
+          def mid(q):
+              return (q["bid"]+q["ask"])/2
+
+          def spread(q):
+              return (
+                  10000*(q["ask"]-q["bid"])
+                  /mid(q)
+              )
+
+          def change(a,b):
+              return 10000*(a/b-1)
+
+          def pressure(pair, now):
+              trades = market_trades[pair]
+
+              while trades and now-trades[0][0] > 15:
+                  trades.popleft()
+
+              buy = sum(
+                  amount for _,side,amount in trades
+                  if side == "buy"
+              )
+
+              sell = sum(
+                  amount for _,side,amount in trades
+                  if side == "sell"
+              )
+
+              return (
+                  (buy-sell)/(buy+sell)
+                  if buy+sell > 0 else 0
+              )
+
+          def features(pair,now):
+              h = history[pair]
+
+              if len(h) < 61:
+                  return None
+
+              if now-h[-1][0] > 2:
+                  return None
+
+              if h[-1][0]-h[-61][0] > 75:
+                  return None
+
+              prices = np.array([
+                  p for _,p in list(h)[-61:]
+              ])
+
+              q = quotes[pair]
+
+              r5 = change(prices[-1],prices[-6])
+              r15 = change(prices[-1],prices[-16])
+              r30 = change(prices[-1],prices[-31])
+              r60 = change(prices[-1],prices[0])
+
+              volatility = float(np.std(
+                  np.diff(np.log(prices))*10000
+              ))
+
+              acceleration = r5-r15/3
+
+              book = (
+                  (q["bid_qty"]-q["ask_qty"])
+                  /
+                  max(
+                      q["bid_qty"]+q["ask_qty"],
+                      1e-12
+                  )
+              )
+
+              flow = pressure(pair,now)
+
+              pullback = change(
+                  prices[-1],max(prices)
+              )
+
+              rebound = change(
+                  prices[-1],min(prices)
+              )
+
+              vector = np.array([
+                  r5/5,
+                  r15/10,
+                  r30/15,
+                  r60/25,
+                  acceleration/5,
+                  volatility/5,
+                  book,
+                  flow,
+                  spread(q)/10,
+                  pullback/15,
+                  rebound/15
+              ])
+
+              vector = np.clip(vector,-20,20)
+
+              return {
+                  "vector": vector,
+                  "r5": r5,
+                  "r15": r15,
+                  "r30": r30,
+                  "r60": r60,
+                  "volatility": volatility,
+                  "book": book,
+                  "flow": flow,
+                  "acceleration": acceleration
+              }
+
+          def execution_price(q,direction,opening):
+              buying = (
+                  direction == "LONG" and opening
+              ) or (
+                  direction == "SHORT" and not opening
+              )
+
+              if buying:
+                  return q["ask"]*(1+SLIP)
+
+              return q["bid"]*(1-SLIP)
+
+          def depth(q,direction,opening):
+              buying = (
+                  direction == "LONG" and opening
+              ) or (
+                  direction == "SHORT" and not opening
+              )
+
+              return (
+                  q["ask_qty"] if buying
+                  else q["bid_qty"]
+              )
+
+          def profit(entry,exit_price,qty,direction):
+              sign = 1 if direction == "LONG" else -1
+
+              gross = sign*qty*(exit_price-entry)
+
+              fees = FEE*qty*(entry+exit_price)
+
+              extra = (
+                  SHORT_EXTRA*qty*entry
+                  if direction == "SHORT" else 0
+              )
+
+              return gross-fees-extra
+
+          def learn(pair,now,f):
+              q = quotes[pair]
+              queue = pending[pair]
+
+              while queue and now-queue[0]["time"] >= LEARNING_HORIZON:
+                  old = queue.popleft()
+
+                  elapsed = now-old["time"]
+
+                  if elapsed > LEARNING_HORIZON+5:
+                      continue
+
+                  outcomes = {}
+
+                  for direction in ["LONG","SHORT"]:
+                      entry = execution_price(
+                          old["quote"],direction,True
+                      )
+
+                      exit_price = execution_price(
+                          q,direction,False
+                      )
+
+                      qty = ORDER/entry
+
+                      if depth(
+                          old["quote"],direction,True
+                      ) < qty:
+                          continue
+
+                      if depth(
+                          q,direction,False
+                      ) < qty:
+                          continue
+
+                      outcomes[direction] = profit(
+                          entry,
+                          exit_price,
+                          qty,
+                          direction
+                      )
+
+                  if len(outcomes) == 2:
+                      learning.append({
+                          "pair": pair,
+                          "time": old["time"],
+                          "vector": old["vector"],
+                          "outcomes": outcomes
+                      })
+
+              if now-last_sample[pair] >= SAMPLE_INTERVAL:
+                  queue.append({
+                      "time": now,
+                      "vector": f["vector"].copy(),
+                      "quote": q.copy()
+                  })
+
+                  last_sample[pair] = now
+
+          def predict(f,direction):
+              if len(learning) < MIN_NEIGHBORS:
+                  return None
+
+              distances = []
+
+              for sample in learning:
+                  distance = float(np.sqrt(
+                      np.mean(
+                          (
+                              sample["vector"]
+                              -f["vector"]
+                          )**2
+                      )
+                  ))
+
+                  if distance <= MAX_DISTANCE:
+                      distances.append((
+                          distance,sample
+                      ))
+
+              distances.sort(key=lambda x:x[0])
+
+              chosen = []
+              used = {}
+
+              for distance,sample in distances:
+                  pair = sample["pair"]
+                  ts = sample["time"]
+
+                  previous = used.get(pair,[])
+
+                  if any(
+                      abs(ts-old) < LEARNING_HORIZON
+                      for old in previous
+                  ):
+                      continue
+
+                  chosen.append((distance,sample))
+
+                  used.setdefault(pair,[]).append(ts)
+
+                  if len(chosen) == MIN_NEIGHBORS:
+                      break
+
+              if len(chosen) < MIN_NEIGHBORS:
+                  return None
+
+              weights = np.array([
+                  1/(distance+0.1)
+                  for distance,_ in chosen
+              ])
+
+              returns = np.array([
+                  sample["outcomes"][direction]
+                  for _,sample in chosen
+              ])
+
+              probability = float(np.average(
+                  returns > 0,
+                  weights=weights
+              ))
+
+              expected = float(np.average(
+                  returns,
+                  weights=weights
+              ))
+
+              return probability,expected
+
+          def entry_signal(pair,f):
+              q = quotes[pair]
+
+              if spread(q) > MAX_SPREAD_BPS:
+                  return None
+
+              candidates = []
+
+              for direction in ["LONG","SHORT"]:
+                  sign = (
+                      1 if direction == "LONG"
+                      else -1
+                  )
+
+                  if sign*f["r5"] <= 0:
+                      continue
+
+                  if sign*f["r15"] <= 0:
+                      continue
+
+                  if sign*f["r30"] <= 0:
+                      continue
+
+                  if sign*f["flow"] <= 0.10:
+                      continue
+
+                  if sign*f["book"] < -0.15:
+                      continue
+
+                  result = predict(f,direction)
+
+                  if result is None:
+                      continue
+
+                  probability,expected = result
+
+                  if probability <= TARGET_WINRATE:
+                      continue
+
+                  if expected <= 0.10:
+                      continue
+
+                  entry = execution_price(
+                      q,direction,True
+                  )
+
+                  qty = ORDER/entry
+
+                  if depth(q,direction,True) < qty:
+                      continue
+
+                  candidates.append((
+                      expected,
+                      probability,
+                      pair,
+                      direction
+                  ))
+
+              return (
+                  max(candidates)
+                  if candidates else None
+              )
+
+          def open_position(candidate,now):
+              global position
+              global entry_turnover
+              global total_turnover
+
+              expected,probability,pair,direction = candidate
+
+              q = quotes[pair]
+
+              entry = execution_price(
+                  q,direction,True
+              )
+
+              position = {
+                  "pair": pair,
+                  "direction": direction,
+                  "entry": entry,
+                  "qty": ORDER/entry,
+                  "time": now,
+                  "best": mid(q),
+                  "best_pnl": -math.inf,
+                  "reversal": 0
+              }
+
+              entry_turnover += ORDER
+              total_turnover += ORDER
+
+              action = (
+                  "KAUFEN" if direction == "LONG"
+                  else "SHORT VERKAUF"
+              )
+
+              log(
+                  "PAPER EINSTIEG",
+                  pair,
+                  action,
+                  "Preis:",round(entry,8),
+                  "Musterquote:",round(probability*100,2),
+                  "Erwartung EUR:",round(expected,3)
+              )
+
+          def current_profit(q):
+              p = position
+
+              exit_price = execution_price(
+                  q,p["direction"],False
+              )
+
+              return profit(
+                  p["entry"],
+                  exit_price,
+                  p["qty"],
+                  p["direction"]
+              )
+
+          def close_position(now,reason):
+              global position
+              global capital
+              global total_turnover
+              global cumulative_losses
+              global halted
+
+              p = position
+              pair = p["pair"]
+
+              if not fresh(pair,now):
+                  return False
+
+              q = quotes[pair]
+
+              if depth(
+                  q,p["direction"],False
+              ) < p["qty"]:
+                  return False
+
+              exit_price = execution_price(
+                  q,p["direction"],False
+              )
+
+              pnl = current_profit(q)
+
+              capital += pnl
+
+              if pnl < 0:
+                  cumulative_losses += abs(pnl)
+
+              total_turnover += (
+                  exit_price*p["qty"]
+              )
+
+              completed.append({
+                  "pair": pair,
+                  "direction": p["direction"],
+                  "pnl": pnl,
+                  "seconds": now-p["time"],
+                  "reason": reason
+              })
+
+              action = (
+                  "VERKAUFEN"
+                  if p["direction"] == "LONG"
+                  else "SHORT RUECKKAUF"
+              )
+
+              log(
+                  "PAPER AUSSTIEG",
+                  pair,
+                  action,
+                  "Grund:",reason,
+                  "Dauer:",round(now-p["time"],1),
+                  "NETTO EUR:",round(pnl,4),
+                  "KAPITAL EUR:",round(capital,2)
+              )
+
+              cooldown[pair] = now+15
+              position = None
+
+              if cumulative_losses >= min(
+                  DAY_LOSS,WEEK_LOSS
+              ):
+                  halted = True
+                  log("RISIKOSTOPP AKTIV")
+
+              return True
+
+          def manage_position(now,f):
+              p = position
+              q = quotes[p["pair"]]
+
+              age = now-p["time"]
+              pnl = current_profit(q)
+
+              p["best_pnl"] = max(
+                  p["best_pnl"],pnl
+              )
+
+              price = mid(q)
+
+              sign = (
+                  1 if p["direction"] == "LONG"
+                  else -1
+              )
+
+              if sign == 1:
+                  p["best"] = max(
+                      p["best"],price
+                  )
+              else:
+                  p["best"] = min(
+                      p["best"],price
+                  )
+
+              pullback = (
+                  sign*change(p["best"],price)
+              )
+
+              reason = None
+
+              if pnl <= -HARD_STOP:
+                  reason = "HARD STOP"
+
+              elif cumulative_losses+max(
+                  0,-pnl
+              ) >= min(DAY_LOSS,WEEK_LOSS):
+                  reason = "VERLUSTGRENZE"
+
+              elif age >= MAX_HOLD:
+                  reason = "MAXIMALE HALTEDAUER"
+
+              elif age >= MIN_HOLD and f is not None:
+
+                  reversal = (
+                      sign*f["r5"] < 0
+                      and sign*f["r15"] < 0
+                      and sign*f["flow"] < -0.20
+                  )
+
+                  p["reversal"] = (
+                      p["reversal"]+1
+                      if reversal else 0
+                  )
+
+                  tolerance = max(
+                      8.0,
+                      3*f["volatility"]
+                  )
+
+                  if (
+                      p["reversal"] >= 3
+                      and pullback > tolerance
+                  ):
+                      reason = "STARKE TRENDUMKEHR"
+
+                  elif (
+                      p["best_pnl"] > 0.30
+                      and pnl < p["best_pnl"]*0.40
+                      and sign*f["r5"] < 0
+                      and pullback > tolerance
+                  ):
+                      reason = "DYNAMISCHE GEWINNSICHERUNG"
+
+              if reason:
+                  close_position(now,reason)
+
+          def summary():
+              count = len(completed)
+
+              wins = sum(
+                  x["pnl"] > 0
+                  for x in completed
+              )
+
+              losses = sum(
+                  x["pnl"] < 0
+                  for x in completed
+              )
+
+              gross_win = sum(
+                  x["pnl"] for x in completed
+                  if x["pnl"] > 0
+              )
+
+              gross_loss = -sum(
+                  x["pnl"] for x in completed
+                  if x["pnl"] < 0
+              )
+
+              rate = 100*wins/count if count else None
+
+              log(
+                  "STATUS",
+                  "MUSTER:",len(learning),
+                  "TRADES:",count,
+                  "GEWINNE:",wins,
+                  "VERLUSTE:",losses,
+                  "QUOTE:",(
+                      round(rate,2)
+                      if rate is not None
+                      else "N/A"
+                  ),
+                  "EINSTIEGSUMSATZ:",round(entry_turnover,2),
+                  "GESAMTUMSATZ:",round(total_turnover,2),
+                  "NETTO:",round(capital-CAPITAL,4)
+              )
+
+              return {
+                  "trades":count,
+                  "wins":wins,
+                  "losses":losses,
+                  "rate":rate,
+                  "profit_factor":(
+                      gross_win/gross_loss
+                      if gross_loss > 0
+                      else None
+                  )
+              }
+
+          def receive_message(message,now):
+              if message.get("success") is False:
+                  log(
+                      "ABONNEMENT FEHLER",
+                      message.get("error")
+                  )
+
+              channel = message.get("channel")
+
+              for data in message.get("data",[]):
+                  pair = data.get("symbol")
+
+                  if pair not in PAIRS:
+                      continue
+
+                  if channel == "ticker":
+                      q = {
+                          "bid":float(data["bid"]),
+                          "ask":float(data["ask"]),
+                          "bid_qty":float(data["bid_qty"]),
+                          "ask_qty":float(data["ask_qty"]),
+                          "time":now
+                      }
+
+                      if (
+                          q["bid"] > 0
+                          and q["ask"] >= q["bid"]
+                          and q["bid_qty"] >= 0
+                          and q["ask_qty"] >= 0
+                          and all(
+                              math.isfinite(x)
+                              for x in q.values()
+                          )
+                      ):
+                          quotes[pair] = q
+
+                  elif channel == "trade":
+                      if message.get("type") == "snapshot":
+                          continue
+
+                      market_trades[pair].append((
+                          now,
+                          data["side"],
+                          float(data["qty"])
+                          *float(data["price"])
+                      ))
+
+          log("JARVIS LIVE SCALPING V1")
+          log("PAPER ONLY - KEINE ECHTGELDORDERS")
+
+          ws = websocket.create_connection(
+              "wss://ws.kraken.com/v2",
+              timeout=10
+          )
+
+          ws.settimeout(0.5)
+
+          ws.send(json.dumps({
+              "method":"subscribe",
+              "params":{
+                  "channel":"ticker",
+                  "symbol":PAIRS,
+                  "event_trigger":"bbo",
+                  "snapshot":True
+              }
+          }))
+
+          ws.send(json.dumps({
+              "method":"subscribe",
+              "params":{
+                  "channel":"trade",
+                  "symbol":PAIRS,
+                  "snapshot":False
+              }
+          }))
+
+          start = time.monotonic()
+          next_tick = start
+          next_status = start+30
+          failure = None
+
+          try:
+              while time.monotonic()-start < DURATION:
+
+                  try:
+                      raw = ws.recv()
+
+                      if not raw:
+                          raise ConnectionError(
+                              "WebSocket geschlossen"
+                          )
+
+                      receive_message(
+                          json.loads(raw),
+                          time.monotonic()
+                      )
+
+                  except websocket.WebSocketTimeoutException:
+                      pass
+
+                  now = time.monotonic()
+
+                  if now < next_tick:
+                      continue
+
+                  next_tick = now+1
+
+                  signals = []
+                  current_features = {}
+
+                  for pair in PAIRS:
+
+                      if not fresh(pair,now):
+                          history[pair].clear()
+                          pending[pair].clear()
+                          continue
+
+                      h = history[pair]
+
+                      if h and now-h[-1][0] > 2.5:
+                          h.clear()
+                          pending[pair].clear()
+
+                      h.append((
+                          now,
+                          mid(quotes[pair])
+                      ))
+
+                      f = features(pair,now)
+
+                      if f is None:
+                          continue
+
+                      current_features[pair] = f
+
+                      learn(pair,now,f)
+
+                  if position is not None:
+
+                      pair = position["pair"]
+
+                      if not fresh(pair,now):
+                          halted = True
+
+                          if now-position["time"] > MAX_HOLD+10:
+                              raise RuntimeError(
+                                  "Offene Position ohne frischen Kurs"
+                              )
+
+                      else:
+                          manage_position(
+                              now,
+                              current_features.get(pair)
+                          )
+
+                  elif (
+                      not halted
+                      and capital >= ORDER*(1+FEE)
+                      and cumulative_losses+HARD_STOP
+                          < min(DAY_LOSS,WEEK_LOSS)
+                      and now-start < DURATION-MAX_HOLD
+                  ):
+
+                      for pair,f in current_features.items():
+
+                          if now < cooldown[pair]:
+                              continue
+
+                          signal = entry_signal(
+                              pair,f
+                          )
+
+                          if signal is not None:
+                              signals.append(signal)
+
+                      if signals:
+                          open_position(
+                              max(signals),now
+                          )
+
+                  if now >= next_status:
+                      summary()
+                      next_status = now+30
+
+                  if halted and position is None:
+                      break
+
+          except Exception as exc:
+              failure = str(exc)
+              log("SICHERHEITSABBRUCH",failure)
+
+          finally:
+
+              if position is not None:
+                  if failure is None:
+                      close_position(
+                          time.monotonic(),
+                          "TRAININGSENDE"
+                      )
+
+                  if position is not None:
+                      log(
+                          "POSITION NICHT ABGESCHLOSSEN",
+                          position
+                      )
+
+              ws.close()
+
+          result = summary()
+
+          log("==============================")
+          log("JARVIS ABSCHLUSSERGEBNIS")
+          log("==============================")
+
+          log("STARTKAPITAL:",CAPITAL)
+          log("ENDKAPITAL REALISIERT:",round(capital,2))
+          log("NETTOGEWINN:",round(capital-CAPITAL,4))
+          log("EINSTIEGSUMSATZ:",round(entry_turnover,2))
+          log("GESAMTUMSATZ:",round(total_turnover,2))
+          log("TRADES:",result["trades"])
+          log("GEWINNE:",result["wins"])
+          log("VERLUSTE:",result["losses"])
+          log("GEWINNQUOTE:",result["rate"])
+          log("PROFIT FACTOR:",result["profit_factor"])
+
+          log(
+              "500 EUR UMSATZZIEL:",
+              "ERREICHT"
+              if entry_turnover >= TARGET_TURNOVER
+              else "NOCH NICHT ERREICHT"
+          )
+
+          log(
+              "500 EUR GEWINNZIEL:",
+              "ERREICHT"
+              if capital-CAPITAL >= TARGET_PROFIT
+              else "NOCH NICHT ERREICHT"
+          )
+
+          log(
+              "75 PROZENT ZIEL:",
+              "IM TEST ERREICHT"
+              if (
+                  result["rate"] is not None
+                  and result["rate"] > 75
+                  and capital > CAPITAL
+              )
+              else "NOCH NICHT ERREICHT"
+          )
+
+          if result["trades"] < 500:
+              log(
+                  "ZU WENIGE TRADES FUER "
+                  "BELASTBAREN NACHWEIS"
+              )
+
+          if position is not None or failure:
+              raise RuntimeError(
+                  "Training nicht vollstaendig "
+                  "abgeschlossen"
+              )
+
+          log("PAPER TRAINING BEENDET")
+
+          PY
