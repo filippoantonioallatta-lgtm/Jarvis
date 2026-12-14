@@ -23,25 +23,28 @@ jobs:
           docker image inspect freqtradeorg/freqtrade:stable_freqai \
             --format '{{json .RepoDigests}}'
 
-      - name: JARVIS Scalping vorbereiten
+      - name: JARVIS Profit KI vorbereiten
         run: |
           mkdir -p user_data/strategies configs logs
           chmod 777 user_data user_data/strategies
 
-          cat > user_data/strategies/JarvisScalping.py <<'PY'
+          cat > user_data/strategies/JarvisProfit.py <<'PY'
+          import os
           import logging
+          import numpy as np
+          import pandas as pd
+
           from freqtrade.templates.FreqaiExampleStrategy import FreqaiExampleStrategy
 
           logger = logging.getLogger(__name__)
 
-          class JarvisScalping(FreqaiExampleStrategy):
+          class JarvisProfit(FreqaiExampleStrategy):
 
               INTERFACE_VERSION = 3
 
               timeframe = "1m"
               can_short = True
-
-              startup_candle_count = 100
+              startup_candle_count = 150
 
               minimal_roi = {
                   "0": 0.04,
@@ -58,25 +61,29 @@ jobs:
               def feature_engineering_standard(
                   self, dataframe, metadata, **kwargs
               ):
-                  dataframe = super().feature_engineering_standard(
-                      dataframe, metadata, **kwargs
-                  )
-
                   o = dataframe["open"]
                   h = dataframe["high"]
                   l = dataframe["low"]
                   c = dataframe["close"]
                   v = dataframe["volume"]
 
+                  ret = np.log(c/c.shift(1))
+
                   dataframe["%-body"] = (c-o)/o
+
                   dataframe["%-upper_wick"] = (
-                      h-dataframe[["open","close"]].max(axis=1)
+                      h-np.maximum(o,c)
                   )/o
+
                   dataframe["%-lower_wick"] = (
-                      dataframe[["open","close"]].min(axis=1)-l
+                      np.minimum(o,c)-l
                   )/o
 
                   dataframe["%-range"] = (h-l)/o
+
+                  dataframe["%-acceleration"] = (
+                      ret-ret.shift(1)
+                  )
 
                   for w in [3,5,10,20,50]:
 
@@ -89,11 +96,23 @@ jobs:
                       )
 
                       dataframe[f"%-volatility_{w}"] = (
-                          c.pct_change().rolling(w).std()
+                          ret.rolling(w).std()
                       )
 
                       dataframe[f"%-trend_{w}"] = (
                           c/c.rolling(w).mean()-1
+                      )
+
+                      dataframe[f"%-pullback_{w}"] = (
+                          c/h.rolling(w).max()-1
+                      )
+
+                      dataframe[f"%-rebound_{w}"] = (
+                          c/l.rolling(w).min()-1
+                      )
+
+                      dataframe[f"%-mean_body_{w}"] = (
+                          ((c-o)/o).rolling(w).mean()
                       )
 
                   return dataframe
@@ -101,62 +120,104 @@ jobs:
               def set_freqai_targets(
                   self, dataframe, metadata, **kwargs
               ):
-                  dataframe["&-s_close"] = (
-                      dataframe["open"].shift(-4)
-                      /
-                      dataframe["open"].shift(-1)
-                      -1
+                  self.freqai.class_names = [
+                      "LONG", "SHORT", "WAIT"
+                  ]
+
+                  fee = 0.0015
+                  minimum_profit = 0.0005
+
+                  entry = dataframe["open"].shift(-1)
+                  exit_price = dataframe["open"].shift(-4)
+
+                  ratio = exit_price/entry
+
+                  long_net = (
+                      ratio*(1-fee)-(1+fee)
                   )
+
+                  short_net = (
+                      (1-fee)-ratio*(1+fee)
+                  )
+
+                  labels = pd.Series(
+                      "WAIT",
+                      index=dataframe.index,
+                      dtype=object
+                  )
+
+                  labels.loc[
+                      long_net > minimum_profit
+                  ] = "LONG"
+
+                  labels.loc[
+                      short_net > minimum_profit
+                  ] = "SHORT"
+
+                  labels.loc[
+                      entry.isna()
+                      | exit_price.isna()
+                  ] = np.nan
+
+                  dataframe["&-trade_class"] = labels
 
                   return dataframe
 
               def populate_entry_trend(
                   self, df, metadata
               ):
-                  prediction = df["&-s_close"]
+                  threshold = float(
+                      os.getenv(
+                          "JARVIS_THRESHOLD","0.75"
+                      )
+                  )
 
                   valid = (
                       (df["do_predict"] == 1)
                       & (df["volume"] > 0)
-                      & prediction.notna()
                   )
 
-                  threshold = 0.012
+                  for column in ["LONG","SHORT","WAIT"]:
+                      if column not in df.columns:
+                          raise RuntimeError(
+                              "KI Wahrscheinlichkeit fehlt: "
+                              + column
+                          )
 
                   long_signal = (
                       valid
-                      & (prediction > threshold)
+                      & (df["&-trade_class"] == "LONG")
+                      & (df["LONG"] >= threshold)
                   )
 
                   short_signal = (
                       valid
-                      & (prediction < -threshold)
+                      & (df["&-trade_class"] == "SHORT")
+                      & (df["SHORT"] >= threshold)
                   )
 
                   df.loc[
                       long_signal,
                       ["enter_long","enter_tag"]
-                  ] = (1,"KI_LONG")
+                  ] = (1,"PROFIT_LONG")
 
                   df.loc[
                       short_signal,
                       ["enter_short","enter_tag"]
-                  ] = (1,"KI_SHORT")
+                  ] = (1,"PROFIT_SHORT")
 
                   logger.info(
                       "JARVIS SIGNALDIAGNOSE %s "
-                      "KERZEN=%s "
-                      "GUELTIGE_PROGNOSEN=%s "
+                      "SCHWELLE=%s GUELTIG=%s "
                       "LONG=%s SHORT=%s "
-                      "MAX_PROGNOSE=%s "
-                      "MIN_PROGNOSE=%s",
+                      "MAX_LONG=%s MAX_SHORT=%s",
                       metadata["pair"],
-                      len(df),
+                      threshold,
                       int(valid.sum()),
                       int(long_signal.sum()),
                       int(short_signal.sum()),
-                      prediction[valid].max(),
-                      prediction[valid].min()
+                      df.loc[valid,"LONG"].max(),
+                      df.loc[valid,"SHORT"].max()
                   )
 
                   return df
@@ -166,27 +227,17 @@ jobs:
               ):
                   momentum = df["close"].pct_change(3)
 
-                  trend_down = (
-                      (momentum < -0.003)
-                      & (momentum.shift(1) < 0)
-                  )
-
-                  trend_up = (
-                      (momentum > 0.003)
-                      & (momentum.shift(1) > 0)
-                  )
-
                   df.loc[
-                      trend_down
+                      (momentum < -0.003)
                       & (df["do_predict"] == 1)
-                      & (df["&-s_close"] < 0),
+                      & (df["SHORT"] >= 0.75),
                       "exit_long"
                   ] = 1
 
                   df.loc[
-                      trend_up
+                      (momentum > 0.003)
                       & (df["do_predict"] == 1)
-                      & (df["&-s_close"] > 0),
+                      & (df["LONG"] >= 0.75),
                       "exit_short"
                   ] = 1
 
@@ -269,7 +320,7 @@ jobs:
               "purge_old_models": 2,
               "train_period_days": 14,
               "backtest_period_days": 1,
-              "identifier": "jarvis-scalping-v2",
+              "identifier": "jarvis-profit",
               "save_backtest_models": false,
               "feature_parameters": {
                 "include_timeframes": ["1m"],
@@ -287,7 +338,13 @@ jobs:
                 "test_size": 0.2,
                 "shuffle": false
               },
-              "model_training_parameters": {}
+              "model_training_parameters": {
+                "n_estimators": 200,
+                "max_depth": 5,
+                "learning_rate": 0.05,
+                "random_state": 42,
+                "n_jobs": 2
+              }
             }
           }
           JSON
@@ -296,14 +353,14 @@ jobs:
           import json
 
           for model in [
-              "LightGBMRegressor",
-              "XGBoostRegressor"
+              "LightGBMClassifier",
+              "XGBoostClassifier"
           ]:
               with open("configs/config.json") as f:
                   config = json.load(f)
 
               config["freqai"]["identifier"] = (
-                  "jarvis-scalping-v2-" + model
+                  "jarvis-profit-v3-" + model
               )
 
               with open(
@@ -326,7 +383,7 @@ jobs:
             --days 25 \
             --timeframes 1m
 
-      - name: JARVIS Scalping Modelle testen
+      - name: JARVIS Profit Modelle testen
         run: |
           set -o pipefail
 
@@ -335,54 +392,62 @@ jobs:
 
           FAILED=0
 
-          for MODEL in LightGBMRegressor XGBoostRegressor
+          for MODEL in LightGBMClassifier XGBoostClassifier
           do
-            echo "================================"
-            echo "JARVIS TEST: $MODEL"
-            echo "================================"
+            for THRESHOLD in 0.55 0.75
+            do
 
-            if docker run --rm \
-              -v "$PWD/user_data:/freqtrade/user_data" \
-              -v "$PWD/configs:/freqtrade/jarvis-configs:ro" \
-              freqtradeorg/freqtrade:stable_freqai \
-              backtesting \
-              --config "/freqtrade/jarvis-configs/$MODEL.json" \
-              --strategy JarvisScalping \
-              --strategy-path user_data/strategies \
-              --freqaimodel "$MODEL" \
-              --timerange "$START-$END" \
-              --fee 0.0015 \
-              --cache none \
-              2>&1 | tee "logs/$MODEL.log"
-            then
-              echo "MODELLTEST ABGESCHLOSSEN"
-            else
-              FAILED=$((FAILED+1))
-            fi
+              TEST="$MODEL-$THRESHOLD"
+
+              echo "================================"
+              echo "JARVIS TEST: $TEST"
+              echo "================================"
+
+              if docker run --rm \
+                -e JARVIS_THRESHOLD="$THRESHOLD" \
+                -v "$PWD/user_data:/freqtrade/user_data" \
+                -v "$PWD/configs:/freqtrade/jarvis-configs:ro" \
+                freqtradeorg/freqtrade:stable_freqai \
+                backtesting \
+                --config "/freqtrade/jarvis-configs/$MODEL.json" \
+                --strategy JarvisProfit \
+                --strategy-path user_data/strategies \
+                --freqaimodel "$MODEL" \
+                --timerange "$START-$END" \
+                --fee 0.0015 \
+                --cache none \
+                2>&1 | tee "logs/$TEST.log"
+              then
+                echo "TEST ERFOLGREICH: $TEST"
+              else
+                FAILED=$((FAILED+1))
+              fi
+
+            done
           done
 
           echo "================================"
           echo "JARVIS GESAMTAUSWERTUNG"
           echo "================================"
 
-          for MODEL in LightGBMRegressor XGBoostRegressor
+          for FILE in logs/*.log
           do
-            echo "MODELL: $MODEL"
+            echo "MODELLTEST: $FILE"
 
             grep -A 15 "STRATEGY SUMMARY" \
-              "logs/$MODEL.log" || true
+              "$FILE" || true
 
             grep "JARVIS SIGNALDIAGNOSE" \
-              "logs/$MODEL.log" || true
+              "$FILE" || true
 
             grep -Ei \
-              "Total trade volume|Total profit|Long / Short|Win / Draw / Loss|Drawdown|No trades" \
-              "logs/$MODEL.log" | tail -n 25 || true
+              "Total trade volume|Total profit|Long / Short|Win / Draw / Loss|Drawdown|No trades|ERROR" \
+              "$FILE" | tail -n 25 || true
 
             echo "================================"
           done
 
-          echo "Fehlgeschlagene Modelle: $FAILED"
+          echo "Fehlgeschlagene Tests: $FAILED"
           echo "PAPER TRAINING ONLY"
 
           if [ "$FAILED" -gt 0 ]; then
