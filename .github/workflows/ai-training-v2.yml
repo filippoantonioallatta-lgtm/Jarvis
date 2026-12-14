@@ -1,3 +1,4 @@
+
 name: JARVIS KI Training V2
 
 on:
@@ -16,23 +17,44 @@ jobs:
     timeout-minutes: 20
 
     steps:
-      - name: Erweiterte KI Mustererkennung
+      - name: Python vorbereiten
+        run: |
+          python3 -m venv "$RUNNER_TEMP/jarvis-venv"
+          "$RUNNER_TEMP/jarvis-venv/bin/pip" install numpy
+
+      - name: Profitable KI Kerzenmuster
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+          OPENBLAS_NUM_THREADS: "1"
 
         run: |
-          python3 - <<'PY'
+          "$RUNNER_TEMP/jarvis-venv/bin/python" - <<'PY'
           import os
           import json
           import math
           import time
           import urllib.request
+          import numpy as np
 
-          MODEL = "KNN_V2"
+          MODEL = "KNN_PROFIT_V3"
           STEP = 14400000
           K = 20
+
+          FEE = 0.004
+          SLIP = 0.001
+          CAPITAL = 100
+
+          MAX_CANDLES = 1600
+          MIN_VALIDATION_TRADES = 12
+
+          WINDOWS = [3, 5, 10, 20, 50]
+          HORIZONS = [1, 3, 5, 10]
+          THRESHOLDS = [
+              0.60, 0.65, 0.70,
+              0.75, 0.80, 0.85, 0.90
+          ]
 
           PAIRS = [
               "BTC/EUR", "ETH/EUR",
@@ -40,11 +62,10 @@ jobs:
               "DOGE/EUR", "ADA/EUR"
           ]
 
-          LABELS = [
-              "STEIGEND",
-              "SEITWAERTS",
-              "FALLEND"
-          ]
+          RUN_ID = (
+              os.environ["GITHUB_RUN_ID"] + "-" +
+              os.environ["GITHUB_RUN_ATTEMPT"]
+          )
 
           account = os.environ["CF_ACCOUNT"].strip()
           database = os.environ["CF_DATABASE"].strip()
@@ -59,10 +80,7 @@ jobs:
           def query(sql, params=()):
               body = json.dumps({
                   "sql": sql,
-                  "params": [
-                      "" if x is None else str(x)
-                      for x in params
-                  ]
+                  "params": list(params)
               }).encode()
 
               req = urllib.request.Request(
@@ -85,35 +103,53 @@ jobs:
               result = data["result"][0]
 
               if not result.get("success"):
-                  raise RuntimeError("D1 Fehler")
+                  raise RuntimeError(result)
 
               return result.get("results", [])
 
-          def direction(value):
-              if value > 0.5:
-                  return "STEIGEND"
-              if value < -0.5:
-                  return "FALLEND"
-              return "SEITWAERTS"
+          CANDLE_SQL = """
+              SELECT timestamp, open, high,
+                     low, close, volume
+              FROM trading_candles_extended
+              WHERE pair = ?
+              AND timeframe = 240
+              AND timestamp < CAST(? AS INTEGER)
+              ORDER BY timestamp DESC
+              LIMIT 500
+          """
 
-          for pair in PAIRS:
-              print(f"\nTRAINING: {pair}", flush=True)
+          def check_index():
+              plan = query(
+                  "EXPLAIN QUERY PLAN " + CANDLE_SQL,
+                  ["BTC/EUR", int(time.time()*1000)]
+              )
 
+              details = " ".join(
+                  str(x.get("detail", ""))
+                  for x in plan
+              ).upper().replace(" ", "")
+
+              if (
+                  "SEARCH" not in details
+                  or "TEMPB-TREE" in details
+                  or "PAIR=?" not in details
+                  or "TIMEFRAME=?" not in details
+                  or "TIMESTAMP<?" not in details
+              ):
+                  raise RuntimeError(
+                      "Passender Kerzenindex fehlt. "
+                      "Training zum Schutz des "
+                      "D1-Limits abgebrochen."
+                  )
+
+          def load_candles(pair):
               candles = []
-              cursor = -1
-              now = int(time.time() * 1000)
+              cursor = int(time.time()*1000) - STEP
 
-              while True:
-                  rows = query("""
-                      SELECT timestamp, open, high,
-                          low, close, volume
-                      FROM trading_candles_extended
-                      WHERE pair = ?
-                      AND timeframe = 240
-                      AND timestamp > CAST(? AS INTEGER)
-                      ORDER BY timestamp
-                      LIMIT 500
-                  """, [pair, cursor])
+              while len(candles) < MAX_CANDLES:
+                  rows = query(
+                      CANDLE_SQL, [pair, cursor]
+                  )
 
                   if not rows:
                       break
@@ -124,273 +160,539 @@ jobs:
                   if len(rows) < 500:
                       break
 
-              samples = []
+              candles = candles[:MAX_CANDLES]
+              candles.reverse()
 
-              for i in range(len(candles) - 14):
-                  block = candles[i:i+15]
+              clean = []
 
-                  ts = [
-                      int(x["timestamp"])
-                      for x in block
-                  ]
-
-                  if ts[-1] + STEP > now:
-                      continue
-
-                  if any(
-                      ts[j+1] - ts[j] != STEP
-                      for j in range(14)
-                  ):
-                      continue
-
+              for row in candles:
                   try:
-                      prices = [
-                          [
-                              float(x[k])
-                              for k in (
-                                  "open", "high",
-                                  "low", "close"
-                              )
-                          ]
-                          for x in block[:12]
+                      ts = int(row["timestamp"])
+
+                      o, h, l, c, v = [
+                          float(row[key])
+                          for key in (
+                              "open", "high", "low",
+                              "close", "volume"
+                          )
                       ]
 
-                      volumes = [
-                          float(x["volume"])
-                          for x in block[:12]
-                      ]
+                      if not all(
+                          math.isfinite(x)
+                          for x in [o,h,l,c,v]
+                      ):
+                          continue
 
-                      future = float(
-                          block[14]["close"]
-                      )
+                      if min(o,h,l,c) <= 0 or v < 0:
+                          continue
+
+                      if h < max(o,c) or l > min(o,c):
+                          continue
+
+                      clean.append([ts,o,h,l,c,v])
 
                   except (ValueError, TypeError):
                       continue
 
-                  if any(
-                      p <= 0 or not math.isfinite(p)
-                      for row in prices for p in row
+              return np.asarray(clean, dtype=float)
+
+          def build_samples(candles, window, horizon):
+              features = []
+              returns = []
+              starts = []
+              ends = []
+              exits = []
+
+              for end in range(
+                  window-1,
+                  len(candles)-horizon
+              ):
+                  start = end-window+1
+                  exit_i = end+horizon
+
+                  block = candles[start:end+1]
+
+                  full = candles[start:exit_i+1]
+
+                  if not np.all(
+                      np.diff(full[:,0]) == STEP
                   ):
                       continue
 
-                  if any(
-                      v < 0 or not math.isfinite(v)
-                      for v in volumes
-                  ):
-                      continue
+                  base = block[0,1]
+                  avg_volume = np.mean(block[:,5])
 
-                  if future <= 0 or not math.isfinite(future):
-                      continue
+                  vector = []
 
-                  base = prices[0][3]
-                  avg_volume = sum(volumes) / 12
+                  for _,o,h,l,c,v in block:
+                      body = 100*np.log(c/o)
 
-                  features = []
+                      upper = 100*np.log(
+                          h/max(o,c)
+                      )
 
-                  for row, volume in zip(
-                      prices, volumes
-                  ):
-                      features.extend([
-                          100 * math.log(p / base)
-                          for p in row
-                      ])
+                      lower = 100*np.log(
+                          min(o,c)/l
+                      )
+
+                      candle_range = 100*np.log(h/l)
+                      trend = 100*np.log(c/base)
 
                       relative_volume = (
-                          volume / avg_volume
+                          np.log1p(v/avg_volume)
                           if avg_volume > 0 else 0
                       )
 
-                      features.append(
-                          2 * math.log1p(
-                              relative_volume
-                          )
-                      )
+                      vector.extend([
+                          body,
+                          upper,
+                          lower,
+                          candle_range,
+                          trend,
+                          relative_volume
+                      ])
 
-                  samples.append({
-                      "start": ts[0],
-                      "end": ts[11],
-                      "target": ts[14],
-                      "features": features,
-                      "return": 100 * (
-                          future / prices[-1][3] - 1
-                      )
-                  })
+                  entry_price = (
+                      candles[end+1,1]
+                      * (1+SLIP)
+                      * (1+FEE)
+                  )
 
-              v1 = query("""
-                  SELECT pattern_end, actual_return
-                  FROM jarvis_ai_predictions
-                  WHERE pair = ?
-                  AND timeframe = 240
-                  AND model_version = 'KNN_V1'
-              """, [pair])
+                  exit_price = (
+                      candles[exit_i,4]
+                      * (1-SLIP)
+                      * (1-FEE)
+                  )
 
-              v1_tests = {
-                  int(x["pattern_end"]):
-                  float(x["actual_return"])
-                  for x in v1
-                  if x["actual_return"] is not None
+                  profit = CAPITAL * (
+                      exit_price/entry_price-1
+                  )
+
+                  features.append(vector)
+                  returns.append(profit)
+                  starts.append(start)
+                  ends.append(end)
+                  exits.append(exit_i)
+
+              if not features:
+                  return None
+
+              return {
+                  "x": np.asarray(features),
+                  "r": np.asarray(returns),
+                  "start": np.asarray(starts),
+                  "end": np.asarray(ends),
+                  "exit": np.asarray(exits)
               }
 
-              existing = {
-                  int(x["pattern_end"])
-                  for x in query("""
-                      SELECT pattern_end
-                      FROM jarvis_ai_predictions
-                      WHERE pair = ?
-                      AND timeframe = 240
-                      AND model_version = ?
-                  """, [pair, MODEL])
+          def subset(samples, mask):
+              return {
+                  key: value[mask]
+                  for key,value in samples.items()
               }
 
-              tests = [
-                  r for r in samples
-                  if r["end"] in v1_tests
-                  and r["end"] not in existing
-                  and abs(
-                      r["return"]
-                      - v1_tests[r["end"]]
-                  ) < 0.000001
-              ]
+          def predict(train, evaluation, horizon):
+              x = train["x"]
+              y = train["r"]
 
-              for r in tests:
-                  distances = []
+              mean = x.mean(axis=0)
+              scale = np.maximum(
+                  x.std(axis=0), 0.10
+              )
 
-                  for s in samples:
-                      if s["target"] >= r["start"]:
+              x = (x-mean)/scale
+
+              targets = (
+                  evaluation["x"]-mean
+              )/scale
+
+              probabilities = []
+              expected = []
+
+              for target in targets:
+                  distances = np.mean(
+                      (x-target)**2,
+                      axis=1
+                  )
+
+                  order = np.argsort(distances)
+
+                  neighbors = []
+                  used = []
+
+                  for idx in order:
+                      end = train["end"][idx]
+
+                      if any(
+                          abs(end-old) <
+                          max(3,horizon)
+                          for old in used
+                      ):
                           continue
 
-                      distance = sum(
-                          abs(a-b)
-                          for a, b in zip(
-                              r["features"],
-                              s["features"]
-                          )
-                      ) / len(r["features"])
+                      used.append(end)
+                      neighbors.append(idx)
 
-                      distances.append((
-                          distance,
-                          -s["end"],
-                          s["return"]
-                      ))
+                      if len(neighbors) == K:
+                          break
 
-                  distances.sort()
-                  neighbors = distances[:K]
-                  count = len(neighbors)
+                  if len(neighbors) < K:
+                      probabilities.append(np.nan)
+                      expected.append(np.nan)
+                      continue
 
-                  up = side = down = expected = None
-                  prediction = correct = None
-                  actual = direction(r["return"])
+                  neighbors = np.asarray(neighbors)
 
-                  if count == K:
-                      votes = {
-                          label: 0.0
-                          for label in LABELS
-                      }
+                  values = y[neighbors]
 
-                      total = 0.0
-                      weighted_return = 0.0
+                  weights = 1/(
+                      np.sqrt(
+                          distances[neighbors]
+                      )+0.1
+                  )
 
-                      for distance, _, value in neighbors:
-                          weight = 1 / (distance + 0.1)
+                  probability = np.average(
+                      values > 0,
+                      weights=weights
+                  )
 
-                          votes[direction(value)] += weight
-                          weighted_return += value * weight
-                          total += weight
+                  profit = np.average(
+                      values,
+                      weights=weights
+                  )
 
-                      up = 100 * votes["STEIGEND"] / total
+                  probabilities.append(probability)
+                  expected.append(profit)
 
-                      side = (
-                          100 * votes["SEITWAERTS"]
-                          / total
-                      )
+              return (
+                  np.asarray(probabilities),
+                  np.asarray(expected)
+              )
 
-                      down = 100 * votes["FALLEND"] / total
-                      expected = weighted_return / total
+          def simulate(data, prob, expected, threshold):
+              profits = []
+              next_allowed = -1
 
-                      ranked = sorted(
-                          votes,
-                          key=votes.get,
-                          reverse=True
-                      )
+              for i in range(len(prob)):
+                  if not np.isfinite(prob[i]):
+                      continue
 
-                      if not math.isclose(
-                          votes[ranked[0]],
-                          votes[ranked[1]]
-                      ):
-                          prediction = ranked[0]
-                          correct = int(prediction == actual)
+                  if data["end"][i] < next_allowed:
+                      continue
 
-                  query("""
-                      INSERT OR IGNORE INTO
-                      jarvis_ai_predictions (
-                          pair, timeframe, model_version,
-                          pattern_start, pattern_end,
-                          target_time, neighbors,
-                          probability_up,
-                          probability_sideways,
-                          probability_down,
-                          predicted_direction,
-                          predicted_return,
-                          actual_direction,
-                          actual_return,
-                          correct
-                      )
-                      VALUES (
-                          ?, ?, ?, ?, ?, ?, ?,
-                          NULLIF(?, ''),
-                          NULLIF(?, ''),
-                          NULLIF(?, ''),
-                          NULLIF(?, ''),
-                          NULLIF(?, ''),
-                          ?, ?,
-                          NULLIF(?, '')
-                      )
-                  """, [
-                      pair, 240, MODEL,
-                      r["start"], r["end"],
-                      r["target"], count,
-                      up, side, down,
-                      prediction, expected,
-                      actual, r["return"], correct
-                  ])
+                  if prob[i] < threshold:
+                      continue
 
+                  if expected[i] <= 0:
+                      continue
+
+                  profits.append(float(data["r"][i]))
+                  next_allowed = data["exit"][i]
+
+              trades = len(profits)
+
+              wins = sum(
+                  p > 0 for p in profits
+              )
+
+              losses = sum(
+                  p < 0 for p in profits
+              )
+
+              gross_win = sum(
+                  p for p in profits if p > 0
+              )
+
+              gross_loss = -sum(
+                  p for p in profits if p < 0
+              )
+
+              return {
+                  "trades": trades,
+                  "wins": wins,
+                  "losses": losses,
+                  "net": sum(profits),
+                  "gross_win": gross_win,
+                  "gross_loss": gross_loss,
+                  "rate": wins/trades if trades else 0
+              }
+
+          def reliability(wins, trades):
+              if not trades:
+                  return 0
+
+              p = wins/trades
+              z = 1.96
+
+              return (
+                  p+z*z/(2*trades)
+                  -z*math.sqrt(
+                      p*(1-p)/trades
+                      +z*z/(4*trades*trades)
+                  )
+              )/(1+z*z/trades)
+
+          check_index()
+
+          total_trades = 0
+          total_wins = 0
+          total_losses = 0
+          total_net = 0
+          total_gross_win = 0
+          total_gross_loss = 0
+
+          for pair in PAIRS:
               print(
-                  f"Muster: {len(samples)} | "
-                  f"Neue V2-Tests: {len(tests)}",
+                  f"\nTRAINING: {pair}",
                   flush=True
               )
 
-          print("\nMODELLVERGLEICH V1 GEGEN V2")
+              candles = load_candles(pair)
+              n = len(candles)
 
-          results = query("""
-              SELECT
-                  a.pair,
-                  COUNT(*) AS gemeinsame_tests,
-                  COUNT(a.correct) AS prognosen_v1,
-                  COUNT(b.correct) AS prognosen_v2,
-                  ROUND(AVG(a.correct)*100, 2)
-                      AS treffer_v1,
-                  ROUND(AVG(b.correct)*100, 2)
-                      AS treffer_v2,
-                  ROUND(AVG(
-                      CASE WHEN b.correct IS NOT NULL
-                      THEN a.correct END
-                  )*100, 2) AS direktvergleich_v1,
-                  ROUND(AVG(
-                      CASE WHEN a.correct IS NOT NULL
-                      THEN b.correct END
-                  )*100, 2) AS direktvergleich_v2
-              FROM jarvis_ai_predictions a
-              JOIN jarvis_ai_predictions b
-                  ON a.pair = b.pair
-                  AND a.timeframe = b.timeframe
-                  AND a.pattern_end = b.pattern_end
-              WHERE a.model_version = 'KNN_V1'
-              AND b.model_version = 'KNN_V2'
-              GROUP BY a.pair
-          """)
+              print("Kerzen:", n, flush=True)
 
-          for row in results:
-              print(row)
+              if n < 250:
+                  print("Zu wenige historische Daten")
+                  continue
+
+              split1 = int(n*0.60)
+              split2 = int(n*0.80)
+
+              best = None
+
+              for window in WINDOWS:
+                  for horizon in HORIZONS:
+
+                      samples = build_samples(
+                          candles, window, horizon
+                      )
+
+                      if samples is None:
+                          continue
+
+                      train = subset(
+                          samples,
+                          samples["exit"] < split1
+                      )
+
+                      validation = subset(
+                          samples,
+                          (samples["start"] >= split1)
+                          & (samples["exit"] < split2)
+                      )
+
+                      test = subset(
+                          samples,
+                          samples["start"] >= split2
+                      )
+
+                      if (
+                          len(train["r"]) < 100
+                          or len(validation["r"]) < 12
+                          or len(test["r"]) == 0
+                      ):
+                          continue
+
+                      probability, expected = predict(
+                          train,
+                          validation,
+                          horizon
+                      )
+
+                      for threshold in THRESHOLDS:
+
+                          result = simulate(
+                              validation,
+                              probability,
+                              expected,
+                              threshold
+                          )
+
+                          if (
+                              result["trades"]
+                              < MIN_VALIDATION_TRADES
+                              or result["net"] <= 0
+                          ):
+                              continue
+
+                          score = (
+                              reliability(
+                                  result["wins"],
+                                  result["trades"]
+                              ),
+                              result["net"] /
+                              result["trades"],
+                              result["trades"]
+                          )
+
+                          if (
+                              best is None
+                              or score > best["score"]
+                          ):
+                              best = {
+                                  "score": score,
+                                  "window": window,
+                                  "horizon": horizon,
+                                  "threshold": threshold,
+                                  "train": train,
+                                  "validation": validation,
+                                  "test": test,
+                                  "result": result
+                              }
+
+              if best is None:
+                  print(
+                      "Keine ausreichend profitable "
+                      "Strategie in der Validierung."
+                  )
+                  continue
+
+              print(
+                  "Bestes Kerzenmuster:",
+                  best["window"]
+              )
+
+              print(
+                  "Prognosehorizont:",
+                  best["horizon"]
+              )
+
+              print(
+                  "Handelsschwelle:",
+                  best["threshold"]
+              )
+
+              print(
+                  "Validierungsquote:",
+                  round(
+                      best["result"]["rate"]*100,2
+                  )
+              )
+
+              prob, expected = predict(
+                  best["train"],
+                  best["test"],
+                  best["horizon"]
+              )
+
+              result = simulate(
+                  best["test"],
+                  prob,
+                  expected,
+                  best["threshold"]
+              )
+
+              valid = np.isfinite(prob)
+
+              accuracy = (
+                  float(np.mean(
+                      (prob[valid] >= 0.5)
+                      ==
+                      (best["test"]["r"][valid] > 0)
+                  ))*100
+                  if valid.any() else 0.0
+              )
+
+              model_name = (
+                  f"{MODEL}_W{best['window']}"
+                  f"_H{best['horizon']}"
+              )
+
+              query("""
+                  INSERT OR REPLACE INTO
+                  jarvis_ai_model_results (
+                      run_id,
+                      pair,
+                      model,
+                      training_samples,
+                      validation_samples,
+                      test_samples,
+                      accuracy,
+                      threshold,
+                      validation_profit,
+                      trades,
+                      wins,
+                      losses,
+                      net_profit,
+                      selected,
+                      trained_at
+                  )
+                  VALUES (
+                      ?, ?, ?, ?, ?,
+                      ?, ?, ?, ?, ?,
+                      ?, ?, ?, ?, ?
+                  )
+              """, [
+                  RUN_ID,
+                  pair,
+                  model_name,
+                  len(best["train"]["r"]),
+                  len(best["validation"]["r"]),
+                  len(best["test"]["r"]),
+                  round(accuracy,2),
+                  best["threshold"],
+                  round(best["result"]["net"],4),
+                  result["trades"],
+                  result["wins"],
+                  result["losses"],
+                  round(result["net"],4),
+                  1,
+                  int(time.time()*1000)
+              ])
+
+              total_trades += result["trades"]
+              total_wins += result["wins"]
+              total_losses += result["losses"]
+              total_net += result["net"]
+
+              total_gross_win += result["gross_win"]
+              total_gross_loss += result["gross_loss"]
+
+              print(
+                  "Unabhaengige Testergebnisse:",
+                  result,
+                  flush=True
+              )
+
+          print("\n==========================")
+          print("JARVIS GESAMTERGEBNIS")
+          print("==========================")
+          print("Run ID:", RUN_ID)
+          print("Trades:", total_trades)
+          print("Gewinne:", total_wins)
+          print("Verluste:", total_losses)
+
+          rate = (
+              100*total_wins/total_trades
+              if total_trades else 0
+          )
+
+          print("Gewinnquote:", round(rate,2), "%")
+          print("Nettogewinn:", round(total_net,2), "EUR")
+
+          if total_gross_loss > 0:
+              print(
+                  "Profit Factor:",
+                  round(
+                      total_gross_win/
+                      total_gross_loss,2
+                  )
+              )
+
+          print(
+              "75-Prozent-Ziel:",
+              "ERREICHT IM TEST"
+              if rate > 75 and total_net > 0
+              else "NOCH NICHT ERREICHT"
+          )
+
+          if total_trades < 500:
+              print(
+                  "Noch keine ausreichende "
+                  "Anzahl unabhaengiger Testtrades."
+              )
+
+          print("PAPER TRAINING ONLY")
 
           PY
