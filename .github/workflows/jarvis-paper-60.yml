@@ -224,7 +224,10 @@ jobs:
                 if(!why)continue
                 if((p.dir==='LONG'?q.bq*bid:q.aq*ask)<150){
                   p.reason=why
-                  if(!this.halt)this.requestStop('Zu wenig Liquidität')
+                  p.liquidityBlockedAt ??= now
+if(now-p.liquidityBlockedAt>=12 && !this.halt){
+  this.requestStop('Anhaltend zu wenig Liquidität')
+}
                   continue
                 }
                 const rec=exit(a,now,mid,bid,ask,why)
