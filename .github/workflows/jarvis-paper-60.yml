@@ -33,14 +33,26 @@ jobs:
           mkdir -p paper
           file="${GITHUB_WORKFLOW_REF%@*}"
           file="${file##*/}"
-          previous=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow "$file" \
-            --branch "$GITHUB_REF_NAME" --status completed --limit 20 \
-            --json databaseId,conclusion --jq '[.[] | select(.conclusion=="success" or .conclusion=="failure")][0].databaseId // empty')
+          runs=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow "$file" \
+            --branch "$GITHUB_REF_NAME" --status completed --limit 50 \
+            --json databaseId --jq '.[].databaseId')
+          previous=""
+          for id in $runs; do
+            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts" --paginate \
+              --jq '.artifacts[] | select(.name=="jarvis-paper-60" and .expired==false) | .id')
+            if [ -n "$count" ]; then
+              previous="$id"
+              break
+            fi
+          done
           if [ -n "$previous" ]; then
             gh run download "$previous" --repo "$GITHUB_REPOSITORY" --name jarvis-paper-60 --dir paper
             test -s paper/account.json
+          elif [ -n "$runs" ]; then
+            echo "Kein vorheriges Kontopaket gefunden. Kein automatischer Kontoreset."
+            exit 1
           else
-            echo "Erster Lauf in diesem Branch. Neues virtuelles Konto."
+            echo "Erster Lauf. Neues virtuelles Konto."
           fi
       - name: Kraken Paper-Trading und Abrechnung
         env:
@@ -49,7 +61,6 @@ jobs:
         run: |
           set -euo pipefail
           node --input-type=module - <<'JS'
-          // JARVIS V4 - PAPER ONLY
           const cfg=Object.freeze({
             capital:1000,size:100,fee:.0005,slip:.001,reserve:.0002,
             proxySpread:.0004,maxSpread:.0012,hard:2,day:20,week:50,hold:30,
@@ -204,6 +215,7 @@ jobs:
                   if(!this.halt)this.requestStop('Datenlücke')
                   return
                 }
+                if(a.pos.liquidityBlockedAt!=null&&now-a.pos.liquidityBlockedAt>=12&&!this.halt)this.requestStop('Anhaltend zu wenig Liquidität')
                 if(now-a.pos.t>=cfg.hold&&!a.pos.reason){a.pos.reason='Zeitlimit';this.save()}
               }
             }
@@ -225,9 +237,8 @@ jobs:
                 if((p.dir==='LONG'?q.bq*bid:q.aq*ask)<150){
                   p.reason=why
                   p.liquidityBlockedAt ??= now
-if(now-p.liquidityBlockedAt>=12 && !this.halt){
-  this.requestStop('Anhaltend zu wenig Liquidität')
-}
+                  this.save()
+                  if(now-p.liquidityBlockedAt>=12&&!this.halt)this.requestStop('Anhaltend zu wenig Liquidität')
                   continue
                 }
                 const rec=exit(a,now,mid,bid,ask,why)
@@ -266,13 +277,13 @@ if(now-p.liquidityBlockedAt>=12 && !this.halt){
             function stop(){
               if(stopped)return
               try{scan.requestStop('Not-Aus')}catch{finish('Speicherfehler');return}
-              if(!scan.positions().length)return finish('Gestoppt')
+              if(!scan.positions().length)return finish('Not-Aus · gestoppt')
               stopAt=clock()+8
-              notify('Einstiege gesperrt. Warte auf Ausstiegskurs …')
+              notify('Einstiege gesperrt. Warte auf Ausstiegskurs')
             }
             try{socket=new WebSocket(uri)}catch{finish('Kraken nicht erreichbar');return stop}
             socket.onopen=()=>{
-              notify('Mit Kraken verbunden. Warte auf Kurse …')
+              notify('Mit Kraken verbunden. Warte auf Kurse')
               for(const sym of symbols)socket.send(JSON.stringify({method:'subscribe',params:{channel:'ticker',asset_class:'derivatives',symbol:[sym],snapshot:true}}))
             }
             socket.onmessage=event=>{
