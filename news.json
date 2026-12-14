@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-14T22:34:47.586049+00:00",
+  "updated": "2026-12-14T23:54:53.515986+00:00",
   "articles": [
+    {
+      "title": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö",
+      "uri": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
+      "text": "In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram.",
+      "date": "Tue, 15 Dec 2026 00:33:22 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Design für die nächste Serie von Euro-Banknoten steht fest",
       "uri": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -212,13 +219,6 @@
       "category": "Technik"
     },
     {
-      "title": "Remscheid: Apotheker wirbt für Hello-Kitty-Produkte und geht viral - Pharmazeutische Zeitung",
-      "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmd6TWpfZWV1ODl4ejZwZ2tqYW10WmVkbWJ6ZURqbDhQMkFYOVZ2RTZzOXp6cFZaVjZlOVRCd0VVX2JYOTh2RUw3X3k4RVJSN044aFcyMmZtQXNNS0h2bWk0cG4tb0Vld3NJbnQxb01IMHF0NXFOZ2hLLTc0X2ozN3hPTjFTaC1feVJZbUZncnBzN3oxODlsMF9xcFZIVGtJNGtZRk5R?oc=5",
-      "text": "Remscheid: Apotheker wirbt für Hello-Kitty-Produkte und geht viral  Pharmazeutische Zeitung",
-      "date": "Mon, 14 Dec 2026 16:30:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Apple klagt gegen Milliardenstrafe wegen App-Store-Regeln",
       "uri": "https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Vor dem EU-Gericht in Luxemburg wurde mündlich über Apples Klage gegen die 1,84-Milliarden-Euro-Strafe wegen App-Store-Praktiken verhandelt.",
@@ -273,13 +273,6 @@
       "text": "Darf Russland bei der Eishockey-WM 2027 in Deutschland antreten? Boykottdrohungen, ein CAS-Urteil und mögliche EU-Sanktionen setzen den Weltverband unter Druck.",
       "date": "Mon, 14 Dec 2026 16:31:41 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Remscheid: wie geht es mit Kremenholl weiter? - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd195TUpuTW1aMnVxbi15ZUZCbkZNbHpWel8wZkZxNTBoVnRhTlNKOEVOU1BBSjJELWhUMHNfYXY2cHhkMHRNWjAwcXV2QzdqVXFpWUxvVmp0VVl0YmxEU3BjTDFkMk5PRGFMOEprT1Y4YmVqOW9rOTJENzRWOTB3YXVKdnRpOG1SZVdB?oc=5",
-      "text": "Remscheid: wie geht es mit Kremenholl weiter?  Radio RSG",
-      "date": "Mon, 14 Dec 2026 15:11:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Dyson W1 Pencilwash im Test: kompakter Wischsauger im Format eines Besenstiels",
@@ -527,20 +520,6 @@
       "category": "Sport"
     },
     {
-      "title": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUdFVFVXN1h5dU45bnpzTVBEaDhqRHlLeFhjaVJHZkxmQjZISFhCVTJ6QmxpMWQxd0VWVGZLS1FOOXNkLUVCTThXTlJmT0ZfLVpSOFFtNjlFNF9uLVpwOFRHSi1ZazBHS3MwV3p1cE9Id1h4clktbEVLOGwyckhWWmNLU0JtQi1hMXdiaUEzQUdxNXZaU2tfOFFhbTNuQjJZNVpFbW5WQ21WVFFRcU14d1lkZHVpeTZIMUVDdHo2eHRIcXZWazBpTzBwSVZmaVhfZFh1QVdXRml6Ri1jLVBoN2pYSHRDSTlhMUhKcGhCVzdqU25qOHfSAZICQVVfeXFMTWpUQW1JQmpZUTgxWkM4UW5RN2Zpb2EzT1M2SjVjYzNmX1BCWDFucVlkWkFFNzc2VnZ1WDlJLTVaYkJiZms0Zm1sZW9neG9QOWdRLUVpNFdIX2tRYXphY2hMUTY4VEpnY1VvWktkNVlqcFFkblc1OHVjWHlva1ZBNGRwaHBUd2ZVSnpwR3Zmb0E0dGt4N0E0Rm5LUDNFOUZENGRYNEN2UUR6TlZaUUFuMDlYaUl3VVAwb2xXemhXa3lPOXF4aWc2QVRPNXhDZWhCM0RZOWE4TUhmUDBTVmluWGwyOVVHTHRlbVlDMnlxMDItaUVHQmhrbkxaVFMyU3Q5NlVvN2Y4cmhDY0NSYUJYY0JzUQ?oc=5",
-      "text": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch  RGA",
-      "date": "Mon, 14 Dec 2026 09:01:47 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Lenneper Straße | Baufeldfreimachung & Rodungsarbeiten für Durchstich Intzestr. - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNnFEVHZCb0trMUg2OV9ZWWdONDVxMFBSRFhtSnZocmNFaHN6dVV6cFBBa2RzRG1jNHdFaERCQW1zXzEtbFBkU29XV1VmWTZ4SVZ6U1d5d3ViX3dJTGthTEJGS1NlcXZJaE5zX2RTQzdiaXNvcGdwZmhQM1pfeWN6cndwSEVKR00yZVhyd1REZ296cHI3ckV0cExiMHp5Z3JzaXlfRUhfVk1wSE1LMWkydnBKQ0M2OE9rNUJjWFZxZWJfNFBjZ0x1eWpKN3RQdw?oc=5",
-      "text": "Lenneper Straße | Baufeldfreimachung & Rodungsarbeiten für Durchstich Intzestr.  Stadt Remscheid",
-      "date": "Mon, 14 Dec 2026 09:01:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Update Wirtschaft vom 14.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1700798.html",
       "text": "Update Wirtschaft vom 14.12.2026",
@@ -615,7 +594,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
       "text": "In der Nähe von Miami beginnt heute der G20-Gipfel. US-Präsident Trump lädt in sein Golfresort Doral ein. Inhaltlich setzen die USA andere Schwerpunkte als die Gastgeber der Vorjahre. Von Nina Barth.",
       "date": "Mon, 14 Dec 2026 05:28:04 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
@@ -793,13 +772,6 @@
       "category": "Welt"
     },
     {
-      "title": "Fußgänger (43) bei Unfall in Lennep schwer verletzt - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG14RmwyQUx3bmFVOEU5WVlPNDl4eUxJdTRKOTRBSUFCVFJRUlkwdnRMekxmU1NZajY4bUNsRWhKX3VtMjEwZ0x4OFAwZi1uenFQbFIxQTljVG1DWlhvOGt6NUpISy12UjZyUV81UThobUNlTkJhZGJzWWtIRGd2VmprRzlwQWtmMnVWcWtkOWYzRkg4RUE?oc=5",
-      "text": "Fußgänger (43) bei Unfall in Lennep schwer verletzt  Radio RSG",
-      "date": "Sun, 13 Dec 2026 07:17:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
       "text": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.",
@@ -856,20 +828,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Der FC Remscheid zu Gast beim Spitzenreiter - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHhnNHFMTTB6T1RKTXhvN3g1MWNLVHEzT29ta29FNjBRRER4QUx6dkZHWDRWZGZUeTBDYnlMQWVSYVBYZlFva184OXJkM2o0M2dKYzBSaE1ENUIyU2hFUFRNc1ZFN3dnNHM3RkxFZjZ4clAyc1JjazVQNkREZWtHekNfZw?oc=5",
-      "text": "Der FC Remscheid zu Gast beim Spitzenreiter  FuPa ⚽️",
-      "date": "Sat, 12 Dec 2026 14:33:47 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Derby-Spektakel in Langenfeld, Quettingen gerät unter die Räder - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUEZERHozRWo2OVVPalptTmFwd244Y3Bvc25tWXBBY2NUcDhHYlBlZm52cElLS2NSM0syT09falVNa3VOaUtPU3ljVU05MVY5ZGJyd1NXRzdCZm92Sy01aHhWc011OW03ZVgtbktlemU3RHFzS1Qwajd2QTN6WHllcGszdGVqQkliamt0WmVJd2xKSFI5a1JZUDh4dnpiRjQ?oc=5",
-      "text": "Derby-Spektakel in Langenfeld, Quettingen gerät unter die Räder  FuPa ⚽️",
-      "date": "Sat, 12 Dec 2026 13:33:23 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Blockade im Schwarzen Meer: Ukrainischen Landwirten droht die Pleite",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html",
       "text": "Wegen der russischen Angriffe auf Frachtschiffe kann die Ukraine kaum noch Getreide exportieren. Viele Landwirte drohen pleitezugehen. Die EU will helfen - doch alternative Handelswege sind teuer. Von Florian Kellermann.",
@@ -895,13 +853,6 @@
       "uri": "https://www.tagesschau.de/ausland/spanien-vox-abascal-100.html",
       "text": "In Spanien könnte der Gründer der rechtsnationalen Partei Vox, Abascal, dem konservativen Wahlsieger Feijóo die Mehrheit sichern. Doch wer ist der Mann, der sich als Teil der internationalen Rechten begreift? Von Julia Macher.",
       "date": "Sat, 12 Dec 2026 12:16:37 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "Britin Ethel Caterham: Ältester Mensch der Welt mit 117 Jahren gestorben",
-      "uri": "https://www.tagesschau.de/ausland/europa/aeltester-mensch-tot-100.html",
-      "text": "Die Britin Ethel Caterham ist im Alter von 117 Jahren gestorben. Sie ist damit der älteste Mensch auf der Welt gewesen. Nach Angaben von LongeviQuest wurde Caterham genau 117 Jahre und 111 Tage alt.",
-      "date": "Sat, 12 Dec 2026 11:47:04 +0100",
       "category": "Welt"
     },
     {
@@ -1031,13 +982,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Demos nach Wahl des ersten AfD-Ministerpräsidenten - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ0V6Yk14QjEwNDk4UnY1ZnVTY0ZEcnhKX1BqTzFNa1d4dGtwWXRBVTlIZkVLM1kzck1GRTdUNjUtN3pJTUZSWGVVUG9zOGdabTVoVTRKQXZkVndxaVlmUlV2UEt4RThHcFdSUmt6VEJuU0lfeElyZnhTNkYwSDlKTy1zcHFuRUhDeWhhNGJwaEVuZUFXZ2c?oc=5",
-      "text": "Demos nach Wahl des ersten AfD-Ministerpräsidenten  Radio RSG",
-      "date": "Fri, 11 Dec 2026 10:40:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "CDU-Bundesvorstand spricht sich für Parteiausschluss Mohrings aus",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/mohring-cdu-parteiausschluss-100.html",
       "text": "Der CDU-Bundesvorstand hat den Parteiausschluss des früheren Thüringer CDU-Landeschefs Mohring beschlossen. Mohring ist seit dieser Woche Mitglied der AfD-Minderheitsregierung in Sachsen-Anhalt. Nun befasst sich ein Parteigericht mit dem Fall.",
@@ -1108,60 +1052,11 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Stadt lehnt 150.000 Euro Soforthilfe für Arbeit Remscheid ab - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTZJMFBrMVVGS0tDOUhWc1ZlWDVlQXVQX3Y2d2FJNmJkRzV5SGRydHR1SjhYaGhQYWVYei1tU29OblpweE5sZFJNb29IcnBmdXVhRlN4MkhoMnFkMjBzN2QzYUM5dmRETE5wbXdrNm1rb0diRGt6NngwTlIySHNDbzBFSUYtaFFlN0tBM3VzSXJDZmZsXzIybnAtc08zQndjNXc?oc=5",
-      "text": "Stadt lehnt 150.000 Euro Soforthilfe für Arbeit Remscheid ab  Radio RSG",
-      "date": "Thu, 10 Dec 2026 11:03:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
       "uri": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
       "text": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
       "date": "Thu, 10 Dec 2026 09:13:04 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Probleme mit Ticket-Apps: Das rät die Verbraucherzentrale - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRk5najhTRkVxV1BPYWNPMWdpYm5BYkFaREhQQnFPNmU4a21KZlZ0WEVkeXkwTG5tYTUxdFVuZWtOd2pVRGp5ZWs1WXRaRTZ4UVNIc0kwZXNzS1Q0aUJ4REpSeFVLRU9OUGVZVWpSNmludTduNHZKV2JaRFBXS0xzekdkSHhlNVpXVmZ0ZXlBczJFTEVoQWhkdUJsSHRLZw?oc=5",
-      "text": "Probleme mit Ticket-Apps: Das rät die Verbraucherzentrale  Radio RSG",
-      "date": "Wed, 09 Dec 2026 10:59:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1dHX2RRckNpNWVxZnJ1VmdiQ1hfYmVKcXpuM3VhNDBKaU5WU3d0LU5UeWh4LUNVQ2Nlc3k0Zi0zOEdYS1VmQjhYRTVFR1h1bkl1VHlaVzJILUwtbndpRnRhUVFLM2tlQ1RveVgxSURjOXhiSnpFSElKb0ptcGFmQXJndldxRm9neDdLY04td0Zpa1U2cU9MUXg4NFBLb1BzRlpHQ3FnVWREZ3hfUUc1QlpPbw?oc=5",
-      "text": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse  Stadt Remscheid",
-      "date": "Wed, 09 Dec 2026 09:54:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeGZKNVhpa1dXS3UwdGtoNEVPVjdSc0ZjY3luMC14aUpkMGZQLUJQVm9HOF84Vi1vYnFVVGFoc1ExZzY2MEloWklsWHFMOVdmZlRTTl90UktveFJMYkg3bzNoY0xKTzRMcExMUDg5Rkh3WkdSQ2ZmeWs1cmtHUUtFWU81VWd0b3FLcnlKbFkzbkh6QlgyS1E0X0lTUGNkQQ?oc=5",
-      "text": "Weihnachtsamnestie: 15 Häftlinge in Remscheid kommen frei  Radio RSG",
-      "date": "Tue, 08 Dec 2026 05:21:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWlGdllCNGdGd2tDeFNrakZubENBTGlkMW1VQW5ubTREaXQxQ1habVluTWdESjg1YVI2TDB2Vk9JTTdlUm85REk3RWlSaS1vVkZJeDV4LU9URFJTek9lY0x3TnM3Q1ZvbTI1OGJFaUtScXNVbm1FWEliSDI1Y3hmdWJNcDViN0ww0gGHAUFVX3lxTE1yaE1aVXl6VGpGb3Z4Xzk0RDM0Y3VHcWxpcHJIazdUODVoWVNTNzFWTHVoREJoZFU2TTU3Yko1VGwxcjFzWmlraGxpTHdsajVZa0hOMXFheVdQdV9mZlEtOFhFN3FuUzgwTEhQNHQwSzZoSFhPOUF5Q21XUy1xX1FxOEtuUEVwbw?oc=5",
-      "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  WDR",
-      "date": "Mon, 07 Dec 2026 19:08:59 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVRyQzEyN0c4LXpYenl4Q25SS3BIV1BSZ2gwQmFXUjlOOHUtN0hXUzlmSjJWRHcxYVlJVml6OFZjZGw3SDFscTczeVotY2V3MUozcm1qMk8zLVNvZGNTTERuaENYYUhkQUFVcGhBTnhkeDNMZEM1YnkzR185VXFSVlhoaFVidnJOVTFEbGNON2xnU0oxTy1KXzN2TUg3MTRFbUVCeWV3ODhRR1dpQWcyNUxB?oc=5",
-      "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  tagesschau.de",
-      "date": "Mon, 07 Dec 2026 18:35:24 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "FC Remscheid verschenkt 2 Punkte - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBTaVptSndxVGJiLVIzZElwYnNWdm1uQVUwQ2dmcjlIdE4tR3dWRVBhUVE0QUhRMXdxUXFIckhIQUstdWlzbllINUJQQXBRM29Ya3RsYmtPVWItVXlyRkw4NnJmRm9DY2Jlb0V6RzlPbmh2ZnJn?oc=5",
-      "text": "FC Remscheid verschenkt 2 Punkte  FuPa ⚽️",
-      "date": "Sun, 06 Dec 2026 18:52:24 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Wo die Energiewende gerade in Fahrt kommt",
@@ -1192,20 +1087,6 @@
       "category": "Sport"
     },
     {
-      "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQXZZZFdLQXdEem50Q1lrZVJOc0xJajA2eU5lMEpzZUZYanpmMEJRbFJqTDBnbkVUb2hKUXlUTEU5YVhJNTBtamdyZU5UZVN0cUFQdWpqdmw2eDBWbXBEdjctdG9YaFpRT2dOYWRTdk5qNUU2eDBycWx2U1gybWlqN00td2JQQkM2N1VUNk5BQkVDbmdJazllRmNvYThHbWdaYndjWkJ1Vm5lLUlGRTloQXZmcURfQkdSeGFua3c4WWNKaW1JRXZ6aWVZSHI5a1ZBYTJfaWhCcVBRZ9IB9gFBVV95cUxPTDFOa3dGcVBHUE5Jamd5WGpkaEhuemJza1RWYlB2RUxfdmgzcVdYNU9xaFNUaWxnTkRYMUxzYXdlUXR4bzhyRkFXWi1LejNuYllweURlUE5BSnBDcmdScDVYcFVteHFiZ3lJeXFUOUF1RjZqUlVkM2dFTlF2T3llR0RybWRqOWozWWV2S0hfZXdlSFRDZWd0eTdaVWF4bnZTaHQtX182YUlJS2ZtSV8yeW5SR1BYWlFPX2JDSTdoRXZxTnYxb0tscFNheEsxRi1XTWdCUk9OUk45aW8xdGREdnVwTXo4TkhVb3JyMFRpMW8ybEtLcVE?oc=5",
-      "text": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung  RGA",
-      "date": "Fri, 04 Dec 2026 09:14:58 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSHlZWm52RGN6MWVUeGhJUS1Wc2poQXNzWUN5NHJkTEZwSGlMQmRqOEt0UWtFcWY4dnNqSEhTWWRCQmRyQlZFWFlTUHE2NXR6ajZrclh5YTh3ZGJXOC1MSHVWRUVPNDBzZGFucjVGRmlWOHRBeGY0Ti03U1hYdFB1ZDBPTkVXSmEyTkpmbHN4RGZlS0dxRElFQlg1MU1fS2MzZW5tQVNYbWhYbkgtS1NYemNqQzI4dW5pRlBRcXFPbzNCZTlIR01QcTByaEdELVNMNmp2eVNrTWlYSWlW0gH4AUFVX3lxTE5qYjBEd0ZoQUYyRzVlM2oyQ3BJOWxndm9idE1WWll1T2E1QkNwTEFZSGJ6TWVUSlRKM2kyajVodlZhSG9qR3JCdTJpMVBGNG91d0V6U2hOc3ppWEtJMzh6VlVwRnFUbmRMUWhQUWdHeUc3V0hRMkQ5T3l2c2wtRzltZjBfdmd2ZVNSenp1TjFFTDNsM3hXT01MS1lDTVF0MndFTVNoNW1XcTF2dmlHckgtNl9HODV4aXpsYkxkOHRNZVVEa3dQUUZ0cXRwLWI5ejZIVUI5UUJtTU83WW5fZ0dpNWVSRm9tRklsVHRIRkRLdnlSUE41Rzh0?oc=5",
-      "text": "24 Türchen, 24 Chancen: RGA verlost täglich besondere Preise für Remscheid  RGA",
-      "date": "Fri, 04 Dec 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Facharzt-Termine & IGel-Leistungen",
       "uri": "https://www.tagesschau.de/video/video-1694796.html",
       "text": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen.",
@@ -1220,67 +1101,11 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlA5dzNKdV94ZGFTVDB5eGltZGdXLXNuVkR5d2RscVNSd3lwVU5nQ3AwY01pTGxsOVhyZ3BaTmhpMHdKZXR3Mmp3QWVOQ1B3RXEtSW5DZ1piOTZHQmx4TkVBbTZVRGtOa0xVM3RrM1MtbnNMOVpZN3dXWUUyOGdWeGV2bXJIRWpwY0ZKOU9WLV8wR2pIYU1ibU54Ylludw?oc=5",
-      "text": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge  FuPa ⚽️",
-      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVJZOG00Q3pkbnpGSG16dGo2bTFlQWNva3JNLUhFRTZhZUFxMEtFQ2ZCV1NELUVYWHg5WWI4NTR4WnYzZllLS2JJN21Ea2s2ZktUR0hMTndubWlsVDlXVEc0WE5qdDFCSG1xbnh6QWI2R25Sc3Z1Y0tFbk5VN0FUVHpVX2ZMakhYdEloUVhLcV9aVlhSZVJUTFl3?oc=5",
-      "text": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin  FuPa ⚽️",
-      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/welt-aids-tag-128.html",
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Wieder Probleme bei der Postzustellung in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDB2OHp3OXpTYm0xQzAzOWtHREYyWk1MWmpuTmRDeXFmMFNaMmRLV0xaUEdodkRWcEpSa0YwU0M3MzBEQVROa1ZhdlhaMWM5cFlRUHN4Y3BCMlFFTkY1MVdPT0R5SUNDLVNPUEEzdl9TWnpMN2YxQW0xOEFHM2diaDhOVkgzZ0lCVXNpQWtHamxVUzlUMFE?oc=5",
-      "text": "Wieder Probleme bei der Postzustellung in Remscheid  Radio RSG",
-      "date": "Mon, 30 Nov 2026 05:36:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Weihnachtsbus in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVl0SXNPcjNVNGhhRUF1VkR3SnM4X24xeVFTNXpXN2tDMm05WmpxY3hBbjNodFR4V1o4cUJyd05kbXh3TDh2NVl0S2Q0cVFZTHFVektXenAtdXdtOWtPcldGR0l6aHBpUmd3SGcwY0xQVE5a?oc=5",
-      "text": "Weihnachtsbus in Remscheid  Radio RSG",
-      "date": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Verkehrspläne für Outlet - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbzdFVGpUM2ZlY3l0c1NiTDc2VGlxd0pHRU0xdjl4enZHcW95OGRTVi1Ga3BNcEJaaFFhelJHMll5UXo2U0xtblRBZ0ZrRS0zejBEdUdDNEQ3bEpIWmlHNXVIUTdaLThvLUtCUHljU3NKMk5ERXBzOThZV0x6bVV0OE1n?oc=5",
-      "text": "Remscheid: Verkehrspläne für Outlet  Radio RSG",
-      "date": "Thu, 26 Nov 2026 11:02:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Durchsuchungen in Remscheid wegen Anschlagsplan - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkVrTWVUSG5WQ2xqbjBWazhzMk9oN1JaS01WclotQUxfMUlfa1EyNTR1TGRzQkVrSF9fNHlWcGI4MWlGMGc3aWVsN1ZCOGc3cmxTUm50S3NfZUw1WDJpbTdfUHMxSS0tZ3c2RkppM0lLNnVLMllwZC1Jb2RabUVDM0U5X3lWYjY4WDRkb0hqbE0?oc=5",
-      "text": "Durchsuchungen in Remscheid wegen Anschlagsplan  Radio RSG",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Verkaufsoffene Sonntage in Remscheid und Solingen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVmlIZnNJMVM2SmowMDlsSzZsRXlXaXlQTXFOb21MUnR4aVhzSGo3a2dXbzhqdUV6N2NOODZnckFRNk5qMmRfMEQxVUNFNDNmT3dUTVV6ejZ6WXF1RVZRbmhaTklpWE4tS0RUR3VYNkZKakQxSXJOUTdKampLcWlUOWRRaTRJSVVUTElacEcyVUtzTEE?oc=5",
-      "text": "Verkaufsoffene Sonntage in Remscheid und Solingen  Radio RSG",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Debatte um Alkoholverbot auf der Alleestraße in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdW8tV2Q5c2V0NEZWUFlod0dnRVNGb1JsZFQzQmZyay1zb0ozOTNFRHRmQ0Q0akJUcXRrdjI5TjJBZDFacS1HYjZQVlQtN2JUZFVyNHYzZXFWbV9QN284dDBiMUktZDhHS0VJSlZUM2F2dEs4MGNQSE92a0hZcENpcUpPSXpMNDBIZEZDWld1allyeXFuLWlIOWc5NnR2UEE?oc=5",
-      "text": "Debatte um Alkoholverbot auf der Alleestraße in Remscheid  Radio RSG",
-      "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
@@ -1290,32 +1115,11 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Jeder sechste Erwachsene in Remscheid &Solingen überschuldet - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS2VQem5IMTV0bGFjek14R2l3dDFJOGdid0ZPU3pWcTVsbDdLWGVuazJSQ3ItcUdMeFlOUlE1RE41dFgzcEswTWNVUlVPNFRqVVBrZ3BiYmdZTVZmV2V0b2FMMWoyWGJmTzRMckRBQWVzUkdKemROX0Rhd0VPeGVESmZ2WW9OcHNXek1Gc09vWjVzT3RMR0tCVUFCM3VaX0EwRlE?oc=5",
-      "text": "Jeder sechste Erwachsene in Remscheid &Solingen überschuldet  Radio RSG",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
       "uri": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
       "date": "Mon, 23 Nov 2026 11:28:51 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Falsche Polizisten in Remscheid und Wuppertal - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdU1vcFVMYjFmUF8taVhidHV1NDZVZ1puZjliYkdncFNUYlY5VlRzOXlnU3FvT0ZtdjVPenJhS3AxTVZWQ2hIdEtJRmpWOENQaFFvQlJPNzRoNks2OG5mQjZhbElWZFA4VDlGX0VMT3Y4UWkxS0hDczZMeDZDM1ZzekJFa0swbGJPcTN1cl93?oc=5",
-      "text": "Falsche Polizisten in Remscheid und Wuppertal  Radio RSG",
-      "date": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Riemannsche Vermutung: Mathe-Jahrhundertproblem mit KI gelöst?",
@@ -1325,25 +1129,11 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Weihnachtsbasar der JVA Remscheid - Justiz NRW",
-      "uri": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wNzczUWJPdjdNWGUzSm54c2xyaWhDMVFGX3kxQVB2N0Y0NUtLZDJYeG1qNGVjVWdhLVlMbF9kaDkxa1FWdDJWZzUzOWduQXZESU5VVUhn?oc=5",
-      "text": "Weihnachtsbasar der JVA Remscheid  Justiz NRW",
-      "date": "Sat, 21 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Warum die Jugend der Gen Z im Dauerkrisenmodus steckt",
       "uri": "https://www.tagesschau.de/wissen/forschung/jugendliche-in-der-dauerkrise-100.html",
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
-      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
-      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
