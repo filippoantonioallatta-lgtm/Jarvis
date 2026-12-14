@@ -351,7 +351,7 @@ jobs:
               --strategy-path user_data/strategies \
               --freqaimodel "$MODEL" \
               --timerange "$START-$END" \
-              --fee 0.006 \
+              --fee 0.0015 \
               --cache none \
               2>&1 | tee "logs/$MODEL.log"
             then
