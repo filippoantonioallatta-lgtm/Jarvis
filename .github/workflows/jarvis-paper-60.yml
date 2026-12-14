@@ -1,11 +1,11 @@
-name: JARVIS V4 Sekunden-Scalping
+name: JARVIS V5 Netto-Scalping
 on:
   workflow_dispatch:
     inputs:
       minutes:
-        description: "Testdauer in Minuten (1–60)"
+        description: Testdauer in Minuten (1-60)
+        default: '10'
         required: true
-        default: "10"
         type: string
 permissions:
   contents: read
@@ -13,365 +13,200 @@ permissions:
 concurrency:
   group: jarvis-paper-60
   cancel-in-progress: false
-
 jobs:
   paper:
     runs-on: ubuntu-latest
     timeout-minutes: 66
     steps:
-      - name: Node.js vorbereiten
-        uses: actions/setup-node@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: '24'
           package-manager-cache: false
-      - name: Vorheriges Paper-Konto laden
+      - name: Konto laden
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p paper
-          file="${GITHUB_WORKFLOW_REF%@*}"
-          file="${file##*/}"
-          runs=$(gh run list --repo "$GITHUB_REPOSITORY" --workflow "$file" \
-            --branch "$GITHUB_REF_NAME" --status completed --limit 50 \
-            --json databaseId --jq '.[].databaseId')
-          previous=""
+          runs=$(gh run list --workflow jarvis-paper-60.yml --repo "$GITHUB_REPOSITORY" --branch "$GITHUB_REF_NAME" --status completed --limit 50 --json databaseId --jq '.[].databaseId')
           for id in $runs; do
-            count=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts" --paginate \
-              --jq '.artifacts[] | select(.name=="jarvis-paper-60" and .expired==false) | .id')
-            if [ -n "$count" ]; then
-              previous="$id"
+            found=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts" --paginate --jq '.artifacts[] | select(.name=="jarvis-paper-60" and .expired==false) | .id')
+            if [ -n "$found" ]; then
+              gh run download "$id" --repo "$GITHUB_REPOSITORY" --name jarvis-paper-60 --dir paper
               break
             fi
           done
-          if [ -n "$previous" ]; then
-            gh run download "$previous" --repo "$GITHUB_REPOSITORY" --name jarvis-paper-60 --dir paper
-            test -s paper/account.json
-          elif [ -n "$runs" ]; then
-            echo "Kein vorheriges Kontopaket gefunden. Kein automatischer Kontoreset."
+          if [ ! -s paper/account.json ] && [ -n "$runs" ]; then
+            echo 'Kein Kontopaket gefunden. Kein automatischer Reset.'
             exit 1
-          else
-            echo "Erster Lauf. Neues virtuelles Konto."
           fi
-      - name: Kraken Paper-Trading und Abrechnung
+      - name: Paper-Trading
         env:
-          TEST_MINUTES: ${{ inputs.minutes }}
+          MINUTES: ${{ inputs.minutes }}
         shell: bash
         run: |
           set -euo pipefail
           node --input-type=module - <<'JS'
-          const cfg=Object.freeze({
-            capital:1000,size:100,fee:.0005,slip:.001,reserve:.0002,
-            proxySpread:.0004,maxSpread:.0012,hard:2,day:20,week:50,hold:30,
-            winGoal:.75,profitGoal:800,trailStart:.08,trailGap:.05,reverse:.0005,
-            windows:[1,3,5,10,30]
-          })
-          const symbols="XBT ETH SOL XRP DOGE ADA AVAX LINK DOT LTC BCH SUI NEAR ATOM HBAR XLM".split(" ").map(x=>"PF_"+x+"USD")
-          const valid=(n)=>Number.isFinite(n)&&n>0
-          const cal=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Berlin",year:"numeric",month:"2-digit",day:"2-digit"})
+          import fs from 'node:fs'
+          const C={capital:1000, min:1,max:100,fee:.0005,slip:.001,reserve:.0002,day:20,week:50,hard:2,hold:30,goal:.75,maxSpread:.0012}
+          const symbols='XBT ETH SOL XRP DOGE ADA AVAX LINK DOT LTC BCH SUI NEAR ATOM HBAR XLM'.split(' ').map(x=>'PF_'+x+'USD')
+          const clock=()=>Date.now()/1000
+          const good=x=>Number.isFinite(x)&&x>0
+          const fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Berlin',year:'numeric',month:'2-digit',day:'2-digit'})
           function keys(t){
-            const part=Object.fromEntries(cal.formatToParts(t*1000).map(x=>[x.type,x.value]))
-            const day=[part.year,part.month,part.day].join("-")
-            const d=new Date(day+"T00:00:00Z")
+            const p=Object.fromEntries(fmt.formatToParts(t*1000).map(x=>[x.type,x.value]))
+            const day=[p.year,p.month,p.day].join('-'),d=new Date(day+'T00:00:00Z')
             d.setUTCDate(d.getUTCDate()-(d.getUTCDay()+6)%7)
             return [day,d.toISOString().slice(0,10)]
           }
-          function blank(){
-            return {version:4,trades:[],pos:null}
+          function metrics(rows){
+            const used=rows.reduce((s,x)=>s+x.size,0),net=rows.reduce((s,x)=>s+x.net,0)
+            return {used,net,target:used*C.goal,ratio:used?net/used:null,n:rows.length,wins:rows.filter(x=>x.net>0).length}
           }
-          function stats(a,t,dayOnly=false){
+          function pnl(p,q){
+            const sign=p.dir==='LONG'?1:-1
+            const quote=sign===1?q.bid:q.ask,cover=quote*(1-sign*C.slip),out=p.q*cover
+            const fee=(p.size+out)*C.fee,reserve=p.size*C.reserve
+            const gross=sign*(q.mid-p.mid)*p.q
+            const initial=p.quote??(sign===1?p.ask:p.bid)
+            const spread=(Math.abs(initial-p.mid)+Math.abs(quote-q.mid))*p.q
+            const slip=(initial+quote)*p.q*C.slip
+            const net=sign*(out-p.size)-fee-reserve
+            return {net,gross,fee,reserve,spread,slip,cover,out}
+          }
+          function risk(a,t){
             const [day,week]=keys(t)
-            let d=0,w=0,net=0,peak=0,draw=0,gross=0,fee=0,slip=0,spread=0,reserve=0,wins=0,n=0,out=0,entry=0
-            for(const x of a.trades){
-              if(x.day===day)d+=Math.max(0,-x.net)
-              if(x.week===week)w+=Math.max(0,-x.net)
-              if(dayOnly&&x.day!==day)continue
-              net+=x.net; gross+=x.gross; fee+=x.fee; slip+=x.slip; spread+=x.spread; reserve+=x.reserve
-              peak=Math.max(peak,net); draw=Math.max(draw,peak-net)
-              wins+=Number(x.net>0); n++; out+=x.out; entry+=x.size
-            }
-            return {d,w,net,gross,fee,slip,spread,reserve,draw,wins,n,out,entry,rate:n?wins/n:null,
-              available:Math.min(cfg.day-d,cfg.week-w),equity:cfg.capital+net}
+            const loss=rows=>rows.reduce((s,x)=>s+Math.max(0,-x.net),0)
+            return Math.min(C.day-loss(a.trades.filter(x=>keys(x.end)[0]===day)),C.week-loss(a.trades.filter(x=>keys(x.end)[1]===week)))
           }
-          function allowed(a,t){
-            const m=stats(a,t)
-            return !a.pos&&m.available>cfg.hard&&m.equity>=cfg.size+cfg.hard&&(!a.trades.length||t-a.trades.at(-1).end>=.5)
-          }
-          function setup(history,trades){
-            if(history.length<3)return null
-            const q=history.at(-1), candidates=[]
-            const spread=(q.ask-q.bid)/q.mid
-            for(const w of cfg.windows){
-              const ref=history.findLast(x=>x.t<=q.t-w)
+          function signal(h,rows){
+            const q=h.at(-1),options=[]
+            if(!q||h.length<3)return null
+            const spread=(q.ask-q.bid)/q.mid,cost=2*C.fee+2*C.slip+C.reserve+spread
+            if(spread>C.maxSpread)return null
+            for(const w of [1,3,5,10,30]){
+              const ref=h.findLast(x=>x.t<=q.t-w)
               if(!ref||q.t-w-ref.t>1.5)continue
-              const move=(q.mid-ref.mid)/ref.mid
-              const dir=move>0?'LONG':'SHORT'
-              const recent=history.filter(x=>x.t>=q.t-w)
-              const moves=recent.slice(1).map((x,i)=>(x.mid-recent[i].mid)*Math.sign(move))
-              const changed=moves.filter(x=>x!==0)
-              const agreement=changed.length?changed.filter(x=>x>0).length/changed.length:0
-              const threshold=.00045*Math.sqrt(w)
-              if(Math.abs(move)<threshold||agreement<.60||changed.length<2)continue
-              const sample=trades.slice(-300).filter(x=>x.dir===dir&&x.window===w).slice(-40)
-              const mean=sample.reduce((n,x)=>n+x.net,0)/(sample.length+20)
-              const cost=2*cfg.fee+2*cfg.slip+cfg.reserve+spread
-              const score=Math.abs(move)/Math.sqrt(w)-cost*.15+Math.max(-.002,Math.min(.002,mean/cfg.size))
-              candidates.push({dir,window:w,move,agreement,score,cost})
+              const r=(q.mid-ref.mid)/ref.mid,dir=r>0?'LONG':'SHORT',sign=Math.sign(r)
+              const recent=h.filter(x=>x.t>=ref.t)
+              const changes=recent.slice(1).map((x,i)=>sign*(x.mid-recent[i].mid)).filter(x=>x!==0)
+              if(changes.length<2||changes.filter(x=>x>0).length/changes.length<.65)continue
+              const short=h.findLast(x=>x.t<=q.t-1)
+              if(short&&sign*(q.mid-short.mid)<=0)continue
+              const projected=Math.abs(r)*Math.min(3,10/w)
+              const past=rows.filter(x=>x.dir===dir&&x.window===w).slice(-40)
+              const learning=past.reduce((s,x)=>s+x.net/x.size,0)/(past.length+20)
+              const score=projected-cost*1.25+learning
+              if(Math.abs(r)>=.0004&&projected>cost*1.25&&score>0)options.push({dir,window:w,score})
             }
-            candidates.sort((a,b)=>b.score-a.score)
-            if(!candidates.length)return null
-            const best=candidates[0]
-            const r=history.findLast(x=>x.t<=q.t-1)
-            if(r&&(q.mid-r.mid)/r.mid*(best.dir==='LONG'?1:-1)<-cfg.reverse)return null
-            return best
+            return options.sort((a,b)=>b.score-a.score)[0]??null
           }
-          function enter(a,t,sym,mid,bid,ask,signal){
-            if(![mid,bid,ask].every(valid)||bid>mid||ask<mid||!allowed(a,t))return false
-            const dir=signal.dir,sign=dir==='LONG'?1:-1
-            const quote=sign===1?ask:bid,fill=quote*(1+sign*cfg.slip),q=cfg.size/fill
-            a.pos={t,sym,mid,bid,ask,quote,fill,q,dir,window:signal.window,move:signal.move,peak:0,bestMid:mid}
-            return true
-          }
-          function valuation(p,mid,bid,ask){
-            if(![mid,bid,ask].every(valid)||bid>mid||ask<mid)throw Error('Ungültiger Ausstiegskurs')
-            const sign=p.dir==='LONG'?1:-1,quote=sign===1?bid:ask
-            const initial=p.quote??p.bid,cover=quote*(1-sign*cfg.slip),out=p.q*cover
-            const gross=sign*(mid-p.mid)*p.q,fee=(cfg.size+out)*cfg.fee,reserve=cfg.size*cfg.reserve
-            const spread=(Math.abs(initial-p.mid)+Math.abs(quote-mid))*p.q,slip=(initial+quote)*p.q*cfg.slip
-            const net=sign*(out-cfg.size)-fee-reserve
-            return {gross,fee,reserve,spread,slip,net,out,cover}
-          }
-          function exit(a,t,mid,bid,ask,why){
-            const p=a.pos
-            if(!p||t<p.t)return null
-            const [day,week]=keys(t)
-            const rec={...p,...valuation(p,mid,bid,ask),dir:p.dir||'SHORT',day,week,end:t,last:mid,exitBid:bid,exitAsk:ask,size:cfg.size,why}
-            a.trades.push(rec);a.pos=null
-            return rec
-          }
-          function trigger(p,t,mid,bid,ask){
-            const n=valuation(p,mid,bid,ask).net,sign=p.dir==='LONG'?1:-1
-            p.peak=Math.max(p.peak??0,n)
-            p.bestMid=sign===1?Math.max(p.bestMid??p.mid,mid):Math.min(p.bestMid??p.mid,mid)
-            if(n<=-cfg.hard)return 'Verluststopp'
-            if(p.peak>=cfg.trailStart&&n<=p.peak-cfg.trailGap)return 'Gewinnschutz'
-            if(sign*(p.bestMid-mid)/p.bestMid>=cfg.reverse)return 'Trendwende'
-            if(t-p.t>=cfg.hold)return 'Zeitlimit'
-            return ''
-          }
-          function csv(a){
-            const header=['Beginn UTC','Ende UTC','Markt','Richtung','Einstieg','Ausstieg','Dauer s','Einsatz EUR','Brutto EUR','Gebuehren EUR','Slippage EUR','Spread EUR','Reserve EUR','Netto EUR','Grund']
-            const rows=a.trades.map(x=>[new Date(x.t*1000).toISOString(),new Date(x.end*1000).toISOString(),x.sym,x.dir||'SHORT',x.fill,x.cover,Math.round(x.end-x.t),x.size,x.gross,x.fee,x.slip,x.spread,x.reserve,x.net,x.why])
-            return '\uFEFF'+[header,...rows].map(r=>r.map(x=>typeof x==='number'?x.toFixed(8).replace('.',','):'"'+String(x).replaceAll('"','""')+'"').join(';')).join('\r\n')
-          }
-          function periodStats(a,t,since=null){
-            const day=keys(t)[0]
-            const include=u=>u<=t&&(since==null ? keys(u)[0]===day : u>=since)
-            let start=cfg.capital,entry=0,out=0
-            const trades=[]
-            for(const x of a.trades){
-              if(x.end>t)continue
-              if(include(x.t))entry+=x.size
-              if(include(x.end)){out+=x.out;trades.push(x)}
-              else start+=x.net
+          if(process.env.JARVIS_SELFTEST==='1'){
+            const m=metrics([{size:200,net:100},{size:300,net:275}])
+            if(m.used!==500||m.net!==375||m.target!==375||m.ratio!==.75)throw Error('Zieltest')
+            for(const dir of ['LONG','SHORT']){
+              const sign=dir==='LONG'?1:-1,quote=sign===1?100.01:99.99,fill=quote*(1+sign*C.slip)
+              const p={dir,size:50,mid:100,quote,q:50/fill}
+              if(pnl(p,{mid:100,bid:99.99,ask:100.01}).net>=0)throw Error('Kostentest')
+              const mid=100+sign*2
+              if(pnl(p,{mid,bid:mid-.01,ask:mid+.01}).net<=0)throw Error('Gewinntest')
             }
-            if(a.pos&&include(a.pos.t))entry+=cfg.size
-            const m=stats({trades},t)
-            const turnover=entry+out
-            return {...m,entry,out,start,equity:start+m.net,turnover,ratio:start>0?turnover/start:0,target:cfg.winGoal,trades}
+            console.log('Rechen- und Kostentests OK');process.exit(0)
           }
-          const uri='wss://uws.kraken.com/v2/public'
-          const clock=()=>Date.now()/1000
-          function unpack(msg,now){
-            if(msg.channel!=='ticker'||!Array.isArray(msg.data))return []
-            const result=[]
-            for(const d of msg.data){
-              const t=d.timestamp?Date.parse(d.timestamp)/1000:now
-              const [bid,ask,bq,aq]=[d.bid,d.ask,d.bid_qty,d.ask_qty].map(Number)
-              if(!symbols.includes(d.symbol)||![bid,ask,bq,aq,t].every(valid)||bid>ask||t>now+2||now-t>5)continue
-              result.push({sym:d.symbol,t,now,bid,ask,bq,aq,mid:(ask+bid)/2})
-            }
-            return result
+          const file='paper/account.json',book=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{version:4,trades:[],pos:null}
+          if(book.version!==4||!Array.isArray(book.trades)||book.trades.some(x=>!good(x.size)||!good(x.t)||!good(x.end)||!Number.isFinite(x.net)))throw Error('Konto ungueltig')
+          if(book.pos){
+            book.pos.size??=100
+            book.pos.dir??='SHORT'
+            if(!good(book.pos.size)||!good(book.pos.q)||!good(book.pos.mid)||!good(book.pos.t)||!symbols.includes(book.pos.sym)||!['LONG','SHORT'].includes(book.pos.dir))throw Error('Offene Position ungueltig')
           }
-          class Scan{
-            constructor(book,{save=()=>{},log=()=>{},until=Infinity}={}){
-              this.book=book;this.save=save;this.log=log;this.until=until
-              this.stream=new Map();this.last=0;this.count=0;this.setups=0;this.rejected=0;this.stops=0
-              if(book.version!==4)throw Error('Unerwartetes Datenformat.')
-              if(book.pos)this.requestStop('Unterbrechung')
-            }
-            requestStop(why){
-              this.halt=why
-              for(const a of [this.book])if(a.pos)a.pos.reason=why
-              this.save()
-            }
-            positions(){return [this.book].filter(a=>a.pos)}
-            watchdog(now){
-              if(now>=this.until&&!this.halt)this.requestStop('Testende')
-              for(const a of this.positions()){
-                const q=this.stream.get(a.pos.sym)?.q
-                if(!q||now-q.t>6){
-                  if(!this.halt)this.requestStop('Datenlücke')
-                  return
-                }
-                if(a.pos.liquidityBlockedAt!=null&&now-a.pos.liquidityBlockedAt>=12&&!this.halt)this.requestStop('Anhaltend zu wenig Liquidität')
-                if(now-a.pos.t>=cfg.hold&&!a.pos.reason){a.pos.reason='Zeitlimit';this.save()}
-              }
-            }
-            onQuote(q){
-              const {now,t,sym,mid,bid,ask}=q
-              const st=this.stream.get(sym)||{history:[]}
-              if(st.q&&t<st.q.t)return
-              if(st.q&&t-st.q.t>6){
-                if(this.positions().some(a=>a.pos.sym===sym))this.requestStop('Datenlücke')
-                st.history=[]
-              }
-              st.q=q;this.stream.set(sym,st);this.last=now;this.count++
-              const held=this.positions().length>0
-              for(const a of this.positions()){
-                const p=a.pos
-                if(p.sym!==sym||now<p.t)continue
-                const why=p.reason||trigger(p,now,mid,bid,ask)
-                if(!why)continue
-                if((p.dir==='LONG'?q.bq*bid:q.aq*ask)<150){
-                  p.reason=why
-                  p.liquidityBlockedAt ??= now
-                  this.save()
-                  if(now-p.liquidityBlockedAt>=12&&!this.halt)this.requestStop('Anhaltend zu wenig Liquidität')
-                  continue
-                }
-                const rec=exit(a,now,mid,bid,ask,why)
-                this.save()
-                this.log(sym+' geschlossen · '+rec.net.toFixed(4)+' € · '+why)
-              }
-              const h=st.history,last=h.at(-1)
-              if(last&&Math.floor(last.t*4)===Math.floor(t*4))h[h.length-1]=q
-              else h.push(q)
-              while(h.length&&h[0].t<t-33)h.shift()
-              if(this.halt||held||now+cfg.hold>=this.until)return
-              const signal=setup(h,this.book.trades)
-              if(!signal)return
-              this.setups++
-              if((ask-bid)/mid>cfg.maxSpread||q.bq*bid<150||q.aq*ask<150){this.rejected++;return}
-              const opened=enter(this.book,now,sym,mid,bid,ask,signal)
-              if(opened){
-                this.save()
-                this.log(sym+' · '+signal.dir+' simuliert · '+signal.window+' s Signal · 100 €')
-              }else this.stops++
-            }
-            ready(now){return [...this.stream.values()].filter(s=>now-s.q.t<=5).length}
+          const save=()=>{fs.writeFileSync(file+'.new',JSON.stringify(book));fs.renameSync(file+'.new',file)}
+          const minutes=Number(process.env.MINUTES||10)
+          if(!Number.isInteger(minutes)||minutes<1||minutes>60)throw Error('Testdauer 1-60')
+          const began=clock(),until=began+minutes*60,streams=new Map()
+          let socket,pulse,halt=book.pos?'Alte Position schliessen':'',haltAt=halt?began:0,last=0,count=0,done=false
+          const euro=x=>x.toFixed(2)+' EUR'
+          function report(){
+            const day=keys(clock())[0],m=metrics(book.trades.filter(x=>keys(x.t)[0]===day))
+            const lines=['JARVIS V5 - PAPER ONLY','Tag: '+day,'Trades: '+m.n,'Profitable Trades: '+m.wins,'Einstiegseinsaetze abgeschlossener Trades: '+euro(m.used),'Nettogewinn heute: '+euro(m.net),'Gewinnziel heute: '+euro(m.target),'Rendite auf Einstiegseinsaetze: '+(m.ratio===null?'Keine Trades':(100*m.ratio).toFixed(4)+' %'),'Zielrendite: 75 %','Kursmeldungen: '+count,'Offene Position: '+(book.pos?book.pos.sym+' '+euro(book.pos.size)+' (noch nicht abgerechnet)':'keine'),'Status: '+(halt||'Aktiv')]
+            return lines.join('\n')
           }
-          function connect(scan,notify,done){
-            let socket,stopped=false,pulse,lastPing=0,opened=clock(),stopAt=Infinity,failures=0
-            function finish(msg){
-              if(stopped)return
-              stopped=true;clearInterval(pulse)
-              if(scan.positions().length){
-                try{scan.requestStop('Unterbrechung')}catch{}
-                msg+=' · Position offen, Ausstieg erst bei frischem Kurs'
-              }
-              if(socket)socket.close()
-              done(msg)
-            }
-            function stop(){
-              if(stopped)return
-              try{scan.requestStop('Not-Aus')}catch{finish('Speicherfehler');return}
-              if(!scan.positions().length)return finish('Not-Aus · gestoppt')
-              stopAt=clock()+8
-              notify('Einstiege gesperrt. Warte auf Ausstiegskurs')
-            }
-            try{socket=new WebSocket(uri)}catch{finish('Kraken nicht erreichbar');return stop}
-            socket.onopen=()=>{
-              notify('Mit Kraken verbunden. Warte auf Kurse')
-              for(const sym of symbols)socket.send(JSON.stringify({method:'subscribe',params:{channel:'ticker',asset_class:'derivatives',symbol:[sym],snapshot:true}}))
-            }
-            socket.onmessage=event=>{
-              if(stopped)return
-              try{
-                const data=JSON.parse(event.data),now=clock()
-                if(data.success===false&&++failures>=symbols.length)return finish('Kraken hat alle Märkte abgelehnt')
-                scan.watchdog(now)
-                for(const q of unpack(data,now))scan.onQuote(q)
-                if(scan.halt&&!scan.positions().length)finish(scan.halt+' · gestoppt')
-              }catch(e){finish('Fehler bei der Verarbeitung · '+e.message)}
-            }
-            socket.onerror=()=>finish('Keine Verbindung zu Kraken')
-            socket.onclose=()=>finish('Verbindung zu Kraken getrennt')
-            pulse=setInterval(()=>{
-              if(stopped)return
-              try{
-                const now=clock()
-                scan.watchdog(now)
-                if(scan.halt&&!scan.positions().length)return finish(scan.halt+' · gestoppt')
-                if(scan.halt&&stopAt===Infinity)stopAt=now+12
-                if(now>stopAt)return finish('Kein frischer Ausstiegskurs')
-                if(now-(scan.last||opened)>20)return finish('Keine aktuellen Kurse empfangen')
-                if(socket.readyState===1&&now-lastPing>=22){
-                  socket.send(JSON.stringify({method:'ping'}));lastPing=now
-                }
-                if(scan.count&&!scan.halt)notify('Kraken · '+scan.ready(now)+' von 16 Märkten aktuell')
-              }catch(e){finish('Sicherheitsstopp · '+e.message)}
-            },1000)
-            return stop
+          function finish(reason){
+            if(done)return
+            done=true;halt=reason;clearInterval(pulse)
+            if(socket)socket.close()
+            save();const summary=report()
+            fs.writeFileSync('paper/summary.md',summary+'\n')
+            fs.writeFileSync('paper/trades.csv','end;sym;dir;size;net;why\n'+book.trades.map(x=>[x.end,x.sym,x.dir||'SHORT',x.size,x.net,x.why].join(';')).join('\n'))
+            if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,summary+'\n')
+            console.log(summary)
+            if(book.pos||!count||reason!=='Testende')process.exitCode=1
           }
-          import fs from 'node:fs'
-          const path='paper/account.json'
-          const book=fs.existsSync(path)?JSON.parse(fs.readFileSync(path,'utf8')):blank()
-          if(book.version!==4||!Array.isArray(book.trades)||book.trades.some(r=>![r.t,r.end,r.net,r.out,r.size].every(Number.isFinite)))throw Error('Paper-Konto ungültig. Kein Start.')
-          const save=()=>{
-            fs.writeFileSync(path+'.new', JSON.stringify(book))
-            fs.renameSync(path+'.new',path)
+          function stop(reason){if(!halt){halt=reason;haltAt=clock()}}
+          function quote(q){
+            const now=clock(),st=streams.get(q.sym)||{h:[]},prev=st.h.at(-1)
+            if(prev&&q.t<prev.t)return
+            if(prev&&q.t-prev.t>6)st.h=[]
+            st.h.push(q);while(st.h.length&&st.h[0].t<q.t-33)st.h.shift()
+            streams.set(q.sym,st);last=now;count++
+            const p=book.pos
+            if(p){
+              if(p.sym!==q.sym)return
+              const v=pnl(p,q),sign=p.dir==='LONG'?1:-1
+              p.peak=Math.max(p.peak??0,v.net)
+              p.bestMid=sign===1?Math.max(p.bestMid??p.mid,q.mid):Math.min(p.bestMid??p.mid,q.mid)
+              const why=halt||p.reason||(v.net<=-Math.min(C.hard,p.size*.02)?'Verluststopp':p.peak>=p.size*.0008&&v.net<=p.peak-p.size*.0005?'Gewinnschutz':sign*(p.bestMid-q.mid)/p.bestMid>=.0005?'Trendwende':now-p.t>=C.hold?'Zeitlimit':'')
+              if(!why)return
+              const depth=sign===1?q.bq:q.aq
+              if(depth<p.q){p.reason=why;p.blockedAt??=now;save();if(now-p.blockedAt>=12)stop('Liquiditaetsstopp');return}
+              const [day,week]=keys(now)
+              book.trades.push({...p,...v,end:now,day,week,why});book.pos=null;save()
+              console.log(q.sym+' '+p.dir+' '+euro(v.net)+' '+why)
+              if(halt)finish(halt)
+              return
+            }
+            if(halt||now+C.hold>=until||risk(book,now)<=C.hard)return
+            const s=signal(st.h,book.trades);if(!s)return
+            const equity=C.capital+metrics(book.trades).net,sign=s.dir==='LONG'?1:-1
+            const quote=sign===1?q.ask:q.bid,fill=quote*(1+sign*C.slip)
+            const size=Math.floor(Math.min(C.max,equity*.1,risk(book,now)/.02,Math.min(q.bq,q.aq)*fill*.5))
+            if(size<C.min||size>equity)return
+            book.pos={t:now,sym:q.sym,mid:q.mid,bid:q.bid,ask:q.ask,quote,fill,q:size/fill,size,dir:s.dir,window:s.window,peak:0,bestMid:q.mid}
+            save();console.log(q.sym+' '+s.dir+' Einstieg '+euro(size))
           }
-          const eur=n=>n.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' €'
-          const log=msg=>console.log(new Date().toLocaleTimeString('de-DE',{timeZone:'Europe/Berlin'}),msg)
-          const minutes=Number(process.env.TEST_MINUTES||10)
-          if(!Number.isInteger(minutes)||minutes<1||minutes>60)throw Error('Testdauer muss 1 bis 60 Minuten betragen.')
-          const began=clock(), scan=new Scan(book,{until:began+minutes*60,log,save})
           save()
-          function results(status){
-            const now=clock(), d=periodStats(book,now),session=periodStats(book,now,began)
-            const rows=[
-              '## JARVIS V4 · Sekunden-Scalping',
-              '',
-              'Das Konto ist rein virtuell. Tag und Kalenderwoche richten sich nach Europe/Berlin.',
-              '',
-              '| Kennzahl | Dieser Lauf | Heute |',
-              '|---|---:|---:|',
-              ...[['Abschlüsse','n'],['Einstiege','entry'],['Ausstiege','out'],['Umsatz','turnover'],['Brutto','gross'],['Gebühren','fee'],['Slippage','slip'],['Spread','spread'],['Reserve','reserve'],['Netto','net']].map(([label,key])=>{
-                const f=key==='n'?String:eur
-                return '| '+label+' | '+f(session[key])+' | '+f(d[key])+' |'
-              }),
-              '',
-              '- Umsatz am '+keys(now)[0]+' · '+eur(d.turnover),
-              '- Gewinnquote heute · '+(d.rate===null?'Keine Abschlüsse':(100*d.rate).toFixed(2)+' %')+' · '+d.wins+' von '+d.n+' profitabel · Tagesziel 75 % (keine Handelssperre)',
-              '- Gewinnquote dieser Lauf · '+(session.rate===null?'Keine Abschlüsse':(100*session.rate).toFixed(2)+' %'),
-              '- Netto am selben Tag · '+eur(d.net)+' von '+eur(cfg.profitGoal),
-              '- Verbuchtes Kapital · '+eur(d.equity),
-              '- Kursmeldungen · '+scan.count+' · Signale · '+scan.setups+' · wegen Spread oder Volumen verworfen · '+scan.rejected,
-              '- Offene Position · '+(book.pos?book.pos.sym+' (Ergebnis unvollständig)':'keine'),
-              '- Dauer · '+Math.round(now-began)+' s · '+status,
-              '',
-              'Modell für Longs und Shorts mit 100 € pro Einstieg. Maximal 30 Sekunden geplante Haltedauer, bei Datenlücken oder fehlender Liquidität länger. Keine Garantie für Verlustgrenzen bei Kurslücken. Je Seite 0,05 % simulierte Gebühren und 0,10 % Slippage. Pro Position 0,02 % Reserve. Reale Geld- und Briefkurse aus öffentlichen USD-Derivatemärkten, normierte Euro-Rendite ohne Wechselkurseffekt.',
-              ''
-            ]
-            fs.writeFileSync('paper/summary.md',rows.join('\n'))
-            fs.writeFileSync('paper/trades.csv',csv(book))
-            if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,rows.join('\n'))
-            log(rows.join('\n'))
+          socket=new WebSocket('wss://uws.kraken.com/v2/public')
+          socket.onopen=()=>{for(const sym of symbols)socket.send(JSON.stringify({method:'subscribe',params:{channel:'ticker',asset_class:'derivatives',symbol:[sym],snapshot:true}}))}
+          socket.onmessage=e=>{
+            if(done)return
+            try{
+              const data=JSON.parse(e.data),now=clock()
+              if(data.channel!=='ticker'||!Array.isArray(data.data))return
+              for(const d of data.data){
+                const t=d.timestamp?Date.parse(d.timestamp)/1000:now
+                const [bid,ask,bq,aq]=[d.bid,d.ask,d.bid_qty,d.ask_qty].map(Number)
+                if(symbols.includes(d.symbol)&&[bid,ask,bq,aq,t].every(good)&&bid<=ask&&now-t<=5&&t<=now+2)quote({sym:d.symbol,t,bid,ask,bq,aq,mid:(bid+ask)/2})
+                if(done)break
+              }
+            }catch(err){finish('Datenfehler: '+err.message)}
           }
-          const report=setInterval(()=>{
-            const m=periodStats(book,clock())
-            log('Märkte '+scan.ready(clock())+' · Kurse '+scan.count+' · Heute '+m.n+' Abschlüsse · Umsatz '+eur(m.turnover)+' · Netto '+eur(m.net)+' · Gewinnquote '+(m.rate===null?'—':(100*m.rate).toFixed(1)+' %'))
-          },30000)
-          const stop=connect(scan,()=>{},status=>{
-            clearInterval(report);save();results(status)
-            if(book.pos||!scan.count||(!status.includes('Testende')&&!status.includes('Not-Aus')))process.exitCode=1
-          })
-          process.once('SIGINT',stop)
-          process.once('SIGTERM',stop)
+          socket.onerror=()=>finish('Verbindungsfehler')
+          socket.onclose=()=>finish('Verbindung getrennt')
+          let ping=0,printed=0
+          pulse=setInterval(()=>{
+            const now=clock()
+            if(now>=until)stop('Testende')
+            if(book.pos&&now-(streams.get(book.pos.sym)?.h.at(-1)?.t??began)>6)stop('Datenluecke')
+            if(halt&&(!book.pos||now-haltAt>15))return finish(halt)
+            if(now-(last||began)>20)return finish('Keine aktuellen Kurse')
+            if(socket.readyState===1&&now-ping>20){socket.send(JSON.stringify({method:'ping'}));ping=now}
+            if(now-printed>30){console.log(report());printed=now}
+          },1000)
+          process.once('SIGINT',()=>stop('Not-Aus'))
+          process.once('SIGTERM',()=>stop('Not-Aus'))
           JS
-      - name: Konto und CSV sichern
+      - name: Konto und Ergebnisse sichern
         if: always() && hashFiles('paper/account.json') != ''
         uses: actions/upload-artifact@v7
         with:
