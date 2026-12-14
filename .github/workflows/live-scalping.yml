@@ -993,4 +993,67 @@ jobs:
 
           log("PAPER TRAINING BEENDET")
 
+          
+          log("JARVIS MUSTERDIAGNOSE")
+
+          for direction in ["LONG","SHORT"]:
+              values = [
+                  x["outcomes"][direction]
+                  for x in learning
+              ]
+
+              if values:
+                  wins = sum(v > 0 for v in values)
+
+                  log(
+                      direction,
+                      "MUSTER:",len(values),
+                      "PROFITABLE MUSTER:",wins,
+                      "QUOTE:",round(
+                          100*wins/len(values),2
+                      ),
+                      "BESTER NETTOGEWINN:",
+                      round(max(values),4),
+                      "DURCHSCHNITT:",
+                      round(sum(values)/len(values),4)
+                  )
+
+          offset = time.time()-time.monotonic()
+
+          memory = {
+              "version": "SCALPING_V1",
+              "fee": FEE,
+              "slippage": SLIP,
+              "order": ORDER,
+              "horizon": LEARNING_HORIZON,
+              "patterns": [
+                  {
+                      "pair": x["pair"],
+                      "timestamp": x["time"]+offset,
+                      "features": x["vector"].tolist(),
+                      "outcomes": x["outcomes"]
+                  }
+                  for x in learning
+              ],
+              "completed_trades": completed
+          }
+
+          with open(
+              "jarvis-live-memory.json","w"
+          ) as file:
+              json.dump(memory,file)
+
+          log(
+              "GESPEICHERTE MUSTER:",
+              len(learning)
+          )
+
           PY
+
+      - name: JARVIS Echtzeitgedaechtnis speichern
+        uses: actions/upload-artifact@v7
+        with:
+          name: jarvis-live-memory
+          path: jarvis-live-memory.json
+          retention-days: 7
+
