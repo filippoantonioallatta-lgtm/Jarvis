@@ -20,15 +20,13 @@ jobs:
       - name: Offizielle FreqAI KI laden
         run: |
           docker pull freqtradeorg/freqtrade:stable_freqai
-          docker image inspect freqtradeorg/freqtrade:stable_freqai \
-            --format '{{json .RepoDigests}}'
 
       - name: JARVIS Testumgebung erstellen
         run: |
-          mkdir -p user_data
+          mkdir -p user_data configs
           chmod 777 user_data
 
-          cat > user_data/config.json <<'JSON'
+          cat > configs/config.json <<'JSON'
           {
             "dry_run": true,
             "dry_run_wallet": 1000,
@@ -107,13 +105,45 @@ jobs:
           }
           JSON
 
+          python3 - <<'PY'
+          import json
+
+          models = [
+              "LightGBMRegressor",
+              "XGBoostRegressor",
+              "CatboostRegressor"
+          ]
+
+          for model in models:
+              with open("configs/config.json") as f:
+                  config = json.load(f)
+
+              config["freqai"]["identifier"] = (
+                  "jarvis-" + model
+              )
+
+              filename = (
+                  "configs/test-config-" 
+                  + model + ".json"
+              )
+
+              with open(filename, "w") as f:
+                  json.dump(config, f, indent=2)
+
+              print("Konfiguration erstellt:", model)
+          PY
+
+          chmod 755 configs
+          chmod 644 configs/*.json
+
       - name: Historische Marktdaten herunterladen
         run: |
           docker run --rm \
             -v "$PWD/user_data:/freqtrade/user_data" \
+            -v "$PWD/configs:/freqtrade/jarvis-configs:ro" \
             freqtradeorg/freqtrade:stable_freqai \
             download-data \
-            --config user_data/config.json \
+            --config /freqtrade/jarvis-configs/config.json \
             --days 16 \
             --timeframes 1m
 
@@ -122,38 +152,41 @@ jobs:
           START=$(date -u -d '5 days ago' +%Y%m%d)
           END=$(date -u +%Y%m%d)
 
+          FAILED=0
+
           for MODEL in LightGBMRegressor XGBoostRegressor CatboostRegressor
           do
             echo "================================"
             echo "JARVIS TEST: $MODEL"
             echo "================================"
 
-            python3 - "$MODEL" <<'PY'
-          import json
-          import sys
-
-          with open("user_data/config.json") as f:
-              config = json.load(f)
-
-          config["freqai"]["identifier"] = (
-              "jarvis-" + sys.argv[1]
-          )
-
-          with open("user_data/test-config.json", "w") as f:
-              json.dump(config, f, indent=2)
-          PY
-
-            docker run --rm \
+            if docker run --rm \
               -v "$PWD/user_data:/freqtrade/user_data" \
+              -v "$PWD/configs:/freqtrade/jarvis-configs:ro" \
               freqtradeorg/freqtrade:stable_freqai \
               backtesting \
-              --config user_data/test-config.json \
+              --config "/freqtrade/jarvis-configs/test-config-$MODEL.json" \
               --strategy FreqaiExampleStrategy \
               --strategy-path freqtrade/templates \
               --freqaimodel "$MODEL" \
               --timerange "$START-$END" \
               --fee 0.005 \
-              --cache none \
-              || echo "TEST FEHLGESCHLAGEN: $MODEL"
+              --cache none
+            then
+              echo "TEST ERFOLGREICH: $MODEL"
+            else
+              echo "TEST FEHLGESCHLAGEN: $MODEL"
+              FAILED=$((FAILED+1))
+            fi
 
           done
+
+          echo "================================"
+          echo "JARVIS MODELLVERGLEICH BEENDET"
+          echo "Fehlgeschlagene Modelle: $FAILED"
+          echo "PAPER TRAINING ONLY"
+          echo "================================"
+
+          if [ "$FAILED" -gt 0 ]; then
+            exit 1
+          fi
