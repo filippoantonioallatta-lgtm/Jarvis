@@ -1,10 +1,164 @@
 {
-  "updated": "2026-12-15T12:11:19.035085+00:00",
+  "updated": "2026-12-15T14:04:44.098194+00:00",
   "articles": [
     {
-      "title": "NATO-Länder kaufen Patriot-Raketen für 2,42 Milliarden Euro",
+      "title": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
+      "uri": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
+      "text": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
+      "date": "Tue, 15 Dec 2026 15:01:08 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Green KI in der Praxis: Durch Ressourcenmessung zu nachhaltiger Modellauswahl",
+      "uri": "https://www.heise.de/hintergrund/Green-KI-in-der-Praxis-Durch-Ressourcenmessung-zu-nachhaltiger-Modellauswahl-11552909.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Wie lassen sich Nachhaltigkeit und generative KI vereinen? Eine neue Case Study zeigt, wie Modellgröße und -typ den Energieverbrauch im Betrieb beeinflussen.",
+      "date": "2026-12-15T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Hoffnung im deutschen Skiteam - Nickco Palamaras: Auf Umwegen zu Weltcup-Punkten",
+      "uri": "https://www.sportschau.de/wintersport/ski-alpin/nickco-palamaras-auf-umwegen-zu-weltcup-punkten,ski-alpin-potraet-nickco-palamaras-100.html",
+      "text": "Nach einem Verbandswechsel und einem Kreuzbandriss feiert Nickco Palamaras seine ersten Erfolge im Ski-Weltcup. DSV-Sportvorstand Wolfgang Maier bremst jedoch die Erwartungen.",
+      "date": "Tue, 15 Dec 2026 14:54:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "76 Vorschläge zum Umbau des Gesundheitssystems - was Experten raten",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/expertenkommission-vorschlaege-reform-gesundheit-finanzierung-100.html",
+      "text": "Mehr Prävention, Hausarztvorrang, Extra-Gebühren, Aus für Bonusprogramme und nächtlichen Alkoholverkauf - eine von der Bundesregierung eingesetzte Kommission hat 76 Vorschläge für den Umbau des Gesundheitssystems vorgelegt.",
+      "date": "Tue, 15 Dec 2026 14:41:01 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Digital Health: Digitalministerium will „Gesundheits-KI Made in Germany“",
+      "uri": "https://www.heise.de/news/Digital-Health-Digitalministerium-will-Gesundheits-KI-Made-in-Germany-11561437.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Robert Heinrich vom Digitalministerium sieht große Chancen für Gesundheits-KI. Er fordert besser nutzbare Daten und mehr Rechenleistung.",
+      "date": "2026-12-15T14:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Radlader fährt auf zwei Reifen: Wie KI einem Baufahrzeug Tricks beibringt",
+      "uri": "https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich.",
+      "date": "2026-12-15T14:29:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Vor Heim-WM: Bundestrainer Gislason macht sich \"keine Sorgen\" um Golla",
+      "uri": "https://www.sportschau.de/regional/hr/hr-wechseltheater-gislason-macht-sich-gar-keine-sorgen-um-golla-100.html",
+      "text": "Das Wechseltheater um Johannes Golla wird sich vor der Weltmeisterschaft im eigenen Land nicht auflösen lassen. Der Rüdesheimer von der MT Melsungen wird dennoch eine gute WM spielen, ist sich Bundestrainer Alfred Gislason sicher.",
+      "date": "Tue, 15 Dec 2026 14:25:15 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "THG-Quote steigt auf 17,5 Prozent: ADAC erwartet keinen THG-Aufschlag",
+      "uri": "https://www.heise.de/news/ADAC-sieht-keine-Anzeichen-fuer-THG-Aufschlaege-an-der-Zapfsaeule-11561389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die THG-Quote steigt 2027 kräftig, Branchenvertreter warnen vor teurerem Sprit. Der ADAC hält das für unbegründet, ohne konkrete Marktdaten zu nennen.",
+      "date": "2026-12-15T14:24:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Thunderbird für Android: So sieht der neue Kalender aus",
+      "uri": "https://www.heise.de/news/Thunderbird-fuer-Android-So-sieht-der-neue-Kalender-aus-11561628.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Entwurf für Thunderbirds Android-Kalender ist fast fertig. Im Hochformat soll er wahlweise einen Tag, drei Tage oder eine Terminliste zeigen.",
+      "date": "2026-12-15T14:23:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Mercedes-AMG GLC 53 4MATIC elektrisch vorgestellt: Das Wettrüsten geht weiter",
+      "uri": "https://www.heise.de/news/Mercedes-AMG-GLC-53-4MATIC-elektrisch-vorgestellt-Das-Wettruesten-geht-weiter-11561177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mercedes stattet den derzeit sehr erfolgreichen elektrischen GLC nun mit bis zu 500 kW Antriebsleistung aus. Damit ist er kaum langsamer als die Limousinen.",
+      "date": "2026-12-15T14:21:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Finanzstabilitätsrat: Der Kreditmarkt wird immer komplizierter",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-fsb-schattenbanken-100.html",
+      "text": "Der neue Bericht des Finanzstabilitätsrats lässt aufhorchen. Immer mehr Kredite kommen von Nichtbanken. Das macht die Finanzwelt in Zeiten hoher Kapitalnachfrage noch komplexer. Von Detlev Landmesser.",
+      "date": "Tue, 15 Dec 2026 14:14:03 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Tunnelarbeiten zwischen Remscheid und Wuppertal: S7-Pendler müssen umsteigen - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDZqUmZVNWY2VVM5RTIxRHlUNGZZOXpXd2h2WGdrYjlzQ0czaUVuZS13bWtnOTBCdjAyS0RZaVU0bEw4blJQM3poSjFvVk9Pb01HdXA1TjlzUWx3RFk4QzR4R0VnNVZsRS10YV8zTXNYODF0eG00WEs5RmVtaHhnMUQ0aHk0UndYaUN2TXFoYl9uUWVFWnFOQVprQmp1N2ZCeGdBMS1rbEhlRE1WclNvMWVYUmZhVEFZUjh2Q0V1eDdWdw?oc=5",
+      "text": "Tunnelarbeiten zwischen Remscheid und Wuppertal: S7-Pendler müssen umsteigen  RP Online",
+      "date": "Tue, 15 Dec 2026 13:11:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "EU-Parlament stimmt für Lockerung des „Verbrenner-Aus“",
+      "uri": "https://www.heise.de/news/EU-Parlament-stimmt-fuer-Lockerung-des-Verbrenner-Aus-11561560.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Deutlich mehr als bislang vorgesehen, wenn es nach den Abgeordneten geht.",
+      "date": "2026-12-15T14:08:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "EU gibt grünes Licht für Teslas Fahrassistenten frei",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/eu-zulassung-tesla-fahrassistenzsystem-100.html",
+      "text": "Die EU ebnet den Weg für eine Genehmigung des Tesla-Assistenten für teilautonomes Fahren. Vertreter der 27 Mitgliedstaaten stimmten in Brüssel dafür. Doch es bleiben Fragen zur Sicherheit der Technologie.",
+      "date": "Tue, 15 Dec 2026 14:02:35 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Mit Keycloak zum sicheren Identity- und Access-Management",
+      "uri": "https://www.heise.de/news/iX-Workshop-Mit-Keycloak-zum-sicheren-Identity-und-Access-Management-11548501.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
+      "date": "2026-12-15T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Windows-Updates: Hotpatching-Maschinen erhalten ungeplantes Update",
+      "uri": "https://www.heise.de/news/Windows-Updates-Hotpatching-Maschinen-erhalten-ungeplantes-Update-11561474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Microsoft räumt Probleme mit den Patches aus dem Dezember auf Hotpatch-Maschinen aus. Cloud Rebuild bekommt zudem Datenbereinigung.",
+      "date": "2026-12-15T13:59:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "1.1.1.1 fällt in Belgien weg: Was Nutzer jetzt prüfen sollten",
+      "uri": "https://www.heise.de/news/DNS-Sperren-Fragmentierung-des-Netzes-per-Gerichtsurteil-11561470.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Cloudflare und OpenDNS verlassen Belgien: Ein Gericht verpflichtet DNS-Resolver zu Pirateriesperren, bei Verstoß drohen bis zu 100.000 Euro Strafe am Tag.",
+      "date": "2026-12-15T13:43:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Ab 20.30 Uhr live - Deutsche Handballerinnen treffen auf Kroatien",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000362/kroatien_deutschland/liveticker",
+      "text": "Das nächste Hauptrundenspiel für die DHB-Frauen steht an. Ein Sieg gegen Kroatien würde die deutschen Handballerinnen nah an den Gruppensieg bringen.",
+      "date": "Tue, 15 Dec 2026 13:39:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zahlen, bitte! Nahe Route 12 – Ursprung des weltberühmten XP-Hintergrundbilds",
+      "uri": "https://www.heise.de/hintergrund/Zahlen-bitte-Nahe-Route-12-Ursprung-des-weltberuehmten-XP-Hintergrundbilds-11561013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Charles O’Rear, Fotograf des berühmten XP-Hügels, ist gestorben. Wir erzählen daher noch einmal die Geschichte des meistgesehenen Windows-Hintergrundbilds.",
+      "date": "2026-12-15T13:37:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Zwischen Jubel und Kritik -  Victoria Carls einsamer Weg zurück an die Weltspitze",
+      "uri": "https://www.sportschau.de/wintersport/langlauf/victoria-carls-einsamer-weg-zurueck-an-die-weltspitze,portrait-victoria-carl-langlauf-100.html",
+      "text": "100 Kilometer allein auf Skirollern, Selbstzweifel und ein umstrittenes Comeback: Victoria Carl hat sich nach ihrer Dopingsperre zurück an die Weltspitze gekämpft.",
+      "date": "Tue, 15 Dec 2026 13:32:52 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Secure Brick: Mainboard-Tod durch Secure Boot",
+      "uri": "https://www.heise.de/hintergrund/Secure-Brick-Mainboard-Tod-durch-Secure-Boot-11421558.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Secure Boot prüft vor dem Bootloader auch die BIOS-Komponenten. Bei gelöschtem oder zurückgezogenem Zertifikat wird schlimmstenfalls das Mainboard unbrauchbar.",
+      "date": "2026-12-15T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "VMware-Support: Broadcom sperrt KB-Artikel hinter Login-Pflicht",
+      "uri": "https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Früher reichte meist eine Google-Suche. Jetzt verlangt Broadcom für VMware-Supportartikel ein Enterprise-Konto mit passender Produktberechtigung.",
+      "date": "2026-12-15T13:24:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
       "uri": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html",
-      "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer Patriot-Rraketen beauftragt - im Umfang von 2,42 Milliarden Euro. Produziert wird in Bayern.",
+      "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
       "date": "Tue, 15 Dec 2026 13:07:43 +0100",
       "category": "Allgemein"
     },
@@ -37,9 +191,9 @@
       "category": "Sport"
     },
     {
-      "title": "Dobrindt will Wohnungsenteignungen per Gesetz erschweren",
+      "title": "Dobrindt will Vergesellschaftungen per Gesetz erschweren",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-gesetz-gegen-enteignung-von-wohnungen-100.html",
-      "text": "Bundesinnenminister Dobrindt will per Gesetz verhindern, dass Länderregierungen privates Wohneigentum enteignen können. Dafür plant er, am Mittwoch das sogenannte Investitionsschutzgesetz ins Bundeskabinett einzubringen.",
+      "text": "Bundesinnenminister Dobrindt will per Gesetz verhindern, dass Länderregierungen privates Wohneigentum vergesellschaften können. Dafür plant er, am Mittwoch das sogenannte Investitionsschutzgesetz ins Bundeskabinett einzubringen.",
       "date": "Tue, 15 Dec 2026 12:05:17 +0100",
       "category": "Allgemein"
     },
@@ -74,7 +228,7 @@
     {
       "title": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
-      "text": "Knappe Kassen, Lehrpläne, Remigration, Gendersprache: Sachsen-Anhalts AfD-Ministerpräsident Siegmund hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Haushaltslage.",
+      "text": "Knappe Kassen, Lehrpläne, Migration, Gendersprache: Sachsen-Anhalts Ministerpräsident Siegmund von der AfD hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Haushaltslage.",
       "date": "Tue, 15 Dec 2026 11:45:00 +0100",
       "category": "Allgemein"
     },
@@ -170,14 +324,14 @@
       "category": "Technik"
     },
     {
-      "title": "Ungarn gegen Norwegen, am 15.12 ab 20 Uhr",
+      "title": "Ab 20 Uhr - Ungarn gegen Norwegen",
       "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-ungarn-norwegen-15-dezember-2026-livestream-100",
       "text": "In der Hauptrunde der Handball-EM der Frauen trifft Ungarn auf Schweden. Das Spiel im Livestream des ZDF.",
       "date": "Tue, 15 Dec 2026 10:27:40 +0100",
       "category": "Sport"
     },
     {
-      "title": "Frankreich gegen Schweden, am 15.12 ab 17.55 Uhr",
+      "title": "Ab 17.55 Uhr - Frankreich gegen Schweden",
       "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-frankreich-schweden-15-dezember-2026-livestream-100",
       "text": "In der Hauptrunde der Handball-EM der Frauen trifft Frankreich auf Schweden. Das Spiel im Livestream des ZDF.",
       "date": "Tue, 15 Dec 2026 10:27:05 +0100",
@@ -247,27 +401,6 @@
       "category": "Sport"
     },
     {
-      "title": "UEFI-Zwang: Microsoft wirft Legacy-BIOS-Unterstützung über Bord",
-      "uri": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.",
-      "date": "2026-12-15T09:33:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Neue ChatGPT-Funktion steuert Computer in Echtzeit",
-      "uri": "https://www.heise.de/news/Neue-ChatGPT-Funktion-steuert-Computer-in-Echtzeit-11560773.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mit Skydive beschleunigt OpenAI die Computersteuerung durch ChatGPT. Privatkunden in der EU müssen sich noch gedulden.",
-      "date": "2026-12-15T09:25:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Warum die Gitex in Dubai boomt, während sie in Berlin scheiterte",
-      "uri": "https://www.heise.de/news/Gitex-Eindruecke-Wie-eine-CeBIT-nur-in-der-Wueste-11560881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Gitex ist eine IT-Messe vor allem für den Mittleren Osten, bietet aber viel allgemein Interessantes. heise online war vor Ort und quetschte sich in die Metro.",
-      "date": "2026-12-15T09:20:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Trotz Woltemade-Tor: Juventus Turin verliert gegen AC Monza",
       "uri": "https://www.sportschau.de/fussball/serie-a/woltemade-trifft-erneut-juventus-verliert,spielbericht-juventus-turin-monza-100.html",
       "text": "Nationalspieler Nick Woltemade hat für Juventus Turin schon wieder getroffen. Der Führungstreffer reichte allerdings nicht zum Sieg gegen Monza.",
@@ -289,46 +422,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "FreeBSD 15.2: 10 GBit/s mit Realtek – ohne Zusatzpaket",
-      "uri": "https://www.heise.de/news/FreeBSD-15-2-ist-da-11560817.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "FreeBSD 15.2 bringt einen neuen Realtek-Treiber und verbessert SR-IOV. Wine und Proton können Threads nun direkt im Kernel synchronisieren.",
-      "date": "2026-12-15T08:25:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: iX-Workshop: Lokale KI effizient betreiben und Prozesse automatisieren",
-      "uri": "https://www.heise.de/news/iX-Workshop-Lokale-KI-effizient-betreiben-und-Prozesse-automatisieren-11548475.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Erfahren Sie, wie Sie lokale KI-Modelle effizient betreiben, in eigene Anwendungen integrieren und an interne Daten anbinden, um Workflows zu automatisieren.",
-      "date": "2026-12-15T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Microsoft verpennt Support-Ende und deinstalliert MS365-App-Updates",
-      "uri": "https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Aus Versehen hat Microsoft Updates für MS365-Apps auf nicht mehr unterstütztem Windows verteilt. Nun deinstalliert Microsoft sie.",
-      "date": "2026-12-15T07:50:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Truth Social und Fusionsenergie: Trump-Firma stimmt für Zusammenschluss",
-      "uri": "https://www.heise.de/news/Truth-Social-und-Fusionsenergie-Trump-Firma-stimmt-fuer-Zusammenschluss-11560767.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Donald Trumps Medienunternehmen soll noch in dieser Woche mit TAE Technologies fusionieren. Sechs Milliarden US-Dollar wird der Konzern nicht mehr wert sein.",
-      "date": "2026-12-15T07:45:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
       "uri": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
       "text": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels. Um sie langfristig zu erhalten, müssen einer Studie zufolge Milliarden neuer Bäume gepflanzt werden.",
       "date": "Tue, 15 Dec 2026 07:43:09 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "EU-Abgeordnete: Öffentliche Gelder sollen an „Made in Europe“ gekoppelt werden",
-      "uri": "https://www.heise.de/news/Made-in-Europe-soll-Industrie-vor-Konkurrenz-schuetzen-11560783.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mit dem Industrial Accelerator Act soll die europäische Industrie vor Konkurrenz aus China und den USA geschützt werden.",
-      "date": "2026-12-15T07:41:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "heise+ | Wallbox-Funktionstester selber bauen",
@@ -352,20 +450,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Microsoft-Lücke: Angreifer dringen bei Atomforschern und NASA ein",
-      "uri": "https://www.heise.de/news/Microsoft-Luecke-Angreifer-dringen-bei-Atomforschern-und-NASA-ein-11560763.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die NemesIIS-Lücke in ASP.NET-Anwendungen war für Massenangriffe wie geschaffen, meinen IT-Sicherheitsfirmen. Ziel waren auch dutzende US-Behörden.",
-      "date": "2026-12-15T06:57:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Weltcupsieg am Schicksalsort: Snowboarder Martin Nörl in Tränen",
-      "uri": "https://www.sportschau.de/regional/br/br-weltcupsieg-am-schicksalsort-snowboarder-martin-noerl-in-traenen-102.html",
-      "text": "Nach drei Jahren gewinnt Snowboarder Martin Nörl wieder ein Weltcuprennen. Und das ausgerechnet in Cervinia. Dem Ort, der für ihn in der Vergangenheit zum Schicksalsort wurde. Entsprechend emotional erschien der Niederbayer zum Interview.",
-      "date": "Tue, 15 Dec 2026 06:31:14 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Bus- und Bahnfahren wird in Remscheid und Solingen teurer - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0dmdlVfY0JuU01UZmc3MTFfSVNONXMxRGFjd3oyT3VwV29fUHhrcVVLY3ZGS3I0XzA3NEFoekt6Um5XQ3YtMEx4dXVMM25ncDc1UEtuT2VTWnRKNW5oX3lLMUFlMUFLZldtUThiRDFZMXNNczUyYjlWUVNfMFZIY0VxNFFYbEJxeEpYVVZRT2l4eDFfazdHaGdBNC0?oc=5",
       "text": "Bus- und Bahnfahren wird in Remscheid und Solingen teurer  Radio RSG",
@@ -373,32 +457,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Dienstag: Neues Design für Euro-Scheine steht fest, Niederlage für Apple",
-      "uri": "https://www.heise.de/news/Dienstag-Neues-Design-fuer-Euro-Scheine-steht-fest-Niederlage-fuer-Apple-11560719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "EZB wählt Design für Euro-Banknoten + Apple blitzt beim Supreme Court ab + Nvidia mit Mietmodell + Preisvergleichsportale unter Druck + Wero an der Ladenkasse",
-      "date": "2026-12-15T06:15:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Aus für GSM in Frankreich",
-      "uri": "https://www.heise.de/news/Aus-fuer-GSM-in-Frankreich-11560745.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die letzten französischen GSM-Netze gehen am Dienstag außer Betrieb. Vorgeschrieben wäre das nicht.",
-      "date": "2026-12-15T05:44:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
       "uri": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
       "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
       "date": "Tue, 15 Dec 2026 05:05:18 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "300 Server offline: Schlag gegen Ransomwarebande Akira",
-      "uri": "https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "3 Jahre Vorbereitung, koordinierte Zugriffe in 13 Ländern: Behörden beschlagnahmen Hunderte Server und Millionen in Kryptowährung der Ransomwarebande Akira.",
-      "date": "2026-12-15T05:05:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
@@ -429,17 +492,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Design für die nächste Serie von Euro-Banknoten steht fest",
-      "uri": "https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der EZB-Rat entscheidet sich für den Entwurf eines Regensburger Designerpaars. Die ersten neuen Banknoten sollen Anfang der 2030er Jahre in Umlauf kommen.",
-      "date": "2026-12-14T22:23:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Highlights Handball-EM: Norwegen gegen Spanien",
-      "uri": "https://www.sportschau.de/handball/frauen-em/norwegen-gegen-spanien-die-highlights,video-zusammenfassung-norwegen-spanien-100.html",
-      "text": "Bei der Handball-EM 2026 treffen Norwegen und Spanien aufeinander. Die Highlights der Partie im Video.",
-      "date": "Mon, 14 Dec 2026 21:19:52 +0100",
+      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
+      "date": "Mon, 14 Dec 2026 22:57:49 +0100",
       "category": "Sport"
     },
     {
@@ -548,18 +604,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Deutsche Biathleten: Zurück in die Spur, aber noch nicht an die Spitze:",
-      "uri": "https://www.sportschau.de/wintersport/biathlon/deutsche-biathleten-zurueck-in-die-spur-aber-noch-nicht-an-die-spitze,biathlon-fazit-erstes-trimester-100.html",
-      "text": "Vom historischen Tiefpunkt zum Aufwärtstrend: Nach einer Vorsaison ohne Einzelsieg und mit nur neun Podestplätzen geht es für Deutschlands Biathleten wieder deutlich nach oben. Ein erstes Fazit.",
-      "date": "Mon, 14 Dec 2026 17:57:38 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bsw-medienstaatsvertraege-104.html",
       "text": "Die AfD will die Medienstaatsverträge in Sachsen-Anhalt kündigen. Am Mittwoch soll über einen ersten Antrag abgestimmt werden. Nun hat sich auch das BSW festgelegt - die Abgeordneten wollen zustimmen.",
       "date": "Mon, 14 Dec 2026 17:36:55 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Remscheid: Apotheker wirbt für Hello-Kitty-Produkte und geht viral - Pharmazeutische Zeitung",
@@ -580,21 +629,21 @@
       "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
       "text": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von Mareike Aden.",
       "date": "Mon, 14 Dec 2026 17:10:17 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
-      "uri": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
-      "text": "Dreimal sollen die Waffen im russischen Krieg gegen die Ukraine ruhen: Nach Feuerpausen zum Jahreswechsel hat Präsident Putin nun auch eine über das westliche Weihnachten angekündigt - unter der Bedingung, dass die Ukraine mitmacht.",
-      "date": "Mon, 14 Dec 2026 16:53:01 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Gibt es Grenzen für die AfD-Kulturpolitik in Sachsen-Anhalt?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-kulturpolitik-100.html",
       "text": "Die AfD in Sachsen-Anhalt will Einfluss auf den Kulturbetrieb nehmen. So sollen staatliche Zuschüsse für \"antideutsche Kunst und Kultur\" gestrichen werden. Ist das rechtlich möglich? Und was wären die Konsequenzen? Von Max Bauer.",
       "date": "Mon, 14 Dec 2026 16:50:21 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
+    },
+    {
+      "title": "IIHF-Boss Reindl über Russland-Streit: \"Wir versuchen alles\"",
+      "uri": "https://www.sportschau.de/regional/br/br-iihf-boss-reindl-ueber-russland-streit-wir-versuchen-alles-102.html",
+      "text": "Darf Russland bei der Eishockey-WM 2027 in Deutschland antreten? Boykottdrohungen, ein CAS-Urteil und mögliche EU-Sanktionen setzen den Weltverband unter Druck.",
+      "date": "Mon, 14 Dec 2026 16:31:41 +0100",
+      "category": "Sport"
     },
     {
       "title": "Fußgänger bei Unfall in Remscheid lebensgefährlich verletzt - Wuppertal total",
@@ -765,32 +814,11 @@
       "category": "Welt"
     },
     {
-      "title": "G20-Treffen in Miami: Hoffnung auf Wachstum, Sorge vor Eskalation",
-      "uri": "https://www.tagesschau.de/ausland/amerika/g20-miami-perspektive-china-100.html",
-      "text": "Die G20-Staaten wollen die schwache Weltkonjunktur ankurbeln. Doch China und die USA stehen in strategischem Wettbewerb. Das wachsende Misstrauen könnte beim heutigen Treffen in Miami zum Problem werden. Von E. Lamby-Schmitt.",
-      "date": "Mon, 14 Dec 2026 03:25:18 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "EU-Außenministertreffen planen neues Sanktionspaket",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
       "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
       "date": "Mon, 14 Dec 2026 01:14:17 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Fabian Reeses Blitztor sorgt für Wolfsburgs Sieg in Fürth",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/reese-bringt-wolfsburg-mit-blitztor-auf-die-siegerstrasse,spielbericht-greuther-fuerth-vfl-wolfsburg-100.html",
-      "text": "Der VfL Wolfsburg hat in der 2. Fußball-Bundesliga einen Sieg bei der SpVgg Greuther Fürth eingefahren und damit Platz drei erobert. Fabian Reese traf schon nach zehn Sekunden.",
-      "date": "Mon, 14 Dec 2026 00:00:39 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Bochum begeistert mit Traumtoren bei 4:2-Sieg gegen Heidenheim",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/bochum-begeistert-fans-mit-traumtoren-gegen-heidenheim,spielbericht-bochum-heidenheim-100.html",
-      "text": "Der VfL Bochum überzeugt gegen den 1. FC Heidenheim spielerisch, trifft sehenswert und nimmt Kurs auf die Aufstiegsplätze.",
-      "date": "Mon, 14 Dec 2026 00:00:19 +0100",
-      "category": "Sport"
     },
     {
       "title": "Schnee und Glätte: Tote und viele Verletzte bei Busunfall",
@@ -805,13 +833,6 @@
       "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
       "date": "Sun, 13 Dec 2026 19:45:19 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "\"Es war geil\" - Deutschland selbst von Frankreich nicht zu stoppen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-ringt-frankreich-im-em-krimi-nieder,spielbericht-frankreich-deutschland-100.html",
-      "text": "Die deutschen Handballerinnen haben ihre bislang größte Bewährungsprobe bei der Europameisterschaft gemeistert. Gegen Frankreich feierte das DHB-Team einen nervenaufreibenden Sieg.",
-      "date": "Sun, 13 Dec 2026 19:42:25 +0100",
-      "category": "Sport"
     },
     {
       "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
@@ -1087,7 +1108,7 @@
       "category": "Deutschland"
     },
     {
-      "title": "Kroatien gegen Deutschland, am 15.12. ab 20.30 Uhr",
+      "title": "Ab 20.30 Uhr - Kroatien gegen Deutschland",
       "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-kroatien-deutschland-15-dezember-2026-livestream-100",
       "text": "In der Hauptrunde der Handball-EM der Frauen trifft Kroatien auf Deutschland. Das Spiel im Livestream des ZDF.",
       "date": "Fri, 11 Dec 2026 10:51:23 +0100",
@@ -1098,13 +1119,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
       "text": "Eine Bund-Länder-Arbeitsgruppe soll Material für ein AfD-Verbotsverfahren sammeln. Der Antrag soll nächste Woche im Bundesrat eingebracht werden. Man könne nicht \"die Hände in den Schoß\" legen, sagte Bundesjustizministerin Hubig.",
       "date": "Fri, 11 Dec 2026 09:28:52 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Bundestag beschließt mehr Lärmschutz an Flughäfen",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/schutz-fluglaerm-100.html",
-      "text": "Wer in der Nähe von Flughäfen wohnt, soll in Zukunft weniger durch den Lärm des Luftverkehrs beeinträchtigt werden. Das hat der Bundestag beschlossen. Airlines sollen etwa angehalten werden, leisere Flugzeuge anzuschaffen.",
-      "date": "Fri, 11 Dec 2026 03:10:00 +0100",
       "category": "Deutschland"
     },
     {
@@ -1371,13 +1385,6 @@
       "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
       "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
       "date": "Sun, 11 Oct 2026 10:12:09 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Aktuell im Rat - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMickFVX3lxTE56cDFFMzBqV210QngtN0hPUlZPZEx0cjNRazRqUnhfLTdVMVZOUmVWR2VYWXVJM2dGQ2ZqeS1veHdfMUE2bnpxekJlNEdwOXpHVkhwVnhLdHFyV3NPWTd1dHc2U3BBX1otempaQXVzUGd2Zw?oc=5",
-      "text": "Remscheid: Aktuell im Rat  Radio RSG",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
     {
