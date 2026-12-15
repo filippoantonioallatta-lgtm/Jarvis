@@ -1,12 +1,103 @@
 {
-  "updated": "2026-12-15T06:00:33.559681+00:00",
+  "updated": "2026-12-15T08:22:09.846557+00:00",
   "articles": [
     {
-      "title": "Remscheid: Sperrung auf der A1 bei Lennep ab heute - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQWVMwdTNJdEZZZkE5TkhPa1lNN01lVFdWcTc5M3FJWWZfT0J5UWV2RDdaeWJJbkRmeEdReHlCemNBenlXQktib29VbVpRU3BHU2NYLUJBWWhiNTlzNzhUX0tJZzJVM1RqanV2cEg2S193aENWUkEwRWpwMVhlVHpsMk96bzgtSWRXQkphLTJKZEh6c2dpUkJES2ZQNlpQMkR3bFdfVDZ6ZEFuZEkybXlOMldObHJuVC11bHRmdjZkcE80VDFma1BkcVZLaTZsTGRvaGo3c0lKTlNGalVGX2FVNF9Zamo1bU9FVXJ0WG41ajd1VGtHRHBXXzI5dEJsalRNWEVnYkN3Wlp0M3NEb2JyVl9SNHZSVXpIZWx5TFFaMTM1RHlKckNfU0tHQmVSRWxJ?oc=5",
-      "text": "Remscheid: Sperrung auf der A1 bei Lennep ab heute  News.de",
-      "date": "Tue, 15 Dec 2026 05:48:00 GMT",
+      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
+      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei ARD Sounds.",
+      "date": "Tue, 15 Dec 2026 09:18:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Das Ende von Arc: Alternative Browser für Ihre Tabs und Spaces",
+      "uri": "https://www.heise.de/ratgeber/Das-Ende-von-Arc-Alternative-Browser-fuer-Ihre-Tabs-und-Spaces-11502781.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Arc begeisterte Browser-Nerds mit vertikalen Tabs und eigenen Arbeitsbereichen. Doch jetzt wird die App abgeschaltet. Welche Browser können ihn ersetzen?",
+      "date": "2026-12-15T09:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
+      "text": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
+      "date": "Tue, 15 Dec 2026 08:49:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "FreeBSD 15.2: 10 GBit/s mit Realtek – ohne Zusatzpaket",
+      "uri": "https://www.heise.de/news/FreeBSD-15-2-ist-da-11560817.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "FreeBSD 15.2 bringt einen neuen Realtek-Treiber und verbessert SR-IOV. Wine und Proton können Threads nun direkt im Kernel synchronisieren.",
+      "date": "2026-12-15T08:25:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Lokale KI effizient betreiben und Prozesse automatisieren",
+      "uri": "https://www.heise.de/news/iX-Workshop-Lokale-KI-effizient-betreiben-und-Prozesse-automatisieren-11548475.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Erfahren Sie, wie Sie lokale KI-Modelle effizient betreiben, in eigene Anwendungen integrieren und an interne Daten anbinden, um Workflows zu automatisieren.",
+      "date": "2026-12-15T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Microsoft verpennt Support-Ende und deinstalliert MS365-App-Updates",
+      "uri": "https://www.heise.de/news/Microsoft-verpennt-Support-Ende-und-deinstalliert-MS365-App-Updates-11560791.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Aus Versehen hat Microsoft Updates für MS365-Apps auf nicht mehr unterstütztem Windows verteilt. Nun deinstalliert Microsoft sie.",
+      "date": "2026-12-15T07:50:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Truth Social und Fusionsenergie: Trump-Firma stimmt für Zusammenschluss",
+      "uri": "https://www.heise.de/news/Truth-Social-und-Fusionsenergie-Trump-Firma-stimmt-fuer-Zusammenschluss-11560767.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Donald Trumps Medienunternehmen soll noch in dieser Woche mit TAE Technologies fusionieren. Sechs Milliarden US-Dollar wird der Konzern nicht mehr wert sein.",
+      "date": "2026-12-15T07:45:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
+      "uri": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
+      "text": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels. Um sie langfristig zu erhalten, müssen einer Studie zufolge Milliarden neuer Bäume gepflanzt werden.",
+      "date": "Tue, 15 Dec 2026 07:43:09 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "EU-Abgeordnete: Öffentliche Gelder sollen an „Made in Europe“ gekoppelt werden",
+      "uri": "https://www.heise.de/news/Made-in-Europe-soll-Industrie-vor-Konkurrenz-schuetzen-11560783.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mit dem Industrial Accelerator Act soll die europäische Industrie vor Konkurrenz aus China und den USA geschützt werden.",
+      "date": "2026-12-15T07:41:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Wallbox-Funktionstester selber bauen",
+      "uri": "https://www.heise.de/ratgeber/Wallbox-Funktionstester-selber-bauen-11513423.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Dieser Wallbox-Tester simuliert ein E-Auto. Ein Stufenschalter prüft die Ladezustände und ein Oszilloskop zeigt, welchen Ladestrom die Wallbox freigibt.",
+      "date": "2026-12-15T07:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: Abschied von der Jahresendrally?",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+      "text": "Der DAX dürfte heute mit Kursverlusten in den Handel starten. Viele Tage für eine Jahresendrally bleiben nicht mehr. Vielleicht sorgen die guten Zahlen des SAP-Rivalen Oracle für Kaufstimmung.",
+      "date": "Tue, 15 Dec 2026 07:26:10 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Vorarbeiten für neue Straßenverbindung in Remscheid starten - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZklnS2RjdnF1eUI4aVllRzBDdVpqaWhmSlp2ZldWanVBb2x0MUlOc2VoZDNDbmhydGhRNWF1NlI2UWhvcjVwdnZpbmtSbmlkOW9hQUJHX19TVlU2UzJST3J6aXU2RE91ckVJTGoxMmpseWp6a0J5RU1FQW1EaFhNMWZCcDhHQmk3SGM2Q1pFWV9nRW1sQ3BWZU5fajk3aHBieGZ3?oc=5",
+      "text": "Vorarbeiten für neue Straßenverbindung in Remscheid starten  Radio RSG",
+      "date": "Tue, 15 Dec 2026 06:03:00 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+      "uri": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+      "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
+      "date": "Tue, 15 Dec 2026 07:02:52 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Microsoft-Lücke: Angreifer dringen bei Atomforschern und NASA ein",
+      "uri": "https://www.heise.de/news/Microsoft-Luecke-Angreifer-dringen-bei-Atomforschern-und-NASA-ein-11560763.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die NemesIIS-Lücke in ASP.NET-Anwendungen war für Massenangriffe wie geschaffen, meinen IT-Sicherheitsfirmen. Ziel waren auch dutzende US-Behörden.",
+      "date": "2026-12-15T06:57:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Bus- und Bahnfahren wird in Remscheid und Solingen teurer - Radio RSG",
@@ -55,13 +146,6 @@
       "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
       "text": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
       "date": "Tue, 15 Dec 2026 02:58:05 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
-      "uri": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
-      "text": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an.",
-      "date": "Tue, 15 Dec 2026 02:42:16 +0100",
       "category": "Allgemein"
     },
     {
@@ -324,13 +408,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Fünf Gründe, warum Bayer Leverkusen Meister werden kann",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-bayer-leverkusen-meister-werden-kann-100.html",
-      "text": "Fünf Siege in Folge, starke Joker und ein Hauch von 2024: Bayer 04 Leverkusen hat wieder das Zeug, um deutscher Meister zu werden.",
-      "date": "Mon, 14 Dec 2026 16:53:28 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Putin kündigt mehrere Feuerpausen im Krieg gegen die Ukraine an",
       "uri": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html",
       "text": "Dreimal sollen die Waffen im russischen Krieg gegen die Ukraine ruhen: Nach Feuerpausen zum Jahreswechsel hat Präsident Putin nun auch eine über das westliche Weihnachten angekündigt - unter der Bedingung, dass die Ukraine mitmacht.",
@@ -352,11 +429,25 @@
       "category": "Sport"
     },
     {
+      "title": "Fußgänger bei Unfall in Remscheid lebensgefährlich verletzt - Wuppertal total",
+      "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObjc0b3NYVnVWWGpRRVFkQzVBaHFNUXZuN1NEN0Y0T2p6SGRjT3RpSENhMDFQUjVlbDV4VHM4MGlEbE5KaE9KUzVVUVVaRzVKQzdiRVE4bUZWVjR1LXVRWk5PWHZfM2M1SHBrVmc4ZE1MNWhOdlR1TV8tYWxzR25KSnYyQ2ZzSGUzdWREd2ZNV29qMVBnRk5VS2ZiNF9jVmdBMXRz?oc=5",
+      "text": "Fußgänger bei Unfall in Remscheid lebensgefährlich verletzt  Wuppertal total",
+      "date": "Mon, 14 Dec 2026 15:23:32 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Remscheid: wie geht es mit Kremenholl weiter? - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd195TUpuTW1aMnVxbi15ZUZCbkZNbHpWel8wZkZxNTBoVnRhTlNKOEVOU1BBSjJELWhUMHNfYXY2cHhkMHRNWjAwcXV2QzdqVXFpWUxvVmp0VVl0YmxEU3BjTDFkMk5PRGFMOEprT1Y4YmVqOW9rOTJENzRWOTB3YXVKdnRpOG1SZVdB?oc=5",
       "text": "Remscheid: wie geht es mit Kremenholl weiter?  Radio RSG",
       "date": "Mon, 14 Dec 2026 15:11:00 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Fünf Gründe, warum Leverkusen Meister werden kann",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-leverkusen-meister-werden-kann-100.html",
+      "text": "Fünf Siege in Folge, starke Joker und ein Hauch von 2024: Bayer 04 Leverkusen hat wieder das Zeug, um deutscher Meister zu werden.",
+      "date": "Mon, 14 Dec 2026 16:02:00 +0100",
+      "category": "Sport"
     },
     {
       "title": "Dyson W1 Pencilwash im Test: kompakter Wischsauger im Format eines Besenstiels",
@@ -422,13 +513,6 @@
       "category": "Technik"
     },
     {
-      "title": "KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom",
-      "uri": "https://www.heise.de/news/KI-Update-kompakt-GPT-6-3-Astra-Nano-Banana-3-Claude-Duet-Telekom-11557891.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
-      "date": "2026-12-14T15:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Der FC Bayern München taumelt in die Winterpause",
       "uri": "https://www.sportschau.de/regional/br/br-das-k-wort-geht-um-bayern-taumelt-in-die-winterpause-104.html",
       "text": "Der FC Bayern München verliert gegen die TSG 1899 Hoffenheim – schon wieder. Die Probleme beim Rekordmeister sind ebenso ersichtlich wie die Gründe – was nichts an den Ergebnissen ändert. Von einer Krise will man aber nichts wissen.",
@@ -443,13 +527,6 @@
       "category": "Sport"
     },
     {
-      "title": "heise+ | Geländewagen Geely Project K011: Defender-Gegner kommt nach Europa",
-      "uri": "https://www.heise.de/tests/Gelaendewagen-Geely-Project-K011-Defender-Gegner-kommt-nach-Europa-11559770.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Mit dem K011 will Geely den Geländewagen von Land Rover und Mercedes Konkurrenz machen. Die technischen Daten sind beeindruckend.",
-      "date": "2026-12-14T14:05:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Mao Shimada - ein Wunderkind erobert die Eiskunstlauf-Welt",
       "uri": "https://www.sportschau.de/wintersport/eiskunstlauf/mao-shimada-ein-wunderkind-erobert-die-eiskunstlauf-welt,shimada-108.html",
       "text": "Sie ist gerade 18 Jahre alt und auf dem Weg zu einem neuen Eiskunstlauf-Star: Mao Shimada läuft von Sieg zu Sieg und ist seit Ewigkeiten ungeschlagen.",
@@ -457,32 +534,11 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Nach dem Einbruch – Digital Forensics & Incident Response",
-      "uri": "https://www.heise.de/news/iX-Workshop-Nach-dem-Einbruch-Digital-Forensics-Incident-Response-11548461.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie, professionelle Incident-Response-Workflows zu implementieren, um im Falle eines Cyberangriffs schnell und effektiv reagieren zu können.",
-      "date": "2026-12-14T14:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Android 18 soll kontaktloses Bezahlen sicherer machen",
-      "uri": "https://www.heise.de/news/Android-18-soll-kontaktloses-Bezahlen-sicherer-machen-11559908.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Android 18 soll beim kontaktlosen Bezahlen sicherer werden. Google baut einen Schutz gegen NFC-Relay-Phishing-Angriffe ein.",
-      "date": "2026-12-14T13:54:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Großbritannien macht Russland für Cyberangriff auf Energiesektor verantwortlich",
       "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html",
       "text": "Im Sommer hatte es einen Cyberangriff auf den britischen Energiesektor gegeben - jetzt hat Premierminister Burnham den russischen Geheimdienst beschuldigt, dahinter zu stecken. Moskau dementiert die Vorwürfe.",
       "date": "Mon, 14 Dec 2026 13:51:37 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Webserver Apache und nginx: Updates stopfen Sicherheitslecks",
-      "uri": "https://www.heise.de/news/Webserver-Apache-und-nginx-Updates-stopfen-Sicherheitslecks-11559982.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Apache schließt teils kritische Lücken im gleichnamigen Webserver. Nginx stopft ebenfalls Lücken, jedoch nur mittelschwere.",
-      "date": "2026-12-14T13:48:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Marktbericht: Puma-Aktie bricht ein",
@@ -499,32 +555,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Wero startet an der Ladenkasse: Praxistest bei Edeka",
-      "uri": "https://www.heise.de/news/Wero-ohne-viel-Aufhebens-im-Supermarkt-gestartet-11559608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mit Wero kann man nun auch an der Ladenkasse bezahlen. Den Start macht Edeka in der hauseigenen App. Wir haben uns das Verfahren angesehen und ordnen ein.",
-      "date": "2026-12-14T12:52:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Ferrari und Teamchef Vasseur trennen sich nach Zoff-Saison",
       "uri": "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html",
       "text": "Ferrari und Teamchef Fred Vasseur haben nach einer von internem Fahrer-Zoff überschatteten und sportlich enttäuschenden Formel-1-Saison ihre Trennung bekannt gegeben.",
       "date": "Mon, 14 Dec 2026 12:35:02 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "AWS sucht Schlupflöcher in den Regeln für KI-Agenten",
-      "uri": "https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mit Greenlight will AWS Regeln für KI-Agenten vor dem Einsatz mathematisch prüfen. Zudem erhalten Agenten eigene Identitäten in IAM.",
-      "date": "2026-12-14T12:33:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "MIT: Roboter navigiert ohne GPS mittels geografischer Kartierung",
-      "uri": "https://www.heise.de/news/MIT-Roboter-navigiert-ohne-GPS-mittels-geografischer-Kartierung-11559702.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ohne GPS geht bei der Navigation kaum etwas. Das MIT ändert das mit einer speziellen Art der Cross-View-Geolokalisierung.",
-      "date": "2026-12-14T12:26:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Ifo Institut senkt Wachstumsprognose für Deutschland",
@@ -566,28 +601,14 @@
       "uri": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html",
       "text": "Millionen Menschen haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nun ist der Anbieter insolvent und ein US-Gericht entscheidet über den Verkauf der Chatverläufe. Der Fall zeigt, wie wertvoll diese Daten sind. Von Pascal Kiss.",
       "date": "Mon, 14 Dec 2026 11:23:02 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Remscheid: Tagesbaustelle auf der A1 auf Höhe Remscheid-Süd heute, am 14.12.2026 - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMigANBVV95cUxQR0V3Q0ZLX0VBbHk3MlAtV2hORHdocFNzdVQzODY1bGNNQTdKTXMxVUpMTkc1YnhpaHM0VTBXVi1BaVJmU19jaV8xUjhFSDNiYkJpS01GbmdfMEhXLVA3SDgxaXJYNnRXdGs2UUxia01TbE5mcldOa2xOdkZSQUN2S3phYWNQYXhxR29wNTVfV01FWW5oaGtycFFPQmVxN2ZxaUlYZTE5WE1fdklYNmZtelNhb0t1ZWNSOUdFZjhtN0NJSDVRSTBmemlzV3RDM1ZBdFNLSlhmRm9SQzZQa3VUeEpDSkp0Y2YtVkYwcEdDTEFHZFF3SlZ0MVlTWV9CaXQ0alcwWkdwQUktZEY4TjB5ek83NDcteDRnazdCYkZVZjZtY09RSmxmNXR3aWpvb3hWc3VOb1JSWWJjc2VpY1YwRFp6SGRqRG5NMmFSODdpa203THVaOEFqcXp0N1lNcVZvU2JwRzdVVXh2SjBBWFRuUHNQaGdIXzFXbXI3ckpRYng?oc=5",
-      "text": "Remscheid: Tagesbaustelle auf der A1 auf Höhe Remscheid-Süd heute, am 14.12.2026  News.de",
-      "date": "Mon, 14 Dec 2026 09:55:02 GMT",
-      "category": "Remscheid"
+      "category": "Wissenschaft"
     },
     {
       "title": "Störungen bei Meta-Diensten wie Facebook und WhatsApp offenbar behoben",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/meta-stoerungen-100.html",
       "text": "Nutzer von Meta-Diensten wie WhatsApp oder Facebook hatten am Morgen weltweit mit Störungen zu kämpfen. Mittlerweile scheinen die Funktionen wieder zu laufen. Auch beim Microsoft-Dienst Azure gab es Probleme.",
       "date": "Mon, 14 Dec 2026 10:24:20 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
-      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
-      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek.",
-      "date": "Mon, 14 Dec 2026 10:07:38 +0100",
-      "category": "Sport"
+      "category": "Wirtschaft"
     },
     {
       "title": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch - RGA",
@@ -629,7 +650,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-100.html",
       "text": "Was tun gegen Mietwucher? Und damit die Mietpreisbremse stärker greift? Mit diesen Fragen hat sich eine Expertengruppe befasst. Nun liefert sie ihre Vorschläge an die Bundesregierung. Von Dagmar Pepping.",
       "date": "Mon, 14 Dec 2026 08:45:17 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Handball-EM: \"Absolut asozial\" - DHB-Frauen kritisieren Spielplan",
@@ -665,6 +686,13 @@
       "text": "2026 ist ein Rekordjahr für Fusionen und Übernahmen. Bevorzugtes Ziel: deutsche Unternehmen. Steckt dahinter eine Chance, oder droht der Ausverkauf von deutschem Know-how? Von Bianca von der Au.",
       "date": "Mon, 14 Dec 2026 06:28:52 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1NNSGcxSkdmR3NidWxITEhydDh6cVFpT2Vpd0RPeGpSVUxnd0tNTFA0bl9QeDNZcWxwWEFIeXlpZm4tdjVPNThvaEJsSHVrcXhMOVZsa3ZJSkJlYXBFVDhRemJhM3VmQVAzQ2YtTGNLenhVWThKNUR0QmRkWWVxdnF6UlRfQ1F4OXR6Z1ptZEp0aFJBbUdZblljSQ?oc=5",
+      "text": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams  Radio RSG",
+      "date": "Mon, 14 Dec 2026 05:20:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "G20 in Miami - Trumps etwas anderer Gipfel",
@@ -751,13 +779,6 @@
       "category": "Sport"
     },
     {
-      "title": "Windwarnung für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZXlVM0NKMFQyME40STJtdWlQVFVzRGdtT19NUDBVMnNKVXBFcWFONXR6X2V4TFVsc2RHMWx1ZllBS2l3YVdfYVEyQWhnUkQyVlc1Tl82QTk0TFdwVUxMWTdJMXZ3cEtLQmJFYXVzdFN3a0t5M1pmMUI5M0cwLTkzZEhFc1hpOTNTeTdnZm1XRV9nazA5NzdvUDBLeFBSNnVEMllTZjVoVVZfOWZRMHhj?oc=5",
-      "text": "Windwarnung für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete  tixio - Nachrichten",
-      "date": "Sun, 13 Dec 2026 16:34:52 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html",
       "text": "Eine \"migrationspolitische Kehrtwende\" und eine Vielzahl von Einzelmaßnahmen kündigt die AfD in Sachsen-Anhalt an. Doch zwei Drittel davon wären rechtlich überhaupt nicht umsetzbar. Von Max Bauer und Nikolai Vack.",
@@ -821,13 +842,6 @@
       "category": "Welt"
     },
     {
-      "title": "Zahl der Dengue-Toten in Peru mehr als verdreifacht",
-      "uri": "https://www.tagesschau.de/ausland/amerika/dengue-fieber-todesopfer-peru-100.html",
-      "text": "In Peru breitet sich das Dengue-Fieber stark aus. Ein Grund dafür ist auch das Klimaphänomen El Niño, das für große Hitze und starke Regenfälle sorgt - ideal für die Vermehrung der übertragenden Mücken.",
-      "date": "Sun, 13 Dec 2026 10:39:46 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Spendenaktion: Bedürftige Polen freuen sich über ein \"edles Paket\"",
       "uri": "https://www.tagesschau.de/ausland/europa/polen-weihnachsaktion-spende-edles-paket-100.html",
       "text": "\"Szlachetna Paczka\", das \"edle Paket\" ist eine der größten Spendenaktionen Polens. Dabei werden Bedürftigen vor Weihnachten Pakete überreicht - und viele Polen machen mit. An diesem Wochenende werden die Geschenke übergeben. Von P. Milling.",
@@ -846,13 +860,6 @@
       "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaG14RmwyQUx3bmFVOEU5WVlPNDl4eUxJdTRKOTRBSUFCVFJRUlkwdnRMekxmU1NZajY4bUNsRWhKX3VtMjEwZ0x4OFAwZi1uenFQbFIxQTljVG1DWlhvOGt6NUpISy12UjZyUV81UThobUNlTkJhZGJzWWtIRGd2VmprRzlwQWtmMnVWcWtkOWYzRkg4RUE?oc=5",
       "text": "Fußgänger (43) bei Unfall in Lennep schwer verletzt  Radio RSG",
       "date": "Sun, 13 Dec 2026 07:17:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Sperrung auf der A1 auf Höhe Lennep ab kommende Woche Dienstag - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNaVRTOEN3NVBFTVM4QzVxb2dtN2QxVENoNnZaS2tSOUdrZFhicnZYcEQzY1RQVmFUVjNTVWhwMy00Vnp1eVc2V3lVU0U0V3JTbFpjTVlrMUp2XzNlUWdIVEZ0OTJ6OFFWWFMzeVBVYVdnRUFxWUt5Z0VhSDVFTGthSXVHR01qTmI0OFA5bHpYd2hoR21oTGhMLXZpTXZXRU05dHlpdmpza1E2V3dpdU1Tajh2VTVYakJyX2JlRGJWUWhGMlRYSGNnbElhb0dLakQ5Z28zcWoyUHhEN0hYZ1pZZWZKcEU0VlZYVzlsR1M3Qk00MExKYVZKdHFUQ1lJeGNsS2dKN0k2ZktKMXljS0RBZkhLbnQzay1kZm1WN3l4X2lYNlhXRVVQeDJPT2trSlhBNGc?oc=5",
-      "text": "Remscheid: Sperrung auf der A1 auf Höhe Lennep ab kommende Woche Dienstag  News.de",
-      "date": "Sun, 13 Dec 2026 05:40:02 GMT",
       "category": "Remscheid"
     },
     {
@@ -875,13 +882,6 @@
       "text": "Manuela Schwesig ist bereits nominiert, nun sucht die SPD weitere Kandidaten für den Parteivorsitz. Mehrere Sozialdemokraten setzen sich für Städtetagspräsident Jung ein. Doch auch andere Namen werden genannt.",
       "date": "Sat, 12 Dec 2026 23:44:44 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Warnung vor Windböen für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWGl1a3U4NWFQV2RSMllkRmp6alAwbjM0eXhuSXNNTnhfbERtV0E2aFVaMnFSNzVhUGpOSFlIbFN1MGNzSzB0RzZUSFhWNWNoSFlzbFJXODFGWEdWRTlfaFNRQzhsS0dYd1JHalJnX25SalF1V1E0T2FrMHJVQjJOdjJXbk5XVWt1UmVwQ2ppMXc5TGVEb05aWF9hYTlIQlJhYTFJTzBVNTZZakp1aDJqQnE4UWZvd3NpT1Nzeg?oc=5",
-      "text": "Warnung vor Windböen für die Stadt Remscheid, die Stadt Wuppertal und weitere Gebiete  tixio - Nachrichten",
-      "date": "Sat, 12 Dec 2026 20:56:27 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
@@ -1150,25 +1150,18 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Installationsarbeiten auf der A1 bei Lüttringhausen heute, am 10.12.2026 - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMigANBVV95cUxPclhXbG1ZMVFUZi1hb2ZzUDFOeDRrbW9tYVktYTdqal8xbUNfbVZERWlKMjVhVnZVUmFuSEx0RjlGOEI0bUlwaHpKZnkxSmt3U3JfdzMyaEIxSGt3NzlBZjVKVHVhMjJqM2VpRmZYcjFBR0IzcGdzZlR1d0ZNQXkzU3l0VUE3ckRrS1hmN0ZteHVYMG5xNGNkeVZRaFBGbm1RN01jOFJUZlRpRVg0ZDlhSEZWUVRuQXc2YTJ2QVdkRDBoa2hnWVVCZzB0U3ZNd05jd3pfOWx6RDFTVmg4QTE4TkR1bS12OW1OMmN0ZlY3cjdfMFhrcHo2Z1pEUFZud2NNUDN3Y2JZNTltZ3VUVXNtRnZQYnZzR3J6Q0J5R3RBXzMyU1Fqek1aOXl0dE5xWkkxcUc3TXJfeW1EY19idUhhU2JXdGRsX1NjSURKLTRyZGN1NXlMTWVrZU9RSTZyUFRlX1kxWEVOejNtTTNpa3kxVXhPeEFRLWREWWp4bWljQi0?oc=5",
-      "text": "Remscheid: Installationsarbeiten auf der A1 bei Lüttringhausen heute, am 10.12.2026  News.de",
-      "date": "Thu, 10 Dec 2026 09:40:02 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Tagesbaustelle auf der A1 bei Lüttringhausen heute, am 10.12.2026 - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNVVJhNTZLMXRHYlNuZGhwbFJDM25scER2VENzWnJtN2hKOGpJc0NFNURQSy16clczX3doalAyeWRfbmtBVktYN2dmT1dKVERidHNncHh3N0F1aGZFSWF3STBoZ0dNYmxITVBaNHZ4cUlrYm00bVI2OElWMlY0RnNHYUNGclYxZVYyZUkwazRaMlNlcGpkWFB3cHEtOHhOczNhNnZIbndIeExHSFJOVy1GMi0zazBKSk9mdkVncU1zdFl3WWItSDNWdUxxNDVwMDBiSDNEbTVIT2U3WDZIRGswazRWLWJadnB4M1VTeDBlejhOZ1hkTFkyREV4TEtNU1Y4b2hIVVNDRTJxOGswTTdZUTNIbm1CVDViWGhYcjlWLWFuNDRCdU1FXzI4V2VrekJKemd5WUs3aHVQUFFMNHRlVFM1UDlTaEtDUEN3TmJqLUF6TjExZlIxT2pfWFdNcDU4dlNGUll4WWhOQUZiR0oyMGhqTVh4V3E3WHJGZmpGUQ?oc=5",
-      "text": "Remscheid: Tagesbaustelle auf der A1 bei Lüttringhausen heute, am 10.12.2026  News.de",
-      "date": "Thu, 10 Dec 2026 09:40:02 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "November laut EU-Klimadienst global erstmals über Zwei-Grad-Marke",
       "uri": "https://www.tagesschau.de/wissen/klima/eu-klimadienst-copernicus-klima-100.html",
       "text": "In Deutschland war der November kalt, global gesehen war das völlig anders: Die Durchschnittstemperatur lag um 2,05 Grad über dem Referenzwert aus vorindustrieller Zeit. Laut EU-Klimadienst ein \"Vorgeschmack\" auf das künftige Klima.",
       "date": "Thu, 10 Dec 2026 09:13:04 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Ratssitzungen zu den städtischen Haushalten - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNUNhWlZEYXNUZ3FBQk9iTFE4MC12SjhxVmhTUjZ5cGxvQlNjbVlpd25lWXNNbGFCeXFhd3c5VXRqa3RPMmU5Sy1xb2lVOXhPTlpXN0N3TDl6WHhCajU4cm5wVDZZV2tQeWVxalZnMjRGSmk2LUhaSzVxSGRJMVVybVY1WlFZb182bm14Sg?oc=5",
+      "text": "Ratssitzungen zu den städtischen Haushalten  Radio RSG",
+      "date": "Thu, 10 Dec 2026 05:20:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse - Stadt Remscheid",
@@ -1202,7 +1195,7 @@
       "title": "\"Arbeit Remscheid\" fast zahlungsunfähig - tagesschau.de",
       "uri": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVRyQzEyN0c4LXpYenl4Q25SS3BIV1BSZ2gwQmFXUjlOOHUtN0hXUzlmSjJWRHcxYVlJVml6OFZjZGw3SDFscTczeVotY2V3MUozcm1qMk8zLVNvZGNTTERuaENYYUhkQUFVcGhBTnhkeDNMZEM1YnkzR185VXFSVlhoaFVidnJOVTFEbGNON2xnU0oxTy1KXzN2TUg3MTRFbUVCeWV3ODhRR1dpQWcyNUxB?oc=5",
       "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  tagesschau.de",
-      "date": "Mon, 07 Dec 2026 18:35:24 GMT",
+      "date": "Mon, 07 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1287,6 +1280,13 @@
       "uri": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMDB2OHp3OXpTYm0xQzAzOWtHREYyWk1MWmpuTmRDeXFmMFNaMmRLV0xaUEdodkRWcEpSa0YwU0M3MzBEQVROa1ZhdlhaMWM5cFlRUHN4Y3BCMlFFTkY1MVdPT0R5SUNDLVNPUEEzdl9TWnpMN2YxQW0xOEFHM2diaDhOVkgzZ0lCVXNpQWtHamxVUzlUMFE?oc=5",
       "text": "Wieder Probleme bei der Postzustellung in Remscheid  Radio RSG",
       "date": "Mon, 30 Nov 2026 05:36:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Weihnachtsbus in Remscheid - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVl0SXNPcjNVNGhhRUF1VkR3SnM4X24xeVFTNXpXN2tDMm05WmpxY3hBbjNodFR4V1o4cUJyd05kbXh3TDh2NVl0S2Q0cVFZTHFVektXenAtdXdtOWtPcldGR0l6aHBpUmd3SGcwY0xQVE5a?oc=5",
+      "text": "Weihnachtsbus in Remscheid  Radio RSG",
+      "date": "Fri, 27 Nov 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1388,6 +1388,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“ - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
+      "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
+      "date": "Fri, 16 Oct 2026 04:19:27 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
       "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
       "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
@@ -1433,6 +1440,13 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheider SilberRock - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
+      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
