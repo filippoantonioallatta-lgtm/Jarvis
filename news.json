@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-15T14:04:44.098194+00:00",
+  "updated": "2026-12-15T15:55:33.694210+00:00",
   "articles": [
+    {
+      "title": "Warum Tiere im Livestream Millionen von Menschen faszinieren",
+      "uri": "https://www.tagesschau.de/kultur/faszination-tiervideos-100.html",
+      "text": "Wandernde Elche, Hundewelpen, Robben: Tier-Livestreams boomen. Digitale Naturerfahrung bringt Ruhe in die hektische Medienwelt. Und lässt manchmal die Emotionen hochkochen. Von Julia Hercka.",
+      "date": "Tue, 15 Dec 2026 16:23:18 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Private Cloud Compute: Apple rüstet angeblich KI-Server massiv auf",
+      "uri": "https://www.heise.de/news/Private-Cloud-Compute-Apple-ruestet-angeblich-KI-Server-fuer-neue-Geraete-auf-11561908.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Laut einem Bericht will Apple 2027 seine Private Cloud Compute deutlich aufrüsten. Sie läuft bislang teils noch auf dem M2 Ultra.",
+      "date": "2026-12-15T16:20:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
+      "text": "Was ist von der Regierungserklärung des AfD-Ministerpräsidenten Siegmund zu halten? Politikwissenschaftler Lembcke bilanziert auf tagesschau24, die Haushaltslage werde dramatisiert, um schnell eigene Ziele durchzusetzen.",
+      "date": "Tue, 15 Dec 2026 16:19:12 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Gas ersetzt Kohlekraft in Frankfurt - warum es deswegen Streit gibt",
+      "uri": "https://www.tagesschau.de/wirtschaft/energie/gas-statt-kohle-mainova-100.html",
+      "text": "Der Frankfurter Energieversorger Mainova eröffnet ein neues Gaskraftwerk und beendet dafür die Verbrennung von Kohle. Das senkt den CO2-Ausstoß deutlich. Trotzdem gibt es Streit. Von Arne Bartram.",
+      "date": "Tue, 15 Dec 2026 16:19:00 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Polizei in Remscheid und Solingen warnt vor \"Sextortion\" - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTzdfeVNOZXpGdm4zRzBDemdOYnRIdEFVU18zVDI3WkRabUd6dHktZldiN2JtVFp0WUlLMXRrOEVtZFMxMU1jSkRzWmNYeFZLNlBfRFMySjRiT3dsNmI4bzlSNVBhblFaMUdwZ2MzTzBfRWplU2owMHBaUU5SME1QVVJNaWpuUkpPSXFyLXpvZC1lb2pkZGVkeW5B?oc=5",
+      "text": "Polizei in Remscheid und Solingen warnt vor \"Sextortion\"  Radio RSG",
+      "date": "Tue, 15 Dec 2026 15:19:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Gas- und Rohöl-Preise sinken deutlich: Wird Heizen bald billiger?",
+      "uri": "https://www.tagesschau.de/wirtschaft/energie/gaspreise-sinken-wird-heizen-bald-billiger-100.html",
+      "text": "Der europäische Gaspreis ist erstmals seit mehr als zwei Monaten unter 70 Euro gefallen. Und auch Rohöl ist günstiger geworden. Was das für Verbraucher und ihre Heizkosten bedeutet.",
+      "date": "Tue, 15 Dec 2026 16:18:13 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "BKW-Speicher Maxxisun Maxxicharge V2+ im Test: 6900 Watt ins Haus – legal!",
+      "uri": "https://www.heise.de/bestenlisten/testbericht/bkw-speicher-maxxisun-maxxicharge-v2-im-test-6900-watt-ins-haus-legal/9q3q0g1?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Maxxicharge V2+ verbindet Solar- und Netzladen mit viel Ausbaureserve. Akkus der Vorgänger bleiben nutzbar. Sieht so das perfekte BKW aus?",
+      "date": "2026-12-15T16:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Amputierten-Fußball-WM in Mexiko: Mehr als ein sportlicher Wettkampf",
+      "uri": "https://www.sportschau.de/regional/ndr/amputierten-fussball-wm-in-mexiko-mehr-als-ein-kampf-um-titel,amputierten-fussball-102.html",
+      "text": "Zwölf versehrte Soldaten bei der Ukraine und Angola \"im Vorteil\": Die WM mit Außenseiter Deutschland hat bewiesen, wie viel Kraft, aber auch Tragik in diesem Sport steckt.",
+      "date": "Tue, 15 Dec 2026 15:42:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Eclipse S-CORE 1.0: Autobranche veröffentlicht Open-Source-Plattform",
+      "uri": "https://www.heise.de/news/Eclipse-S-CORE-1-0-Autobranche-veroeffentlicht-Open-Source-Plattform-11561640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Eclipse Foundation veröffentlicht Eclipse S-CORE 1.0 – eine gemeinsam von Autoherstellern und Zulieferern entwickelte Open-Source-Plattform für Fahrzeuge.",
+      "date": "2026-12-15T15:34:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "EU verbannt russische Teams von Sportwettkämpfen",
+      "uri": "https://www.sportschau.de/investigativ/eu-verbannt-russische-teams-von-sportwettkaempfen,eu-sanktionen-russland-sport-100.html",
+      "text": "Die Außenminister der EU-Staaten haben einem neuen Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine zugestimmt. Russische Teams werden von Sportwettkämpfen verbannt.",
+      "date": "Tue, 15 Dec 2026 15:30:21 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
+      "uri": "https://www.tagesschau.de/video/video-1701584.html",
+      "text": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
+      "date": "Tue, 15 Dec 2026 15:19:33 +0100",
+      "category": "Wissenschaft"
+    },
+    {
+      "title": "Hoffnung im deutschen Skiteam - Nickco Palamaras: Auf Umwegen zu Weltcup-Punkten",
+      "uri": "https://www.sportschau.de/wintersport/ski-alpin/nickco-palamaras-auf-umwegen-zu-weltcup-punkten,ski-alpin-potraet-nickco-palamaras-100.html",
+      "text": "Nach einem Verbandswechsel und einem Kreuzbandriss feiert Nickco Palamaras seine ersten Erfolge im Ski-Weltcup. DSV-Sportvorstand Wolfgang Maier bremst jedoch die Erwartungen.",
+      "date": "Tue, 15 Dec 2026 15:14:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "EU-Parlament will \"Verbrenner-Aus\" aufweichen",
+      "uri": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html",
+      "text": "Das Europaparlament hat sich für eine Lockerung des \"Verbrenner-Aus\" ausgesprochen. Folgen die EU-Staaten dem Votum, kann die Autoindustrie auch nach 2035 neue Verbrenner und Hybridfahrzeuge verkaufen.",
+      "date": "Tue, 15 Dec 2026 15:07:27 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
       "uri": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
@@ -9,18 +100,18 @@
       "category": "Allgemein"
     },
     {
+      "title": "Ungarn beendet Dänemarks Titelträume",
+      "uri": "https://www.sportschau.de/handball/frauen-em/ungarn-beendet-daenemarks-titeltraeume,handball-em-frauen-daenemark-100.html",
+      "text": "Die Handball-EM der Frauen hat ihre erste große Überraschung: Vize-Europameister Dänemark hat nach einer Pleite gegen Ungarn keine Chance mehr aufs Halbfinale.",
+      "date": "Tue, 15 Dec 2026 15:00:14 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "heise+ | Green KI in der Praxis: Durch Ressourcenmessung zu nachhaltiger Modellauswahl",
       "uri": "https://www.heise.de/hintergrund/Green-KI-in-der-Praxis-Durch-Ressourcenmessung-zu-nachhaltiger-Modellauswahl-11552909.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
       "text": "Wie lassen sich Nachhaltigkeit und generative KI vereinen? Eine neue Case Study zeigt, wie Modellgröße und -typ den Energieverbrauch im Betrieb beeinflussen.",
       "date": "2026-12-15T15:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Hoffnung im deutschen Skiteam - Nickco Palamaras: Auf Umwegen zu Weltcup-Punkten",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/nickco-palamaras-auf-umwegen-zu-weltcup-punkten,ski-alpin-potraet-nickco-palamaras-100.html",
-      "text": "Nach einem Verbandswechsel und einem Kreuzbandriss feiert Nickco Palamaras seine ersten Erfolge im Ski-Weltcup. DSV-Sportvorstand Wolfgang Maier bremst jedoch die Erwartungen.",
-      "date": "Tue, 15 Dec 2026 14:54:04 +0100",
-      "category": "Sport"
     },
     {
       "title": "76 Vorschläge zum Umbau des Gesundheitssystems - was Experten raten",
@@ -205,13 +296,6 @@
       "category": "Sport"
     },
     {
-      "title": "heise+ | Teurer Trainer: Fitnesstracker Google Fitbit Edge im Test",
-      "uri": "https://www.heise.de/tests/Teurer-Trainer-Fitnesstracker-Google-Fitbit-Edge-im-Test-11534019.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Der Fitbit Edge sammelt Gesundheits- und Sportdaten – und hält eine ganze Woche ohne Aufladen durch. Gemessen am Preis fehlen aber wichtige Funktionen.",
-      "date": "2026-12-15T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "heise-Angebot: betterCode() Agentic AI: Noch Frühbucherticket für Online-Konferenz sichern",
       "uri": "https://www.heise.de/news/betterCode-Agentic-AI-Noch-Fruehbucherticket-fuer-Online-Konferenz-sichern-11559329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Im Januar stehen Context Engineering und Verifikation im Fokus der Online-Konferenz betterCode() Agentic AI. Frühbuchertickets gibt es bis zum 23. Dezember.",
@@ -238,13 +322,6 @@
       "text": "Am zweiten Tag des Gipfeltreffens der G20 in Miami stehen zwei Arbeitssitzungen zu den Themen Energie und Innovation auf dem Plan. US-Präsident Trump wirbt dabei für Investitionen in fossile Brennstoffe.",
       "date": "Tue, 15 Dec 2026 11:33:12 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "EU verbannt russische Teams von Sportwettkämpfen",
-      "uri": "https://www.sportschau.de/investigativ/eu-verbannt-russische-teams-von-sportwettkaempfen,eu-sanktionen-russland-sport-100.html",
-      "text": "Die Außenminister der EU-Staaten haben einem neuen Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine zugestimmt. Russische Teams werden von Sportwettkämpfen verbannt.",
-      "date": "Tue, 15 Dec 2026 11:27:42 +0100",
-      "category": "Sport"
     },
     {
       "title": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
@@ -315,13 +392,6 @@
       "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
       "date": "Tue, 15 Dec 2026 10:43:53 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise+ | Kaufberatung: Welches iPad passt zu mir?",
-      "uri": "https://www.heise.de/hintergrund/Kaufberatung-Welches-iPad-passt-zu-mir-11550690.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Wer sich ein iPad kaufen möchte, wählt zwischen 156 Konfigurationen – Vorgängermodelle nicht eingerechnet. Unser Ratgeber hilft Ihnen bei der Entscheidung.",
-      "date": "2026-12-15T10:30:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Ab 20 Uhr - Ungarn gegen Norwegen",
@@ -401,18 +471,18 @@
       "category": "Sport"
     },
     {
+      "title": "UEFI-Zwang: Microsoft wirft Legacy-BIOS-Unterstützung über Bord",
+      "uri": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.",
+      "date": "2026-12-15T09:33:00+01:00",
+      "category": "Technik"
+    },
+    {
       "title": "Trotz Woltemade-Tor: Juventus Turin verliert gegen AC Monza",
       "uri": "https://www.sportschau.de/fussball/serie-a/woltemade-trifft-erneut-juventus-verliert,spielbericht-juventus-turin-monza-100.html",
       "text": "Nationalspieler Nick Woltemade hat für Juventus Turin schon wieder getroffen. Der Führungstreffer reichte allerdings nicht zum Sieg gegen Monza.",
       "date": "Tue, 15 Dec 2026 09:00:00 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "heise+ | Das Ende von Arc: Alternative Browser für Ihre Tabs und Spaces",
-      "uri": "https://www.heise.de/ratgeber/Das-Ende-von-Arc-Alternative-Browser-fuer-Ihre-Tabs-und-Spaces-11502781.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Arc begeisterte Browser-Nerds mit vertikalen Tabs und eigenen Arbeitsbereichen. Doch jetzt wird die App abgeschaltet. Welche Browser können ihn ersetzen?",
-      "date": "2026-12-15T09:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
@@ -427,13 +497,6 @@
       "text": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels. Um sie langfristig zu erhalten, müssen einer Studie zufolge Milliarden neuer Bäume gepflanzt werden.",
       "date": "Tue, 15 Dec 2026 07:43:09 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise+ | Wallbox-Funktionstester selber bauen",
-      "uri": "https://www.heise.de/ratgeber/Wallbox-Funktionstester-selber-bauen-11513423.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Dieser Wallbox-Tester simuliert ein E-Auto. Ein Stufenschalter prüft die Ladezustände und ein Oszilloskop zeigt, welchen Ladestrom die Wallbox freigibt.",
-      "date": "2026-12-15T07:30:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Vorarbeiten für neue Straßenverbindung in Remscheid starten - Radio RSG",
@@ -490,13 +553,6 @@
       "text": "In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram.",
       "date": "Tue, 15 Dec 2026 00:33:22 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
-      "date": "Mon, 14 Dec 2026 22:57:49 +0100",
-      "category": "Sport"
     },
     {
       "title": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
@@ -587,21 +643,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
       "text": "Die Lager sind voll und viele spenden Blut - die Hilfsbereitschaft nach der Explosion in einer Sprengstofffabrik in Serbien ist weiterhin groß. Doch die Menschen stellen Fragen. Von Silke Hahne.",
       "date": "Mon, 14 Dec 2026 18:56:55 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
-      "uri": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
-      "text": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh.",
-      "date": "Mon, 14 Dec 2026 18:24:56 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Marktbericht: DAX macht ein paar Punkte gut",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
-      "text": "Der DAX ist leicht erholt in die neue Woche gestartet. Eine Weichenstellung ist das aber noch nicht. Die Märkte bleiben vor allem im Hinblick auf den KI-Boom nervös.",
-      "date": "Mon, 14 Dec 2026 18:16:19 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "BSW will Medienstaatsverträge-Antrag der AfD in Sachsen-Anhalt zustimmen",
@@ -653,25 +695,18 @@
       "category": "Remscheid"
     },
     {
+      "title": "MT-Keeper Simic: \"Es ist Zeit für Melsungen, den Pokal zu gewinnen\"",
+      "uri": "https://www.sportschau.de/regional/hr/hr-mt-keeper-simic-es-ist-zeit-fuer-melsungen-den-pokal-zu-gewinnen-100.html",
+      "text": "Sieg in der Champions League, Sieg in der Bundesliga: Die MT Melsungen ist bereit für das Viertelfinale im DHB-Pokal. Torwart Nebojsa Simic sogar für mehr.",
+      "date": "Mon, 14 Dec 2026 16:19:44 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Remscheid: wie geht es mit Kremenholl weiter? - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd195TUpuTW1aMnVxbi15ZUZCbkZNbHpWel8wZkZxNTBoVnRhTlNKOEVOU1BBSjJELWhUMHNfYXY2cHhkMHRNWjAwcXV2QzdqVXFpWUxvVmp0VVl0YmxEU3BjTDFkMk5PRGFMOEprT1Y4YmVqOW9rOTJENzRWOTB3YXVKdnRpOG1SZVdB?oc=5",
       "text": "Remscheid: wie geht es mit Kremenholl weiter?  Radio RSG",
       "date": "Mon, 14 Dec 2026 15:11:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Fünf Gründe, warum Leverkusen Meister werden kann",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-fuenf-gruende-warum-leverkusen-meister-werden-kann-100.html",
-      "text": "Fünf Siege in Folge, starke Joker und ein Hauch von 2024: Bayer 04 Leverkusen hat wieder das Zeug, um deutscher Meister zu werden.",
-      "date": "Mon, 14 Dec 2026 16:02:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Der FC Bayern München taumelt in die Winterpause",
-      "uri": "https://www.sportschau.de/regional/br/br-das-k-wort-geht-um-bayern-taumelt-in-die-winterpause-104.html",
-      "text": "Der FC Bayern München verliert gegen die TSG 1899 Hoffenheim – schon wieder. Die Probleme beim Rekordmeister sind ebenso ersichtlich wie die Gründe – was nichts an den Ergebnissen ändert. Von einer Krise will man aber nichts wissen.",
-      "date": "Mon, 14 Dec 2026 14:36:16 +0100",
-      "category": "Sport"
     },
     {
       "title": "Lazio Rom - zwischen Titeltraum und Fanboykott",
@@ -1031,13 +1066,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Pflegereform im Bundestag: Wer künftig mehr zahlen soll",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/was-sich-bei-der-pflege-aendert-bundestag-100.html",
-      "text": "Einige finanzielle Härten hatten Union und SPD noch abgemildert. Für Gutverdienende und Menschen ohne Kinder wird die Pflegeversicherung hingegen teurer. Und auch sonst soll sich einiges ändern. Was genau geplant ist.",
-      "date": "Fri, 11 Dec 2026 17:40:45 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Ukraine: Tote bei Angriff auf Bus - Autoexplosion in Kiew",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html",
       "text": "Bei russischen Angriffen auf Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen getötet worden. Im Zentrum Kiews starben bei einer Autoexplosion vier Menschen, die Justiz geht von Terror aus.",
@@ -1367,13 +1395,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Prozess in Wuppertal: Sechseinhalb Jahre Haft nach großem Waffenfund in Remscheid - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNenRQUWNwbVRuZGZWUzZnVXoyUjdwSlcyVU9iRXF5TGxmU0tRRDJxZ2I5aDNWWVY5dFNBbWk5Mk83OTRuV0xaNG43MElxNVNyZmZ1UmxMYXZteHV2SUo1bG9ZREZGYU9GLXFVbmN6N1dkek01c0xMNmZSdmRTdDgzU1lpNGplVlhvMl9paWc1bnJUX0pBanhONzVRZTBOYmxWVHR1R3ZwYlU4dW5uSjFFSjFpYTVfVFgtNTM5X1dBemtPYlVHRmY0d0thXzMwNDgyWkpjVg?oc=5",
-      "text": "Prozess in Wuppertal: Sechseinhalb Jahre Haft nach großem Waffenfund in Remscheid  RP Online",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“ - RGA",
       "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
       "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
@@ -1435,13 +1456,6 @@
       "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Visite: Süßstoffe - gesund oder gefährlich?",
-      "uri": "https://www.tagesschau.de/video/video-1597474.html",
-      "text": "Visite: Süßstoffe - gesund oder gefährlich?",
-      "date": "Fri, 12 Jun 2026 11:51:52 +0200",
-      "category": "Wissenschaft"
     },
     {
       "title": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
