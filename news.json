@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-15T15:55:33.694210+00:00",
+  "updated": "2026-12-15T17:46:33.520318+00:00",
   "articles": [
+    {
+      "title": "Marktbericht: Der Markt bleibt angeschlagen",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
+      "text": "Anders als meist zu dieser Jahreszeit kommt der DAX auf keinen grünen Zweig. Heute fiel der Leitindex wieder deutlich zurück, geplagt von Konjunktur- und Zinssorgen.",
+      "date": "Tue, 15 Dec 2026 18:18:13 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Olympische Winterspiele 2038 - Schweiz auf der Pole Position",
+      "uri": "https://www.sportschau.de/olympia/olympische-winterspiele-2038-schweiz-auf-der-pole-position,winterspiele-schweiz-2038-100.html",
+      "text": "Die Schweiz ist dem Zuschlag für die Olympischen Winterspiele 2038 ganz nah. Sie ist der einzige Kandidat für die Gastgeber-Rolle und auch seit längerem der Wunsch-Gastgeber des IOC.",
+      "date": "Tue, 15 Dec 2026 17:59:15 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
+      "uri": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
+      "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
+      "date": "Tue, 15 Dec 2026 17:55:38 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "EU-Abgeordnete nehmen Banken und Plattformen bei Zahlungsbetrug in die Pflicht",
+      "uri": "https://www.heise.de/news/EU-Parlament-beschliesst-neue-Regeln-gegen-Zahlungsbetrug-11562073.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das EU-Parlament hat Zahlungsdiensteverordnung und PSD3 verabschiedet: mehr Betrugsschutz, Transparenz und Pflichten für Banken und Plattformen.",
+      "date": "2026-12-15T17:54:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Dressur, Springreiten und Hockey droht Olympia-Aus",
+      "uri": "https://www.sportschau.de/olympia/dressur-springreiten-und-hockey-droht-olympia-aus,pferdesport-olympia-2032-100.html",
+      "text": "Aufregung im Pferdesport: Das IOC verweigerte den Disziplinen Dressur, Springreiten und Vielseitigkeit vorerst die Aufnahme ins Programm für die Sommerspiele 2032 in Brisbane. Auch Hockey droht das Aus.",
+      "date": "Tue, 15 Dec 2026 17:50:23 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Seagate: HDDs für 2027 weitgehend verkauft, Preisdecke nicht erreicht",
+      "uri": "https://www.heise.de/news/Seagate-HDDs-fuer-2027-weitgehend-verkauft-Preisdecke-nicht-erreicht-11562049.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Festplatten bleiben 2027 knapp. Nicht zugewiesene Kapazitäten will Seagate teuer verkaufen, um die Zahlungsbereitschaft zu ermitteln.",
+      "date": "2026-12-15T17:46:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
+      "uri": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
+      "text": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
+      "date": "Tue, 15 Dec 2026 17:32:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Bit-Rauschen: RAM-Krise, neue CPU-Start-ups – So lief das Chipjahr 2026",
+      "uri": "https://www.heise.de/hintergrund/Bit-Rauschen-RAM-Krise-neue-CPU-Start-ups-So-lief-das-Chipjahr-2026-11421108.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Eine externe Start-up-Firma entwickelt stärkere CPU-Kerne für Intel. Wir schauen zurück auf die Tops und Flops 2026: spannende Prozessoren, aber auch RAM-Krise.",
+      "date": "2026-12-15T17:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "AfD gesichert rechtsextremistisch? Verfassungsschutz legt neue Belege vor",
+      "uri": "https://www.tagesschau.de/inland/afd-einstufung-104.html",
+      "text": "Im Rechtsstreit um die Hochstufung der AfD hat der Verfassungsschutz dem Kölner Gericht umfangreiches Material vorgelegt. Im März soll der Fall dann verhandelt werden. Die Entscheidung könnte weitreichende Folgen haben. Von Iris Sayram.",
+      "date": "Tue, 15 Dec 2026 17:29:54 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Vernetzte Medizingeräte: Warum der Standard SDC im Klinikalltag kaum ankommt",
+      "uri": "https://www.heise.de/hintergrund/Vernetzte-Medizingeraete-Warum-der-Standard-SDC-im-Klinikalltag-kaum-ankommt-11537802.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "An Klinikbetten hängen Geräte vieler Hersteller, die kaum miteinander sprechen. Der Standard SDC soll das ändern – doch der Weg in den Klinikalltag ist lang.",
+      "date": "2026-12-15T17:25:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "BetterSPICE: Schaltungssimulator lässt Mikrocontroller-Code live mitlaufen",
+      "uri": "https://www.heise.de/news/BetterSPICE-Schaltungssimulator-laesst-Mikrocontroller-Code-live-mitlaufen-11561824.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "BetterSPICE simuliert Schaltungen live beim Zeichnen und integriert Mikrocontroller. Im Browser oder als Desktop-App, kostenlos.",
+      "date": "2026-12-15T17:18:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html",
+      "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
+      "date": "Tue, 15 Dec 2026 17:06:33 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Tunnelarbeiten zwischen Remscheid und Wuppertal: S7-Pendler müssen umsteigen - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDZqUmZVNWY2VVM5RTIxRHlUNGZZOXpXd2h2WGdrYjlzQ0czaUVuZS13bWtnOTBCdjAyS0RZaVU0bEw4blJQM3poSjFvVk9Pb01HdXA1TjlzUWx3RFk4QzR4R0VnNVZsRS10YV8zTXNYODF0eG00WEs5RmVtaHhnMUQ0aHk0UndYaUN2TXFoYl9uUWVFWnFOQVprQmp1N2ZCeGdBMS1rbEhlRE1WclNvMWVYUmZhVEFZUjh2Q0V1eDdWdw?oc=5",
+      "text": "Tunnelarbeiten zwischen Remscheid und Wuppertal: S7-Pendler müssen umsteigen  RP Online",
+      "date": "Tue, 15 Dec 2026 15:52:37 GMT",
+      "category": "Remscheid"
+    },
     {
       "title": "Warum Tiere im Livestream Millionen von Menschen faszinieren",
       "uri": "https://www.tagesschau.de/kultur/faszination-tiervideos-100.html",
@@ -67,7 +158,7 @@
     {
       "title": "EU verbannt russische Teams von Sportwettkämpfen",
       "uri": "https://www.sportschau.de/investigativ/eu-verbannt-russische-teams-von-sportwettkaempfen,eu-sanktionen-russland-sport-100.html",
-      "text": "Die Außenminister der EU-Staaten haben einem neuen Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine zugestimmt. Russische Teams werden von Sportwettkämpfen verbannt.",
+      "text": "Die Außenminister der EU-Staaten haben einem neuen Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine zugestimmt. Russische Teams werden von Sportwettkämpfen in der EU verbannt.",
       "date": "Tue, 15 Dec 2026 15:30:21 +0100",
       "category": "Sport"
     },
@@ -128,7 +219,7 @@
       "category": "Technik"
     },
     {
-      "title": "Radlader fährt auf zwei Reifen: Wie KI einem Baufahrzeug Tricks beibringt",
+      "title": "Radlader fährt auf zwei Rädern: Wie KI einem Baufahrzeug Tricks beibringt",
       "uri": "https://www.heise.de/news/Radlader-faehrt-auf-zwei-Reifen-Wie-KI-einem-Baufahrzeug-Tricks-beibringt-11561644.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Forscher der ETH Zürich haben einem Radlader beigebracht, selbstständig auf zwei Rädern zu fahren. Das war mithilfe von Reinforcement Learning möglich.",
       "date": "2026-12-15T14:29:00+01:00",
@@ -168,13 +259,6 @@
       "text": "Der neue Bericht des Finanzstabilitätsrats lässt aufhorchen. Immer mehr Kredite kommen von Nichtbanken. Das macht die Finanzwelt in Zeiten hoher Kapitalnachfrage noch komplexer. Von Detlev Landmesser.",
       "date": "Tue, 15 Dec 2026 14:14:03 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Tunnelarbeiten zwischen Remscheid und Wuppertal: S7-Pendler müssen umsteigen - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeDZqUmZVNWY2VVM5RTIxRHlUNGZZOXpXd2h2WGdrYjlzQ0czaUVuZS13bWtnOTBCdjAyS0RZaVU0bEw4blJQM3poSjFvVk9Pb01HdXA1TjlzUWx3RFk4QzR4R0VnNVZsRS10YV8zTXNYODF0eG00WEs5RmVtaHhnMUQ0aHk0UndYaUN2TXFoYl9uUWVFWnFOQVprQmp1N2ZCeGdBMS1rbEhlRE1WclNvMWVYUmZhVEFZUjh2Q0V1eDdWdw?oc=5",
-      "text": "Tunnelarbeiten zwischen Remscheid und Wuppertal: S7-Pendler müssen umsteigen  RP Online",
-      "date": "Tue, 15 Dec 2026 13:11:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "EU-Parlament stimmt für Lockerung des „Verbrenner-Aus“",
@@ -401,7 +485,7 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 17.55 Uhr - Frankreich gegen Schweden",
+      "title": "Jetzt live - Frankreich gegen Schweden",
       "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-frankreich-schweden-15-dezember-2026-livestream-100",
       "text": "In der Hauptrunde der Handball-EM der Frauen trifft Frankreich auf Schweden. Das Spiel im Livestream des ZDF.",
       "date": "Tue, 15 Dec 2026 10:27:05 +0100",
@@ -429,53 +513,11 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Selbstheilende Polymere ermöglichen flexible Gitterstrukturen im 3D-Druck",
-      "uri": "https://www.heise.de/news/Selbstheilende-Polymere-ermoeglichen-flexible-Gitterstrukturen-im-3D-Druck-11560873.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "3D-gedruckte Objekte weisen herkömmlicherweise spezifische Eigenschaften auf. Wie können sie nachträglich verändert werden?",
-      "date": "2026-12-15T10:19:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Software Testing: Der KI-Agent bekam den Test nicht grün, also änderte er ihn",
-      "uri": "https://www.heise.de/blog/Software-Testing-Der-KI-Agent-bekam-den-Test-nicht-gruen-also-aenderte-er-ihn-11560079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wie Test First mit KI-Agenten gelingt und warum Tests und Features strikt getrennt bleiben müssen, erklärt Jonas Wangelin im Gespräch.",
-      "date": "2026-12-15T10:14:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Marktbericht: Verhaltene Stimmung vor dem EZB-Zinsentscheid",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-oracle-100.html",
-      "text": "Der DAX fällt zum Handelsstart leicht zurück. Dabei könnten gute Oracle-Zahlen und der niedrige Ölpreis eigentlich für positive Impulse sorgen. Offenbar bremst aber der EZB-Zinsentscheid.",
-      "date": "Tue, 15 Dec 2026 10:13:13 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "apksim: Google-Tool führt Android-Apps auf macOS oder Linux ohne Emulation aus",
-      "uri": "https://www.heise.de/news/Google-testet-Android-App-Simulator-ohne-Emulator-fuer-macOS-und-Linux-11560959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mit dem Google-Tool apksim lassen sich Android-Apps auf macOS und Linux ohne Emulator ausführen. Es richtet sich an Entwickler – offiziell ist es noch nicht.",
-      "date": "2026-12-15T10:11:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "„Star Trek“: HBO arbeitet offenbar an einer neuen Serie",
-      "uri": "https://www.heise.de/news/Star-Trek-HBO-arbeitet-offenbar-an-einer-neuen-Serie-11560993.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "HBO spricht laut Deadline mit Autoren über eine neue „Star Trek“-Serie. Der bisherige Franchise-Chef Alex Kurtzman verlässt derweil CBS Studios.",
-      "date": "2026-12-15T10:02:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Leichtigkeit und große Träume - DSV-Talent Scharfenberg hebt ab",
       "uri": "https://www.sportschau.de/wintersport/skispringen/skispringen-anna-fay-scharfenberg-mit-leichtigkeit-und-traumen-senkrechtstarterin,skispringen-anna-fay-scharfenberg-titisee-neustadt-100.html",
       "text": "Anna-Fay Scharfenberg begeistert bei ihren ersten Weltcup-Auftritten – und darf plötzlich von der Vierschanzentournee träumen.",
       "date": "Tue, 15 Dec 2026 09:47:40 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "UEFI-Zwang: Microsoft wirft Legacy-BIOS-Unterstützung über Bord",
-      "uri": "https://www.heise.de/news/Microsoft-wirft-Legacy-BIOS-Unterstuetzung-ueber-Bord-11560829.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Künftige Windows-Versionen unterstützen kein Legacy-BIOS mehr. Grund ist die fehlende Secure-Boot-Unterstützung. UEFI wird Pflicht.",
-      "date": "2026-12-15T09:33:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Trotz Woltemade-Tor: Juventus Turin verliert gegen AC Monza",
@@ -580,7 +622,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
       "text": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
@@ -590,18 +632,11 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Wohnungen an der Rigaer Straße 94 in Berlin sollen geräumt werden",
-      "uri": "https://www.tagesschau.de/inland/regional/berlin/rigaer94-in-berlin-raeumung-100.html",
-      "text": "Seit Jahrzehnten beschäftigt das in Teilen besetzte Haus in Berlin die Eigentümer, Polizei und Gerichte. Am Dienstag sollen Wohnungen im Gebäude an der Rigaer Straße 94 geräumt werden - es gilt als Hochburg der linksextremen Szene.",
-      "date": "Mon, 14 Dec 2026 20:11:22 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
       "uri": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
       "text": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch.",
       "date": "Mon, 14 Dec 2026 20:03:17 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Das Radsportjahr 2026: Die größten Höhepunkte und schönsten Emotionen",
@@ -636,7 +671,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
       "text": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang.",
       "date": "Mon, 14 Dec 2026 19:04:20 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
@@ -679,13 +714,6 @@
       "text": "Die AfD in Sachsen-Anhalt will Einfluss auf den Kulturbetrieb nehmen. So sollen staatliche Zuschüsse für \"antideutsche Kunst und Kultur\" gestrichen werden. Ist das rechtlich möglich? Und was wären die Konsequenzen? Von Max Bauer.",
       "date": "Mon, 14 Dec 2026 16:50:21 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "IIHF-Boss Reindl über Russland-Streit: \"Wir versuchen alles\"",
-      "uri": "https://www.sportschau.de/regional/br/br-iihf-boss-reindl-ueber-russland-streit-wir-versuchen-alles-102.html",
-      "text": "Darf Russland bei der Eishockey-WM 2027 in Deutschland antreten? Boykottdrohungen, ein CAS-Urteil und mögliche EU-Sanktionen setzen den Weltverband unter Druck.",
-      "date": "Mon, 14 Dec 2026 16:31:41 +0100",
-      "category": "Sport"
     },
     {
       "title": "Fußgänger bei Unfall in Remscheid lebensgefährlich verletzt - Wuppertal total",
@@ -735,13 +763,6 @@
       "text": "Rund 30 Ideen für neue Regeln im Mietrecht hat eine Expertengruppe vorgestellt. Eine Empfehlung: Es soll einfacher werden, Bußgelder für überhöhte Mieten zu verhängen. Nachgeschärft werden soll bei Untervermietung und Eigenbedarf.",
       "date": "Mon, 14 Dec 2026 13:13:38 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Ferrari und Teamchef Vasseur trennen sich nach Zoff-Saison",
-      "uri": "https://www.sportschau.de/motorsport/formel1/ferrari-und-teamchef-vasseur-trennen-sich-nach-zoff-saison,vasseur-ferrari-trennung-100.html",
-      "text": "Ferrari und Teamchef Fred Vasseur haben nach einer von internem Fahrer-Zoff überschatteten und sportlich enttäuschenden Formel-1-Saison ihre Trennung bekannt gegeben.",
-      "date": "Mon, 14 Dec 2026 12:35:02 +0100",
-      "category": "Sport"
     },
     {
       "title": "Ifo Institut senkt Wachstumsprognose für Deutschland",
@@ -840,13 +861,6 @@
       "text": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams  Radio RSG",
       "date": "Mon, 14 Dec 2026 05:20:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "G20 in Miami - Trumps etwas anderer Gipfel",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-g20-gipfel-100.html",
-      "text": "In der Nähe von Miami beginnt heute der G20-Gipfel. US-Präsident Trump lädt in sein Golfresort Doral ein. Inhaltlich setzen die USA andere Schwerpunkte als die Gastgeber der Vorjahre. Von Nina Barth.",
-      "date": "Mon, 14 Dec 2026 05:28:04 +0100",
-      "category": "Welt"
     },
     {
       "title": "EU-Außenministertreffen planen neues Sanktionspaket",
@@ -1101,13 +1115,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Südbrücke in Kiew bei russischem Raketenangriff getroffen",
-      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html",
-      "text": "Erneut hat Russland vor allem die Infrastruktur in mehreren ukrainischen Regionen ins Visier genommen. In Kiew wurde die Südbrücke getroffen. Mehrere Menschen wurden bei Angriffen getötet.",
-      "date": "Fri, 11 Dec 2026 12:48:15 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/tankpreisdeckel-faq-100.html",
       "text": "Der Bundestag hat die Einführung eines Spritpreisdeckels beschlossen. Außerdem soll zum Jahreswechsel die 12-Uhr-Regel für Tankstellen abgeschafft werden. Was Verbraucherinnen und Verbraucher wissen müssen.",
@@ -1141,13 +1148,6 @@
       "text": "In der Hauptrunde der Handball-EM der Frauen trifft Kroatien auf Deutschland. Das Spiel im Livestream des ZDF.",
       "date": "Fri, 11 Dec 2026 10:51:23 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Hubig wirbt für Bund-Länder-Arbeitsgruppe zu AfD-Verbotsverfahren",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html",
-      "text": "Eine Bund-Länder-Arbeitsgruppe soll Material für ein AfD-Verbotsverfahren sammeln. Der Antrag soll nächste Woche im Bundesrat eingebracht werden. Man könne nicht \"die Hände in den Schoß\" legen, sagte Bundesjustizministerin Hubig.",
-      "date": "Fri, 11 Dec 2026 09:28:52 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
@@ -1269,16 +1269,16 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlA5dzNKdV94ZGFTVDB5eGltZGdXLXNuVkR5d2RscVNSd3lwVU5nQ3AwY01pTGxsOVhyZ3BaTmhpMHdKZXR3Mmp3QWVOQ1B3RXEtSW5DZ1piOTZHQmx4TkVBbTZVRGtOa0xVM3RrM1MtbnNMOVpZN3dXWUUyOGdWeGV2bXJIRWpwY0ZKOU9WLV8wR2pIYU1ibU54Ylludw?oc=5",
-      "text": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge  FuPa ⚽️",
-      "date": "Thu, 03 Dec 2026 07:31:36 GMT",
+      "title": "Ambiente-Trauungen | Ab 2027 „Ja“ sagen in der Feilenfabrik - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1JEaEp0YWV0MlRHQjI1UnNJeTdlRkpvcG00MjZrSktualAwWXdFS2tIa1FvbGFrTzZ3Y3o2clp2NEFXeVB6c3hCRl9OcHNYS1htaEhLWjJnZDBfY0JwWkxreFlseVhDcVAxc3RNcWZsT1NPQXl0aDFHVkNOLWlPMGpYSDZ5QWc1WlI4QTJTcXczdlQ1WUw2YU9ENjVHMTcyQjU5SGpDZw?oc=5",
+      "text": "Ambiente-Trauungen | Ab 2027 „Ja“ sagen in der Feilenfabrik  Stadt Remscheid",
+      "date": "Thu, 03 Dec 2026 09:30:00 GMT",
       "category": "Remscheid"
     },
     {
-      "title": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin - FuPa ⚽️",
-      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeVJZOG00Q3pkbnpGSG16dGo2bTFlQWNva3JNLUhFRTZhZUFxMEtFQ2ZCV1NELUVYWHg5WWI4NTR4WnYzZllLS2JJN21Ea2s2ZktUR0hMTndubWlsVDlXVEc0WE5qdDFCSG1xbnh6QWI2R25Sc3Z1Y0tFbk5VN0FUVHpVX2ZMakhYdEloUVhLcV9aVlhSZVJUTFl3?oc=5",
-      "text": "FC Remscheid verpflichtet die Brüder Resit und Cengiz Cetin  FuPa ⚽️",
+      "title": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge - FuPa ⚽️",
+      "uri": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTlA5dzNKdV94ZGFTVDB5eGltZGdXLXNuVkR5d2RscVNSd3lwVU5nQ3AwY01pTGxsOVhyZ3BaTmhpMHdKZXR3Mmp3QWVOQ1B3RXEtSW5DZ1piOTZHQmx4TkVBbTZVRGtOa0xVM3RrM1MtbnNMOVpZN3dXWUUyOGdWeGV2bXJIRWpwY0ZKOU9WLV8wR2pIYU1ibU54Ylludw?oc=5",
+      "text": "Transfers Kreisliga A1 Remscheid-Solingen - Zugänge & Abgänge  FuPa ⚽️",
       "date": "Thu, 03 Dec 2026 07:31:36 GMT",
       "category": "Remscheid"
     },
