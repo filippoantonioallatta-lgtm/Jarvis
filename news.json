@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-16T13:40:53.559793+00:00",
+  "updated": "2026-12-16T14:34:40.665012+00:00",
   "articles": [
+    {
+      "title": "Ab 18 Uhr live - DHB-Auswahl im Topspiel gegen die Niederlande",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000368/niederlande_deutschland/liveticker",
+      "text": "Im letzten Spiel vor dem Halbfinale trifft die ungeschlagene DHB-Auswahl im Topspiel auf die Niederlande. Der Erste der Gruppe würde einem Halbfinal-Duell mit Norwegen aus dem Weg gehen.",
+      "date": "Wed, 16 Dec 2026 15:14:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
+      "text": "Die Bundesregierung will enge Grenzen für mögliche Vergesellschaftungen von Wohnraum setzen. Nun hat sich das Kabinett auf Eckpunkte geeinigt. Die Immobilienwirtschaft begrüßt die Pläne - und drängt auf schnelle Umsetzung.",
+      "date": "Wed, 16 Dec 2026 15:02:51 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Datenprodukte für agentische Analysen: Formal richtig, fachlich falsch",
+      "uri": "https://www.heise.de/hintergrund/Datenprodukte-fuer-agentische-Analysen-Formal-richtig-fachlich-falsch-11559572.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Agenten liefern bei Datenanalysen oft plausible, aber fachlich falsche Antworten. Eine zertifizierte Semantikschicht mit Kontrollpunkt kann das verhindern.",
+      "date": "2026-12-16T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "KI-Update kompakt: Gesundheits-KI, Skydive, College-Abschluss, Bücher für KI",
+      "uri": "https://www.heise.de/news/KI-Update-kompakt-Gesundheits-KI-Skydive-College-Abschluss-Buecher-fuer-KI-11561918.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das „KI-Update“ liefert drei mal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
+      "date": "2026-12-16T15:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
+      "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
+      "date": "Wed, 16 Dec 2026 14:57:27 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jira und Confluence: Anwender finanzieren ihren Plan B",
+      "uri": "https://www.heise.de/news/Jira-und-Confluence-Anwender-finanzieren-ihren-Plan-B-11563308.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Jira und Confluence Data Center verlieren 2029 den regulären Support. Anwender finanzieren deshalb gemeinsam den Ausbau von OpenProject und XWiki.",
+      "date": "2026-12-16T14:56:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
+      "date": "Wed, 16 Dec 2026 14:51:19 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
+      "uri": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html",
+      "text": "Die Oscar-Academy hat ihre Vorauswahl verkündet. Die deutsche Nominierung als Bester internationaler Film ist zwar gescheitert, trotzdem dürfen sich aber einige Deutsche Hoffnung auf die Auszeichnung machen.",
+      "date": "Wed, 16 Dec 2026 14:44:02 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Snowboard Parallelriesenslalom",
       "uri": "https://www.sportschau.de/wintersport/skeleton-der-frauen,livestream-wintersport-snowboard-100.html",
@@ -9,18 +65,18 @@
       "category": "Sport"
     },
     {
+      "title": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
+      "uri": "https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das Schlüsselmaterial für HDCP ließ sich aus Firmwares von Fernsehern und PC-Monitoren extrahieren und mit KI-Hilfe entstand ein FPGA-Decoder.",
+      "date": "2026-12-16T14:38:00+01:00",
+      "category": "Technik"
+    },
+    {
       "title": "Langlauf: Lars Heggen - Der Mann, der selbst Klaebo davonsprintet",
       "uri": "https://www.sportschau.de/wintersport/langlauf/lars-heggen-der-mann-der-selbst-klaebo-davonsprintet,heggen-klaebo-102.html",
       "text": "Lars Heggen mischt derzeit den Langlauf-Weltcup auf, zuletzt schlug er zweimal in Folge seinen großen Landsmann Johannes Hoesflot Klaebo. Die Parallelen zwischen beiden sind nicht von der Hand zu weisen.",
       "date": "Wed, 16 Dec 2026 14:24:15 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-      "date": "Wed, 16 Dec 2026 14:17:25 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Reiche verstärkt Gasvorsorge für den Winter",
@@ -408,27 +464,6 @@
       "category": "Technik"
     },
     {
-      "title": "CES: Antwort aufs iPhone Duo: Motorola teasert breites Foldable für die CES 2027 an",
-      "uri": "https://www.heise.de/news/Razr-Flex-27-Motorolas-Antwort-aufs-iPhone-Duo-kommt-zur-CES-11562564.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Motorola bereitet die Vorstellung seines eigenen breiten Foldables zur CES 2027 vor. Das Razr Flex 27 erinnert ans iPhone Duo und das Galaxy Z Fold 8.",
-      "date": "2026-12-16T09:44:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "UBTech will humanoiden Walker-S3-Roboter in der Rettung einsetzen",
-      "uri": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "UBTech plant, seinen humanoiden Walker S3 auch bei Rettungsmissionen einzusetzen, wie ein Demo-Video zeigt.",
-      "date": "2026-12-16T09:40:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | 27.3 auf iPhone, Mac und iPad: So nutzen Sie die neuen Apple-Funktionen",
-      "uri": "https://www.heise.de/ratgeber/27-3-auf-iPhone-Mac-und-iPad-So-nutzen-Sie-die-neuen-Apple-Funktionen-11560577.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Mit dem Punkt-Update liefert Apple ungewöhnlich große Neuerungen. Welche Änderungen Sie kennen sollten und wie Sie die neuen Funktionen richtig nutzen.",
-      "date": "2026-12-16T09:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
       "uri": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
       "text": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert. Von S. Laack.",
@@ -441,13 +476,6 @@
       "text": "Nvidia-Chef Jensen Huang soll laut Medienberichten vor dem US-Geheimdienst-Ausschuss weitere Affären eingeräumt haben. US-Präsident Trump sagte, die Situation habe der amerikanischen Wirtschaft geschadet.",
       "date": "Wed, 16 Dec 2026 09:25:27 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Angriffe auf Lücken in OnlyOffice, NetScaler und vCenter",
-      "uri": "https://www.heise.de/news/Angriffe-auf-Luecken-in-OnlyOffice-NetScaler-und-vCenter-11562407.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Aktuell laufen Attacken auf Sicherheitslücken in OnlyOffice, NetScaler und VMware vCenter. Admins sollten rasch handeln.",
-      "date": "2026-12-16T09:15:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
@@ -496,13 +524,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
       "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
       "date": "Wed, 16 Dec 2026 08:28:26 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
-      "uri": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html",
-      "text": "Die Oscar-Academy hat ihre Vorauswahl verkündet. Die deutsche Nominierung als Bester internationaler Film ist zwar gescheitert, trotzdem dürfen sich aber einige Deutsche Hoffnung auf die Auszeichnung machen.",
-      "date": "Wed, 16 Dec 2026 07:59:37 +0100",
       "category": "Allgemein"
     },
     {
@@ -583,20 +604,6 @@
       "category": "Sport"
     },
     {
-      "title": "Sechster Sieg, Halbfinale perfekt: Deutschlands EM-Märchen geht weiter",
-      "uri": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html",
-      "text": "18 Jahre mussten die deutschen Handball-Frauen auf diesen Moment warten: Mit einem souveränen Sieg gegen Kroatien löste die DHB-Auswahl das EM-Halbfinalticket.",
-      "date": "Tue, 15 Dec 2026 23:23:56 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Bundestrainer Gaugisch - \"Haben einen Plan\"",
-      "uri": "https://www.sportschau.de/handball/frauen-em/bundestrainer-gaugisch-haben-einen-plan,int-gaugisch-nach-kroatien-spiel-100.html",
-      "text": "Bundestrainer Markus Gaugisch spricht nach dem Sieg gegen Kroatien über den Halbfinaleinzug, das anstehende Duell um den Gruppensieg gegen die Niederlande und was die Niederländerinnen so stark macht.",
-      "date": "Tue, 15 Dec 2026 23:21:17 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
       "uri": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
       "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
@@ -622,14 +629,14 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html",
       "text": "Mit seiner Regierungserklärung hat Ministerpräsident Siegmund den Kurs der AfD für Sachsen-Anhalt vorgegeben. Vor allem an den Plänen zur Migration gibt es breite Kritik. Und auch die Medienpolitik stößt auf heftigen Widerspruch.",
       "date": "Tue, 15 Dec 2026 21:31:04 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Siegmunds erste Regierungserklärung: Viel Botschaft, wenig Konkretes",
       "uri": "https://www.tagesschau.de/inland/siegmund-regierungserklaerung-102.html",
       "text": "Statt konkret zu werden, blieb Sachsen-Anhalts Ministerpräsident Siegmund in seiner Regierungserklärung oft vage. Während er betonte, seine Hand sei ausgestreckt, griff sein Fraktionschef SPD und Linke frontal an. Von L. Frohmüller.",
       "date": "Tue, 15 Dec 2026 21:12:26 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Infantino erhält Unterstützung aus Zentralamerika",
@@ -877,6 +884,13 @@
       "category": "Welt"
     },
     {
+      "title": "Bus- und Bahnfahren wird in Remscheid und Solingen teurer - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0dmdlVfY0JuU01UZmc3MTFfSVNONXMxRGFjd3oyT3VwV29fUHhrcVVLY3ZGS3I0XzA3NEFoekt6Um5XQ3YtMEx4dXVMM25ncDc1UEtuT2VTWnRKNW5oX3lLMUFlMUFLZldtUThiRDFZMXNNczUyYjlWUVNfMFZIY0VxNFFYbEJxeEpYVVZRT2l4eDFfazdHaGdBNC0?oc=5",
+      "text": "Bus- und Bahnfahren wird in Remscheid und Solingen teurer  Radio RSG",
+      "date": "Tue, 15 Dec 2026 05:22:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
       "uri": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
       "text": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA.",
@@ -1039,7 +1053,7 @@
     },
     {
       "title": "DFB-Pokal-Viertelfinale: Frankfurt gegen Freiburg live im Ersten",
-      "uri": "https://www.sportschau.de/fussball/dfbpokal/viertelfinale-im-dfb-pokal-wird-am-13-dezember-ausgelost,auslosung-viertelfinale-120.html",
+      "uri": "https://www.sportschau.de/fussball/dfbpokal/frankfurt-gegen-freiburg-live-im-ersten,auslosung-viertelfinale-120.html",
       "text": "Die Anstoßzeiten im DFB-Pokal-Viertelfinale stehen fest: Das Erste zeigt die Spiele Eintracht Frankfurt gegen den SC Freiburg und Holstein Kiel gegen den VfB Stuttgart live.",
       "date": "Sun, 13 Dec 2026 17:58:13 +0100",
       "category": "Sport"
@@ -1057,13 +1071,6 @@
       "text": "Die Regierungschefs der ostdeutschen Bundesländer treffen sich regelmäßig. Doch wegen AfD-Ministerpräsident Siegmund in Sachsen-Anhalt gibt es nun eine Diskussion um die Zukunft des Formats. Der reagiert verärgert.",
       "date": "Sun, 13 Dec 2026 14:33:45 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Frankreich: Wie Lisnard zum ernsthaften Le-Pen-Konkurrenten wurde",
-      "uri": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html",
-      "text": "Bis vor Kurzem galt der Präsidentschaftskandidat Lisnard als chancenlos. Jetzt ist der sich als ultraliberal inszenierende Bürgermeister von Cannes aber zum ernsthaften Konkurrenten für Le Pen geworden. Von Cai Rienäcker.",
-      "date": "Sun, 13 Dec 2026 10:54:43 +0100",
-      "category": "Welt"
     },
     {
       "title": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
@@ -1115,13 +1122,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "SPD-Präsidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
-      "text": "Die Chefsuche in der SPD geht weiter. Auch eine Sitzung des SPD-Präsidiums brachte keine komplette Lösung. Allerdings wurde Manuela Schwesig nominiert und soll nun einen Vorschlag machen.",
-      "date": "Sat, 12 Dec 2026 12:59:49 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Pflegereform beschlossen · Was sich jetzt ändert",
       "uri": "https://www.tagesschau.de/video/video-1699862.html",
       "text": "Im Gesetz, das jetzt im Bundestag verabschiedet wurde, geht es darum, die Finanzen der Pflegeversicherung zu stabilisieren und weitere Beitragserhöhungen zu vermeiden. Es ist der erste Teil der Pflegereform.",
@@ -1141,6 +1141,13 @@
       "text": "Asien und Ozeanien befinden sich mitten in der stärksten je gemessenen El-Niño-Saison. Südostasien leidet unter Dürre und Waldbränden, Australien steht eine heftige Hitzewelle bevor. Von J. Johnston.",
       "date": "Fri, 11 Dec 2026 15:08:33 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Niederlande gegen Deutschland, am 16.12. ab 18 Uhr",
+      "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-niederlande-deutschland-16-dezember-2026-livestream-100",
+      "text": "In der Hauptrunde der Handball-EM der Frauen trifft die Niederlande auf Deutschland. Das Spiel im Livestream des ZDF.",
+      "date": "Fri, 11 Dec 2026 10:51:43 +0100",
+      "category": "Sport"
     },
     {
       "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
@@ -1358,13 +1365,6 @@
       "text": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
       "date": "Sun, 01 Nov 2026 09:01:01 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft - Spiegel",
-      "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hyeTN1OERiX1FzSmcxQVVYNU94SFFwUHM2X01qeUkzNnk2MkRJM3MxbmxSZ2RIbXVFaHNXNFRQYjJaN1RBcHRBZXBOdTNUSjdybDdGT04tV0FvazJJU2RhNmQ0UmJJMWY3dmJOUVNHb29YM3dGRmE4ZGxGUDI3M1BlQjlTS2hDRC1LVmdjYjVnd1Y3ZkJVQVZhSHpaaFdIalhkcjVOY3JDR0NMNHYzZFh2bjRFQ2pXQkhxVG5VMkNtZ09PWEFTX0lDbG9DTFc5dlpnYkIxdHdOb2s?oc=5",
-      "text": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft  Spiegel",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
