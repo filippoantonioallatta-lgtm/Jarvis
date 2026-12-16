@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-16T14:34:40.665012+00:00",
+  "updated": "2026-12-16T15:27:16.166840+00:00",
   "articles": [
+    {
+      "title": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
+      "uri": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ryzen AI Max+ 395, 128 GB RAM und eine starke Radeon-iGPU: Der Workstation-Mini-PC Bosgame M5 bringt große KI-Modelle lokal auf den Schreibtisch.",
+      "date": "2026-12-16T16:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "KI-Desaster: Prepper rüsten sich für Ausfälle",
+      "uri": "https://www.heise.de/news/KI-Desaster-Prepper-ruesten-sich-fuer-Ausfaelle-11560059.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Sorge vor KI-Schäden und Cyberangriffen auf kritische Infrastrukturen treibt Behörden und Tech-Prepper um. Londons KI-Minister rät zum Backup-Bankkonto.",
+      "date": "2026-12-16T15:57:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Augsburgs Rekordspieler Gouweleeuw beendet zur Winterpause seine Karriere",
+      "uri": "https://www.sportschau.de/regional/br/br-fc-augsburg-rekordspieler-gouweleeuw-beendet-karriere-102.html",
+      "text": "Der Augsburger Jeffrey Gouweleeuw beendet seine aktive Karriere zur Winterpause. Mit 277 Bundesligaspielen für den FCA ist der Innenverteidiger Rekordspieler des Vereins und wird beim letzten Heimspiel dieses Jahres gegen Paderborn verabschiedet.",
+      "date": "Wed, 16 Dec 2026 15:43:00 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Ab 18 Uhr live - DHB-Auswahl im Topspiel gegen die Niederlande",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000368/niederlande_deutschland/liveticker",
@@ -254,9 +275,9 @@
       "category": "Technik"
     },
     {
-      "title": "Gender Pay Gap 2026 leicht gesunken",
+      "title": "Gender Pay Gap 2026 leicht verringert",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/gender-pay-gap-gesunken-100.html",
-      "text": "Das sogenannte Gender Pay Gap ist 2026 leicht gesunken. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
+      "text": "Die sogenannte Gender Pay Gap ist 2026 etwas kleiner geworden. Im unteren Lohnsegment ist der Abstand gering, während bei den Spitzenposten Frauen im Schnitt deutlich weniger verdienen als Männer.",
       "date": "Wed, 16 Dec 2026 12:05:05 +0100",
       "category": "Allgemein"
     },
@@ -450,20 +471,6 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Hochverfügbares Proxmox VE-Cluster mit Ceph Storage",
-      "uri": "https://www.heise.de/news/iX-Workshop-Hochverfuegbares-Proxmox-VE-Cluster-mit-Ceph-Storage-11549471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie, wie Sie ein hochverfügbares Proxmox VE-Cluster mit Ceph-Speicher einrichten und verwalten.",
-      "date": "2026-12-16T10:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "„NemesIIS“: Wurm verbreitet sich auf anfälligen IIS-Servern",
-      "uri": "https://www.heise.de/news/NemesIIS-Wurm-befaellt-anfaellige-IIS-Server-11562528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die IT-Sicherheitsforscher von Eset haben einen Wurm entdeckt, der die „NemesIIS“ genannte Sicherheitslücke in IIS-Servern ausnutzt.",
-      "date": "2026-12-16T09:58:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
       "uri": "https://www.tagesschau.de/ausland/europa/russland-kaliningrad-militaer-100.html",
       "text": "Die Exklave Kaliningrad ist für Russland von großer strategischer Bedeutung. Präsident Putin behauptet, der Westen wolle sie Russland entreißen - und kündigt an, dort das Militär zu verstärken. Vor Ort zeigen sich die Menschen verunsichert. Von S. Laack.",
@@ -595,13 +602,6 @@
       "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
       "date": "Wed, 16 Dec 2026 02:32:05 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
-      "date": "Tue, 15 Dec 2026 23:33:57 +0100",
-      "category": "Sport"
     },
     {
       "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
