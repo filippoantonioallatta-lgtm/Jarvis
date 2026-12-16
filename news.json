@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-15T23:38:47.209049+00:00",
+  "updated": "2026-12-16T00:45:11.464805+00:00",
   "articles": [
+    {
+      "title": "Krieg gegen die Ukraine: Angriffe auf Kiew mit mehreren Toten",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
+      "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
+      "date": "Wed, 16 Dec 2026 01:26:08 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Vor der Saison: Das deutsche Radteam Lidl-Trek hat große Ziele",
       "uri": "https://www.sportschau.de/radsport/lidl-trek-die-klassiker-und-giro-im-visier,lidl-trek-vorschau-100.html",
@@ -632,13 +639,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
-      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
-      "text": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
-      "date": "Tue, 15 Dec 2026 02:58:05 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
       "text": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke.",
@@ -889,13 +889,6 @@
       "text": "Sammelklagen versprechen Verbrauchern Recht ohne Kostenrisiko. Doch im Diesel-Skandal warten einige Kläger und Prozessfinanzierer noch immer auf ihr Geld. Experten sehen ein Modell mit Schwächen. Von E. Verheyen.",
       "date": "Sun, 13 Dec 2026 14:08:20 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Explosionen in serbischer Sprengstofffabrik: Staatstrauer und Spurensuche",
-      "uri": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html",
-      "text": "Mindestens 13 Tote, fast 1.800 Verletzte, zerstörte Häuser und Autos: Die Explosionen in einer Sprengstofffabrik nahe Belgrad waren verheerend. Nun beginnen die Ermittlungen - und im Land gilt ab heute eine dreitägige Staatstrauer.",
-      "date": "Sun, 13 Dec 2026 11:50:07 +0100",
-      "category": "Welt"
     },
     {
       "title": "Heizen für viele Haushalte deutlich teurer als 2025",
@@ -1367,6 +1360,13 @@
       "category": "Sport"
     },
     {
+      "title": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid - Justiz NRW",
+      "uri": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UZnl6OTdvbWtWN1JNdnJvTFFtajlYZ0UwZ3Bvd18wVnN4dmE1TFRIdUhtbVJJNDVBUzd5c0t1bk8yN2ctSmF1eVZFSko1V0VIbFE?oc=5",
+      "text": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid  Justiz NRW",
+      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Jeder vierte Jugendliche bewegt sich laut WHO kaum",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/kinder-jugendliche-bewegung-100.html",
       "text": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv. Auch in Deutschland gibt es viele Bewegungsmuffel.",
@@ -1440,13 +1440,6 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
