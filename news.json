@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-16T12:29:03.804113+00:00",
+  "updated": "2026-12-16T13:40:53.559793+00:00",
   "articles": [
+    {
+      "title": "Snowboard Parallelriesenslalom",
+      "uri": "https://www.sportschau.de/wintersport/skeleton-der-frauen,livestream-wintersport-snowboard-100.html",
+      "text": "Der Snowboard-Weltcup macht Station in Carezza. Hier gibt es den Parallelriesenslalom. Jan Wiecken kommentiert.",
+      "date": "Wed, 16 Dec 2026 14:40:02 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Langlauf: Lars Heggen - Der Mann, der selbst Klaebo davonsprintet",
+      "uri": "https://www.sportschau.de/wintersport/langlauf/lars-heggen-der-mann-der-selbst-klaebo-davonsprintet,heggen-klaebo-102.html",
+      "text": "Lars Heggen mischt derzeit den Langlauf-Weltcup auf, zuletzt schlug er zweimal in Folge seinen großen Landsmann Johannes Hoesflot Klaebo. Die Parallelen zwischen beiden sind nicht von der Hand zu weisen.",
+      "date": "Wed, 16 Dec 2026 14:24:15 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
+      "date": "Wed, 16 Dec 2026 14:17:25 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Reiche verstärkt Gasvorsorge für den Winter",
+      "uri": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
+      "text": "Die Gasspeicher sind derzeit vergleichsweise wenig gefüllt. Wirtschaftsministerin Reiche will die Gasversorgung mit Blick auf den Winter nun zusätzlich absichern. Es gebe aber keinen Grund zur Sorge, sagte die CDU-Politikerin.",
+      "date": "Wed, 16 Dec 2026 14:16:05 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
+      "text": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
+      "date": "Wed, 16 Dec 2026 14:04:58 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Security Assessments mit lokaler KI durchführen",
+      "uri": "https://www.heise.de/news/iX-Workshop-Security-Assessments-mit-lokaler-KI-durchfuehren-11546903.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lokale KI für Security Assessments einsetzen, Schwachstellen technisch verifizieren, Risiken bewerten und belastbare Prüfnachweise erstellen.",
+      "date": "2026-12-16T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Klassisches Outlook bleibt bis mindestens 2035",
+      "uri": "https://www.heise.de/news/Klassisches-Outlook-bleibt-bis-mindestens-2035-11563224.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Seit längerem drängelt Microsoft Kunden zum „neuen Outlook“, das alle Daten in die Cloud verfrachtet. Nun folgt die Kehrtwende.",
+      "date": "2026-12-16T13:59:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "FIFA-Machtkampf: Infantino lässt Fragen der UEFA offen",
+      "uri": "https://www.sportschau.de/fussball/infantino-laesst-fragen-der-uefa-offen,fifa-rat-doha-100.html",
+      "text": "Der Machtkampf in der FIFA geht weiter: Die UEFA zeigt sich unzufrieden mit Antworten auf ihren Fragenkatalog zur Verbandsführung.",
+      "date": "Wed, 16 Dec 2026 13:50:54 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "So läuft der Wintersport in dieser Woche in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Auch das letzte Wintersport-Wochenende vor Weihnachten hat es in sich. Hier gibt es den Überblick über alle Events.",
+      "date": "Wed, 16 Dec 2026 13:46:14 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Junge bei Unfall in Remscheid schwer verletzt - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObFFjYnE3eHZIQzFfN3M2dXR2MWgxYXc5QjRiVEtScWRVdGdHbDRmMXQ3ZHQ5NlEzUFdoUWV3V09aVDBJTkl3aXk2SUVYLXJ6dGJfRlhFdkx1SFYwalRONkdHSkxGZ2FkdDFJMWI3ZmxBUHdfODN6V3drS3VjUHp0XzE5bTE2b3A3LXc1Ukh3?oc=5",
+      "text": "Junge bei Unfall in Remscheid schwer verletzt  Radio RSG",
+      "date": "Wed, 16 Dec 2026 12:40:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "heise+ | Jourist ScanFellow: Mobile Aufsichtkamera für schnelle Dokumentenscans im Test",
+      "uri": "https://www.heise.de/tests/Jourist-ScanFellow-Mobile-Aufsichtkamera-fuer-schnelle-Dokumentenscans-im-Test-11503428.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Die günstige Dokumentenkamera ScanFellow DS130 von Jourist ist samt Ablage einklappbar und braucht nur Strom von iPad oder Notebook. Wir haben sie getestet.",
+      "date": "2026-12-16T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Audi-Werk in Georgia: VW-Aufsichtsrat genehmigt 4-Milliarden-Dollar-Projekt",
+      "uri": "https://www.heise.de/news/VW-Aufsichtsrat-gibt-gruenes-Licht-Audi-baut-erstes-US-Werk-in-Georgia-11563170.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach Audis Aufsichtsrat stimmt auch der von Volkswagen dem Werk in Georgia zu. Vier Milliarden Dollar sollen fließen, gebaut werden sollen große SUV-Modelle.",
+      "date": "2026-12-16T13:30:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "DSV-Adler mit unverändertem Aufgebot in Engelberg",
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
@@ -21,6 +105,13 @@
       "text": "Bei der SPD zeichnet sich die neue Doppelspitze ab: Manuela Schwesig will gemeinsam mit Hubertus Heil die Partei führen, wie das ARD-Hauptstadtstudio aus Parteikreisen erfuhr. Beide wollen im Januar für den Parteivorsitz kandidieren.",
       "date": "Wed, 16 Dec 2026 13:20:39 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Friedhof Hasten | Holzkreuz auf dem Kriegsgräberfeld erneuert - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGNWVkZqcmNpSG1fR2VoY3RnM1JpYk5FU2hVcVRLQl9VSEVnTWJZaTJhR0phYkNkRlBhYTFBN080R1dva2JXaW43blZzamJxVmJtSTI3d09nWlFsYTdTVUZUSmFEeDYwRy1TcUUzZ09qVWFjZ1lxRDdVaVE5cXQtLWg0YThVZFlIRnp3TTExNndWZUF5TWxzZklVOTVLbVgzT2FYaUNTSTcyaDd2cmc?oc=5",
+      "text": "Friedhof Hasten | Holzkreuz auf dem Kriegsgräberfeld erneuert  Stadt Remscheid",
+      "date": "Wed, 16 Dec 2026 12:17:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Wie deutsche Firmen vom Freihandel mit Indien profitieren",
@@ -65,18 +156,18 @@
       "category": "Technik"
     },
     {
-      "title": "So läuft der Wintersport in dieser Woche in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Auch das letzte Wintersport-Wochenende vor Weihnachten hat es in sich. Hier gibt es den Überblick über alle Events.",
-      "date": "Wed, 16 Dec 2026 12:23:27 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Nordische Kombination der Frauen",
       "uri": "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen,livestream-noko-freitag-100.html",
       "text": "Die Nordische Kombination macht Station in Ramsau. Linda Striebing kommentiert den Massenstart der Frauen.",
       "date": "Wed, 16 Dec 2026 12:22:30 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Remscheid: Außergergewöhnlicher Unfall auf A1 - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNS1E5QnE1NXF3elZGSk1jMTk4eVRzSUdXYVh4a3ZwZ0thRExMc2Z4M0tiNlRkSFZpaXpzS0JfV0tZb0RlcmRvS1AycUVhUTlIR3VWTGFtVWlfaVBGX3l3R2Y5UWgyTC11QkJmNTFoeXNpZlhKUnYxTDZxQzE1dXVkQTVOYWdiWVJidUgzSk9vaw?oc=5",
+      "text": "Remscheid: Außergergewöhnlicher Unfall auf A1  Radio RSG",
+      "date": "Wed, 16 Dec 2026 11:21:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Interview: Wireshark automatisieren und für forensische Analyse nutzen",
@@ -135,16 +226,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
-      "uri": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wer mit ChatGPT oder Claude chattet, schickt seine Daten meist zu Rechenzentren in den USA. Mit der richtigen Ausstattung läuft KI auch auf dem eigenen Rechner.",
+      "title": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
+      "uri": "https://www.heise.de/news/Adobe-bereitet-Haendlerwebseiten-auf-KI-Einkaeufe-vor-11562811.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "KI-Assistenten suchen zunehmend im Auftrag von Menschen nach Produkten. Adobe CX Enterprise soll erkennen, was ein KI-Assistent auf einer Händlerseite vorhat.",
       "date": "2026-12-16T12:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
-      "uri": "https://www.heise.de/news/Adobe-bereitet-Haendlerwebseiten-auf-KI-Einkaeufe-vor-11562811.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "KI-Assistenten suchen zunehmend im Auftrag von Menschen nach Produkten. Adobe CX Enterprise soll erkennen, was ein KI-Assistent auf einer Händlerseite vorhat.",
+      "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
+      "uri": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wer mit ChatGPT oder Claude chattet, schickt seine Daten meist zu Rechenzentren in den USA. Mit der richtigen Ausstattung läuft KI auch auf dem eigenen Rechner.",
       "date": "2026-12-16T12:00:00+01:00",
       "category": "Technik"
     },
@@ -394,13 +485,6 @@
       "category": "Sport"
     },
     {
-      "title": "Firefox für Linux: Ein Skript für fünf Installationswege",
-      "uri": "https://www.heise.de/news/Firefox-fuer-Linux-Ein-Skript-fuer-fuenf-Installationswege-11562460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Fünf Installationswege, ein Terminalbefehl: Mozillas neues Skript wählt automatisch, wie es Firefox unter Linux installiert.",
-      "date": "2026-12-16T08:40:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Sparen fürs Alter: Das bietet der ETF-Markt",
       "uri": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
       "text": "Wenig Risiko, niedrige Kosten: Anleger greifen gerne zu breit gestreuten Aktienfonds, sogenannten ETFs. Der Markt wandelt sich. Was hat er zu bieten, wenn es um das staatliche Altersvorsorgedepot geht? Von Sebastian Schreiber.",
@@ -415,32 +499,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise-Angebot: BSI-Fristen im Blick: Webinar zur Migration auf quantensichere Kryptografie",
-      "uri": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11560312.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein heise-security-Webinar zeigt, wie Admins Krypto-Bestände erfassen, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren.",
-      "date": "2026-12-16T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
       "uri": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html",
       "text": "Die Oscar-Academy hat ihre Vorauswahl verkündet. Die deutsche Nominierung als Bester internationaler Film ist zwar gescheitert, trotzdem dürfen sich aber einige Deutsche Hoffnung auf die Auszeichnung machen.",
       "date": "Wed, 16 Dec 2026 07:59:37 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Nvidia-Skandal: Aktienkurs halbiert, Jensen Huang gesteht weitere Affären ein",
-      "uri": "https://www.heise.de/news/Nvidia-Skandal-Aktienkurs-halbiert-Jensen-Huang-gesteht-weitere-Affaeren-ein-11562365.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bei einer geheimen Befragung im US-Kongress hat Jensen Huang laut einem Zeitungsbericht weitere Affären eingestanden. Nvidias Aktienkurs hat sich nun halbiert.",
-      "date": "2026-12-16T07:53:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Tarifstreit bei VW: Werke auf dem Tisch, Warnstreiks in Sicht",
-      "uri": "https://www.heise.de/news/Tarifstreit-bei-VW-Werke-auf-dem-Tisch-Warnstreiks-in-Sicht-11562361.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "VW fordert harte Einschnitte, verhandelt aber wohl über bedrohte Werke. Die IG Metall bleibt skeptisch. Nun droht die Eskalation.",
-      "date": "2026-12-16T07:50:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Die Lehren aus dem G20-Gipfel",
@@ -511,13 +574,6 @@
       "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
       "date": "Wed, 16 Dec 2026 02:32:05 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Vor der Saison: Das deutsche Radteam Lidl-Trek hat große Ziele",
-      "uri": "https://www.sportschau.de/radsport/lidl-trek-die-klassiker-und-giro-im-visier,lidl-trek-vorschau-100.html",
-      "text": "Konkurrent Tadej Pogacar wird kaum anzugreifen sein - hinter dem Rad-Dominator geht das deutsche Team Lidl-Trek aber angriffslustig in die Saison.",
-      "date": "Tue, 15 Dec 2026 23:45:19 +0100",
-      "category": "Sport"
     },
     {
       "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
@@ -601,7 +657,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/corona-maskenbeschaffung-bgh-100.html",
       "text": "Masken wurden zu Beginn der Corona-Pandemie dringend gebraucht. Der Bund empfing zunächst alle Lieferanten mit offenen Armen - wollte dann aber nicht immer zahlen. Nun hat der BGH über vier Fälle entschieden. Von A. Stein und A. Stephany.",
       "date": "Tue, 15 Dec 2026 19:45:38 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Bayerns Fußballerinnen fordern in der Champions League den FC Barcelona",
@@ -800,13 +856,6 @@
       "category": "Welt"
     },
     {
-      "title": "Neureuther über Hirscher-Comeback - \"Ich war geschockt\"",
-      "uri": "https://www.sportschau.de/regional/br/br-neureuther-ueber-hirscher-comeback-ich-war-geschockt-102.html",
-      "text": "Marcel Hirscher verpasst bei seinem zweiten Comeback in Val d’Isère den zweiten Durchgang deutlich. Felix Neureuther zeigt sich vom Leistungsstand des achtfachen Gesamtweltcup-Siegers überrascht.",
-      "date": "Tue, 15 Dec 2026 10:24:54 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
       "text": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
@@ -861,13 +910,6 @@
       "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Das Radsportjahr 2026: Die größten Höhepunkte und schönsten Emotionen",
-      "uri": "https://www.sportschau.de/podcasts/tourfunk/das-radsportjahr-2026-die-groessten-hoehepunkte-und-schoensten-emotionen,audio-tourfunk-rueckblick-100.html",
-      "text": "Pechvogel Lipowitz. Königin Koch. Dominatorin Vollering. Dominator Pogacar! Das Radsportjahr 2026 hatte wieder so unglaublich viel zu bieten. Wir nehmen euch nochmal mit zu den größten Momenten. Und wir sprechen exklusiv mit Florian Lipowitz: warum fährt er im kommenden Jahr den Giro und nicht die Tour? Seid dabei: am 18. März sind wir mit dem Tourfunk beim \"ARD Sounds Festival\" in Mannheim auf der Bühne. Tickets bekommt ihr hier: https://www.swrticketservice.de/veranstaltungen/ard-sounds-festival",
-      "date": "Mon, 14 Dec 2026 20:01:50 +0100",
-      "category": "Sport"
     },
     {
       "title": "Was sich im Mietrecht ändern soll - und was nicht",
@@ -975,13 +1017,6 @@
       "category": "Welt"
     },
     {
-      "title": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1NNSGcxSkdmR3NidWxITEhydDh6cVFpT2Vpd0RPeGpSVUxnd0tNTFA0bl9QeDNZcWxwWEFIeXlpZm4tdjVPNThvaEJsSHVrcXhMOVZsa3ZJSkJlYXBFVDhRemJhM3VmQVAzQ2YtTGNLenhVWThKNUR0QmRkWWVxdnF6UlRfQ1F4OXR6Z1ptZEp0aFJBbUdZblljSQ?oc=5",
-      "text": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams  Radio RSG",
-      "date": "Mon, 14 Dec 2026 05:20:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "EU-Außenministertreffen planen neues Sanktionspaket",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
       "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
@@ -1001,6 +1036,13 @@
       "text": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber weiterhin unklar.",
       "date": "Sun, 13 Dec 2026 19:45:19 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "DFB-Pokal-Viertelfinale: Frankfurt gegen Freiburg live im Ersten",
+      "uri": "https://www.sportschau.de/fussball/dfbpokal/viertelfinale-im-dfb-pokal-wird-am-13-dezember-ausgelost,auslosung-viertelfinale-120.html",
+      "text": "Die Anstoßzeiten im DFB-Pokal-Viertelfinale stehen fest: Das Erste zeigt die Spiele Eintracht Frankfurt gegen den SC Freiburg und Holstein Kiel gegen den VfB Stuttgart live.",
+      "date": "Sun, 13 Dec 2026 17:58:13 +0100",
+      "category": "Sport"
     },
     {
       "title": "Sind die Migrationspläne der AfD in Sachsen-Anhalt rechtlich zulässig?",
@@ -1283,13 +1325,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Snowboard Parallelriesenslalom",
-      "uri": "https://www.sportschau.de/wintersport/skeleton-der-frauen,livestream-wintersport-snowboard-100.html",
-      "text": "Der Snowboard-Weltcup macht Station in Carezza. Hier gibt es den Parallelriesenslalom. Jan Wiecken kommentiert.",
-      "date": "Mon, 16 Nov 2026 15:34:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "WHO warnt vor wachsenden Antibiotika-Resistenzen",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/who-antibiotika-resistenzen-100.html",
       "text": "Die Experten der WHO warnen vor einem gefährlichen Trend: Immer mehr Medikamente verlieren aufgrund von Resistenzen ihre Wirkkraft. Zudem sieht die Weltgesundheitsorganisation Nachholbedarf beim Infektionsschutz.",
@@ -1329,13 +1364,6 @@
       "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hyeTN1OERiX1FzSmcxQVVYNU94SFFwUHM2X01qeUkzNnk2MkRJM3MxbmxSZ2RIbXVFaHNXNFRQYjJaN1RBcHRBZXBOdTNUSjdybDdGT04tV0FvazJJU2RhNmQ0UmJJMWY3dmJOUVNHb29YM3dGRmE4ZGxGUDI3M1BlQjlTS2hDRC1LVmdjYjVnd1Y3ZkJVQVZhSHpaaFdIalhkcjVOY3JDR0NMNHYzZFh2bjRFQ2pXQkhxVG5VMkNtZ09PWEFTX0lDbG9DTFc5dlpnYkIxdHdOb2s?oc=5",
       "text": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft  Spiegel",
       "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“ - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
-      "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
-      "date": "Fri, 16 Oct 2026 04:19:27 GMT",
       "category": "Remscheid"
     },
     {
@@ -1384,13 +1412,6 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
