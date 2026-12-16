@@ -1,6 +1,62 @@
 {
-  "updated": "2026-12-16T15:27:16.166840+00:00",
+  "updated": "2026-12-16T16:18:38.201094+00:00",
   "articles": [
+    {
+      "title": "KI soll iPhone-Code allein aus Tippbewegungen erraten",
+      "uri": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.",
+      "date": "2026-12-16T17:13:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Ubiquiti stellt UniFi Remote vor",
+      "uri": "https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ubiquiti erweitert den UniFi Site Manager um Remote Desktop für PCs und Macs. Eine neue KVM-Box erlaubt den Zugriff bis ins BIOS.",
+      "date": "2026-12-16T17:12:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "i-Kfz-App: Schon 150.000 digitale Führerscheine",
+      "uri": "https://www.heise.de/news/i-Kfz-App-Schon-150-000-digitale-Fuehrerscheine-11563547.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "150.000 Führerscheine haben Bundesbürger schon in die i-Kfz-App gefüttert – ganz zur Freude der verantwortlichen Minister. Fragen bleiben dennoch offen.",
+      "date": "2026-12-16T17:08:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
+      "uri": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
+      "text": "Jahrelang wurde verhandelt, im Januar gab es die Einigung, nun steht die Unterschrift auf dem Papier: Die EU und Indien unterzeichneten ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
+      "date": "Wed, 16 Dec 2026 17:07:31 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Sachsen-Anhalt: Landtag bringt Kündigung von Medienstaatsverträgen auf den Weg",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
+      "text": "Der Landtag in Sachsen-Anhalt hat grünes Licht für einen ersten Antrag zur Kündigung der Medienstaatsverträge gegeben. 43 der 82 anwesenden Abgeordneten stimmten für die Vorlage der regierenden AfD, 39 dagegen.",
+      "date": "Wed, 16 Dec 2026 17:04:23 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen",
+      "uri": "https://www.heise.de/news/Datenabfluss-bei-Abrechnungsdienstleister-im-Gesundheitswesen-11560623.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.",
+      "date": "2026-12-16T17:04:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
+      "date": "Wed, 16 Dec 2026 16:50:13 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+      "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+      "date": "Wed, 16 Dec 2026 16:27:13 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Bosgame M5 im Test: Potenter Mini-PC für lokale KI mit 128 GB RAM für 3000 Euro",
       "uri": "https://www.heise.de/bestenlisten/testbericht/bosgame-m5-im-test-potenter-mini-pc-fuer-lokale-ki-mit-128-gb-ram-fuer-3000-euro/m4szpdc?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -63,13 +119,6 @@
       "text": "Jira und Confluence Data Center verlieren 2029 den regulären Support. Anwender finanzieren deshalb gemeinsam den Ausbau von OpenProject und XWiki.",
       "date": "2026-12-16T14:56:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-      "date": "Wed, 16 Dec 2026 14:51:19 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
@@ -163,6 +212,13 @@
       "category": "Technik"
     },
     {
+      "title": "Polizei-News Wuppertal, 16.12.26: RS Schwerverletzter Junge - Verkehrsunfall in Remscheid - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNVlkNGZKWXRIUXh0bDl2X252Wnd1UGNheFQ4OWhJdlBnMzVtZk9FMGZoWjl2UV9BcTFLMFIwR3lkcHkyb0lUbGNSSk1tMVFLN2FmdnAwaTVHZ21iQjh1VjFRaW9oVGFCWTM2dU05V3ZaalpkanlMel9ZZWNiZjEtWEE1N2FYUmYtVUFfeUM3VkExZnZSMGhrUGpQN0tLdHBlY2trYjl5T1pLRnV2RlNtRjA0T2dwMUpqaUQwWF9vTG9TZw?oc=5",
+      "text": "Polizei-News Wuppertal, 16.12.26: RS Schwerverletzter Junge - Verkehrsunfall in Remscheid  News.de",
+      "date": "Wed, 16 Dec 2026 12:27:02 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "DSV-Adler mit unverändertem Aufgebot in Engelberg",
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
@@ -189,20 +245,6 @@
       "text": "Friedhof Hasten | Holzkreuz auf dem Kriegsgräberfeld erneuert  Stadt Remscheid",
       "date": "Wed, 16 Dec 2026 12:17:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Wie deutsche Firmen vom Freihandel mit Indien profitieren",
-      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-      "text": "Die EU und Indien unterzeichnen heute das Abkommen für die größte Freihandelszone der Welt. Deutsche Unternehmen erhoffen sich davon deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
-      "date": "Wed, 16 Dec 2026 13:12:48 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-      "uri": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-      "text": "Jahrelang wurde verhandelt, im Januar stand die Einigung, nun folgt die Unterschrift: Die EU und Indien unterzeichnen ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
-      "date": "Wed, 16 Dec 2026 13:12:35 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
@@ -303,16 +345,16 @@
       "category": "Technik"
     },
     {
-      "title": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
-      "uri": "https://www.heise.de/news/Adobe-bereitet-Haendlerwebseiten-auf-KI-Einkaeufe-vor-11562811.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "KI-Assistenten suchen zunehmend im Auftrag von Menschen nach Produkten. Adobe CX Enterprise soll erkennen, was ein KI-Assistent auf einer Händlerseite vorhat.",
+      "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
+      "uri": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wer mit ChatGPT oder Claude chattet, schickt seine Daten meist zu Rechenzentren in den USA. Mit der richtigen Ausstattung läuft KI auch auf dem eigenen Rechner.",
       "date": "2026-12-16T12:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
-      "uri": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wer mit ChatGPT oder Claude chattet, schickt seine Daten meist zu Rechenzentren in den USA. Mit der richtigen Ausstattung läuft KI auch auf dem eigenen Rechner.",
+      "title": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
+      "uri": "https://www.heise.de/news/Adobe-bereitet-Haendlerwebseiten-auf-KI-Einkaeufe-vor-11562811.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "KI-Assistenten suchen zunehmend im Auftrag von Menschen nach Produkten. Adobe CX Enterprise soll erkennen, was ein KI-Assistent auf einer Händlerseite vorhat.",
       "date": "2026-12-16T12:00:00+01:00",
       "category": "Technik"
     },
@@ -408,27 +450,6 @@
       "category": "Technik"
     },
     {
-      "title": "heise+ | Wireshark ausreizen: Automatisierung und Sicherheitsanalyse",
-      "uri": "https://www.heise.de/ratgeber/Wireshark-ausreizen-Automatisierung-und-Sicherheitsanalyse-11552718.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Das Netzwerk-Capture-Tool Wireshark zeigt in Workflows und Pipelines integriert seine Stärken. In der Forensik hilft es, verdächtige Muster im Netz aufzuspüren.",
-      "date": "2026-12-16T10:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Monitoring-Software Nagios XI: Angreifer können auf Passworthashes zugreifen",
-      "uri": "https://www.heise.de/news/Monitoring-Software-Nagios-XI-Angreifer-koennen-auf-Passworthashes-zugreifen-11562631.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "In der aktuellen Version von Nagios XI haben die Entwickler unter anderem zwei Sicherheitslücken geschlossen. Bislang gibt es keine Berichte zu Attacken.",
-      "date": "2026-12-16T10:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Bcachefs jetzt komplett in Rust",
-      "uri": "https://www.heise.de/news/Bcachefs-jetzt-komplett-in-Rust-11562536.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bcachefs ist jetzt komplett in Rust geschrieben. Nach dem Umbau teilen sich Kernel-Modul und FUSE-Variante mehr Code.",
-      "date": "2026-12-16T10:21:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Update Wirtschaft vom 16.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1702112.html",
       "text": "Update Wirtschaft vom 16.12.2026",
@@ -448,13 +469,6 @@
       "text": "Der Bob-Weltcup macht Station in Cortina. Im Livestream gibt es hier den 2. Lauf im Monobob der Frauen.",
       "date": "Wed, 16 Dec 2026 10:11:16 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Alles verändert, nur nicht das Entscheidende: Ein Rückblick auf 2026",
-      "uri": "https://www.heise.de/blog/Alles-veraendert-nur-nicht-das-Entscheidende-Ein-Rueckblick-auf-2026-11561265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Seit Monaten habe ich keine Zeile Code mehr von Hand geschrieben. Das, worauf es in der Softwareentwicklung ankommt, hat sich trotzdem nicht verändert.",
-      "date": "2026-12-16T10:11:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Monobob der Frauen",
@@ -548,6 +562,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Remscheid: Straßensperrung auf der A1 nahe Lennep ab heute - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdmlPWjVGWHlxNDNpaWJVUjkwUFJYQUlFeFBiQm9mQ1hYMk84WjJBaFVkbmt2ZmItekhpS2phR2lqT19pdFQ1b1p3N29nZHkzZjU0SFYxYlM2NzZyYlNQSGtJcXlaVEY5UmJYWHdteUp4V0hWTU8yRnZfdFZGdXlXVFJacHlrZ2NRQ1FSZnBMNjNwc0N2WENpQl9Sdm1VcTI3ckR1M2tjUDMwUVk5NWtzLUJyT2dGNmcwMFJMR09vX21lSUszYklwOGFTLUNERElDMTc3bGdxWHpjbm15OWVMYzRmWE9RbVhFa3l3Q3VzblQwZ0gwTlFGb1FwYXI2WGVnOFZvMVFld0tjV0pvZEo0dTlQaHFnekk3TFNORXowU2xWSUZiWlQ5a19WdndvN19rZGc?oc=5",
+      "text": "Remscheid: Straßensperrung auf der A1 nahe Lennep ab heute  News.de",
+      "date": "Wed, 16 Dec 2026 05:43:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "11KM-Podcast: Skrupellose Apotheker und gestreckte Krebsmedikamente",
       "uri": "https://www.tagesschau.de/podcast-11km-apotheker-krebsmedikamente-skandal-100.html",
       "text": "Jahrelang rechnete ein Apotheker Millionen ab - für Medikamente, die teils kaum Wirkstoff enthielten. 11KM über die Folgen des Skandals von Bottrop, der 2016 durch zwei Whistleblower aufgedeckt wurde.",
@@ -583,9 +604,9 @@
       "category": "Allgemein"
     },
     {
-      "title": "USA: ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+      "title": "US-Beamter nach tödlichen Schüssen auf Alex Pretti angeklagt",
       "uri": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
-      "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntopp.",
+      "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde ein Grenzschutzbeamter angeklagt. Von C. Kühntopp.",
       "date": "Wed, 16 Dec 2026 04:55:34 +0100",
       "category": "Allgemein"
     },
@@ -604,11 +625,18 @@
       "category": "Allgemein"
     },
     {
+      "title": "Polizei-News Remscheid, 15.12.26: Außergewöhnlicher Verkehrsunfall auf der Autobahn - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTV4R2swdFRZclRsWTU5Z3R1dzB1bkpUVzRmU1ZsbFowWHY1Mzh6ZFNpU0dyZURncUNKalVWemtwWHZnOGh6dF9lcmZ4T1FzNTJ1VmdBNnIzLVlWRDFZb19qb19qNjRWUkNmM2l6RVZ2MzBHVV9mbzdVVVZCdEc5SDNUWEoya1VkN2VsYU45UWR1YVVHcDd4SEg1Wjg4WHNDek01a1Uya0xWeHJGRWxudmNCRQ?oc=5",
+      "text": "Polizei-News Remscheid, 15.12.26: Außergewöhnlicher Verkehrsunfall auf der Autobahn  News.de",
+      "date": "Tue, 15 Dec 2026 21:56:01 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
       "uri": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-usa-100.html",
       "text": "Sichere Energiequellen - auch aus neuen Technologien - und der Umgang mit KI: Das waren die Themen des zweiten Tages beim G20-Gipfel. Die Ukraine und das Klima hingegen fehlen in der Abschlusserklärung. Von Samuel Jackisch.",
       "date": "Tue, 15 Dec 2026 22:41:20 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "FW-RS: Außergewöhnlicher Verkehrsunfall auf der Autobahn 1 - Presseportal",
@@ -947,13 +975,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Remscheid: Apotheker wirbt für Hello-Kitty-Produkte und geht viral - Pharmazeutische Zeitung",
-      "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQmd6TWpfZWV1ODl4ejZwZ2tqYW10WmVkbWJ6ZURqbDhQMkFYOVZ2RTZzOXp6cFZaVjZlOVRCd0VVX2JYOTh2RUw3X3k4RVJSN044aFcyMmZtQXNNS0h2bWk0cG4tb0Vld3NJbnQxb01IMHF0NXFOZ2hLLTc0X2ozN3hPTjFTaC1feVJZbUZncnBzN3oxODlsMF9xcFZIVGtJNGtZRk5R?oc=5",
-      "text": "Remscheid: Apotheker wirbt für Hello-Kitty-Produkte und geht viral  Pharmazeutische Zeitung",
-      "date": "Mon, 14 Dec 2026 16:30:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Grooming-Gang-Skandal: Großbritannien ringt um Aufklärung",
       "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-grooming-gangs-anhoerungen-100.html",
       "text": "Heute beginnen in Großbritannien die ersten öffentlichen Anhörungen zu den sogenannten Grooming-Gangs: Banden, die Mädchen gezielt sexuell ausbeuten und missbrauchen. Nicht zuletzt Elon Musk hatte sich in die Aufarbeitung eingemischt. Von Mareike Aden.",
@@ -1115,13 +1136,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Der Stuhl des Kanzlers wackelt nach der Abstimmung in Sachsen-Anhalt",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html",
-      "text": "Es verändert sich gerade etwas in der Stimmung bei der CDU. Nach der Ministerpräsidentenwahl in Sachsen-Anhalt meinen viele, dass die Union mit Merz als Kanzler nicht mehr gut beraten ist. Von Kerstin Palzer.",
-      "date": "Sat, 12 Dec 2026 13:10:28 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Pflegereform beschlossen · Was sich jetzt ändert",
       "uri": "https://www.tagesschau.de/video/video-1699862.html",
       "text": "Im Gesetz, das jetzt im Bundestag verabschiedet wurde, geht es darum, die Finanzen der Pflegeversicherung zu stabilisieren und weitere Beitragserhöhungen zu vermeiden. Es ist der erste Teil der Pflegereform.",
@@ -1255,13 +1269,6 @@
       "category": "Sport"
     },
     {
-      "title": "Weihnachtsbus in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVl0SXNPcjNVNGhhRUF1VkR3SnM4X24xeVFTNXpXN2tDMm05WmpxY3hBbjNodFR4V1o4cUJyd05kbXh3TDh2NVl0S2Q0cVFZTHFVektXenAtdXdtOWtPcldGR0l6aHBpUmd3SGcwY0xQVE5a?oc=5",
-      "text": "Weihnachtsbus in Remscheid  Radio RSG",
-      "date": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "uri": "https://www.tagesschau.de/video/video-1689712.html",
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
@@ -1302,13 +1309,6 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
-      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
-      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
-      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
