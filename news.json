@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16T02:58:07.983016+00:00",
+  "updated": "2026-12-16T03:59:31.883364+00:00",
   "articles": [
+    {
+      "title": "ICE-Beamter angeklagt, der tödliche Schüsse auf Alex Pretti abgab",
+      "uri": "https://www.tagesschau.de/ausland/amerika/ice-anklage-pretti-100.html",
+      "text": "Ein Krankenpfleger, der nach zehn Schüssen stirbt. Der Fall von Alex Pretti hatte vor knapp einem Jahr in den USA Entsetzen ausgelöst - und eine Debatte über die ICE-Einsätze angestoßen. Nun wurde einer der Beamten angeklagt. Von C. Kühntopp.",
+      "date": "Wed, 16 Dec 2026 04:55:34 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Kuba will mehr als 700 Gefangene begnadigen",
       "uri": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
@@ -611,13 +618,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Klimaanpassung: Europas Wälder brauchen Milliarden neue Setzlinge",
-      "uri": "https://www.tagesschau.de/ausland/europa/waelder-setzlinge-klimawandel-100.html",
-      "text": "Viele europäische Wälder leiden schon jetzt unter den Folgen des Klimawandels. Um sie langfristig zu erhalten, müssen einer Studie zufolge Milliarden neuer Bäume gepflanzt werden.",
-      "date": "Tue, 15 Dec 2026 07:43:09 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Vorarbeiten für neue Straßenverbindung in Remscheid starten - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZklnS2RjdnF1eUI4aVllRzBDdVpqaWhmSlp2ZldWanVBb2x0MUlOc2VoZDNDbmhydGhRNWF1NlI2UWhvcjVwdnZpbmtSbmlkOW9hQUJHX19TVlU2UzJST3J6aXU2RE91ckVJTGoxMmpseWp6a0J5RU1FQW1EaFhNMWZCcDhHQmk3SGM2Q1pFWV9nRW1sQ3BWZU5fajk3aHBieGZ3?oc=5",
       "text": "Vorarbeiten für neue Straßenverbindung in Remscheid starten  Radio RSG",
@@ -825,13 +825,6 @@
       "uri": "https://www.tagesschau.de/ausland/ecuador-notstand-el-nino-100.html",
       "text": "Starkregen, Erdrutsche und etliche Tote: In Ecuador sind die Folgen von El Niño besonders dramatisch. Um den Menschen im Land schneller helfen zu können, hat die Regierung nun den Notstand erklärt.",
       "date": "Mon, 14 Dec 2026 08:01:12 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "Australien gedenkt der Opfer des Anschlags am Bondi Beach",
-      "uri": "https://www.tagesschau.de/ausland/gedenken-bondi-beach-102.html",
-      "text": "Der Terroranschlag erschütterte ganz Australien: Vor einem Jahr erschossen zwei Männer 15 Menschen bei einem Chanukka-Fest am Bondi Beach. Heute gedenken die Menschen der Opfer. Von Jennifer Johnston.",
-      "date": "Mon, 14 Dec 2026 07:15:41 +0100",
       "category": "Welt"
     },
     {
@@ -1297,6 +1290,13 @@
       "category": "Sport"
     },
     {
+      "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
+      "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
+      "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
       "uri": "https://www.tagesschau.de/wissen/forschung/zukunftspreis-110.html",
       "text": "Mit dem Deutschen Zukunftspreis des Bundespräsidenten soll besonders innovative Forschung ausgezeichnet werden. Dieses Jahr geht er an ein Forscher-Team, dessen Technik den Einsatz von lichtleitenden Mikrochips, die Daten schneller und energieeffizienter übertragen können, wesentlich einfacher macht.",
@@ -1433,13 +1433,6 @@
       "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
       "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheider SilberRock - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2w4UXFtbW9PMHladHlQZG1XYnA1SFRQSi02ZS16MWFMOGNBS0tYcENlay1xYzhrLUFmUkdYa2ZuMnZab0swQ3ZxQ1RpVFhEWnBoa3RmVXF3QmZWR202Ymd3ZzZtZkdaMjlNMFQtcy10ZkhQT2t1cHhQNGx4T3FVWUR4NjROUEZDNEpXcTRxNA?oc=5",
-      "text": "Remscheider SilberRock  Stadt Remscheid",
       "date": "Wed, 09 Sep 2026 07:00:00 GMT",
       "category": "Remscheid"
     },
