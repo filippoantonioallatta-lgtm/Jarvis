@@ -1,19 +1,68 @@
 {
-  "updated": "2026-12-16T17:20:51.523948+00:00",
+  "updated": "2026-12-16T18:20:02.016402+00:00",
   "articles": [
+    {
+      "title": "FAQ: Grundlegende Fragen und Antworten zum digitalen Führerschein",
+      "uri": "https://www.heise.de/ratgeber/FAQ-Grundlegende-Fragen-und-Antworten-zum-digitalen-Fuehrerschein-11528137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Außer dem Fahrzeugschein kann man nun auch den Führerschein in der i-Kfz-App speichern. Wir beantworten die wichtigsten Fragen aus Nutzersicht.",
+      "date": "2026-12-16T18:57:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Skispringen: Platzt bei Selina Freitag der Knoten in Engelberg?",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,freitag-krise-100.html",
+      "text": "Ausgerechnet vor der Premiere der Frauen-Vierschanzentournee hinkt Selina Freitag den eigenen Erwartungen hinterher. Beim Weltcup in Engelberg will sie neuen Schwung holen.",
+      "date": "Wed, 16 Dec 2026 18:47:51 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
+      "uri": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
+      "text": "Frankreich ehrt die verstorbene Holocaust-Zeitzeugin Ginette Kolinka am Donnerstag mit einer Gedenkfeier. Doch dass auch Vertreter des rechtsnationalen Rassemblement National eingeladen sind, empört ihre Familie. Von Julia Borutta.",
+      "date": "Wed, 16 Dec 2026 18:43:45 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Alle sechs Gastgeber dabei - keine Ausweitung auf 64 Teams",
+      "uri": "https://www.sportschau.de/fussball/alle-sechs-gastgeber-dabei-keine-ausweitung-auf-64-teams,fifa-startplaetze-wm-100.html",
+      "text": "Die sechs Gastgeber der Fußball-Weltmeisterschaft 2030 sind automatisch für die Endrunde qualifiziert. Eine Ausweitung der WM auf 64 Teams dürfte damit endgültig vom Tisch sein.",
+      "date": "Wed, 16 Dec 2026 18:36:59 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Frankreich legt vor, Niederlande müssen gewinnen",
+      "uri": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-frankreich-100.html",
+      "text": "Frankreich hat wie erwartet gegen Kroatien gewonnen, damit ist klar: die Niederlande müssen gegen Deutschland gewinnen, um ins Halbfinale einzuziehen.",
+      "date": "Wed, 16 Dec 2026 18:30:09 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Angst vor KI-Katastrophen: Vier US-Bundesstaaten verklagen KI-Konzerne",
+      "uri": "https://www.heise.de/news/Neue-US-Klage-Vier-Bundesstaaten-fordern-besseren-Schutz-vor-KI-Katastrophen-11563627.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Vier US-Bundesstaaten wollen per Klage einen Entwicklungsstopp riskanter KI erwirken. Sie führen die Warnungen der KI-Chefs gegen deren Unternehmen ins Feld.",
+      "date": "2026-12-16T18:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Jetzt live - Deutschland dreht gegen müde Niederländerinnen auf",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000368/niederlande_deutschland/liveticker",
+      "text": "Im letzten Spiel der Hauptrunde gegen die Niederlande geht es für Deutschland um den Gruppensieg, um Weltmeister Norwegen im Halbfinale aus dem Weg zu gehen.",
+      "date": "Wed, 16 Dec 2026 18:26:58 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Afghanistan-Aufnahmeprogramm: Weitere Familien durften einreisen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/afghanistan-aufnahmeprogramm-106.html",
+      "text": "Nach wie vor sind die Aufnahmeprogramme für gefährdete Menschen aus Afghanistan nicht abgeschlossen. Nun durften weitere vier Familien und eine Frau nach Deutschland einreisen. Mehrere Hundert warten weiterhin. Von Claudia Kornmeier.",
+      "date": "Wed, 16 Dec 2026 18:25:32 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
       "text": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt. Eine Weihnachtsrally ist damit weiter nicht in Sicht. Der DAX fiel vor dem morgigen Zinsentscheid der EZB weiter zurück.",
       "date": "Wed, 16 Dec 2026 18:15:11 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Jetzt live - DHB-Auswahl im Topspiel gegen die Niederlande",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000368/niederlande_deutschland/liveticker",
-      "text": "Im letzten Spiel vor dem Halbfinale trifft die ungeschlagene DHB-Auswahl im Topspiel auf die Niederlande. Der Erste der Gruppe würde einem Halbfinal-Duell mit Norwegen aus dem Weg gehen.",
-      "date": "Wed, 16 Dec 2026 17:59:33 +0100",
-      "category": "Sport"
     },
     {
       "title": "Verbreitung und Risiken von ECC mit 256 Bit",
@@ -121,13 +170,6 @@
       "category": "Technik"
     },
     {
-      "title": "Augsburgs Rekordspieler Gouweleeuw beendet zur Winterpause seine Karriere",
-      "uri": "https://www.sportschau.de/regional/br/br-fc-augsburg-rekordspieler-gouweleeuw-beendet-karriere-102.html",
-      "text": "Der Augsburger Jeffrey Gouweleeuw beendet seine aktive Karriere zur Winterpause. Mit 277 Bundesligaspielen für den FCA ist der Innenverteidiger Rekordspieler des Vereins und wird beim letzten Heimspiel dieses Jahres gegen Paderborn verabschiedet.",
-      "date": "Wed, 16 Dec 2026 15:43:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Ab 21 Uhr live - Liverpool im Viertelfinale gegen Bournemouth",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-efl-cup/ma12616622/liverpool-fc_afc-bournemouth/liveticker",
       "text": "Im Viertelfinale des League Cups trifft der FC Liverpool auf den AFC Bournemouth um Trainer Marco Rose. Wer zieht ins Halbfinale ein?",
@@ -139,6 +181,13 @@
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537033/bayern-muenchen_fc-barcelona/liveticker",
       "text": "Am letzten Spieltag der Champions-League-Ligaphase trifft der FC Bayern München auf die Tabellenführerinnen aus Barcelona. Das Spiel gegen die Katalaninnen entscheidet darüber, ob die Münchnerinnen die Playoffs umgehen können.",
       "date": "Wed, 16 Dec 2026 15:15:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 20 Uhr live - Alba in Braunschweig zu Gast",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12415951/basketball-loewen-braunschweig_alba-berlin/liveticker",
+      "text": "Im Nachholspiel des 3. Spieltags der BBL treffen die Basketball Löwen Braunschweig auf Alba Berlin. Wer setzt sich durch?",
+      "date": "Wed, 16 Dec 2026 15:14:35 +0100",
       "category": "Sport"
     },
     {
@@ -182,13 +231,6 @@
       "text": "Die Oscar-Academy hat ihre Vorauswahl verkündet. Die deutsche Nominierung als Bester internationaler Film ist zwar gescheitert, trotzdem dürfen sich aber einige Deutsche Hoffnung auf die Auszeichnung machen.",
       "date": "Wed, 16 Dec 2026 14:44:02 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Snowboard Parallelriesenslalom",
-      "uri": "https://www.sportschau.de/wintersport/skeleton-der-frauen,livestream-wintersport-snowboard-100.html",
-      "text": "Der Snowboard-Weltcup macht Station in Carezza. Hier gibt es den Parallelriesenslalom. Jan Wiecken kommentiert.",
-      "date": "Wed, 16 Dec 2026 14:40:02 +0100",
-      "category": "Sport"
     },
     {
       "title": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
@@ -275,13 +317,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "DSV-Adler mit unverändertem Aufgebot in Engelberg",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Wed, 16 Dec 2026 13:24:24 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
       "text": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
@@ -329,13 +364,6 @@
       "text": "Die Entscheidung ist gefallen: TSMC baut für 22,6 Milliarden US-Dollar eine Chipfabrik in Texas. Der Campus in Arizona wurde schon mehrfach erweitert.",
       "date": "2026-12-16T12:38:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Nordische Kombination der Frauen",
-      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen,livestream-noko-freitag-100.html",
-      "text": "Die Nordische Kombination macht Station in Ramsau. Linda Striebing kommentiert den Massenstart der Frauen.",
-      "date": "Wed, 16 Dec 2026 12:22:30 +0100",
-      "category": "Sport"
     },
     {
       "title": "Remscheid: Außergergewöhnlicher Unfall auf A1 - Radio RSG",
@@ -392,13 +420,6 @@
       "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
       "date": "Wed, 16 Dec 2026 12:00:01 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise+ | Wie Data Contracts Governance in verteilten Datenprodukten automatisieren",
-      "uri": "https://www.heise.de/hintergrund/Wie-Data-Contracts-Governance-in-verteilten-Datenprodukten-automatisieren-11555195.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Data Contracts beschreiben Datenprodukte maschinenlesbar und verankern Governance-Anforderungen direkt dort, wo Daten entstehen und genutzt werden.",
-      "date": "2026-12-16T12:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
@@ -478,13 +499,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Xbox: USK verlängert Anerkennung für Jugendschutzsystem um drei Jahre",
-      "uri": "https://www.heise.de/news/Xbox-USK-verlaengert-Anerkennung-fuer-Jugendschutzsystem-um-drei-Jahre-11561668.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Jugendschutzsystem der Xbox-Konsolen bleibt von der USK anerkannt. Derweil nutzen laut einer Umfrage mehr Eltern Jugendschutzeinstellungen.",
-      "date": "2026-12-16T10:54:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Remscheid: Baustelle mit Sperrung auf der A1 auf Höhe Lennep noch bis diesen Freitag - News.de",
       "uri": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPdXg1dWVqZ1k4NW5TVkI5cnFYOVh4TldKVEw2UkF0MjF3NlFlTWppOEpTR1lyTFpZVEVlU0U3WnctanZvaVg4a0xZZENvUjhjYlFsV1hqbHVDSUVUZUZWc1g4QXBPS0FiTlFYSDFDZEtGdG1ZSkVuaWtpZUNZZzYzX050b2ZlTWszalpmZWFVV0FHTjVONS1GYXVNb3A4T0toVUxlcGtaR3pWaTJJeGpqT0J3cDk0Q2tXa292Q1ZyUzhxbkpNT2o4YXN0N2pod3pOVDFQU3hiT2VhdnEtenZ3a1V3VkJ4Wm5pVW5jaV9xVE1YUHk1akNmZ0hrbWs5bzYydUZFdlFDeGRmNVpRNk5JcmJnSVp3NTB0VUtiOGhjZVc1NzFBRE1mcFhzRlVrYlAyT0JzZnNkZ3pMMmNFMVBfa0d6c09MZnY3eUgwbUZZd2hHUzRORnNERHZMUURBX1E?oc=5",
       "text": "Remscheid: Baustelle mit Sperrung auf der A1 auf Höhe Lennep noch bis diesen Freitag  News.de",
@@ -497,20 +511,6 @@
       "text": "Update Wirtschaft vom 16.12.2026",
       "date": "Wed, 16 Dec 2026 10:16:27 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Monobob der Frauen",
-      "uri": "https://www.sportschau.de/wintersport/bob/monobob-der-frauen,monobob-frauen-cortina-1lauf-100.html",
-      "text": "Der Bob-Weltcup macht Station in Cortina. Im Livestream gibt es hier den 1. Lauf im Monobob der Frauen.",
-      "date": "Wed, 16 Dec 2026 10:10:26 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Skicross der Männer und Frauen",
-      "uri": "https://www.sportschau.de/wintersport/freestyle/skicross-der-maenner-und-frauen,livestream-skicross-freitag-100.html",
-      "text": "Skicross-Weltcup in Innichen. Moritz Kühn kommentiert die Rennen der Frauen und Männer.",
-      "date": "Wed, 16 Dec 2026 10:03:30 +0100",
-      "category": "Sport"
     },
     {
       "title": "Russland: Wie Putin in Kaliningrad eine Drohkulisse aufbaut",
@@ -541,24 +541,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Abfahrt der Männer",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-maenner,livestream-ski-alpin-donnerstag-100.html",
-      "text": "Abfahrt der Männer in Gröden - das Rennen ersetzt den ausgefallenen Wettkampf von Beaver Creek. Bernd Schmelzer kommentiert.",
-      "date": "Wed, 16 Dec 2026 08:58:17 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Khelif gewinnt ersten Kampf seit Olympia",
       "uri": "https://www.sportschau.de/boxen/khelif-gewinnt-ersten-kampf-seit-olympia,khelif-comeback-100.html",
       "text": "Die Boxerin Imane Khelif hat ihren ersten Kampf seit den Olympischen Spielen 2024 gewonnen.",
       "date": "Wed, 16 Dec 2026 08:55:24 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Handball-EM: Viola Leuchter - Mit Ikkimel zum EM-Gruppensieg",
-      "uri": "https://www.sportschau.de/handball/frauen-em/viola-leuchter-ikkimel-im-ohr-halbfinale-im-kopf,viola-leuchter-118.html",
-      "text": "Viola Leuchter stimmt sich gerne mal mit Musik von Ikkimel auf die Spiele bei dieser Handball-EM ein. Dass die Laune gut ist, ist gegen die Niederlande besonders wichtig: Es geht um den Gruppensieg.",
-      "date": "Wed, 16 Dec 2026 08:40:40 +0100",
       "category": "Sport"
     },
     {
@@ -588,13 +574,6 @@
       "text": "Große inhaltliche Beschlüsse hat es beim G20-Gipfel in Miami nicht gegeben. Dafür einen viralen Moment für Kanzler Merz. Und auch darüber hinaus kann die deutsche Delegation mit dem Ergebnis zufrieden sein, meint Samuel Jackisch.",
       "date": "Wed, 16 Dec 2026 07:01:06 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Remscheid: Straßensperrung auf der A1 nahe Lennep ab heute - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOdmlPWjVGWHlxNDNpaWJVUjkwUFJYQUlFeFBiQm9mQ1hYMk84WjJBaFVkbmt2ZmItekhpS2phR2lqT19pdFQ1b1p3N29nZHkzZjU0SFYxYlM2NzZyYlNQSGtJcXlaVEY5UmJYWHdteUp4V0hWTU8yRnZfdFZGdXlXVFJacHlrZ2NRQ1FSZnBMNjNwc0N2WENpQl9Sdm1VcTI3ckR1M2tjUDMwUVk5NWtzLUJyT2dGNmcwMFJMR09vX21lSUszYklwOGFTLUNERElDMTc3bGdxWHpjbm15OWVMYzRmWE9RbVhFa3l3Q3VzblQwZ0gwTlFGb1FwYXI2WGVnOFZvMVFld0tjV0pvZEo0dTlQaHFnekk3TFNORXowU2xWSUZiWlQ5a19WdndvN19rZGc?oc=5",
-      "text": "Remscheid: Straßensperrung auf der A1 nahe Lennep ab heute  News.de",
-      "date": "Wed, 16 Dec 2026 05:43:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "11KM-Podcast: Skrupellose Apotheker und gestreckte Krebsmedikamente",
@@ -643,14 +622,28 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/kuba-700-gefangene-begnadigung-100.html",
       "text": "Anlässlich des Weihnachtsfestes will Kuba mehr als 700 Menschen vorzeitig aus der Haft entlassen. Offen bleibt, ob politische Gefangene darunter sind. Laut Menschenrechtsorganisationen sitzen Hunderte Menschen aus politischen Gründen in Haft.",
       "date": "Wed, 16 Dec 2026 03:50:42 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Krieg gegen die Ukraine: Selenskyj bietet Rücktritt an für Kriegsende",
       "uri": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
       "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
       "date": "Wed, 16 Dec 2026 02:32:05 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
+    },
+    {
+      "title": "Vor der Saison: Das deutsche Radteam Lidl-Trek hat große Ziele",
+      "uri": "https://www.sportschau.de/radsport/lidl-trek-die-klassiker-und-giro-im-visier,lidl-trek-vorschau-100.html",
+      "text": "Konkurrent Tadej Pogacar wird kaum anzugreifen sein - hinter dem Rad-Dominator geht das deutsche Team Lidl-Trek aber angriffslustig in die Saison.",
+      "date": "Tue, 15 Dec 2026 23:45:19 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
+      "date": "Tue, 15 Dec 2026 23:33:57 +0100",
+      "category": "Sport"
     },
     {
       "title": "Polizei-News Remscheid, 15.12.26: Außergewöhnlicher Verkehrsunfall auf der Autobahn - News.de",
@@ -688,20 +681,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Infantino erhält Unterstützung aus Zentralamerika",
-      "uri": "https://www.sportschau.de/fussball/infantino-erhaelt-unterstuetzung-aus-zentralamerika,fifa-wahl-infantino-zentralamerika-100.html",
-      "text": "Die Wiederwahl des umstrittenen FIFA-Präsidenten Gianni Infantino wird immer wahrscheinlicher. Sieben zentralamerikanische Fußballverbände sicherten dem Schweizer ihre Unterstützung zu.",
-      "date": "Tue, 15 Dec 2026 20:26:28 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "EU verbannt russische Teams von Sportwettkämpfen",
-      "uri": "https://www.sportschau.de/investigativ/eu-verbannt-russische-teams-von-sportwettkaempfen,eu-sanktionen-russland-sport-100.html",
-      "text": "Die Außenminister der EU-Staaten haben einem neuen Paket mit Sanktionen wegen des russischen Angriffskriegs gegen die Ukraine zugestimmt. Russische Teams werden von Sportwettkämpfen in der EU verbannt.",
-      "date": "Tue, 15 Dec 2026 20:25:30 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wirtschaft vor acht vom 15.12.2026",
       "uri": "https://www.tagesschau.de/video/video-1701790.html",
       "text": "Wirtschaft vor acht vom 15.12.2026",
@@ -737,13 +716,6 @@
       "category": "Welt"
     },
     {
-      "title": "Olympische Winterspiele 2038 - Schweiz auf der Pole Position",
-      "uri": "https://www.sportschau.de/olympia/olympische-winterspiele-2038-schweiz-auf-der-pole-position,winterspiele-schweiz-2038-100.html",
-      "text": "Die Schweiz ist dem Zuschlag für die Olympischen Winterspiele 2038 ganz nah. Sie ist der einzige Kandidat für die Gastgeber-Rolle und auch seit längerem der Wunsch-Gastgeber des IOC.",
-      "date": "Tue, 15 Dec 2026 17:59:15 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
       "uri": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
       "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
@@ -763,13 +735,6 @@
       "text": "Im Rechtsstreit um die Hochstufung der AfD hat der Verfassungsschutz dem Kölner Gericht umfangreiches Material vorgelegt. Im März soll der Fall dann verhandelt werden. Die Entscheidung könnte weitreichende Folgen haben. Von Iris Sayram.",
       "date": "Tue, 15 Dec 2026 17:29:54 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "\"Kein Kompromiss\": Regionalliga Südwest lehnt Kompassmodell weiter ab",
-      "uri": "https://www.sportschau.de/regional/hr/hr-regionalliga-reform-suedwest-vereine-lehnt-kompassmodell-weiter-ab-100.html",
-      "text": "Vor der Abstimmung zur Regionalliga-Reform melden sich erneut die Südwest-Vereine zu Wort und kritisieren das geplante Kompassmodell scharf. Man sei vor vollendete Tatsachen gestellt worden, so die Clubs, die noch einige Änderungswünsche vorbringen.",
-      "date": "Tue, 15 Dec 2026 17:20:01 +0100",
-      "category": "Sport"
     },
     {
       "title": "Großer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
@@ -821,13 +786,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Hoffnung im deutschen Skiteam - Nickco Palamaras: Auf Umwegen zu Weltcup-Punkten",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/nickco-palamaras-auf-umwegen-zu-weltcup-punkten,ski-alpin-potraet-nickco-palamaras-100.html",
-      "text": "Nach einem Verbandswechsel und einem Kreuzbandriss feiert Nickco Palamaras seine ersten Erfolge im Ski-Weltcup. DSV-Sportvorstand Wolfgang Maier bremst jedoch die Erwartungen.",
-      "date": "Tue, 15 Dec 2026 15:14:50 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
       "uri": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
       "text": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
@@ -856,10 +814,10 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Zwischen Jubel und Kritik -  Victoria Carls einsamer Weg zurück an die Weltspitze",
-      "uri": "https://www.sportschau.de/wintersport/langlauf/victoria-carls-einsamer-weg-zurueck-an-die-weltspitze,portrait-victoria-carl-langlauf-100.html",
-      "text": "100 Kilometer allein auf Skirollern, Selbstzweifel und ein umstrittenes Comeback: Victoria Carl hat sich nach ihrer Dopingsperre zurück an die Weltspitze gekämpft.",
-      "date": "Tue, 15 Dec 2026 13:32:52 +0100",
+      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
+      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei ARD Sounds.",
+      "date": "Tue, 15 Dec 2026 12:06:12 +0100",
       "category": "Sport"
     },
     {
@@ -895,13 +853,6 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMElBNWtTUVZSMXhGalpLdmxUMTlwRFlKOVNxMk9vZ1Qzd28yT0QzNEU0Rl90WVMyeE9TT2hkdDdnNkZTWjM5eTBEazRmVnhmYXM2MEtKZl9kYkpuWVQ1Ry1jMVlvakZyU0lVR0RNR29FZXFvOEMyVDEyRmI4M0MtTGYxVUxrNjcyZ0E0T1Z6QQ?oc=5",
       "text": "Arbeit Remscheid kämpft weiter um die Zukunft  Radio RSG",
       "date": "Tue, 15 Dec 2026 10:08:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Politik in Remscheid und Radevormwald: Nettekoven lädt Jugendbeiräte in den Landtag ein - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVdHT0ZtY1pTelBvQUFtX2laMVZpcFZUX0pBa19kR3B1Sy1ockpVcGNIRlgzTXdxYVUtM180cWNLRDBDOWVEY2QyazlXVlk3UTl3MmROeVF5Z3c5cWxSbjhBY01DOEhiazRRcnVtZUhkN3BlZmZQTWpXS0dqY0tqZ3N2YndPUVZDek9seV9aczl6d19POU5Oa2tMam56WGpOc0t2RmpRSDdUNjduY2RfYzBaaHBLbDhscDFWd0NQOC1XbEt2WlE?oc=5",
-      "text": "Politik in Remscheid und Radevormwald: Nettekoven lädt Jugendbeiräte in den Landtag ein  RP Online",
-      "date": "Tue, 15 Dec 2026 09:57:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -980,6 +931,13 @@
       "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Das Radsportjahr 2026: Die größten Höhepunkte und schönsten Emotionen",
+      "uri": "https://www.sportschau.de/podcasts/tourfunk/das-radsportjahr-2026-die-groessten-hoehepunkte-und-schoensten-emotionen,audio-tourfunk-rueckblick-100.html",
+      "text": "Pechvogel Lipowitz. Königin Koch. Dominatorin Vollering. Dominator Pogacar! Das Radsportjahr 2026 hatte wieder so unglaublich viel zu bieten. Wir nehmen euch nochmal mit zu den größten Momenten. Und wir sprechen exklusiv mit Florian Lipowitz: warum fährt er im kommenden Jahr den Giro und nicht die Tour? Seid dabei: am 18. März sind wir mit dem Tourfunk beim \"ARD Sounds Festival\" in Mannheim auf der Bühne. Tickets bekommt ihr hier: https://www.swrticketservice.de/veranstaltungen/ard-sounds-festival",
+      "date": "Mon, 14 Dec 2026 20:01:50 +0100",
+      "category": "Sport"
     },
     {
       "title": "Was sich im Mietrecht ändern soll - und was nicht",
@@ -1150,18 +1108,18 @@
       "category": "Deutschland"
     },
     {
-      "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
-      "uri": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
-      "text": "Trotz Regen und Kälte haben bundesweit Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren demonstriert. In vielen der 40 Städte kamen deutlich mehr Menschen als erwartet. Die Proteste blieben meist friedlich.",
-      "date": "Sat, 12 Dec 2026 21:35:34 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Der FC Remscheid zu Gast beim Spitzenreiter - FuPa ⚽️",
       "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHhnNHFMTTB6T1RKTXhvN3g1MWNLVHEzT29ta29FNjBRRER4QUx6dkZHWDRWZGZUeTBDYnlMQWVSYVBYZlFva184OXJkM2o0M2dKYzBSaE1ENUIyU2hFUFRNc1ZFN3dnNHM3RkxFZjZ4clAyc1JjazVQNkREZWtHekNfZw?oc=5",
       "text": "Der FC Remscheid zu Gast beim Spitzenreiter  FuPa ⚽️",
       "date": "Sat, 12 Dec 2026 14:33:47 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "SPORT IM OSTEN: BC Niners Chemnitz gegen Basket Trento",
+      "uri": "https://www.sportschau.de/regional/mdr/basketball-eurocup-gruppe-c-niners-chemnitz-basket-trento,audiostream-niners-trento-100.html",
+      "text": "Am 10. Spieltag der EuroCup-Gruppenphase wird es italienisch auf dem Niners-Parkett. Kann das Pastroe-Team auch vor heimsichen Publikum Basket Trento besiegen? Die komplette Partie wird übertragen im Audiostream.",
+      "date": "Sat, 12 Dec 2026 13:54:34 +0100",
+      "category": "Sport"
     },
     {
       "title": "Pflegereform beschlossen · Was sich jetzt ändert",
@@ -1213,6 +1171,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Fechterin Britta Heidemann: Goldmedaillen und Neuanfänge",
+      "uri": "https://www.sportschau.de/fechten/fechterin-britta-heidemann-zwischen-goldmedaillen-und-neuanfaengen,-britta-heidemann-sportschauf-100.html",
+      "text": "Britta Heidemanns Leben lässt sich nicht auf eine Rolle reduzieren. Im Podcast \"Sportschau F – Inspirierende Frauen aus dem Sport\" erzählt sie von ihrer Karriere, Krisen und der Herausforderung, immer neue Wege zu gehen.",
+      "date": "Wed, 09 Dec 2026 16:29:34 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse - Stadt Remscheid",
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1dHX2RRckNpNWVxZnJ1VmdiQ1hfYmVKcXpuM3VhNDBKaU5WU3d0LU5UeWh4LUNVQ2Nlc3k0Zi0zOEdYS1VmQjhYRTVFR1h1bkl1VHlaVzJILUwtbndpRnRhUVFLM2tlQ1RveVgxSURjOXhiSnpFSElKb0ptcGFmQXJndldxRm9neDdLY04td0Zpa1U2cU9MUXg4NFBLb1BzRlpHQ3FnVWREZ3hfUUc1QlpPbw?oc=5",
       "text": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse  Stadt Remscheid",
@@ -1220,7 +1185,7 @@
       "category": "Remscheid"
     },
     {
-      "title": "FC Bayern gegen FC Barcelona, am 16.12., ab 20.55h",
+      "title": "FC Bayern gegen FC Barcelona, ab 20.55 Uhr",
       "uri": "https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100",
       "text": "Am 6. Spieltag der Champions League der Frauen können die Münchnerinnen gegen Barcelona die Tabellenspitze erobern.",
       "date": "Wed, 09 Dec 2026 10:01:30 +0100",
@@ -1252,6 +1217,13 @@
       "uri": "https://www.sportschau.de/tor-des-monats/abstimmung",
       "text": "Videos und Informationen zur Abstimmung für das Sportschau-Tor des Monats November 2026.",
       "date": "Fri, 04 Dec 2026 18:00:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Der Kick von Streamern und Fußballern kämpft ums Überleben",
+      "uri": "https://www.sportschau.de/fussball/der-kick-von-streamern-und-fussballern-kaempft-ums-ueberleben,hallenfussball-ligen-100.html",
+      "text": "Der Hype um Hallen-Fußballligen ist vorbei. Von ursprünglich drei solcher Ligen ist hierzulande mittlerweile nur noch die Icon League von Toni Kroos und Elias Nerlich übrig. Und auch dort gibt es Probleme.",
+      "date": "Fri, 04 Dec 2026 10:37:30 +0100",
       "category": "Sport"
     },
     {
@@ -1290,10 +1262,10 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Livestream: Wintersport im Ersten",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-122.html",
-      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin und Skispringen.",
-      "date": "Tue, 01 Dec 2026 12:23:51 +0100",
+      "title": "Ist Recht im Sport eine Frage des Geldes?",
+      "uri": "https://www.sportschau.de/investigativ/ist-recht-im-sport-eine-frage-des-geldes,fall-anna-bader-100.html",
+      "text": "Der Fall Anna Bader zeigt, wie schwer es Anti-Doping-Organisationen fällt, bei Athleten positive Dopingproben von Kontaminationen zu unterscheiden.",
+      "date": "Thu, 26 Nov 2026 16:38:57 +0100",
       "category": "Sport"
     },
     {
@@ -1302,6 +1274,13 @@
       "text": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
       "date": "Wed, 25 Nov 2026 15:05:33 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
+      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
+      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
+      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
@@ -1330,6 +1309,20 @@
       "text": "Von Kriegen bis Klimawandel - Jugendliche sehen sich stärker als frühere Generationen durch einen Mix aus Dauerkrisen bedroht. Von der Politik fühlen sie sich im Stich gelassen und fürchten um ihre Zukunft. Von Sven Kästner.",
       "date": "Fri, 20 Nov 2026 12:40:13 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Säbelfechterin Larissa Eifler - Wie man einen Rückstand in einen Sieg verwandelt",
+      "uri": "https://www.sportschau.de/saebelfechterin-larissa-eifler-wie-man-einen-rueckstand-in-einen-sieg-verwandelt,sportschau-f-larissa-eifler-100.html",
+      "text": "\"Es lohnt sich, Träume zu haben, und es ist möglich, sie zu erreichen\", sagt Fechterin Larissa Eifler. Als erste Deutsche wurde sie Weltmeisterin im Säbelfechten. In Sportschau F berichtet sie aber auch vom Trauma der verpassten Olympiaqualifikation.",
+      "date": "Fri, 20 Nov 2026 10:41:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zwei Herausforderer für FIFA-Präsident Infantino",
+      "uri": "https://www.sportschau.de/fussball/zwei-herausforderer-fuer-fifa-praesident-infantino,fifa-praesident-kandidaten-100.html",
+      "text": "Drei Kandidaten haben die nötige Unterstützung bekommen, um für das Amt des FIFA-Präsidenten zu kandidieren. Philippe Diallo und Kozo Tashima treten gegen Gianni Infantino an - vorbehaltlich eines Integritätschecks.",
+      "date": "Thu, 19 Nov 2026 11:28:47 +0100",
+      "category": "Sport"
     },
     {
       "title": "Team aus Karlsruhe erhält Zukunftspreis für Mikrochip-Forschung",
@@ -1365,6 +1358,13 @@
       "text": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft. Doch ihr schneller Rausch kann lebensbedrohlich sein. Von Jenny Witt.",
       "date": "Sun, 15 Nov 2026 05:11:26 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Gladiators Trier gegen BK Opava",
+      "uri": "https://www.sportschau.de/basketball/eurocup/gladiators-trier-gegen-bk-opava,livestream-basketball-europecup-trier-114.html",
+      "text": "Im Basketball Europe Cup empfangen die Gladiators Trier den tschechischen Klub BK Opava. Das Spiel im Livestream des SWR. Kommentar: David Luding.",
+      "date": "Tue, 10 Nov 2026 11:18:57 +0100",
+      "category": "Sport"
     },
     {
       "title": "Jeder vierte Jugendliche bewegt sich laut WHO kaum",
@@ -1414,6 +1414,13 @@
       "text": "Tagesaktuelle Nachrichten zu Medizin, Gesundheit und Corona. Neue Studien, Experten-Meinungen und Hintergründe zu aktuellen Wissens-Themen.",
       "date": "Fri, 11 Sep 2026 11:08:28 +0200",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
+      "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
