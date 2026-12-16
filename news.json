@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-16T20:20:21.040965+00:00",
+  "updated": "2026-12-16T21:24:09.457458+00:00",
   "articles": [
+    {
+      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
+      "date": "Wed, 16 Dec 2026 21:32:23 +0100",
+      "category": "Wirtschaft"
+    },
     {
       "title": "Jetzt live - 3:0! Bayern nimmt Barcelona auseinander",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537033/bayern-muenchen_fc-barcelona/liveticker",
@@ -9,7 +16,7 @@
       "category": "Sport"
     },
     {
-      "title": "Hackerparagraph: Innenminister wollen Straffreiheit für IT-Sicherheitsforscher",
+      "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
       "uri": "https://www.heise.de/news/Hackerparagraph-Innenminister-wollen-Straffreiheit-fuer-IT-Sicherheitsforscher-11563738.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Sogar die Innenministerkonferenz drängt, das Computerstrafrecht zu reformieren. Eine Klausel soll ethische Hacker vor Strafverfolgung schützen.",
       "date": "2026-12-16T21:06:00+01:00",
@@ -63,13 +70,6 @@
       "text": "Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.",
       "date": "2026-12-16T20:29:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-      "date": "Wed, 16 Dec 2026 20:24:44 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Jetzt live - Alba in Braunschweig zu Gast",
@@ -380,9 +380,9 @@
       "category": "Technik"
     },
     {
-      "title": "RS Schwerverletzter Junge - Verkehrsunfall in Remscheid - Radio Wuppertal",
-      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2N0Y0tqX2dGd2hFV28tUl9iOWo3d0F2U2JrdjlDbUFibXl3TTdBM09KMzZadUxRaE9vVC1fY3diZXR4OXgzR3VSMzVLSHpBY2JVMi0xcW1ic0xkS0ZER05vWnhwYkl5cUpFLVNXaUZ2LUJvQlExdldpWmVCSjNXMlh2eURUYjdxcWJFaTJxZXlBV25nbDU3MU42UjhEMlBD?oc=5",
-      "text": "RS Schwerverletzter Junge - Verkehrsunfall in Remscheid  Radio Wuppertal",
+      "title": "POL-W: RS Schwerverletzter Junge - Verkehrsunfall in Remscheid - freenet Mail",
+      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYm5YMGFodVdZUWV3eTJCTmk5eTF5S1N0VHVwZkNNQWVaVGI1TFhfX2tySmczNWdIOWlQaFlVWU1NS3Y5MVNSUkNHd0FnRDhfRWlHNjg0bUFXb3V6c3o5WWlzR2FQRWZsMlBCcm1EbEs2MGw3ZHdBS0VTUFF5RkdQTkkxWEJidkVJcHRyVFpfeHo3UGh5cVl0V2kzUTRPY2laTTR4S1RBWEsyNU5rZ0hPZjI4Z1JhU0tLUDVIRFZEUmZ1Y0VkaTVPYXE3VUNYUXd1Z0F2ZTN5ZHoxdw?oc=5",
+      "text": "POL-W: RS Schwerverletzter Junge - Verkehrsunfall in Remscheid  freenet Mail",
       "date": "Wed, 16 Dec 2026 11:45:00 GMT",
       "category": "Remscheid"
     },
@@ -849,6 +849,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Politik in Remscheid und Radevormwald: Nettekoven lädt Jugendbeiräte in den Landtag ein - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbVdHT0ZtY1pTelBvQUFtX2laMVZpcFZUX0pBa19kR3B1Sy1ockpVcGNIRlgzTXdxYVUtM180cWNLRDBDOWVEY2QyazlXVlk3UTl3MmROeVF5Z3c5cWxSbjhBY01DOEhiazRRcnVtZUhkN3BlZmZQTWpXS0dqY0tqZ3N2YndPUVZDek9seV9aczl6d19POU5Oa2tMam56WGpOc0t2RmpRSDdUNjduY2RfYzBaaHBLbDhscDFWd0NQOC1XbEt2WlE?oc=5",
+      "text": "Politik in Remscheid und Radevormwald: Nettekoven lädt Jugendbeiräte in den Landtag ein  RP Online",
+      "date": "Tue, 15 Dec 2026 09:57:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Wie AfD-Chefin Weidel von Siegmunds Erfolg profitieren will",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-weidel-siegmund-100.html",
       "text": "Beim Erfolg von Ulrich Siegmund demonstriert AfD-Chefin Weidel Nähe - und markiert zugleich ihren Führungsanspruch in der Partei. Die Vorbereitungen für das Superwahljahr 2029 laufen bereits. Von Kilian Pfeffer.",
@@ -1094,13 +1101,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "SPORT IM OSTEN: BC Niners Chemnitz gegen Basket Trento",
-      "uri": "https://www.sportschau.de/regional/mdr/basketball-eurocup-gruppe-c-niners-chemnitz-basket-trento,audiostream-niners-trento-100.html",
-      "text": "Am 10. Spieltag der EuroCup-Gruppenphase wird es italienisch auf dem Niners-Parkett. Kann das Pastroe-Team auch vor heimsichen Publikum Basket Trento besiegen? Die komplette Partie wird übertragen im Audiostream.",
-      "date": "Sat, 12 Dec 2026 13:54:34 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Pflegereform beschlossen · Was sich jetzt ändert",
       "uri": "https://www.tagesschau.de/video/video-1699862.html",
       "text": "Im Gesetz, das jetzt im Bundestag verabschiedet wurde, geht es darum, die Finanzen der Pflegeversicherung zu stabilisieren und weitere Beitragserhöhungen zu vermeiden. Es ist der erste Teil der Pflegereform.",
@@ -1164,7 +1164,7 @@
       "category": "Remscheid"
     },
     {
-      "title": "FC Bayern gegen FC Barcelona, ab 20.55 Uhr",
+      "title": "FC Bayern gegen FC Barcelona",
       "uri": "https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100",
       "text": "Am 6. Spieltag der Champions League der Frauen können die Münchnerinnen gegen Barcelona die Tabellenspitze erobern.",
       "date": "Wed, 09 Dec 2026 10:01:30 +0100",
@@ -1241,13 +1241,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Weihnachtsbus in Remscheid - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44RVl0SXNPcjNVNGhhRUF1VkR3SnM4X24xeVFTNXpXN2tDMm05WmpxY3hBbjNodFR4V1o4cUJyd05kbXh3TDh2NVl0S2Q0cVFZTHFVektXenAtdXdtOWtPcldGR0l6aHBpUmd3SGcwY0xQVE5a?oc=5",
-      "text": "Weihnachtsbus in Remscheid  Radio RSG",
-      "date": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Ist Recht im Sport eine Frage des Geldes?",
       "uri": "https://www.sportschau.de/investigativ/ist-recht-im-sport-eine-frage-des-geldes,fall-anna-bader-100.html",
       "text": "Der Fall Anna Bader zeigt, wie schwer es Anti-Doping-Organisationen fällt, bei Athleten positive Dopingproben von Kontaminationen zu unterscheiden.",
@@ -1297,6 +1290,20 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Säbelfechterin Larissa Eifler - Wie man einen Rückstand in einen Sieg verwandelt",
+      "uri": "https://www.sportschau.de/saebelfechterin-larissa-eifler-wie-man-einen-rueckstand-in-einen-sieg-verwandelt,sportschau-f-larissa-eifler-100.html",
+      "text": "\"Es lohnt sich, Träume zu haben, und es ist möglich, sie zu erreichen\", sagt Fechterin Larissa Eifler. Als erste Deutsche wurde sie Weltmeisterin im Säbelfechten. In Sportschau F berichtet sie aber auch vom Trauma der verpassten Olympiaqualifikation.",
+      "date": "Fri, 20 Nov 2026 10:41:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zwei Herausforderer für FIFA-Präsident Infantino",
+      "uri": "https://www.sportschau.de/fussball/zwei-herausforderer-fuer-fifa-praesident-infantino,fifa-praesident-kandidaten-100.html",
+      "text": "Drei Kandidaten haben die nötige Unterstützung bekommen, um für das Amt des FIFA-Präsidenten zu kandidieren. Philippe Diallo und Kozo Tashima treten gegen Gianni Infantino an - vorbehaltlich eines Integritätschecks.",
+      "date": "Thu, 19 Nov 2026 11:28:47 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal - Wuppertaler Rundschau",
       "uri": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFJoYjJmeDFydnhSWEN0cDRJQndTUnBhbnNvd3cwdFVoY1l0ajNHTTJTQzY5UmVLbUxDUWFFM0JVZ0dlenVLRFZfQ214VXlkem5Fd2t6NV9feTVWM0Q2OEVJNGxEa3c4WHhzd0oyNHBfc2JyVFBTYm95ZmwwaEtDMGx3MFM4TTdYaXdERHVEbTgyb1NpME5BNTVSeTJnYWRudkJPaXVfNkRZS0dWWFdnamlWRGFGMTdNeUdmakhxVTNaUF9xYkR0TA?oc=5",
       "text": "Abschnitt komplett gesperrt: Frau stirbt bei Unfall auf A1 zwischen Remscheid und Wuppertal  Wuppertaler Rundschau",
@@ -1337,13 +1344,6 @@
       "text": "Sie fallen nicht auf und sind einfach zu bekommen: sogenannte Baller-Liquids - starke Drogen für die E-Zigarette. Die Flüssigkeiten werden gezielt an Teenager verkauft. Doch ihr schneller Rausch kann lebensbedrohlich sein. Von Jenny Witt.",
       "date": "Sun, 15 Nov 2026 05:11:26 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Gladiators Trier gegen BK Opava",
-      "uri": "https://www.sportschau.de/basketball/eurocup/gladiators-trier-gegen-bk-opava,livestream-basketball-europecup-trier-114.html",
-      "text": "Im Basketball Europe Cup empfangen die Gladiators Trier den tschechischen Klub BK Opava. Das Spiel im Livestream des SWR. Kommentar: David Luding.",
-      "date": "Tue, 10 Nov 2026 11:18:57 +0100",
-      "category": "Sport"
     },
     {
       "title": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid - Justiz NRW",
