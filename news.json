@@ -1,8 +1,57 @@
 {
-  "updated": "2026-12-16T16:18:38.201094+00:00",
+  "updated": "2026-12-16T17:20:51.523948+00:00",
   "articles": [
     {
-      "title": "KI soll iPhone-Code allein aus Tippbewegungen erraten",
+      "title": "Marktbericht: Wo bleibt die Weihnachtsrally?",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
+      "text": "Zins- und KI-Sorgen drücken weiter auf die Stimmung am Aktienmarkt. Eine Weihnachtsrally ist damit weiter nicht in Sicht. Der DAX fiel vor dem morgigen Zinsentscheid der EZB weiter zurück.",
+      "date": "Wed, 16 Dec 2026 18:15:11 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jetzt live - DHB-Auswahl im Topspiel gegen die Niederlande",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000368/niederlande_deutschland/liveticker",
+      "text": "Im letzten Spiel vor dem Halbfinale trifft die ungeschlagene DHB-Auswahl im Topspiel auf die Niederlande. Der Erste der Gruppe würde einem Halbfinal-Duell mit Norwegen aus dem Weg gehen.",
+      "date": "Wed, 16 Dec 2026 17:59:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Verbreitung und Risiken von ECC mit 256 Bit",
+      "uri": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme.",
+      "date": "2026-12-16T17:55:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Niederlande gegen Deutschland",
+      "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-niederlande-deutschland-16-dezember-2026-livestream-100",
+      "text": "In der Hauptrunde der Handball-EM der Frauen trifft die Niederlande auf Deutschland. Das Spiel im Livestream des ZDF.",
+      "date": "Wed, 16 Dec 2026 17:50:58 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
+      "date": "Wed, 16 Dec 2026 17:38:53 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
+      "text": "Er war schon Generalsekretär und Vize-Fraktionschef der SPD - jetzt soll Hubertus Heil neben Manuela Schwesig an die Parteispitze rücken. Wofür steht der Mann, der seit 1988 Mitglied der SPD ist? Von Georg Schwarte.",
+      "date": "Wed, 16 Dec 2026 17:31:34 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
+      "uri": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.",
+      "date": "2026-12-16T17:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
       "uri": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.",
       "date": "2026-12-16T17:13:00+01:00",
@@ -44,11 +93,11 @@
       "category": "Technik"
     },
     {
-      "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
-      "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
-      "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
-      "date": "Wed, 16 Dec 2026 16:50:13 +0100",
-      "category": "Wirtschaft"
+      "title": "Remscheid: Sperrung auf der A1 auf Höhe Lennep ab heute - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNcjlQU01MaUxDUm42eEtqNGt0WWZtRTVKTzdXY2M4Tm00MWRDaHRiVDdVUnFzblQyMHJzS2xpMVpsVFZ6VHFZeFNVOFVFcG5VdDBiRGFlR2Z6SmRaWVl1MEZLa3ZXVGtic1Q1MjRsYlhWMXFnNWVOSjhQOHJOQTdkRHpfM3FIdTlaMG53WnR2VHFYVmRySHZoNnR5ZzJBVF9ucHhwMWxFcWYxd29FekVtTWo5LU81OVdDTVJFUHB4WlcwOUNkRndVbnQxbWpPclBNX0NUUHZ4elhUNi0zXy1ZZU1ZcV9HUVNrWDljXzZVN0NMWHBhSHpLME5tWjIwdzNEamV6NFZYMkw0RHIycDJSRnRKakVwWGVfcjVqN2FUdHBEa3QtMXlQTnk1VmgtaFFZ?oc=5",
+      "text": "Remscheid: Sperrung auf der A1 auf Höhe Lennep ab heute  News.de",
+      "date": "Wed, 16 Dec 2026 15:44:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "EU und Indien unterzeichnen Freihandelsabkommen",
@@ -79,10 +128,17 @@
       "category": "Sport"
     },
     {
-      "title": "Ab 18 Uhr live - DHB-Auswahl im Topspiel gegen die Niederlande",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000368/niederlande_deutschland/liveticker",
-      "text": "Im letzten Spiel vor dem Halbfinale trifft die ungeschlagene DHB-Auswahl im Topspiel auf die Niederlande. Der Erste der Gruppe würde einem Halbfinal-Duell mit Norwegen aus dem Weg gehen.",
-      "date": "Wed, 16 Dec 2026 15:14:06 +0100",
+      "title": "Ab 21 Uhr live - Liverpool im Viertelfinale gegen Bournemouth",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-efl-cup/ma12616622/liverpool-fc_afc-bournemouth/liveticker",
+      "text": "Im Viertelfinale des League Cups trifft der FC Liverpool auf den AFC Bournemouth um Trainer Marco Rose. Wer zieht ins Halbfinale ein?",
+      "date": "Wed, 16 Dec 2026 15:15:58 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 21 Uhr live - Bayern München gegen Tabellenführer Barcelona",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537033/bayern-muenchen_fc-barcelona/liveticker",
+      "text": "Am letzten Spieltag der Champions-League-Ligaphase trifft der FC Bayern München auf die Tabellenführerinnen aus Barcelona. Das Spiel gegen die Katalaninnen entscheidet darüber, ob die Münchnerinnen die Playoffs umgehen können.",
+      "date": "Wed, 16 Dec 2026 15:15:31 +0100",
       "category": "Sport"
     },
     {
@@ -415,13 +471,6 @@
       "category": "Sport"
     },
     {
-      "title": "Marktbericht: DAX ringt um 25.000er Marke",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-ezb-100.html",
-      "text": "Der DAX hat im frühen Handel die Marke von 25.000 Punkten unterschritten. Der Kursrutsch in den USA belastet auch den deutschen Markt.",
-      "date": "Wed, 16 Dec 2026 11:04:04 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
       "uri": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
       "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
@@ -436,18 +485,11 @@
       "category": "Technik"
     },
     {
-      "title": "Versuch: Kein KI-Modell kann vereinfachte Universen komplett beschreiben",
-      "uri": "https://www.heise.de/news/Princeton-laesst-16-KIs-erfundene-Universen-erforschen-die-meisten-versagen-11562488.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lässt man KI-Modelle Universen mit vereinfachten exotischen Physikgesetzen erforschen, trennt sich die Spreu vom Weizen. Das zeigt ein Experiment.",
-      "date": "2026-12-16T10:47:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Lyria 4: Google baut seine Musik-KI zum Studioassistenten aus",
-      "uri": "https://www.heise.de/news/Lyria-4-Google-will-KI-Musik-so-flexibel-machen-wie-KI-Bilder-11562654.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Googles neues KI-Musikmodell Lyria 4 soll Passagen, Instrumentalspuren und Liedtexte gezielt ändern, ohne den restlichen Song anzutasten.",
-      "date": "2026-12-16T10:37:00+01:00",
-      "category": "Technik"
+      "title": "Remscheid: Baustelle mit Sperrung auf der A1 auf Höhe Lennep noch bis diesen Freitag - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPdXg1dWVqZ1k4NW5TVkI5cnFYOVh4TldKVEw2UkF0MjF3NlFlTWppOEpTR1lyTFpZVEVlU0U3WnctanZvaVg4a0xZZENvUjhjYlFsV1hqbHVDSUVUZUZWc1g4QXBPS0FiTlFYSDFDZEtGdG1ZSkVuaWtpZUNZZzYzX050b2ZlTWszalpmZWFVV0FHTjVONS1GYXVNb3A4T0toVUxlcGtaR3pWaTJJeGpqT0J3cDk0Q2tXa292Q1ZyUzhxbkpNT2o4YXN0N2pod3pOVDFQU3hiT2VhdnEtenZ3a1V3VkJ4Wm5pVW5jaV9xVE1YUHk1akNmZ0hrbWs5bzYydUZFdlFDeGRmNVpRNk5JcmJnSVp3NTB0VUtiOGhjZVc1NzFBRE1mcFhzRlVrYlAyT0JzZnNkZ3pMMmNFMVBfa0d6c09MZnY3eUgwbUZZd2hHUzRORnNERHZMUURBX1E?oc=5",
+      "text": "Remscheid: Baustelle mit Sperrung auf der A1 auf Höhe Lennep noch bis diesen Freitag  News.de",
+      "date": "Wed, 16 Dec 2026 09:47:02 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Update Wirtschaft vom 16.12.2026",
@@ -455,20 +497,6 @@
       "text": "Update Wirtschaft vom 16.12.2026",
       "date": "Wed, 16 Dec 2026 10:16:27 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Ein deutlicher Sieg und eine neue Bestmarke",
-      "uri": "https://www.sportschau.de/handball/frauen-em/ein-deutlicher-sieg-und-eine-neue-bestmarke,video-moma-handball-100.html",
-      "text": "Die deutschen Handballerinnen feiern gegen Kroatien nicht nur einen deutlichen Sieg, sondern auch den frühzeitigen Einzug in das EM-Halbfinale.",
-      "date": "Wed, 16 Dec 2026 10:11:34 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Monobob der Frauen",
-      "uri": "https://www.sportschau.de/wintersport/bob/monobob-der-frauen,monobob-frauen-cortina-2lauf-100.html",
-      "text": "Der Bob-Weltcup macht Station in Cortina. Im Livestream gibt es hier den 2. Lauf im Monobob der Frauen.",
-      "date": "Wed, 16 Dec 2026 10:11:16 +0100",
-      "category": "Sport"
     },
     {
       "title": "Monobob der Frauen",
@@ -545,7 +573,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
       "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
       "date": "Wed, 16 Dec 2026 08:28:26 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Die Lehren aus dem G20-Gipfel",
@@ -644,13 +672,6 @@
       "text": "FW-RS: Außergewöhnlicher Verkehrsunfall auf der Autobahn 1  Presseportal",
       "date": "Tue, 15 Dec 2026 21:25:18 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Mit TV-Übersicht: Spielplan zur Handball-EM der Frauen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html",
-      "text": "Ab dem 3. Dezember geht es für das deutsche Handball-Frauen-Nationalteam um den Europameistertitel. Alle deutschen Spiele sind live im TV zu sehen, darunter ein mögliches Finale.",
-      "date": "Tue, 15 Dec 2026 22:21:34 +0100",
-      "category": "Sport"
     },
     {
       "title": "Breite Kritik an Siegmunds Regierungserklärung",
@@ -756,6 +777,13 @@
       "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
       "date": "Tue, 15 Dec 2026 17:06:33 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Remscheid: Straßensperrung auf der A1 auf Höhe Lennep ab heute - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNaVRTOEN3NVBFTVM4QzVxb2dtN2QxVENoNnZaS2tSOUdrZFhicnZYcEQzY1RQVmFUVjNTVWhwMy00Vnp1eVc2V3lVU0U0V3JTbFpjTVlrMUp2XzNlUWdIVEZ0OTJ6OFFWWFMzeVBVYVdnRUFxWUt5Z0VhSDVFTGthSXVHR01qTmI0OFA5bHpYd2hoR21oTGhMLXZpTXZXRU05dHlpdmpza1E2V3dpdU1Tajh2VTVYakJyX2JlRGJWUWhGMlRYSGNnbElhb0dLakQ5Z28zcWoyUHhEN0hYZ1pZZWZKcEU0VlZYVzlsR1M3Qk00MExKYVZKdHFUQ1lJeGNsS2dKN0k2ZktKMXljS0RBZkhLbnQzay1kZm1WN3l4X2lYNlhXRVVQeDJPT2trSlhBNGc?oc=5",
+      "text": "Remscheid: Straßensperrung auf der A1 auf Höhe Lennep ab heute  News.de",
+      "date": "Tue, 15 Dec 2026 15:49:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
@@ -1024,6 +1052,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Remscheid: Tagesbaustelle auf der A1 auf Höhe Remscheid-Süd heute, am 14.12.2026 - News.de",
+      "uri": "https://news.google.com/rss/articles/CBMigANBVV95cUxQR0V3Q0ZLX0VBbHk3MlAtV2hORHdocFNzdVQzODY1bGNNQTdKTXMxVUpMTkc1YnhpaHM0VTBXVi1BaVJmU19jaV8xUjhFSDNiYkJpS01GbmdfMEhXLVA3SDgxaXJYNnRXdGs2UUxia01TbE5mcldOa2xOdkZSQUN2S3phYWNQYXhxR29wNTVfV01FWW5oaGtycFFPQmVxN2ZxaUlYZTE5WE1fdklYNmZtelNhb0t1ZWNSOUdFZjhtN0NJSDVRSTBmemlzV3RDM1ZBdFNLSlhmRm9SQzZQa3VUeEpDSkp0Y2YtVkYwcEdDTEFHZFF3SlZ0MVlTWV9CaXQ0alcwWkdwQUktZEY4TjB5ek83NDcteDRnazdCYkZVZjZtY09RSmxmNXR3aWpvb3hWc3VOb1JSWWJjc2VpY1YwRFp6SGRqRG5NMmFSODdpa203THVaOEFqcXp0N1lNcVZvU2JwRzdVVXh2SjBBWFRuUHNQaGdIXzFXbXI3ckpRYng?oc=5",
+      "text": "Remscheid: Tagesbaustelle auf der A1 auf Höhe Remscheid-Süd heute, am 14.12.2026  News.de",
+      "date": "Mon, 14 Dec 2026 09:55:02 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch - RGA",
       "uri": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUdFVFVXN1h5dU45bnpzTVBEaDhqRHlLeFhjaVJHZkxmQjZISFhCVTJ6QmxpMWQxd0VWVGZLS1FOOXNkLUVCTThXTlJmT0ZfLVpSOFFtNjlFNF9uLVpwOFRHSi1ZazBHS3MwV3p1cE9Id1h4clktbEVLOGwyckhWWmNLU0JtQi1hMXdiaUEzQUdxNXZaU2tfOFFhbTNuQjJZNVpFbW5WQ21WVFFRcU14d1lkZHVpeTZIMUVDdHo2eHRIcXZWazBpTzBwSVZmaVhfZFh1QVdXRml6Ri1jLVBoN2pYSHRDSTlhMUhKcGhCVzdqU25qOHfSAZICQVVfeXFMTWpUQW1JQmpZUTgxWkM4UW5RN2Zpb2EzT1M2SjVjYzNmX1BCWDFucVlkWkFFNzc2VnZ1WDlJLTVaYkJiZms0Zm1sZW9neG9QOWdRLUVpNFdIX2tRYXphY2hMUTY4VEpnY1VvWktkNVlqcFFkblc1OHVjWHlva1ZBNGRwaHBUd2ZVSnpwR3Zmb0E0dGt4N0E0Rm5LUDNFOUZENGRYNEN2UUR6TlZaUUFuMDlYaUl3VVAwb2xXemhXa3lPOXF4aWc2QVRPNXhDZWhCM0RZOWE4TUhmUDBTVmluWGwyOVVHTHRlbVlDMnlxMDItaUVHQmhrbkxaVFMyU3Q5NlVvN2Y4cmhDY0NSYUJYY0JzUQ?oc=5",
       "text": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch  RGA",
@@ -1122,13 +1157,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Ist die Unabhängigkeit der Gerichte in Sachsen-Anhalt in Gefahr?",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html",
-      "text": "Sachsen-Anhalts Justizministerium wird künftig von der AfD geführt. Bundeskanzler Merz spricht von wehrhaften Institutionen. Was heißt das in Bezug auf Justiz und Staatsanwaltschaft? Von Nikolai Vack.",
-      "date": "Sat, 12 Dec 2026 15:40:59 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Der FC Remscheid zu Gast beim Spitzenreiter - FuPa ⚽️",
       "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHhnNHFMTTB6T1RKTXhvN3g1MWNLVHEzT29ta29FNjBRRER4QUx6dkZHWDRWZGZUeTBDYnlMQWVSYVBYZlFva184OXJkM2o0M2dKYzBSaE1ENUIyU2hFUFRNc1ZFN3dnNHM3RkxFZjZ4clAyc1JjazVQNkREZWtHekNfZw?oc=5",
       "text": "Der FC Remscheid zu Gast beim Spitzenreiter  FuPa ⚽️",
@@ -1155,13 +1183,6 @@
       "text": "Asien und Ozeanien befinden sich mitten in der stärksten je gemessenen El-Niño-Saison. Südostasien leidet unter Dürre und Waldbränden, Australien steht eine heftige Hitzewelle bevor. Von J. Johnston.",
       "date": "Fri, 11 Dec 2026 15:08:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Niederlande gegen Deutschland, am 16.12. ab 18 Uhr",
-      "uri": "https://www.zdf.de/video/kurzfassungen/handball-em-2026-frauen-highlights-live-livestream-100/hauptrunde-niederlande-deutschland-16-dezember-2026-livestream-100",
-      "text": "In der Hauptrunde der Handball-EM der Frauen trifft die Niederlande auf Deutschland. Das Spiel im Livestream des ZDF.",
-      "date": "Fri, 11 Dec 2026 10:51:43 +0100",
-      "category": "Sport"
     },
     {
       "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
@@ -1197,6 +1218,13 @@
       "text": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse  Stadt Remscheid",
       "date": "Wed, 09 Dec 2026 09:54:00 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "FC Bayern gegen FC Barcelona, am 16.12., ab 20.55h",
+      "uri": "https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100",
+      "text": "Am 6. Spieltag der Champions League der Frauen können die Münchnerinnen gegen Barcelona die Tabellenspitze erobern.",
+      "date": "Wed, 09 Dec 2026 10:01:30 +0100",
+      "category": "Sport"
     },
     {
       "title": "\"Digitale Brieftasche\" für Remscheid startet im Januar - Radio RSG",
@@ -1276,13 +1304,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Kreispokal - Kreis Remscheid-Solingen – Herren - Fussball.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxON3JTVEwySzEzWFlGTk5nMUVsejR6MFVOX21oTXdYSUpDaDZ4VW9IRUJqMVNTNmlOLTM3Y3N1MnBKN1dzT0hDWmQtREJ4ZGRUVUNUSGliREd5djBUQkxNNHZsMXctQjd6bW5zM2kwX0w3blRzcnpIV3BCcnlxSkNzbGo0WUhjZ0VOR1N4UzVuaTZDOWlubl84OEFTVUJGV3FRSHRxQXBMOUVCWllweGE3M1JkM1hoSHo5UHlYSk01YzBlZXNscW1BV1c3aWdqbERiOTJPVUdudXpmdEI3YlBaeUJHR0Ftdw?oc=5",
-      "text": "Kreispokal - Kreis Remscheid-Solingen – Herren  Fussball.de",
-      "date": "Wed, 25 Nov 2026 00:00:56 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Schaltsekunde abgeschafft - kommt dafür die Schaltstunde?",
       "uri": "https://www.tagesschau.de/wissen/forschung/schaltsekunde-abschaffung-100.html",
       "text": "Ein internationales Gremium hat festgelegt: Künftig wird es keine Schaltsekunden mehr geben. 27 Mal wurde sie genutzt, um unsere Uhren mit der astronomischen Zeit in Einklang zu halten. Ein neues System käme erst im Jahr 3000 zum Einsatz.",
@@ -1346,13 +1367,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid - Justiz NRW",
-      "uri": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UZnl6OTdvbWtWN1JNdnJvTFFtajlYZ0UwZ3Bvd18wVnN4dmE1TFRIdUhtbVJJNDVBUzd5c0t1bk8yN2ctSmF1eVZFSko1V0VIbFE?oc=5",
-      "text": "Stefan Weber ist der neue Leiter der Justizvollzugsanstalt Remscheid  Justiz NRW",
-      "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Jeder vierte Jugendliche bewegt sich laut WHO kaum",
       "uri": "https://www.tagesschau.de/wissen/gesundheit/kinder-jugendliche-bewegung-100.html",
       "text": "Sport und Bewegung gehören für viele Kinder und Jugendliche nicht mehr zum Alltag. Nur 14 Prozent bewegen sich laut WHO täglich für eine Stunde mäßig bis intensiv. Auch in Deutschland gibt es viele Bewegungsmuffel.",
@@ -1365,13 +1379,6 @@
       "text": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
       "date": "Sun, 01 Nov 2026 09:01:01 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWnhrMUxKZTlmVnh6MC1veHRqdEhVelpnSDBzVk5SLWUtOU1aam9MT0xZbkZyaGF5STVkZk12NG5GaTNSb25pTUlfNzk5S1dtaE1OOHRFc0dkTy1xQlgwX1NNTW1RXzNlMVBIYUNkbDJQb3g3SERMd0J2QjN1TDV1UnNZREF6TVY0RDFYTFhRajRfN1BlMTVVSE1wSDhselRRTTRlaE8za2hEYURCQmZfOHYxZDdUbWw0bE1fcUxUV3F5Nzc1a1HSAeIBQVVfeXFMUFRTSXZ2N2I5UUdqcGp2VnZ6cUZTWFFlOUE1R0xGQ2RiZzJkYXVHOHdVNUMxbzFCS1V6aFRKZkZqNVpZMjB3LWhoMVktWjVRS2E0a2NoRTIyZW8tT1BoNW9rd3JUNXluYTlNbmFHZGxkZ3FpeWdnNmpuNTJRdnh6UDBiZUNIYWp6djA5T191MDEtcFRqbGVQbVg5VTZVWTVEN1N1ZGIyWW1WeFF4S0pMUzBYNnFOcVBBaGxCUWNqQ0dTbkZONjVNZ2FaQjk1YjZNbWsxQ3UzejJ2VEx5OVRMZ0R5UQ?oc=5",
-      "text": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg!  RGA",
-      "date": "Sun, 11 Oct 2026 10:12:09 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Grundlegendes Konzept entdeckt - Chemie-Nobelpreis für Japaner und Franzosen",
@@ -1407,13 +1414,6 @@
       "text": "Tagesaktuelle Nachrichten zu Medizin, Gesundheit und Corona. Neue Studien, Experten-Meinungen und Hintergründe zu aktuellen Wissens-Themen.",
       "date": "Fri, 11 Sep 2026 11:08:28 +0200",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ2c4WWRiZUUxdFU0cFBHNHlFRFJXb2pjVzR5YWhjX2tlc0Jod3Y0R2hVdGNyWmN6SG1GZ1BiUGl4U1k3cU0xU3AtYk9ydEhqbE9zeFgxd2FuVkczTThweHJ0Z1hKUHl2elFwRzh5U20xbDFKN280MlNZZEdPOHNSVTFfX2lTaVNPdVFqN3JFbGtZWGJXZnlMNA?oc=5",
-      "text": "Drogen, Müll und Schlägereien in der City: Jetzt greift Remscheid durch  WDR",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
