@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-16T04:59:27.396203+00:00",
+  "updated": "2026-12-16T05:57:04.540490+00:00",
   "articles": [
+    {
+      "title": "Deutschlands Energieverbrauch fällt auf Rekordtief",
+      "uri": "https://www.heise.de/news/Deutschlands-Energieverbrauch-faellt-auf-Rekordtief-11562351.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Deutschland verbraucht so wenig Energie wie seit der Wiedervereinigung nicht mehr. Doch der Rückgang verteilt sich höchst unterschiedlich auf die Energieträger.",
+      "date": "2026-12-16T06:42:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "11KM-Podcast: Skrupellose Apotheker und gestreckte Krebsmedikamente",
+      "uri": "https://www.tagesschau.de/podcast-11km-apotheker-krebsmedikamente-skandal-100.html",
+      "text": "Jahrelang rechnete ein Apotheker Millionen ab - für Medikamente, die teils kaum Wirkstoff enthielten. 11KM über die Folgen des Skandals von Bottrop, der 2016 durch zwei Whistleblower aufgedeckt wurde.",
+      "date": "Wed, 16 Dec 2026 06:38:01 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "SPD-Präsidium berät über Co-Vorsitzenden - wer ist im Rennen?",
+      "uri": "https://www.tagesschau.de/inland/spd-vorsitz-146.html",
+      "text": "Manuela Schwesig will neue SPD-Chefin werden. Und wer noch? In der Kandidatensuche für die künftige Parteispitze schaltet sich heute das Präsidium der Partei zusammen. Welche Namen werden gehandelt? Von Moritz Rödle.",
+      "date": "Wed, 16 Dec 2026 06:35:16 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Mittwoch: Millionenstrafe für Meta Platforms, Mac mini aus texanischer Fertigung",
+      "uri": "https://www.heise.de/news/Mittwoch-Millionenstrafe-fuer-Meta-Platforms-Mac-mini-aus-texanischer-Fertigung-11562313.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Teure Abfuhr für Werbeprüfer + Verkauf US-produzierter Apple-PCs + Beschränkung des LinkedIn-Datenexports + Updates abgekündigter Microsoft-Apps + Bit-Rauschen",
+      "date": "2026-12-16T06:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Bit-Rauschen, der Prozessor-Podcast: Quantensensoren messen supergenau",
+      "uri": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-Quantensensoren-messen-supergenau-11524963.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Eine deutsche Start-up-Firma baut Quanten-Messtechnik für die Chipfertigung. In Folge 2025/25 des Podcasts Bit-Rauschen geht es auch um andere Super-Sensoren.",
+      "date": "2026-12-16T06:10:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "„Avengers: Doomsday“: Seelenloser Slop",
+      "uri": "https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Marvel bringt Avengers, X-Men und die Fantastic Four zurück ins Kino. Leider fehlte dafür eine gute Idee: „Avengers: Doomsday“ ist seelenloser Slop.",
+      "date": "2026-12-16T06:01:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Urheberrechtsabgabe: GMX streicht Österreichern die Gratis-Cloud",
       "uri": "https://www.heise.de/news/Urheberrechtsabgabe-GMX-streicht-Oesterreichern-die-Gratis-Cloud-11562303.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -67,14 +109,14 @@
     {
       "title": "Sechster Sieg, Halbfinale perfekt: Deutschlands EM-Märchen geht weiter",
       "uri": "https://www.sportschau.de/handball/frauen-em/halbfinale-perfekt-deutschland-fliegt-weiter-durch-die-handball-em,spielbericht-kroatien-deutschland-106.html",
-      "text": "18 Jahre mussten die deutschen Handball-Frauen auf diesen Moment warten: Mit einem souveränen Sieg gegen Kroatien löste die DHB-Auswahl das Halbfinalticket.",
+      "text": "18 Jahre mussten die deutschen Handball-Frauen auf diesen Moment warten: Mit einem souveränen Sieg gegen Kroatien löste die DHB-Auswahl das EM-Halbfinalticket.",
       "date": "Tue, 15 Dec 2026 23:23:56 +0100",
       "category": "Sport"
     },
     {
       "title": "Bundestrainer Gaugisch - \"Haben einen Plan\"",
-      "uri": "https://www.sportschau.de/handball/frauen-em/deutschlands-bundestrainer-gaugisch-haben-einen-plan,int-gaugisch-nach-kroatien-spiel-100.html",
-      "text": "Deutschlands Bundestrainer Markus Gaugisch spricht nach dem Sieg gegen Kroatien über den Halbfinaleinzug, das anstehende Duell um den Gruppensieg gegen die Niederlande und was Niederländerinnen so stark machen.",
+      "uri": "https://www.sportschau.de/handball/frauen-em/bundestrainer-gaugisch-haben-einen-plan,int-gaugisch-nach-kroatien-spiel-100.html",
+      "text": "Bundestrainer Markus Gaugisch spricht nach dem Sieg gegen Kroatien über den Halbfinaleinzug, das anstehende Duell um den Gruppensieg gegen die Niederlande und was die Niederländerinnen so stark macht.",
       "date": "Tue, 15 Dec 2026 23:21:17 +0100",
       "category": "Sport"
     },
@@ -86,7 +128,7 @@
       "category": "Sport"
     },
     {
-      "title": "Thomaier - \"Wir möchten gegen Norwegen spielen - am liebsten im Finale\"",
+      "title": "Thomaier - \"Wir möchten gegen Norwegen spielen, am liebsten im Finale\"",
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschlands-thomaier-wollen-mit-weisser-weste-ins-halbfinale,int-thomaier-nach-kroatien-spiel-100.html",
       "text": "Deutschlands Mareike Thomaier spricht nach dem Sieg gegen Kroatien über den Halbfinaleinzug, das anstehende Duell mit den Niederlanden sowie ein mögliches Aufeinandertreffen mit Norwegen im Halbfinale.",
       "date": "Tue, 15 Dec 2026 23:16:08 +0100",
@@ -98,13 +140,6 @@
       "text": "Wer eine Übersicht über seine LinkedIn-Kontakte herunterladen möchte, muss sich sputen. Ab Sonntag verschweigt LinkedIn die Informationen.",
       "date": "2026-12-15T22:57:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Polizei-News Remscheid, 15.12.26: Außergewöhnlicher Verkehrsunfall auf der Autobahn - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTV4R2swdFRZclRsWTU5Z3R1dzB1bkpUVzRmU1ZsbFowWHY1Mzh6ZFNpU0dyZURncUNKalVWemtwWHZnOGh6dF9lcmZ4T1FzNTJ1VmdBNnIzLVlWRDFZb19qb19qNjRWUkNmM2l6RVZ2MzBHVV9mbzdVVVZCdEc5SDNUWEoya1VkN2VsYU45UWR1YVVHcDd4SEg1Wjg4WHNDek01a1Uya0xWeHJGRWxudmNCRQ?oc=5",
-      "text": "Polizei-News Remscheid, 15.12.26: Außergewöhnlicher Verkehrsunfall auf der Autobahn  News.de",
-      "date": "Tue, 15 Dec 2026 21:56:01 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Gipfel in Miami: KI und Energie dominieren G20-Abschluss",
@@ -294,13 +329,6 @@
       "text": "Es soll der größte Austausch seit Kriegsbeginn werden: Insgesamt mehr als 3.000 Kriegsgefangene wollen Russland und die Ukraine bis morgen übergeben. In einer ersten Phase wurden nun jeweils 500 Menschen freigelassen.",
       "date": "Tue, 15 Dec 2026 17:06:33 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Remscheid: Straßensperrung auf der A1 auf Höhe Lennep ab heute - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNaVRTOEN3NVBFTVM4QzVxb2dtN2QxVENoNnZaS2tSOUdrZFhicnZYcEQzY1RQVmFUVjNTVWhwMy00Vnp1eVc2V3lVU0U0V3JTbFpjTVlrMUp2XzNlUWdIVEZ0OTJ6OFFWWFMzeVBVYVdnRUFxWUt5Z0VhSDVFTGthSXVHR01qTmI0OFA5bHpYd2hoR21oTGhMLXZpTXZXRU05dHlpdmpza1E2V3dpdU1Tajh2VTVYakJyX2JlRGJWUWhGMlRYSGNnbElhb0dLakQ5Z28zcWoyUHhEN0hYZ1pZZWZKcEU0VlZYVzlsR1M3Qk00MExKYVZKdHFUQ1lJeGNsS2dKN0k2ZktKMXljS0RBZkhLbnQzay1kZm1WN3l4X2lYNlhXRVVQeDJPT2trSlhBNGc?oc=5",
-      "text": "Remscheid: Straßensperrung auf der A1 auf Höhe Lennep ab heute  News.de",
-      "date": "Tue, 15 Dec 2026 15:49:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Warum Tiere im Livestream Millionen von Menschen faszinieren",
@@ -499,13 +527,6 @@
       "category": "Technik"
     },
     {
-      "title": "VMware-Support: Broadcom sperrt KB-Artikel hinter Login-Pflicht",
-      "uri": "https://www.heise.de/news/Broadcom-schraenkt-Zugang-zu-VMware-Wissensdatenbank-massiv-ein-11561457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Früher reichte meist eine Google-Suche. Jetzt verlangt Broadcom für VMware-Supportartikel ein Enterprise-Konto mit passender Produktberechtigung.",
-      "date": "2026-12-15T13:24:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "NATO-Länder kaufen \"Patriot\"-Raketen für 2,4 Milliarden Euro",
       "uri": "https://www.tagesschau.de/ausland/europa/nato-patriot-kauf-100.html",
       "text": "Der Bedarf an Flugabwehrsystemen ist groß. Deutschland und drei weitere europäische NATO-Länder haben deshalb nun den Bau neuer \"Patriot\"-Raketen beauftragt - im Umfang von 2,4 Milliarden Euro. Produziert wird in Bayern.",
@@ -518,20 +539,6 @@
       "text": "Viele Kommunen und ihre Kritische Infrastruktur sind schlecht gegen Cyberangriffe geschützt. Das zeigen Recherchen von REPORT MAINZ. BSI-Präsidentin Plattner setzt auf einen \"Cyber-Dome\" für ganz Deutschland.",
       "date": "Tue, 15 Dec 2026 13:00:24 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Modellpflege für die Triumph Tiger 900: Mehr Kraft, Komfort und Assistenz",
-      "uri": "https://www.heise.de/news/Modellpflege-fuer-die-Triumph-Tiger-900-Mehr-Kraft-Komfort-und-Assistenz-11561119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Triumph überarbeitet die Reiseenduro Tiger 900 und gibt ihr mehr Kraft und Komfort, drei Versionen, Radar und ein 7-Zoll-Touchscreen.",
-      "date": "2026-12-15T13:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "State of CMS: WordPress verliert, stirbt aber nicht",
-      "uri": "https://www.heise.de/news/State-of-CMS-WordPress-verliert-stirbt-aber-nicht-11560969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Jeder Vierte wechselte 2026 sein CMS – die Hälfte davon weg von WordPress. Und 92 Prozent setzen inzwischen KI ein.",
-      "date": "2026-12-15T12:42:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
@@ -553,13 +560,6 @@
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "date": "Tue, 15 Dec 2026 12:00:06 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "heise-Angebot: betterCode() Agentic AI: Noch Frühbucherticket für Online-Konferenz sichern",
-      "uri": "https://www.heise.de/news/betterCode-Agentic-AI-Noch-Fruehbucherticket-fuer-Online-Konferenz-sichern-11559329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Im Januar stehen Context Engineering und Verifikation im Fokus der Online-Konferenz betterCode() Agentic AI. Frühbuchertickets gibt es bis zum 23. Dezember.",
-      "date": "2026-12-15T12:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen",
@@ -601,14 +601,14 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-weidel-siegmund-100.html",
       "text": "Beim Erfolg von Ulrich Siegmund demonstriert AfD-Chefin Weidel Nähe - und markiert zugleich ihren Führungsanspruch in der Partei. Die Vorbereitungen für das Superwahljahr 2029 laufen bereits. Von Kilian Pfeffer.",
       "date": "Tue, 15 Dec 2026 10:48:05 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Russland und Ukraine tauschen mehr als 3.000 Gefangene aus",
       "uri": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html",
       "text": "Russland und die Ukraine planen einem Medienbericht zufolge ihren bislang größten Austausch von Kriegsgefangenen in Belarus. Das Vorhaben war von US-Präsident Trump in einem Gespräch mit Kremlchef Putin vereinbart worden.",
       "date": "Tue, 15 Dec 2026 10:43:53 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Neureuther über Hirscher-Comeback - \"Ich war geschockt\"",
@@ -863,6 +863,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1NNSGcxSkdmR3NidWxITEhydDh6cVFpT2Vpd0RPeGpSVUxnd0tNTFA0bl9QeDNZcWxwWEFIeXlpZm4tdjVPNThvaEJsSHVrcXhMOVZsa3ZJSkJlYXBFVDhRemJhM3VmQVAzQ2YtTGNLenhVWThKNUR0QmRkWWVxdnF6UlRfQ1F4OXR6Z1ptZEp0aFJBbUdZblljSQ?oc=5",
+      "text": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams  Radio RSG",
+      "date": "Mon, 14 Dec 2026 05:20:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "EU-Außenministertreffen planen neues Sanktionspaket",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
       "text": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
@@ -1064,13 +1071,6 @@
       "text": "Asien und Ozeanien befinden sich mitten in der stärksten je gemessenen El-Niño-Saison. Südostasien leidet unter Dürre und Waldbränden, Australien steht eine heftige Hitzewelle bevor. Von J. Johnston.",
       "date": "Fri, 11 Dec 2026 15:08:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
-      "uri": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html",
-      "text": "Eigentlich wird das Wohngeld alle zwei Jahre erhöht - Anfang 2027 fällt die Anhebung aber einmalig aus. Der Bundestag bestätigte damit die Pläne der schwarz-roten Regierung. Grund sind Sparmaßnahmen. Auf Kürzungen wird aber verzichtet.",
-      "date": "Fri, 11 Dec 2026 14:47:11 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Spritpreisdeckel kommt - was sich an der Tankstelle ändert",
@@ -1385,6 +1385,13 @@
       "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hyeTN1OERiX1FzSmcxQVVYNU94SFFwUHM2X01qeUkzNnk2MkRJM3MxbmxSZ2RIbXVFaHNXNFRQYjJaN1RBcHRBZXBOdTNUSjdybDdGT04tV0FvazJJU2RhNmQ0UmJJMWY3dmJOUVNHb29YM3dGRmE4ZGxGUDI3M1BlQjlTS2hDRC1LVmdjYjVnd1Y3ZkJVQVZhSHpaaFdIalhkcjVOY3JDR0NMNHYzZFh2bjRFQ2pXQkhxVG5VMkNtZ09PWEFTX0lDbG9DTFc5dlpnYkIxdHdOb2s?oc=5",
       "text": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft  Spiegel",
       "date": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“ - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
+      "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
+      "date": "Fri, 16 Oct 2026 04:19:27 GMT",
       "category": "Remscheid"
     },
     {
