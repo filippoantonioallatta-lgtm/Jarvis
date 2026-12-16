@@ -1,19 +1,89 @@
 {
-  "updated": "2026-12-16T21:24:09.457458+00:00",
+  "updated": "2026-12-16T22:20:31.447004+00:00",
   "articles": [
+    {
+      "title": "FC Bayern feiert Gala gegen Barcelona",
+      "uri": "https://www.sportschau.de/regional/br/br-buehl-doppelpack-fc-bayern-frauen-feiern-gala-gegen-barcelona-102.html",
+      "text": "Die Fußballerinnen des FC Bayern feiern einen 4:2-Erfolg gegen den FC Barcelona und ziehen direkt ins Viertelfinale der Champions League ein. Klara Bühl glänzt mit einem Doppelpack.",
+      "date": "Wed, 16 Dec 2026 23:11:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DHB-Pokal: SCM müht sich bei Zweitligist Hagen ins Final4",
+      "uri": "https://www.sportschau.de/regional/mdr/bericht-hagen-sc-magdeburg,spielbericht-dhb-pokal-hag-scm-100.html",
+      "text": "Der SC Magdeburg hat zum 14. Mal das Final4 im DHB-Pokal erreicht. Im Viertelfinale entpuppte sich der krasse Außenseiter und letzte verbliebene Zweitligist Hagen lange als Gegner auf Augenhöhe.",
+      "date": "Wed, 16 Dec 2026 23:10:57 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "MT Melsungen scheitert dramatisch an Kiel",
+      "uri": "https://www.sportschau.de/regional/hr/hr-dhb-pokal-mt-melsungen-scheitert-dramatisch-an-kiel-100.html",
+      "text": "Nichts ist mit dem nächsten Final Four im DHB-Pokal für die MT Melsungen. Die Nordhessen unterliegen Kiel in einem Kampfspiel mit viel Blut und noch mehr Diskussionen.",
+      "date": "Wed, 16 Dec 2026 23:08:16 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Eurocup: Ratiopharm Ulm schlägt Bosna Sarajevo",
+      "uri": "https://www.sportschau.de/regional/swr/swr-eurocup-ratiopharm-ulm-schlaegt-bosna-sarajevo-102.html",
+      "text": "Ratiopharm Ulm hat sein Auswärtsspiel im Basketball-Eurocup bei Bosna Sarajevo gewonnen. Der Bundesligist ist im internationalen Wettbewerb auf dem Weg in die Playoffs.",
+      "date": "Wed, 16 Dec 2026 23:07:25 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Aufwärtstrende bestätigt: Alba schlägt Braunschweig deutlich",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-aufwaertstrende-bestaetigt-alba-schlaegt-braunschweig-deutlich-100.html",
+      "text": "Alba Berlin kämpft sich in der Basketball-Bundesliga langsam wieder nach oben. Gegen Braunschweig gab es einen klaren Sieg,",
+      "date": "Wed, 16 Dec 2026 23:06:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Alba-Frauen erreichen Pokal-Halbfinale",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-heimsieg-gegen-freiburg-alba-frauen-erreichen-pokal-halbfinale-100.html",
+      "text": "Die Frauen von Alba Berlin haben das Halbfinale des DBBL-Pokals erreicht.",
+      "date": "Wed, 16 Dec 2026 23:05:08 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "HC Erlangen scheitert nach Handball-Krimi an den Füchsen Berlin",
+      "uri": "https://www.sportschau.de/regional/br/br-hc-erlangen-scheitert-nach-handball-krimi-an-den-fuechsen-berlin-102.html",
+      "text": "Der HC Erlangen hat den Einzug ins Final Four des DHB-Pokals denkbar knapp verpasst. Die Franken unterlagen Titelverteidiger Füchse Berlin in einem dramatischen Viertelfinale nach zweifacher Verlängerung mit 43:45 (37:37, 31:31, 14:15).",
+      "date": "Wed, 16 Dec 2026 22:59:38 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "\"Riesentalent\" Brenner feiert Debüt bei der Tour de France",
+      "uri": "https://www.sportschau.de/radsport/riesentalent-brenner-feiert-debuet-bei-der-tour-de-france,artikel-tudor-procycling-100.html",
+      "text": "Trotz seines jungen Alters hat Marco Brenner in seiner Radsportkarriere schon einiges erlebt. Nun soll bei der Tour de France der Knoten für den 24-Jährigen platzen.",
+      "date": "Wed, 16 Dec 2026 22:56:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+      "text": "Der Vorschlag für die neue SPD-Führung steht: Nach Manuela Schwesig nominierten SPD-Präsidium und Vorstand auch Ex-Arbeitsminister Hubertus Heil einstimmig für die künftige Doppelspitze. Über die Neuaufstellung entscheidet ein Bundesparteitag Mitte Januar.",
+      "date": "Wed, 16 Dec 2026 22:37:14 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kindern KI aufgezwungen: Google zahlt 1 Milliarde US-Dollar Strafe",
+      "uri": "https://www.heise.de/news/Kindern-KI-aufgezwungen-Google-zahlt-1-Milliarde-US-Dollar-Strafe-11563762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Google hat Kindern ungefragt KI zugeschoben, bei der Suchmaschine und dem Chatbot Gemini. Das setzt die bislang höchste US-Strafe nach Kinderdatenschutz.",
+      "date": "2026-12-16T22:35:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "POL-W: RS Suche nach vermisstem 10-Jährigen - Polizei bittet die Öffentlichkeit um Mithilfe - Presseportal",
+      "uri": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9rQmQ0aF9kQzVBM09xb09xWk85ZEdaR0k1YnUtZzI0UU5oYzMyOEhHUnUxYmNmWWw2eU56OFFZSVllYzBCZWo2dHpjblhFaEVMQ3laMk1tbkk1MEFFLU13Zl9JVnY?oc=5",
+      "text": "POL-W: RS Suche nach vermisstem 10-Jährigen - Polizei bittet die Öffentlichkeit um Mithilfe  Presseportal",
+      "date": "Wed, 16 Dec 2026 21:03:29 GMT",
+      "category": "Remscheid"
+    },
     {
       "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
       "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
       "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
       "date": "Wed, 16 Dec 2026 21:32:23 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Jetzt live - 3:0! Bayern nimmt Barcelona auseinander",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/uefa-champions-league-frauen/ma12537033/bayern-muenchen_fc-barcelona/liveticker",
-      "text": "Am letzten Spieltag der Champions-League-Ligaphase trifft der FC Bayern München auf die Tabellenführerinnen aus Barcelona. Die Gastgeber legen grandios los.",
-      "date": "Wed, 16 Dec 2026 21:17:36 +0100",
-      "category": "Sport"
     },
     {
       "title": "Deutschlands Innenminister möchten IT-Sicherheitsforscher nicht mehr einsperren",
@@ -51,13 +121,6 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Liverpool im Viertelfinale gegen Bournemouth",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-efl-cup/ma12616622/liverpool-fc_afc-bournemouth/liveticker",
-      "text": "Im Viertelfinale des League Cups trifft der FC Liverpool auf den AFC Bournemouth um Trainer Marco Rose. Wer zieht ins Halbfinale ein?",
-      "date": "Wed, 16 Dec 2026 20:41:29 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "UN-Soldaten bei israelischem Beschuss getötet",
       "uri": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
       "text": "In Syrien sind zwei UN-Soldaten bei israelischem Beschuss getötet worden. Die israelische Armee sprach von einem \"unbeabsichtigten Treffer\" der UN-Einrichtung, der nun untersucht werde. Syrien wirft Israel einen \"Bruch des Völkerrechts\" vor.",
@@ -70,13 +133,6 @@
       "text": "Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.",
       "date": "2026-12-16T20:29:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Jetzt live - Alba in Braunschweig zu Gast",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12415951/basketball-loewen-braunschweig_alba-berlin/liveticker",
-      "text": "Im Nachholspiel des 3. Spieltags der BBL treffen die Basketball Löwen Braunschweig auf Alba Berlin. Wer setzt sich durch?",
-      "date": "Wed, 16 Dec 2026 20:00:38 +0100",
-      "category": "Sport"
     },
     {
       "title": "Top 10: Das beste Tablet im Test – Samsung Galaxy Tab S12 Ultra vor iPad Pro M5",
@@ -387,6 +443,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "RS Schwerverletzter Junge - Verkehrsunfall in Remscheid - Radio Wuppertal",
+      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2N0Y0tqX2dGd2hFV28tUl9iOWo3d0F2U2JrdjlDbUFibXl3TTdBM09KMzZadUxRaE9vVC1fY3diZXR4OXgzR3VSMzVLSHpBY2JVMi0xcW1ic0xkS0ZER05vWnhwYkl5cUpFLVNXaUZ2LUJvQlExdldpWmVCSjNXMlh2eURUYjdxcWJFaTJxZXlBV25nbDU3MU42UjhEMlBD?oc=5",
+      "text": "RS Schwerverletzter Junge - Verkehrsunfall in Remscheid  Radio Wuppertal",
+      "date": "Wed, 16 Dec 2026 11:45:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "TSMC: Weltgrößter Chipauftragsfertiger baut zweiten US-Campus in Texas",
       "uri": "https://www.heise.de/news/TSMC-Weltgroesster-Chipauftragsfertiger-baut-zweiten-US-Campus-in-Texas-11563044.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die Entscheidung ist gefallen: TSMC baut für 22,6 Milliarden US-Dollar eine Chipfabrik in Texas. Der Campus in Arizona wurde schon mehrfach erweitert.",
@@ -450,13 +513,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
-      "uri": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wer mit ChatGPT oder Claude chattet, schickt seine Daten meist zu Rechenzentren in den USA. Mit der richtigen Ausstattung läuft KI auch auf dem eigenen Rechner.",
-      "date": "2026-12-16T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
       "uri": "https://www.heise.de/news/Adobe-bereitet-Haendlerwebseiten-auf-KI-Einkaeufe-vor-11562811.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "KI-Assistenten suchen zunehmend im Auftrag von Menschen nach Produkten. Adobe CX Enterprise soll erkennen, was ein KI-Assistent auf einer Händlerseite vorhat.",
@@ -464,10 +520,10 @@
       "category": "Technik"
     },
     {
-      "title": "Oracle verteilt 305 Softwareflicken am Dezember-Patchday",
-      "uri": "https://www.heise.de/news/Oracle-Patchday-305-Sicherheitspatches-fuer-diverse-Programme-11562920.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Oracle verteilt am Dezember-Patchday mehr als 300 Flicken, die teils kritische Sicherheitslücken in diverser Software schließen.",
-      "date": "2026-12-16T11:59:00+01:00",
+      "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
+      "uri": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wer mit ChatGPT oder Claude chattet, schickt seine Daten meist zu Rechenzentren in den USA. Mit der richtigen Ausstattung läuft KI auch auf dem eigenen Rechner.",
+      "date": "2026-12-16T12:00:00+01:00",
       "category": "Technik"
     },
     {
@@ -541,13 +597,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Khelif gewinnt ersten Kampf seit Olympia",
-      "uri": "https://www.sportschau.de/boxen/khelif-gewinnt-ersten-kampf-seit-olympia,khelif-comeback-100.html",
-      "text": "Die Boxerin Imane Khelif hat ihren ersten Kampf seit den Olympischen Spielen 2024 gewonnen.",
-      "date": "Wed, 16 Dec 2026 08:55:24 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Sparen fürs Alter: Das bietet der ETF-Markt",
       "uri": "https://www.tagesschau.de/wirtschaft/etf-geldanlage-altersvorsorge-100.html",
       "text": "Wenig Risiko, niedrige Kosten: Anleger greifen gerne zu breit gestreuten Aktienfonds, sogenannten ETFs. Der Markt wandelt sich. Was hat er zu bieten, wenn es um das staatliche Altersvorsorgedepot geht? Von Sebastian Schreiber.",
@@ -587,7 +636,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-146.html",
       "text": "Manuela Schwesig will neue SPD-Chefin werden. Und wer noch? In der Kandidatensuche für die künftige Parteispitze schaltet sich heute das Präsidium der Partei zusammen. Welche Namen werden gehandelt? Von Moritz Rödle.",
       "date": "Wed, 16 Dec 2026 06:35:16 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Schwimmen in Solingen soll teurer werden - Radio RSG",
@@ -630,13 +679,6 @@
       "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
       "date": "Wed, 16 Dec 2026 02:32:05 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Vor der Saison: Das deutsche Radteam Lidl-Trek hat große Ziele",
-      "uri": "https://www.sportschau.de/radsport/lidl-trek-die-klassiker-und-giro-im-visier,lidl-trek-vorschau-100.html",
-      "text": "Konkurrent Tadej Pogacar wird kaum anzugreifen sein - hinter dem Rad-Dominator geht das deutsche Team Lidl-Trek aber angriffslustig in die Saison.",
-      "date": "Tue, 15 Dec 2026 23:45:19 +0100",
-      "category": "Sport"
     },
     {
       "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
@@ -693,13 +735,6 @@
       "text": "Masken wurden zu Beginn der Corona-Pandemie dringend gebraucht. Der Bund empfing zunächst alle Lieferanten mit offenen Armen - wollte dann aber nicht immer zahlen. Nun hat der BGH über vier Fälle entschieden. Von A. Stein und A. Stephany.",
       "date": "Tue, 15 Dec 2026 19:45:38 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Bayerns Fußballerinnen fordern in der Champions League den FC Barcelona",
-      "uri": "https://www.sportschau.de/regional/br/br-haben-noch-eine-rechung-offen-fcb-frauen-fordern-barcelona-102.html",
-      "text": "Die Fußballerinnen des FC Bayern treffen in der Ligaphase der Champions League auf den FC Barcelona. Das Spiel gegen die Katalaninnen entscheidet darüber, ob die Münchnerinnen die Playoffs umgehen können.",
-      "date": "Tue, 15 Dec 2026 19:21:49 +0100",
-      "category": "Sport"
     },
     {
       "title": "Steuererleichterung und Arbeitsrecht: Regierung vertagt Reformen",
@@ -1003,6 +1038,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUdFVFVXN1h5dU45bnpzTVBEaDhqRHlLeFhjaVJHZkxmQjZISFhCVTJ6QmxpMWQxd0VWVGZLS1FOOXNkLUVCTThXTlJmT0ZfLVpSOFFtNjlFNF9uLVpwOFRHSi1ZazBHS3MwV3p1cE9Id1h4clktbEVLOGwyckhWWmNLU0JtQi1hMXdiaUEzQUdxNXZaU2tfOFFhbTNuQjJZNVpFbW5WQ21WVFFRcU14d1lkZHVpeTZIMUVDdHo2eHRIcXZWazBpTzBwSVZmaVhfZFh1QVdXRml6Ri1jLVBoN2pYSHRDSTlhMUhKcGhCVzdqU25qOHfSAZICQVVfeXFMTWpUQW1JQmpZUTgxWkM4UW5RN2Zpb2EzT1M2SjVjYzNmX1BCWDFucVlkWkFFNzc2VnZ1WDlJLTVaYkJiZms0Zm1sZW9neG9QOWdRLUVpNFdIX2tRYXphY2hMUTY4VEpnY1VvWktkNVlqcFFkblc1OHVjWHlva1ZBNGRwaHBUd2ZVSnpwR3Zmb0E0dGt4N0E0Rm5LUDNFOUZENGRYNEN2UUR6TlZaUUFuMDlYaUl3VVAwb2xXemhXa3lPOXF4aWc2QVRPNXhDZWhCM0RZOWE4TUhmUDBTVmluWGwyOVVHTHRlbVlDMnlxMDItaUVHQmhrbkxaVFMyU3Q5NlVvN2Y4cmhDY0NSYUJYY0JzUQ?oc=5",
+      "text": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch  RGA",
+      "date": "Mon, 14 Dec 2026 09:01:47 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Ringen um SPD-Vorsitz: Arbeitnehmerflügel will Heil als Co-Parteichef",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-parteivorsitz-heil-100.html",
       "text": "Ex-Arbeitsminister Heil hat seinen Hut für den SPD-Vorsitz in den Ring geworfen. Bisher hatte er dafür wenig Unterstützung. Nun bekommt er einflussreiche Fürsprecher.",
@@ -1022,13 +1064,6 @@
       "text": "Nach der Explosion in der Sprengstofffabrik in Serbien stehen die Ermittler noch ganz am Anfang. Auf das zerstörte Gelände konnten sie bisher kaum vordringen. Wohl auch deshalb gibt es viele Spekulationen zur Unglücksursache. Von Oliver Soos.",
       "date": "Mon, 14 Dec 2026 06:43:54 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1NNSGcxSkdmR3NidWxITEhydDh6cVFpT2Vpd0RPeGpSVUxnd0tNTFA0bl9QeDNZcWxwWEFIeXlpZm4tdjVPNThvaEJsSHVrcXhMOVZsa3ZJSkJlYXBFVDhRemJhM3VmQVAzQ2YtTGNLenhVWThKNUR0QmRkWWVxdnF6UlRfQ1F4OXR6Z1ptZEp0aFJBbUdZblljSQ?oc=5",
-      "text": "Erfolgreiches Fußball-Wochenende für Landesliga-Teams  Radio RSG",
-      "date": "Mon, 14 Dec 2026 05:20:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "EU-Außenministertreffen planen neues Sanktionspaket",
@@ -1084,13 +1119,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html",
       "text": "Die AfD gewinnt an Einfluss, die Linke sucht nach einer Antwort. Mit einem Antifaschismus-Plan will die Parteispitze verlorenes Terrain zurückgewinnen - vor allem im ländlichen Raum. Dort will sie wieder zur Kümmererpartei werden. Von A. Budweg.",
       "date": "Sun, 13 Dec 2026 06:03:32 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Neue Parteispitze: SPD-Politiker werben für Jung als Co-Parteichef",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-parteifuehrung-debatte-100.html",
-      "text": "Manuela Schwesig ist bereits nominiert, nun sucht die SPD weitere Kandidaten für den Parteivorsitz. Mehrere Sozialdemokraten setzen sich für Städtetagspräsident Jung ein. Doch auch andere Namen werden genannt.",
-      "date": "Sat, 12 Dec 2026 23:44:44 +0100",
       "category": "Deutschland"
     },
     {
@@ -1162,13 +1190,6 @@
       "text": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse  Stadt Remscheid",
       "date": "Wed, 09 Dec 2026 09:54:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "FC Bayern gegen FC Barcelona",
-      "uri": "https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100",
-      "text": "Am 6. Spieltag der Champions League der Frauen können die Münchnerinnen gegen Barcelona die Tabellenspitze erobern.",
-      "date": "Wed, 09 Dec 2026 10:01:30 +0100",
-      "category": "Sport"
     },
     {
       "title": "\"Digitale Brieftasche\" für Remscheid startet im Januar - Radio RSG",
@@ -1290,13 +1311,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Säbelfechterin Larissa Eifler - Wie man einen Rückstand in einen Sieg verwandelt",
-      "uri": "https://www.sportschau.de/saebelfechterin-larissa-eifler-wie-man-einen-rueckstand-in-einen-sieg-verwandelt,sportschau-f-larissa-eifler-100.html",
-      "text": "\"Es lohnt sich, Träume zu haben, und es ist möglich, sie zu erreichen\", sagt Fechterin Larissa Eifler. Als erste Deutsche wurde sie Weltmeisterin im Säbelfechten. In Sportschau F berichtet sie aber auch vom Trauma der verpassten Olympiaqualifikation.",
-      "date": "Fri, 20 Nov 2026 10:41:28 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Zwei Herausforderer für FIFA-Präsident Infantino",
       "uri": "https://www.sportschau.de/fussball/zwei-herausforderer-fuer-fifa-praesident-infantino,fifa-praesident-kandidaten-100.html",
       "text": "Drei Kandidaten haben die nötige Unterstützung bekommen, um für das Amt des FIFA-Präsidenten zu kandidieren. Philippe Diallo und Kozo Tashima treten gegen Gianni Infantino an - vorbehaltlich eines Integritätschecks.",
@@ -1365,20 +1379,6 @@
       "text": "Matthias Deiß, ARD Berlin, im Interview mit Bundespräsident Frank-Walter Steinmeier",
       "date": "Sun, 01 Nov 2026 09:01:01 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft - Spiegel",
-      "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPY0hyeTN1OERiX1FzSmcxQVVYNU94SFFwUHM2X01qeUkzNnk2MkRJM3MxbmxSZ2RIbXVFaHNXNFRQYjJaN1RBcHRBZXBOdTNUSjdybDdGT04tV0FvazJJU2RhNmQ0UmJJMWY3dmJOUVNHb29YM3dGRmE4ZGxGUDI3M1BlQjlTS2hDRC1LVmdjYjVnd1Y3ZkJVQVZhSHpaaFdIalhkcjVOY3JDR0NMNHYzZFh2bjRFQ2pXQkhxVG5VMkNtZ09PWEFTX0lDbG9DTFc5dlpnYkIxdHdOb2s?oc=5",
-      "text": "Wuppertal: Großer Waffenfund in Remscheid – sechseinhalb Jahre Haft  Spiegel",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“ - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYXllaE5WejNHSXhiY0tMS2h0bF9CcjdFVUFQMngxVXRSLTlGU05JTDk4b1JvSVVhS2x3akVNZjVpWkFSdEI1T0JZVmdrM2dReHFPX0dIdUJOd0R0TFlDUk50aHN1cGQxdm1JZURjOEMtU3I3bGZWTl92TEtIWVowOG9qZFpkWGF1c05rSm5wV1NUd1hZMnNYRnh1OGNXNDVjbHd4LUZjSzRUZW5QRVhGY3dMbjlXYTVQUFB2WnFHTHhlWU16SndFZVdWVGzSAegBQVVfeXFMTzVYb0gxeWJHR1hOYktUaVdZdFVvVGd2UDk3VTNYNzZxTU9RSzNvR0FiTkVEZ1pUOF9hZ01Bb091c2s4Z1V0N0FVZENpWUVWemY1a1g1LVBNcmRkVVd6NVBra3d1N2xjSE1HZGYxdG9IUlNwYzJVUzBDYXJnRmFodVNRM3YxanI3MHRfZHBweE1Ta1RveGhBaDY4UEhmOVRmeFVDVHEtSEowUHoxOTRaUUhDa0czTFBzbXVZZHVOTUppNHo0T1hSeE5lQTVtQkdFYXlxWk5OQkxDd2pmVF9id0E1dk5CYURxRA?oc=5",
-      "text": "Remscheid schiebt mehr Ausländer ab - auch ohne „Coesfelder Liste“  RGA",
-      "date": "Fri, 16 Oct 2026 04:19:27 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Dankeschön, Remscheid! Alle süßen Zeitungstüten sind weg! - RGA",
