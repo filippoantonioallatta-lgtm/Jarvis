@@ -1,6 +1,69 @@
 {
-  "updated": "2026-12-17T16:24:55.052116+00:00",
+  "updated": "2026-12-17T17:20:23.010880+00:00",
   "articles": [
+    {
+      "title": "Marktbericht: DAX auf Erholungskurs",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+      "text": "Nach der erwartungsgemäßen Zinsanhebung der Europäischen Zentralbank (EZB) hat der DAX seine Gewinne gehalten. Starke Vorgaben der US-Börsen sorgten für die solide Erholung.",
+      "date": "Thu, 17 Dec 2026 18:11:04 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Urheberrecht bei KI-Training: EuGH prüft Datensatz-Nutzung",
+      "uri": "https://www.heise.de/news/Urheberrecht-bei-KI-Training-EuGH-prueft-Datensatz-Nutzung-11565084.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Darf KI-Training urheberrechtlich geschützte Werke nutzen? Der BGH hat dem EuGH einen Rechtsstreit um den Laion-Datensatz zur Klärung vorgelegt.",
+      "date": "2026-12-17T18:04:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
+      "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
+      "date": "Thu, 17 Dec 2026 17:56:20 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Mehr als ein Olympia-Strohfeuer: Michelon beweist sich im Biathlon-Weltcup",
+      "uri": "https://www.sportschau.de/wintersport/biathlon/oceane-michelon-kometenhafter-aufstieg-olympia-sensation-nur-der-anfang,biathlon-oceane-michelon-aufstieg-nach-olympia-sensation-100.html",
+      "text": "Océane Michelon blickt auf einen kometenhaften Aufstieg seit den Olympischen Spielen zurück. Die Französin ist aber noch nicht am Ziel.",
+      "date": "Thu, 17 Dec 2026 17:53:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter - n-tv.de",
+      "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMm9SQnB4bjl4ZmpWczl3Q0xHZUZhNFd6LTJxLVJNRC0yR0c1N3kxVDRqRVVFbzdodm9JUHhiQjljWUxIemhQLW5WT3UtZlpDQ19wYm42Z1VjbXpudjRhd2V0dkJSN1N4cWdmMWZxZ19FUFpwTXkyUkFmVWVHZDNGV0IySTZqNm4xT3M5cVVNMlZkUnRLZHViMWk0TkVhZHUtZXNlMjR0VWJQM2VUQmVVTV9Pbl9Odw?oc=5",
+      "text": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter  n-tv.de",
+      "date": "Thu, 17 Dec 2026 16:53:25 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Metas neue Video-KI setzt sich in Vergleichstests an die Spitze",
+      "uri": "https://www.heise.de/news/Metas-neue-Video-KI-setzt-sich-in-Vergleichstests-an-die-Spitze-11565068.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Meta veröffentlicht mit Muse Video 2 und Muse Image 2 zwei neue KI-Generatoren. Muse startet derweil als Beta für KI-Brillen in den USA.",
+      "date": "2026-12-17T17:45:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
+      "uri": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
+      "text": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
+      "date": "Thu, 17 Dec 2026 17:34:16 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Sportschau Fußball-Podcast: Bayer Leverkusen mittendrin im Meisterrennen",
+      "uri": "https://www.sportschau.de/regionalliga-reform-auf-kosten-der-fans,bundesliga-update-ausblick-spieltag-14-106.html",
+      "text": "Aktuell ist Bayer Leverkusen das formstärkste Team in der Bundesliga. Die letzten fünf Ligaspiele hat die Werkself alle gewonnen. Das macht sie zu einem heißen Meisterkandidaten - mit einem Manko.",
+      "date": "Thu, 17 Dec 2026 17:31:34 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Demoszene: Von der Raubkopie zum Kulturerbe",
+      "uri": "https://www.heise.de/hintergrund/Demoszene-Von-der-Raubkopie-zum-Kulturerbe-11467620.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Die Demoszene macht seit C64 und Amiga aus fast nichts etwas Magisches – und beweist bis heute, dass enge Hardwaregrenzen die Kreativität beflügeln.",
+      "date": "2026-12-17T17:30:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Remscheid: Vermisster Zehnjähriger gefunden – Ermittlungen wegen möglichen Missbrauchs - Video - WELT",
       "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTS1YSkdicWNjUE1JQ1lyYTB1RFhkVzU5RGZXM1JCNHJ1cXNzYmdFbVdpZW15V1BBaHFOUmpRYW9CZTFmTWw0eE5ZcFdLTk04cmRlanlYU0VCSEItM1hBSDNaY29oVDB3YkpUc19EOHpScmFvdkgyUDJGc2FULVJLZm1TVHZLLWRGa1F5VDBJejBzb01VVWR4c1JxRF9lNEs0ajYyLTA1bllfaWlacnRxWloyU0hZeDA1cHN3Y1Nzal9oVnBNYld4U1BhMVZ1ZlQtMEIwYnhVR1FOZ3UzQkhRX3JiSnFZLTQ?oc=5",
@@ -51,13 +114,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Polizei suchte mit Hubschrauber: Vermisster Junge soll bei Sexualstraftäter gewesen sein - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkFlYjdEZXlFaWgxZWc3TTYxNFdOTmVZUG56cVZWQ0FMcktXU0lfN192VEJwMzR5bU9rSGxpLVJIYk5EZHhUb0dmZHU1c3NHN1JfbERmSnlvT2k0R09ranZEZ2d4bEF2WTk1NlNtUXhGVWw4ZXhLZVlzM19LTEJ0SWV4c0hoZ1lKRmJnMXUwanRYOC1fUlFnQXJTTlo5VVNuWmN1ZVloeTcxbHM3clgtRWItcGxSdjhHSDhJcGtBRTA?oc=5",
-      "text": "Polizei suchte mit Hubschrauber: Vermisster Junge soll bei Sexualstraftäter gewesen sein  RP Online",
-      "date": "Thu, 17 Dec 2026 15:32:32 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Neun Fritzboxen erhalten FritzOS 8.55",
       "uri": "https://www.heise.de/news/Neun-Fritzboxen-erhalten-FritzOS-8-55-11564926.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Fritz schließt eine kritische Sicherheitslücke per FritzOS-Update. Neun Modelle erhalten es in einem Schwung, darunter die Fritzbox 5690 Pro und 7590 (AX).",
@@ -79,11 +135,18 @@
       "category": "Remscheid"
     },
     {
+      "title": "Nordrhein-Westfalen: Von Sexualstraftäter in Wohnung gelockt: Junge in Remscheid missbraucht - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVhTWEQ4TmF4dDFWaG5qb3pUY1ZIbVV6RWVLZlMteWRBSExTV05PcUdLQlM1WEQtdmhaZW81Sll6aGpwelpGN0c1U1NPM0ZjdXlDTERkOV9ycWRzb1BJS1BnN2cwdk9TcklmcGFnNTl0Vnh6WG12cE9HejV1cHRxZnRycXhBMnFiSm1nU1p6WmtBSVpJMFZZNTdObnNtUGEwTFdfRUZEZlpOX0lvVDZ4R1NqVlJtcXVXazd6ZHFtWkNaXzFId1lLSG85TzBHaVc4LVpZMkVDT2lQdw?oc=5",
+      "text": "Nordrhein-Westfalen: Von Sexualstraftäter in Wohnung gelockt: Junge in Remscheid missbraucht  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 15:17:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
       "uri": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
       "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
       "date": "Thu, 17 Dec 2026 16:12:55 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Frankreich bringt neues Social-Media-Verbot auf den Weg",
@@ -219,13 +282,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Vermisster Junge soll bei Sexualstraftäter gewesen sein - main-echo.de",
-      "uri": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEY3ZFk2TkwzQWtYZHpSSU04T3FtYXFLNl93d2VJaVVfMk5xcDJfSklsWkJLQW8yUFVDYTNzc3NZNGstX3RsUHRaNGc0MlUxMnhyNFpYM19pbmNoX1FtbUtFSFI4OVRWYUhyUVNBX3BiWWxnOC1EOHNCX0R5cFBJZTgtZW5FRXR6bjBQeUo3aEhKaFZGVU54OTRKX1JpSGs4QlNlV1EyVWJmVjVHbmVEbTdYbmQ?oc=5",
-      "text": "Vermisster Junge soll bei Sexualstraftäter gewesen sein  main-echo.de",
-      "date": "Thu, 17 Dec 2026 14:14:54 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Baumeister und Hochreiter bleiben in Carezza blass",
       "uri": "https://www.sportschau.de/wintersport/snowboard/baumeister-und-hochreiter-bleiben-in-carezza-blass,parallel-riesenslalom-carezza-donnerstag-100.html",
       "text": "Die deutschen Snowboarder bleiben beim Parallel-Riesenslalom in Carezza eine Randnotiz.",
@@ -254,6 +310,13 @@
       "category": "Technik"
     },
     {
+      "title": "Etwas mehr \"Rambo\" täte dem HSV gut",
+      "uri": "https://www.sportschau.de/regional/ndr/hamburg-in-elversberg-ein-bisschen-mehr-rambo-taete-dem-hsv-gut,hsv-2548.html",
+      "text": "Das Fehlen des verletzten Kapitäns schmerzt die Hamburger sehr. Am Samstag beim Aufsteiger müssen erneut andere Spieler seine Kämpferrolle einnehmen.",
+      "date": "Thu, 17 Dec 2026 14:50:25 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Gesundheitswesen: Datenschutzreform des Bundes wirft Fragen auf",
       "uri": "https://www.heise.de/news/Datenschutzreformen-BMDS-hofft-auf-heilsamen-Schub-fuer-die-Wirtschaft-11561658.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die Bundesregierung will die Datenschutzaufsicht über die Wirtschaft beim Bund bündeln. Für öffentliche Krankenhäuser soll weiter die Länderaufsicht gelten.",
@@ -273,6 +336,20 @@
       "text": "Das Parlament schärft den TKG-Entwurf nach: Es pocht auf die Kupfer-Glas-Migration, vorrangigen Strom für Funkmasten, Bahn-Pflichten und ein Ausbau-Dashboard.",
       "date": "2026-12-17T14:33:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Von Kryo-Kapsel bis Marvin Ducksch - die Wunschzettel der Bundesligisten",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/von-kryo-kapsel-bis-marvin-ducksch-die-wunschzettel-der-bundesligisten,wunschzettel-bundesliga-100.html",
+      "text": "Was wünschen sich eigentlich die Fußball-Bundesligisten zu Weihnachten?",
+      "date": "Thu, 17 Dec 2026 14:31:25 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Polizei suchte mit Hubschrauber: Vermisster Junge soll bei Sexualstraftäter gewesen sein - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTkFlYjdEZXlFaWgxZWc3TTYxNFdOTmVZUG56cVZWQ0FMcktXU0lfN192VEJwMzR5bU9rSGxpLVJIYk5EZHhUb0dmZHU1c3NHN1JfbERmSnlvT2k0R09ranZEZ2d4bEF2WTk1NlNtUXhGVWw4ZXhLZVlzM19LTEJ0SWV4c0hoZ1lKRmJnMXUwanRYOC1fUlFnQXJTTlo5VVNuWmN1ZVloeTcxbHM3clgtRWItcGxSdjhHSDhJcGtBRTA?oc=5",
+      "text": "Polizei suchte mit Hubschrauber: Vermisster Junge soll bei Sexualstraftäter gewesen sein  RP Online",
+      "date": "Thu, 17 Dec 2026 13:24:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
@@ -359,6 +436,13 @@
       "category": "Technik"
     },
     {
+      "title": "Krise beim FCB - Kompany glaubt \"an Wachstum in diesem Moment\"",
+      "uri": "https://www.sportschau.de/regional/br/br-fc-bayern-in-der-krise-wo-bleibt-die-reaktion-der-mannschaft-102.html",
+      "text": "Beim FC Bayern herrscht vor Weihnachten Krisenstimmung. Nach der Pleite gegen Hoffenheim fordert Trainer Vincent Kompany im letzten Spiel des Jahres eine Reaktion seiner Mannschaft.",
+      "date": "Thu, 17 Dec 2026 13:42:57 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Immer mehr Infektionen: Robert Koch-Institut sieht Beginn von Grippewelle",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/grippewelle-112.html",
       "text": "Die Zahl der Grippefälle hat sich binnen einer Woche fast verdoppelt, auch Corona-Infektionen nehmen deutlich zu. Das RKI sieht Anzeichen für den Beginn einer Grippewelle.",
@@ -392,13 +476,6 @@
       "text": "Von TikTok geht für Teenies eine hohe Suchtgefahr aus, gegen die der Anbieter nicht genug unternimmt, meint die EU-Kommission – und verhängt eine Rekordstrafe.",
       "date": "2026-12-17T13:30:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Abfahrt der Männer in Gröden - das Re-Live",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-maenner-in-groeden-re-live,video-re-live-abfahrt-groeden-100.html",
-      "text": "Nach der wetterbedingten Absage in Beaver Creek steht für die Männer das Nachholrennen auf der legendären Saslong in Gröden auf dem Programm. Das Rennen im Re-Live.",
-      "date": "Thu, 17 Dec 2026 13:27:17 +0100",
-      "category": "Sport"
     },
     {
       "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
@@ -478,23 +555,9 @@
       "category": "Technik"
     },
     {
-      "title": "Neue PC-Spiele im Januar 2027: „Tropico 7“",
-      "uri": "https://www.heise.de/news/Neue-PC-Spiele-im-Januar-2027-Tropico-7-11563320.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Im Januar gehen unter anderem „Warhammer 40,000: Dark Heresy“, „Stranger Than Heaven“ und „Tropico 7“ an den Start.",
-      "date": "2026-12-17T12:01:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "heise+ | MS-Office-Dateien in LibreOffice: Font-Probleme beheben",
       "uri": "https://www.heise.de/ratgeber/MS-Office-Dateien-in-LibreOffice-Font-Probleme-beheben-11466298.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
       "text": "Kaputte Layouts in MS-Office-Dokumenten, die in LibreOffice geladen werden, haben oft mit fehlenden Schriften zu tun. So greifen Sie kontrollierend ein.",
-      "date": "2026-12-17T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise-Angebot: NIS-2 in der Praxis – Pflichten, Haftung und Risikomanagement für KMU",
-      "uri": "https://www.heise.de/news/NIS-2-in-der-Praxis-Pflichten-Haftung-und-Risikomanagement-fuer-KMU-11548279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ab dem 19. Januar lernen IT-Verantwortliche und Entscheider in vier Sessions, was NIS-2 verlangt – von Pflichten und Haftung bis zum „Stand der Technik“.",
       "date": "2026-12-17T12:00:00+01:00",
       "category": "Technik"
     },
@@ -506,25 +569,11 @@
       "category": "Sport"
     },
     {
-      "title": "Vermisster Zehnjähriger gefunden - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRkd2Vk9ZcnMtZ2pIc2RHVTVTc1FMelg1X2hvajFhdXdtN1pBTDFoU0o3akFTUkRSM0NYWTZ6NjE3OXdiVk1JWjQ3amxPaElQMlJPOVN0RTFOYnZrbFBGNjJ2NDMtelNDNEN2WlBFU3JpNXNaaVIwc1dSZ2x2LTZUZ2VPbGp2N3pJRTdqMDF0ONIBjgFBVV95cUxPSXhsellxUlU4SkhLLTFTV2tkbUw3U3VBUEVhRGp3SWpodVdsMWZsdlp5SjZjLThzbmVwWHkyZFpQZHR3LUhBTUhOX09jblNCdkZZNFFkNllNUlB6U2tTWjF6Z3BnVnktcXloQUpva3hzOHRoUHRyNGZpR0NCVVl0SkQ3LU8tVUh6TWRXamdR?oc=5",
-      "text": "Vermisster Zehnjähriger gefunden  WDR",
-      "date": "Thu, 17 Dec 2026 10:48:48 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
       "uri": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-werken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
       "text": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke in Deutschland.",
       "date": "Thu, 17 Dec 2026 11:48:45 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Interview: Über die Herausforderungen autonomer Roboter im Krankenhausbetrieb",
-      "uri": "https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "In ersten Kliniken fahren Roboter verschiedener Hersteller. Elvios Gründer erklären, wie sie Aufzüge, Türen und Abläufe verbinden und wo die Grenzen liegen.",
-      "date": "2026-12-17T11:46:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
@@ -538,20 +587,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
       "text": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
       "date": "Thu, 17 Dec 2026 11:07:42 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Pleiten und Pech - Schafft es der HC Hamburg aus der Krise?",
-      "uri": "https://www.sportschau.de/regional/ndr/Handball-HC-Hamburg-Abstiegskampf,hc-hamburg-handball-148.html",
-      "text": "Die Hamburger Handballer sind Vorletzter der Bundesliga-Tabelle. Sie hoffen auf die zwei Spiele letzten Spiele des Jahres und auf die Winterpause.",
-      "date": "Thu, 17 Dec 2026 11:04:54 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Marktbericht: DAX startet über 25.000 Punkten",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-      "text": "Der DAX startet mit deutlichem Plus in den Tag. Grund waren gute Halbleiter-Werte in den USA. Gute Nachrichten gibt es auch aus der deutschen Industrie: Sie verzeichnet mehr Aufträge.",
-      "date": "Thu, 17 Dec 2026 11:01:45 +0100",
       "category": "Allgemein"
     },
     {
@@ -573,13 +608,6 @@
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTdpQ3ltMmlfYkJkSDJ1RURNWGNidjdqUFFmNW56aGk0VkZsSGpGakFrbkV0aEhvMlJMVFM3UzdaU2ZGamZaa1VkTURxdWV2TGRJcWRpOFNHeE1qOGpYaEdaT3ItQl9wdzFWeTZ1ci13Z1dRaHJrSWloeHJyUkdpZkR3d0UzQXRWaFE5Ylk4b1AtMUdqN1dyOV9DZ0RQOEhlcWJVWHRWY2xYYzA5VXJjWVBZWTRSUU44Um15WXpDUmxGZWx4STVLNmNFckU5WGJoRnhVcnVZTXB0UQ?oc=5",
       "text": "Remscheid: Polizei findet verschwundenen Zehnjährigen nach Großeinsatz  Spiegel",
       "date": "Thu, 17 Dec 2026 09:45:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Suche nach Zehnjährigem sorgt für Großeinsatz - wieder da - WAZ",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR3FXZ0JrcFlBdmZ3ZHlqUGdQR3M3SlhDVU94Q29lazEybGxUZlBoNDh1am13SnJvMGp1MzVzWkxKYTl5TkZ5elBfT0Fub3hMajh0SWtLUjE5VGZZckNVZWJyT1owUmZXbElnX3l5STlrcEVEaXpqRkNaY3puLUtvWDJJbzNlczNVdWM5d1VPZUJYVWtIUkJBa2d0OE9yNDQtT0RmVG1fOGNsWDlDbjVndks4OFJOQlYtTVc1N0ZyVlpRa1kyX3dB?oc=5",
-      "text": "Suche nach Zehnjährigem sorgt für Großeinsatz - wieder da  WAZ",
-      "date": "Thu, 17 Dec 2026 09:39:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -611,13 +639,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "MT Melsungen legt Protest nach Pokal-Aus gegen den THW Kiel ein",
-      "uri": "https://www.sportschau.de/regional/hr/hr-mt-melsungen-legt-protest-nach-pokal-aus-gegen-den-thw-kiel-ein-100.html",
-      "text": "Die MT Melsungen scheitert im DHB-Pokal-Viertelfinale am THW Kiel. Völlig zurecht, sagen die MT-Profis selbstkritisch. Dennoch legen die Nordhessen Protest ein.",
-      "date": "Thu, 17 Dec 2026 09:44:26 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW - Spiegel",
       "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0g5QWR6THBQRTA1SHZEak9qdDdxeG5VYWVhb0hvV1dpQjQ5QmRBMWN4Y2NSOWdyZ1M4Y3lLZUhNQjRTWVUwQjFjWkNyWEZURGpfcHVyU0xkaVpNRWxtTmVYTTg5dGJaaFJXN0diM0wwT3NOOWhFaDlZQm9pLUc1UWtDQzFpTnZRdEpDTUNGRlFGaDlrdExzemhnbmZkeGQ1eWdTWjRDVTJhVTdSbkxER1hQZk5XQnVhU0RHcDh6TXFaaFJ0ZHZ2dVVUY2VkUWFKNEhETGxET0ZEd1FzM0E?oc=5",
       "text": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW  Spiegel",
@@ -629,6 +650,13 @@
       "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONGpPdV9UNFdBUzZFOUEtYVBSUk92X2JpMWN2a3BPMjMzNDJLWnF3ZnVLZm1yUVl2V2N4NTU1eUlmZTRSRFVZSXZLVGxWdG1rZXctQzBobi1CSTZ4Y1JiVG8zNVlWYllTSXdrNk8xdGx3akZ2bzdnc180MTVQT2JYX2FHSHN3djUzdk1NdjF1RVhDb0d0Z3VLdkZuOGpCRnVxS2ptSFZrVnR1bjNHcnI1NDRLWm5IRUFTekZrdDR3?oc=5",
       "text": "Polizei suchte mit Hubschrauber: Suche nach Vermisstem sorgt für Großeinsatz – Zehnjähriger ist wieder da  RP Online",
       "date": "Thu, 17 Dec 2026 08:19:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Zehnjähriger nach Weihnachtsmarkt-Besuch vermisst – Suche mit Hubschrauber - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVhjYlNOS3hLVWQ4bi02a0tzNVlxUzVHTjMzTk81NnB0cHo0Z0xINXFwYVMwdS1KcGE5bU1md1NBZU4yak0yeWM1MnRCcFZiVWlkejk4RTU4WTRtb2pUdGc5RWVfQi14bFhOU2Z5YUwtUXRyY3N1X2U0U1NLTG9XVktJQmpqUThNX2FUZE1IWjd6STBnbVM2b2FtdkZnaDItaFdRUXQ4bFE?oc=5",
+      "text": "Zehnjähriger nach Weihnachtsmarkt-Besuch vermisst – Suche mit Hubschrauber  STERN.de",
+      "date": "Thu, 17 Dec 2026 08:17:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -713,7 +741,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
       "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
       "date": "Thu, 17 Dec 2026 05:41:32 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
@@ -758,31 +786,10 @@
       "category": "Sport"
     },
     {
-      "title": "DHB-Pokal: SCM müht sich bei Zweitligist Hagen ins Final4",
-      "uri": "https://www.sportschau.de/regional/mdr/bericht-hagen-sc-magdeburg,spielbericht-dhb-pokal-hag-scm-100.html",
-      "text": "Der SC Magdeburg hat zum 14. Mal das Final4 im DHB-Pokal erreicht. Im Viertelfinale entpuppte sich der krasse Außenseiter und letzte verbliebene Zweitligist Hagen lange als Gegner auf Augenhöhe.",
-      "date": "Wed, 16 Dec 2026 23:10:57 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Eurocup: Ratiopharm Ulm schlägt Bosna Sarajevo",
-      "uri": "https://www.sportschau.de/regional/swr/swr-eurocup-ratiopharm-ulm-schlaegt-bosna-sarajevo-102.html",
-      "text": "Ratiopharm Ulm hat sein Auswärtsspiel im Basketball-Eurocup bei Bosna Sarajevo gewonnen. Der Bundesligist ist im internationalen Wettbewerb auf dem Weg in die Playoffs.",
-      "date": "Wed, 16 Dec 2026 23:07:25 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Aufwärtstrend bestätigt: Alba schlägt Braunschweig deutlich",
       "uri": "https://www.sportschau.de/regional/rbb/rbb-aufwaertstrende-bestaetigt-alba-schlaegt-braunschweig-deutlich-100.html",
       "text": "Alba Berlin kämpft sich in der Basketball-Bundesliga langsam wieder nach oben. Gegen Braunschweig gab es einen klaren Sieg,",
       "date": "Wed, 16 Dec 2026 23:06:53 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Alba-Frauen erreichen Pokal-Halbfinale",
-      "uri": "https://www.sportschau.de/regional/rbb/rbb-heimsieg-gegen-freiburg-alba-frauen-erreichen-pokal-halbfinale-100.html",
-      "text": "Die Frauen von Alba Berlin haben das Halbfinale des DBBL-Pokals erreicht.",
-      "date": "Wed, 16 Dec 2026 23:05:08 +0100",
       "category": "Sport"
     },
     {
@@ -797,20 +804,6 @@
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-holt-gruppensieg-und-geht-norwegen-aus-dem-weg,spielbericht-niederlande-deutschland-100.html",
       "text": "Sieben Spiele, sieben Siege: Deutschlands Handballerinnen bleiben bei der EM ungeschlagen. Gegen die Niederlande beweist das DHB-Team große Moral und zieht als Gruppenerster ins Halbfinale ein.",
       "date": "Wed, 16 Dec 2026 21:04:30 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Bundestrainer Gaugisch - \"Ungarn ist eine tolle Mannschaft\"",
-      "uri": "https://www.sportschau.de/handball/frauen-em/bundestrainer-gaugisch-ungarn-ist-eine-tolle-mannschaft,interview-deutschland-gaugisch-102.html",
-      "text": "Bundestrainer Markus Gaugisch spricht nach dem EM-Hauptrundenspiel gegen die Niederlande über die Leistung seiner Mannschaft.",
-      "date": "Wed, 16 Dec 2026 20:59:55 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Überragende Lott - \"Ohne die Mädels kann ich das nicht machen\"",
-      "uri": "https://www.sportschau.de/handball/frauen-em/ueberragende-lott-ohne-die-maedels-kann-ich-nicht-machen,interview-deutschland-lott-100.html",
-      "text": "Annika Lott spricht nach dem EM-Hauptrundenspiel gegen die Niederlande über die Leistung ihrer Mannschaft.",
-      "date": "Wed, 16 Dec 2026 20:52:48 +0100",
       "category": "Sport"
     },
     {
@@ -1115,13 +1108,6 @@
       "category": "Welt"
     },
     {
-      "title": "Merz auf G20-Gipfel: KI, Ukraine - und ein Lob von Trump",
-      "uri": "https://www.tagesschau.de/ausland/g20-gipfel-170.html",
-      "text": "Energie und KI: Das sind zwei der großen Themen an Tag zwei des G20-Gipfels. Kanzler Merz kommt aber auch erneut auf die Ukraine zu sprechen. Von seiner Rede am Vortag zeigt sich Gastgeber Trump angetan. Von Nina Barth.",
-      "date": "Tue, 15 Dec 2026 17:55:38 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
       "uri": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
       "text": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
@@ -1164,6 +1150,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Hoffnungsträger Mohya braucht Unterstützung",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-moenchengladbachs-mohya-braucht-unterstuetzung-100.html",
+      "text": "Wael Mohya ist Hoffnungsträger von Borussia Mönchengladbach. Die Rückkehr von Tim Kleindienst soll ihn im Abstiegskampf entlasten.",
+      "date": "Tue, 15 Dec 2026 15:15:00 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "EuGH: Slowakei wegen Diskriminierung von Roma-Kindern verurteilt",
       "uri": "https://www.tagesschau.de/ausland/europa/eugh-slowakei-roma-diskriminierung-100.html",
       "text": "Schon seit Jahren wirft die EU-Kommission der Slowakei vor, Kinder aus Roma-Familien im Schulsystem zu diskriminieren. Der EuGH hat nun einen Teil der Vorwürfe bestätigt. Von Klaus Hempel.",
@@ -1192,13 +1185,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Sachsen-Anhalt: Siegmund will Gendersprache verbieten und viel sparen",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html",
-      "text": "Knappe Kassen, Lehrpläne, Migration, Gendersprache: Sachsen-Anhalts Ministerpräsident Siegmund von der AfD hat das Land auf erhebliche Veränderungen eingestimmt. Schwerpunkt seiner Regierungserklärung aber war die Haushaltslage.",
-      "date": "Tue, 15 Dec 2026 11:45:00 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "\"Hidden Champions\" an der Börse - das Beispiel Symrise",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/hidden-champions-dax-boerse-symrise-100.html",
       "text": "Die \"heimlichen\" Weltmarktführer unter den deutschen Firmen gelten als Rückgrat der Wirtschaft. Meist sind sie mittelständisch geprägt, doch einige von ihnen findet man auch an der Börse. Von Bianca von der Au.",
@@ -1216,13 +1202,6 @@
       "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
       "uri": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
       "text": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
-      "date": "Mon, 14 Dec 2026 20:15:41 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
-      "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
       "category": "Wirtschaft"
     },
@@ -1316,6 +1295,20 @@
       "text": "Acht Jahre ist die Weltraumsonde BepiColombo bereits unterwegs. Jetzt gelang ein besonders kritisches Manöver der Mission: Die Sonde trennte sich in zwei Teilsonden auf. Sie sollen nun den Merkur näher erforschen. Von Nina Kunze.",
       "date": "Thu, 10 Dec 2026 13:56:00 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Tor des Monats - hier abstimmen!",
+      "uri": "https://www1.sportschau.de/tdm/tdm",
+      "text": "Und? Haben Sie sich entschieden? Dann stimmen Sie jetzt hier für Ihr Tor.",
+      "date": "Fri, 04 Dec 2026 18:00:22 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Abstimmung: Tor des Monats November 2026",
+      "uri": "https://www.sportschau.de/tor-des-monats/abstimmung",
+      "text": "Videos und Informationen zur Abstimmung für das Sportschau-Tor des Monats November 2026.",
+      "date": "Fri, 04 Dec 2026 18:00:00 +0100",
+      "category": "Sport"
     },
     {
       "title": "Facharzt-Termine & IGel-Leistungen",
