@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T03:24:52.430800+00:00",
+  "updated": "2026-12-17T04:29:13.194408+00:00",
   "articles": [
+    {
+      "title": "Frauen und Familien: Regierung will mehr Syrern den Schutz aberkennen",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/schutz-syrer-abschaffung-100.html",
+      "text": "Die Bundesregierung hatte eine \"Migrationswende\" angekündigt. Nun soll auch künftig der Schutzstatus von syrischen Frauen und Familien überprüft werden - für Menschen, die teilweise seit über 10 Jahren hier leben. Von I. Schayani und S. Govedarica.",
+      "date": "Thu, 17 Dec 2026 05:05:54 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "200-Millionen-Dollar-Diebstahl von Nvidia-Chips in Südkalifornien gestoppt",
+      "uri": "https://www.heise.de/news/200-Millionen-Dollar-Diebstahl-von-Nvidia-Chips-in-Suedkalifornien-gestoppt-11563806.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zwei gestohlene Sattelzüge voller Nvidia-Chips wurden vor der illegalen Ausfuhr sichergestellt. Chip-Exportverbote sorgen für einen kriminellen Wachstumsmarkt.",
+      "date": "2026-12-17T05:04:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
       "uri": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
@@ -359,13 +373,6 @@
       "category": "Technik"
     },
     {
-      "title": "Shortlist: Deutsche Talente und Produktionen auf Oscar-Kurs",
-      "uri": "https://www.tagesschau.de/kultur/deutsche-oscar-hoffnungen-100.html",
-      "text": "Die Oscar-Academy hat ihre Vorauswahl verkündet. Die deutsche Nominierung als Bester internationaler Film ist zwar gescheitert, trotzdem dürfen sich aber einige Deutsche Hoffnung auf die Auszeichnung machen.",
-      "date": "Wed, 16 Dec 2026 14:44:02 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Sicherheitsexperte knackt Kopierschutz mit KI-Hilfe: HDCP 2.x entschlüsselt",
       "uri": "https://www.heise.de/news/Sicherheitsexperte-knackt-Kopierschutz-mit-KI-Hilfe-HDCP-2-x-entschluesselt-11563248.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Das Schlüsselmaterial für HDCP ließ sich aus Firmwares von Fernsehern und PC-Monitoren extrahieren und mit KI-Hilfe entstand ein FPGA-Decoder.",
@@ -553,13 +560,6 @@
       "text": "Durch eine schwere Explosion in einer Kohlemine wurden in Indien etwa 50 Bergleute verschüttet. Die Zahl der Todesopfer ist mittlerweile auf mindestens 18 gestiegen. Erste Kritik an möglichen Sicherheitsmängeln wird laut.",
       "date": "Wed, 16 Dec 2026 12:00:01 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise-Angebot: c’t-Sonderheft: So baut man seine eigene KI-Zentrale zu Hause",
-      "uri": "https://www.heise.de/news/Jetzt-erhaeltlich-Das-neue-c-t-Sonderheft-Lokale-KI-11560228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wer mit ChatGPT oder Claude chattet, schickt seine Daten meist zu Rechenzentren in den USA. Mit der richtigen Ausstattung läuft KI auch auf dem eigenen Rechner.",
-      "date": "2026-12-16T12:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Adobe bereitet Händlerwebseiten auf KI-Einkäufe vor",
@@ -1157,13 +1157,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Die Linke beschließt Anti-AfD-Plan nach Siegmund-Wahl",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/linke-schwerdtner-pantisano-afd-siegmund-100.html",
-      "text": "Die AfD gewinnt an Einfluss, die Linke sucht nach einer Antwort. Mit einem Antifaschismus-Plan will die Parteispitze verlorenes Terrain zurückgewinnen - vor allem im ländlichen Raum. Dort will sie wieder zur Kümmererpartei werden. Von A. Budweg.",
-      "date": "Sun, 13 Dec 2026 06:03:32 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Der FC Remscheid zu Gast beim Spitzenreiter - FuPa ⚽️",
       "uri": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNHhnNHFMTTB6T1RKTXhvN3g1MWNLVHEzT29ta29FNjBRRER4QUx6dkZHWDRWZGZUeTBDYnlMQWVSYVBYZlFva184OXJkM2o0M2dKYzBSaE1ENUIyU2hFUFRNc1ZFN3dnNHM3RkxFZjZ4clAyc1JjazVQNkREZWtHekNfZw?oc=5",
       "text": "Der FC Remscheid zu Gast beim Spitzenreiter  FuPa ⚽️",
@@ -1227,13 +1220,6 @@
       "category": "Sport"
     },
     {
-      "title": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1dHX2RRckNpNWVxZnJ1VmdiQ1hfYmVKcXpuM3VhNDBKaU5WU3d0LU5UeWh4LUNVQ2Nlc3k0Zi0zOEdYS1VmQjhYRTVFR1h1bkl1VHlaVzJILUwtbndpRnRhUVFLM2tlQ1RveVgxSURjOXhiSnpFSElKb0ptcGFmQXJndldxRm9neDdLY04td0Zpa1U2cU9MUXg4NFBLb1BzRlpHQ3FnVWREZ3hfUUc1QlpPbw?oc=5",
-      "text": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse  Stadt Remscheid",
-      "date": "Wed, 09 Dec 2026 09:54:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "\"Digitale Brieftasche\" für Remscheid startet im Januar - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzRnZlJWRUhnMXd5em04bnh5WUJJUnJYVXdhMUJWUkpxUks5b3B1c3ljV0tvRVhnbnZNUzFGUGRfaHlZQ2RfVHQycTc4cWNCdDA3Wl9RWm80TzE3V2VIRWh5OHprRWxMUUE0U3poYkxmakFCV0lFWkJNQ0hES0l1d1Juci1salRPUk40MXl0NEVmcWJUN1lTMg?oc=5",
       "text": "\"Digitale Brieftasche\" für Remscheid startet im Januar  Radio RSG",
@@ -1288,6 +1274,13 @@
       "text": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
       "date": "Thu, 03 Dec 2026 18:14:48 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "ASG Remscheid car dealership expands involvement with Bayer 04 - Bayer04.de",
+      "uri": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVVuaTNKTXpmZTZOTzIxeDBVOW5Bb2VqZDh6RzZvaU0zWXMzcnp3YjNWdU4yakUwOUVvYVl0UHU4ZklhOVRyWFFwOGZwY085aWxGRGZDTGdmVU9NZ3BQSFE0eGVQU3o1RzhxWHFSdnNqZlBidjFwTnZ5ek5HVHI5aVVuVTRmY1p3QWxGempXVjJvaTJLcjRsSzlkVVk0VmFKcWkwTmI5RWU?oc=5",
+      "text": "ASG Remscheid car dealership expands involvement with Bayer 04  Bayer04.de",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
