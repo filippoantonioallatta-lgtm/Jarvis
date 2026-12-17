@@ -1,6 +1,83 @@
 {
-  "updated": "2026-12-17T09:30:53.120978+00:00",
+  "updated": "2026-12-17T10:26:52.398489+00:00",
   "articles": [
+    {
+      "title": "Ifo-Index: \"Erholung bleibt zum Jahresausgang verhalten\"",
+      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
+      "text": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
+      "date": "Thu, 17 Dec 2026 11:21:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage im Ausschuss zur Pkw-Maut verurteilt",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html",
+      "text": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
+      "date": "Thu, 17 Dec 2026 11:07:42 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Marktbericht: DAX startet über 25.000 Punkten",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+      "text": "Der DAX startet mit deutlichem Plus in den Tag. Grund waren gute Halbleiter-Werte in den USA. Gute Nachrichten gibt es auch aus der deutschen Industrie: Sie verzeichnet mehr Aufträge.",
+      "date": "Thu, 17 Dec 2026 11:01:45 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Monobob der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/bob/monobob-der-frauen,monobob-frauen-cortina-2lauf-100.html",
+      "text": "Der Bob-Weltcup macht Station in Cortina. Im Livestream gibt es hier den 2. Lauf im Monobob der Frauen.",
+      "date": "Thu, 17 Dec 2026 11:00:41 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+      "uri": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
+      "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
+      "date": "Thu, 17 Dec 2026 10:55:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Android 17 QPR3: Beta 6 mit Bugfixes für Pixel-Geräte",
+      "uri": "https://www.heise.de/news/Android-17-QPR3-Beta-6-fuer-Pixel-6a-und-neuer-veroeffentlicht-11564138.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Google hat die sechste Beta von Android 17 QPR3 veröffentlicht. Das Update enthält vornehmlich Bugfixes.",
+      "date": "2026-12-17T10:53:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "US-Senat stimmt für Importverbot chinesischer Autos bis 2042",
+      "uri": "https://www.heise.de/news/US-Senat-stimmt-fuer-Importverbot-chinesischer-Autos-bis-2042-11564072.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die USA wollen ihre Autoindustrie vor Chinas Konkurrenz schützen. Das geplante Verbot könnte auch Autohersteller mit China-Beteiligung treffen.",
+      "date": "2026-12-17T10:41:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
+      "text": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
+      "date": "Thu, 17 Dec 2026 10:37:40 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Zahl der Pflegebedürftigen laut Statistischem Bundesamt stark gestiegen",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
+      "text": "In Deutschland waren laut Statistischem Bundesamt Ende 2025 etwa 6,4 Millionen Menschen auf Pflege angewiesen - mehr als doppelt so viel wie noch 2015. Die neue Pflegereform könnte die Zahl jedoch wieder sinken lassen.",
+      "date": "Thu, 17 Dec 2026 10:34:13 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Projekt Pi: Minimaler Coding-Agent zum Ausbauen im Test",
+      "uri": "https://www.heise.de/tests/Projekt-Pi-Minimaler-Coding-Agent-zum-Ausbauen-im-Test-11545440.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Das freie Projekt Pi liefert einen einfachen, leicht zu erweiternden Agenten und darüber hinaus Komponenten, um eigene Agenten zu bauen. Wir haben es getestet.",
+      "date": "2026-12-17T10:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Programmiersprache C++: Implizite Typumwandlung bei consteval-Funktionen",
+      "uri": "https://www.heise.de/blog/Programmiersprache-C-Implizite-Typumwandlung-bei-consteval-Funktionen-11402400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wer sich fragt, ob eine constexpr-Funktion zu einer consteval-Funktion werden kann, findet in C++23 einen Weg.",
+      "date": "2026-12-17T10:29:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Handballerin Emily Vogel: Duell mit der zweiten Heimat Ungarn",
       "uri": "https://www.sportschau.de/handball/nationalmannschaft/meine-maedels-emily-vogels-duell-mit-der-zweiten-heimat,halbfinale-em-ungarn-vogel-100.html",
@@ -16,14 +93,21 @@
       "category": "Remscheid"
     },
     {
-      "title": "Polizei suchte mit Hubschrauber: Suche nach Vermisstem sorgt für Großeinsatz – Zehnjähriger ist wieder da - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONGpPdV9UNFdBUzZFOUEtYVBSUk92X2JpMWN2a3BPMjMzNDJLWnF3ZnVLZm1yUVl2V2N4NTU1eUlmZTRSRFVZSXZLVGxWdG1rZXctQzBobi1CSTZ4Y1JiVG8zNVlWYllTSXdrNk8xdGx3akZ2bzdnc180MTVQT2JYX2FHSHN3djUzdk1NdjF1RVhDb0d0Z3VLdkZuOGpCRnVxS2ptSFZrVnR1bjNHcnI1NDRLWm5IRUFTekZrdDR3?oc=5",
-      "text": "Polizei suchte mit Hubschrauber: Suche nach Vermisstem sorgt für Großeinsatz – Zehnjähriger ist wieder da  RP Online",
-      "date": "Thu, 17 Dec 2026 09:19:00 GMT",
+      "title": "Suche nach Jungem sorgt für Großeinsatz in Remscheid: Zehnjähriger wieder da - Ruhr Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY24wMXlLaF9jaTFSN0d1elgteHVQR0JLeHhyX3lod2ZsRGk5NGd0YnU3VjV5SmFvaUhOMEUxNnQ0aThyRjhtNHBkV1pSMVkzREloTnVQYWI2M3hXV3lPUXREMHR4U2tieEZVRnZSeVhpOGdVM3FWcFZHc25wbDJULVVNcUN4dmxiZzB5bF9Sa0ZXRGlRM2d4NGV4b3ZQV3NqUVlQaXZWNWw4dEE4WEZpT3hkcDB0SEstemNmMDJndXlqV2JQSGlHOUppMFhXVlFLdkZ0TnFlTC1QLUotQUpKQ203VGJzajQ?oc=5",
+      "text": "Suche nach Jungem sorgt für Großeinsatz in Remscheid: Zehnjähriger wieder da  Ruhr Nachrichten",
+      "date": "Thu, 17 Dec 2026 09:21:00 GMT",
       "category": "Remscheid"
     },
     {
-      "title": "Elektronik-Architektur wird EU-tauglich: VW ermöglicht Import aus China",
+      "title": "Suche nach Zehnjährigem sorgt für Großeinsatz - wieder da - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYVVzTXRNd2JGU2RiUFAwZVd6Y1had0FwSzNVSm83RUQ0Y0ROQ1FlM193bWwtd1VyUUpTVzlwOHlCR1pIWGtudUh4M0hmTnZpbFM2Nk5IbGVRN090ZlB4SnZnaDlkSG85clFBalVqZVYyalFzUVRMMmMwcGJrTHBvOVREdVd4dHF3dlNjbjRyd2RVUTE1N2Mxc2Npc2NhS3huOWJBTFAxOWtEcFlDUFFfaUZQTzBxM3VUQ3hGa3FjcHJ4Y0MtSHVxRlRn?oc=5",
+      "text": "Suche nach Zehnjährigem sorgt für Großeinsatz - wieder da  WELT",
+      "date": "Thu, 17 Dec 2026 09:16:35 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Volkswagen will China-Elektronikarchitektur CEA für Europa anpassen",
       "uri": "https://www.heise.de/news/Elektronik-Architektur-wird-EU-tauglich-VW-ermoeglicht-Import-aus-China-11563922.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "VW will seine mit XPeng entwickelte Elektronik CEA für Europa anpassen. Importe aus China wären damit möglich. Modelle wurden aber noch nicht genannt.",
       "date": "2026-12-17T10:14:00+01:00",
@@ -35,6 +119,13 @@
       "text": "Seit 2004 spielt die NBA in unveränderter Größe - doch nun kommen nach langer Zeit wohl wieder zwei Teams dazu.",
       "date": "Thu, 17 Dec 2026 10:10:22 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Suche nach Zehnjährigem sorgt für Großeinsatz - wieder da - Westdeutsche Zeitung",
+      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZ0ZyX0VwTFlCVDF6VWhYa0QwdkpMZDRTTklmM2ZWaFNEb2tQTVZJNXRMWjFKT29hXzFNMDZrc1AxOTVpYUczLXEyb0pra3pnSXp0d0JIRm51dXkzX1k5b3ZlZ3M2VGNiYVVXS3o5X2NYZEhTSURYZmZkRkp3b3ItOTgweUhEeXVMM0trOWtvZkxBQkFfQ1NTX2N3?oc=5",
+      "text": "Suche nach Zehnjährigem sorgt für Großeinsatz - wieder da  Westdeutsche Zeitung",
+      "date": "Thu, 17 Dec 2026 09:09:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Schwesig stellt sich hinter Koalition und Kanzler",
@@ -49,6 +140,13 @@
       "text": "Die MT Melsungen scheitert im DHB-Pokal-Viertelfinale am THW Kiel. Völlig zurecht, sagen die MT-Profis selbstkritisch. Dennoch wollen die Nordhessen Protest einlegen.",
       "date": "Thu, 17 Dec 2026 10:05:55 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Remscheid: Zehnjähriger gefunden - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY0xObmZ1MlgwTV91bUZ1MnRRaU51VFhBM0w3bVVvQm92OF9JQl9malBZbU03VWo2ak13NS1HT3puRzZlT1N2eWZDXzVmNGgwM1dJc2JuU3dNTGNEc29qc19WUFVrWlptRWd0bDZ6LXlGc3hmOEJObkdPRUgyWVB0ZkhUZnRtakMxRU0yMzNrV0pzQk1IVS1YcTYwWGRKdzJ5dl9DYXlhalZDQQ?oc=5",
+      "text": "Remscheid: Zehnjähriger gefunden  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 09:03:33 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "heise-Angebot: Weiterbildung: IT-Sicherheit in Produktionsanlagen von der Hochschule Hannover",
@@ -79,6 +177,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Junge (10) nach Weihnachtsmarktbesuch vermisst: Er ist wieder da! - BILD",
+      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGd4VUk5VUpuVjNncDIzX3JsSEtvUVNIWFZwZXpvN3NSdk5IN1k5SFlvdDRSQXlQQUtSREpoNmpPUUJEaEFSdkc4MGRMOHlsLWNoYnROcFl0TWk4V3VQN0p3Z3NXY3JLa3B2bVZNLXhyekFhOWZaWWJ3WmRnOW9ILW1pOHRlQnd0QmtwU1FDazhiU2owV3BMcGJyc2c4UVdrMjZEclFrVjFSLTRqbmdfMXFQOVpYRm5WU1ozR0M5YmJYVDdlU2xN?oc=5",
+      "text": "Junge (10) nach Weihnachtsmarktbesuch vermisst: Er ist wieder da!  BILD",
+      "date": "Thu, 17 Dec 2026 08:52:24 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Abfahrt der Männer",
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/abfahrt-der-maenner,livestream-ski-alpin-donnerstag-100.html",
       "text": "Live im Ersten und bei sportschau.de: die Abfahrt der Männer in Gröden - das Rennen ersetzt den ausgefallenen Wettkampf von Beaver Creek. Bernd Schmelzer kommentiert.",
@@ -91,13 +196,6 @@
       "text": "KI-gesteuerte Cyborg-Kakerlaken sollen in Katastrophenfällen nach verschütteten Menschen suchen. Die Steuerung kommt ohne externe Kameras aus.",
       "date": "2026-12-17T09:50:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Junge (10) von Weihnachtsmarkt in Remscheid verschwunden - BILD",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGd4VUk5VUpuVjNncDIzX3JsSEtvUVNIWFZwZXpvN3NSdk5IN1k5SFlvdDRSQXlQQUtSREpoNmpPUUJEaEFSdkc4MGRMOHlsLWNoYnROcFl0TWk4V3VQN0p3Z3NXY3JLa3B2bVZNLXhyekFhOWZaWWJ3WmRnOW9ILW1pOHRlQnd0QmtwU1FDazhiU2owV3BMcGJyc2c4UVdrMjZEclFrVjFSLTRqbmdfMXFQOVpYRm5WU1ozR0M5YmJYVDdlU2xN?oc=5",
-      "text": "Junge (10) von Weihnachtsmarkt in Remscheid verschwunden  BILD",
-      "date": "Thu, 17 Dec 2026 08:42:02 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Gmail: Google streicht Gmailify und POP-Abruf, „Senden als“ bleibt",
@@ -153,13 +251,6 @@
       "uri": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMVhjYlNOS3hLVWQ4bi02a0tzNVlxUzVHTjMzTk81NnB0cHo0Z0xINXFwYVMwdS1KcGE5bU1md1NBZU4yak0yeWM1MnRCcFZiVWlkejk4RTU4WTRtb2pUdGc5RWVfQi14bFhOU2Z5YUwtUXRyY3N1X2U0U1NLTG9XVktJQmpqUThNX2FUZE1IWjd6STBnbVM2b2FtdkZnaDItaFdRUXQ4bFE?oc=5",
       "text": "Junge nach Weihnachtsmarkt-Besuch vermisst – Suche mit Hubschrauber  STERN.de",
       "date": "Thu, 17 Dec 2026 08:17:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Zehnjähriger auf Weihnachtsmarkt verschwunden: Große Suche in Remscheid - Ruhr Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY24wMXlLaF9jaTFSN0d1elgteHVQR0JLeHhyX3lod2ZsRGk5NGd0YnU3VjV5SmFvaUhOMEUxNnQ0aThyRjhtNHBkV1pSMVkzREloTnVQYWI2M3hXV3lPUXREMHR4U2tieEZVRnZSeVhpOGdVM3FWcFZHc25wbDJULVVNcUN4dmxiZzB5bF9Sa0ZXRGlRM2d4NGV4b3ZQV3NqUVlQaXZWNWw4dEE4WEZpT3hkcDB0SEstemNmMDJndXlqV2JQSGlHOUppMFhXVlFLdkZ0TnFlTC1QLUotQUpKQ203VGJzajQ?oc=5",
-      "text": "Zehnjähriger auf Weihnachtsmarkt verschwunden: Große Suche in Remscheid  Ruhr Nachrichten",
-      "date": "Thu, 17 Dec 2026 08:15:38 GMT",
       "category": "Remscheid"
     },
     {
@@ -226,31 +317,10 @@
       "category": "Technik"
     },
     {
-      "title": "Bundestag stimmt über Änderungen im Mietrecht ab",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-      "text": "Der Bundestag will heute ein Reformpaket für einen besseren Mieterschutz beschließen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
-      "date": "Thu, 17 Dec 2026 07:53:26 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Marktbericht: Gute Vorgaben für den DAX von der Wall Street",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
-      "text": "Die Halbleiterbranche bestimmt weiter das Börsengeschehen. Gute Prognosen und neue Kooperationen haben in den USA zu einer Erholung der wichtigen Indizes geführt. Das verspricht Auftrieb für den DAX.",
-      "date": "Thu, 17 Dec 2026 07:47:59 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-hells-angels-afd-100.html",
       "text": "Was machen führende Mitglieder der Hells Angels auf einer AfD-Wahlparty? Und welche Überschneidungen gibt es zwischen den Rockern und der gewaltbereiten Neonazi-Szene? Der Podcast 11KM sucht Antworten.",
       "date": "Thu, 17 Dec 2026 07:41:35 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html",
-      "text": "US-Präsident Trump hat sein Veto gegen ein Gesetz zur Aufarbeitung des Epstein-Skandals eingelegt - und stellt sich damit gegen den Kongress. Das Veto ist ein seltener Vorgang und könnte den Druck auf Trump im Epstein-Fall weiter erhöhen.",
-      "date": "Thu, 17 Dec 2026 07:39:32 +0100",
       "category": "Allgemein"
     },
     {
@@ -287,13 +357,6 @@
       "text": "Seit fast 30 Jahren wandert der Streit um ein Kraftwerk-Sample durch die Instanzen. Das Bundesverfassungsgericht setzt wohl den Schlusspunkt.",
       "date": "2026-12-17T06:53:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Wo ist der zehnjährige Ömer aus Remscheid? Zuletzt wurde er auf dem Weihnachtsmarkt gesehen - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbEQ0SVJwdXhLamtMYWc1R1pBLVU1anNzYVp0cWFGZXREQmI5QXFudlJ3cmdnZTNieGhua25ET05xcWM1YXFQalFyM1E5M2dqeWhtd2lpX2VUOHRWcmNwWnlQTFUxcDNGVVIxOGMzMVVpTXByMHFwbTRhbGh4Mkt0R2NlbVFRWkJCRlpEaTVRV2xRbHVF?oc=5",
-      "text": "Wo ist der zehnjährige Ömer aus Remscheid? Zuletzt wurde er auf dem Weihnachtsmarkt gesehen  WDR",
-      "date": "Thu, 17 Dec 2026 05:45:27 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Remscheid: Sperrung auf der A1 nahe Lennep ab heute - News.de",
@@ -597,39 +660,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Verbreitung und Risiken von ECC mit 256 Bit",
-      "uri": "https://www.heise.de/news/Verbreitung-und-Risiken-von-ECC-mit-256-Bit-11556180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das Vertrauen in die enorm verbreitete elliptische Kurve P-256 schwindet rasant, wie auch allgemein in Kryptosysteme dieser Art – eine Bestandsaufnahme.",
-      "date": "2026-12-16T17:55:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "SPD-Vorsitz: Mit Heil gegen die Langeweile?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/hubertus-heil-spd-vorsitz-100.html",
       "text": "Er war schon Generalsekretär und Vize-Fraktionschef der SPD - jetzt soll Hubertus Heil neben Manuela Schwesig an die Parteispitze rücken. Wofür steht der Mann, der seit 1988 Mitglied der SPD ist? Von Georg Schwarte.",
       "date": "Wed, 16 Dec 2026 17:31:34 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "heise+ | Wie Mehrfamilienhäuser mit Glasfaser ausgestattet werden sollen",
-      "uri": "https://www.heise.de/hintergrund/Wie-Mehrfamilienhaeuser-mit-Glasfaser-ausgestattet-werden-sollen-11542758.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Die Glasfaser zieht zunehmend in ganze Wohnblöcke ein. Damit rückt die DSL-Abschaltung immer näher – und die des TV-Kabels gleich mit.",
-      "date": "2026-12-16T17:30:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Code-Diebstahl per Webcam: KI-Modell löst Diskussionen aus",
-      "uri": "https://www.heise.de/news/KI-soll-iPhone-Code-allein-aus-Tippbewegungen-erraten-11563561.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Im Netz kursiert ein Video, in dem iPhone-Codes anhand von Tipp-Handbewegungen ermittelt werden. Ganz so einfach ist es jedoch nicht.",
-      "date": "2026-12-16T17:13:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Ubiquiti stellt UniFi Remote vor",
-      "uri": "https://www.heise.de/news/Ubiquiti-stellt-UniFi-Remote-vor-11563528.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ubiquiti erweitert den UniFi Site Manager um Remote Desktop für PCs und Macs. Eine neue KVM-Box erlaubt den Zugriff bis ins BIOS.",
-      "date": "2026-12-16T17:12:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
@@ -650,7 +685,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
       "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
       "date": "Wed, 16 Dec 2026 16:27:13 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
@@ -667,13 +702,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Langlauf: Lars Heggen - Der Mann, der selbst Klaebo davonsprintet",
-      "uri": "https://www.sportschau.de/wintersport/langlauf/lars-heggen-der-mann-der-selbst-klaebo-davonsprintet,heggen-klaebo-102.html",
-      "text": "Lars Heggen mischt derzeit den Langlauf-Weltcup auf, zuletzt schlug er zweimal in Folge seinen großen Landsmann Johannes Hoesflot Klaebo. Die Parallelen zwischen beiden sind nicht von der Hand zu weisen.",
-      "date": "Wed, 16 Dec 2026 14:24:15 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Reiche verstärkt Gasvorsorge für den Winter",
       "uri": "https://www.tagesschau.de/wirtschaft/energie/gasversorgung-reiche-winter-100.html",
       "text": "Die Gasspeicher sind derzeit vergleichsweise wenig gefüllt. Wirtschaftsministerin Reiche will die Gasversorgung mit Blick auf den Winter nun zusätzlich absichern. Es gebe aber keinen Grund zur Sorge, sagte die CDU-Politikerin.",
@@ -685,7 +713,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
       "text": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
       "date": "Wed, 16 Dec 2026 14:04:58 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "FIFA-Machtkampf: Infantino lässt Fragen der UEFA offen",
@@ -720,7 +748,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
       "text": "Die Pensionen im Öffentlichen Dienst sind in diesem Jahr gestiegen. Das durchschnittliche Ruhegehalt war rund 4,7 Prozent höher als vor Jahresfrist. Zugleich stieg die Zahl von Ruheständlern im Staatsdienst.",
       "date": "Wed, 16 Dec 2026 13:21:52 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Neue SPD-Führung: Schwesig für Doppelspitze mit Heil",
@@ -747,13 +775,6 @@
       "title": "POL-W: RS Schwerverletzter Junge - Verkehrsunfall in Remscheid - freenet Mail",
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYm5YMGFodVdZUWV3eTJCTmk5eTF5S1N0VHVwZkNNQWVaVGI1TFhfX2tySmczNWdIOWlQaFlVWU1NS3Y5MVNSUkNHd0FnRDhfRWlHNjg0bUFXb3V6c3o5WWlzR2FQRWZsMlBCcm1EbEs2MGw3ZHdBS0VTUFF5RkdQTkkxWEJidkVJcHRyVFpfeHo3UGh5cVl0V2kzUTRPY2laTTR4S1RBWEsyNU5rZ0hPZjI4Z1JhU0tLUDVIRFZEUmZ1Y0VkaTVPYXE3VUNYUXd1Z0F2ZTN5ZHoxdw?oc=5",
       "text": "POL-W: RS Schwerverletzter Junge - Verkehrsunfall in Remscheid  freenet Mail",
-      "date": "Wed, 16 Dec 2026 11:45:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "RS Schwerverletzter Junge - Verkehrsunfall in Remscheid - Radio Wuppertal",
-      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2N0Y0tqX2dGd2hFV28tUl9iOWo3d0F2U2JrdjlDbUFibXl3TTdBM09KMzZadUxRaE9vVC1fY3diZXR4OXgzR3VSMzVLSHpBY2JVMi0xcW1ic0xkS0ZER05vWnhwYkl5cUpFLVNXaUZ2LUJvQlExdldpWmVCSjNXMlh2eURUYjdxcWJFaTJxZXlBV25nbDU3MU42UjhEMlBD?oc=5",
-      "text": "RS Schwerverletzter Junge - Verkehrsunfall in Remscheid  Radio Wuppertal",
       "date": "Wed, 16 Dec 2026 11:45:00 GMT",
       "category": "Remscheid"
     },
@@ -1171,13 +1192,6 @@
       "category": "Welt"
     },
     {
-      "title": "Expertengruppe empfiehlt Neuregelung von Bußgeld bei Mietwucher",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/mietrecht-experten-kommission-vorschlaege-100.html",
-      "text": "Rund 30 Ideen für neue Regeln im Mietrecht hat eine Expertengruppe vorgestellt. Eine Empfehlung: Es soll einfacher werden, Bußgelder für überhöhte Mieten zu verhängen. Nachgeschärft werden soll bei Untervermietung und Eigenbedarf.",
-      "date": "Mon, 14 Dec 2026 13:13:38 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "EU einigt sich auf Sanktionen gegen russischen Sport",
       "uri": "https://www.tagesschau.de/ausland/eu-sanktionspaket-russland-104.html",
       "text": "Kurz vor dem Start des G20-Treffens in den USA hat sich die EU auf ein weiteres Sanktionspaket gegen Russland geeinigt. Dazu gehören auch Maßnahmen gegen russische Sportler.",
@@ -1197,13 +1211,6 @@
       "text": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch  RGA",
       "date": "Mon, 14 Dec 2026 09:01:47 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Kommission übergibt Vorschläge für Änderungen im Mietrecht",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-100.html",
-      "text": "Was tun gegen Mietwucher? Und damit die Mietpreisbremse stärker greift? Mit diesen Fragen hat sich eine Expertengruppe befasst. Nun liefert sie ihre Vorschläge an die Bundesregierung. Von Dagmar Pepping.",
-      "date": "Mon, 14 Dec 2026 08:45:17 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Explosionen in Sprengstofffabrik: Große Trauer und viele Spekulationen",
