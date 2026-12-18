@@ -1,0 +1,41 @@
+name: Scanner-Test Gegenprobe (temporaer)
+
+# Prueft die Daten und rechnet zwei Signale unabhaengig Trade fuer Trade nach. Nichts in D1.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/verify.py', '.github/workflows/scanner-verify.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  gegenprobe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas TA-Lib
+      - uses: actions/download-artifact@v4
+        with:
+          name: scanner-data
+          path: data
+          run-id: '50336632078'
+          github-token: ${{ github.token }}
+      - run: python tools/scanner/verify.py data/binance_1h.npz pruef
+      - name: Ergebnis ablegen
+        run: |
+          mkdir -p tools/scanner/ergebnisse/gegenprobe
+          cp pruef/gegenprobe.json pruef/teil/scorecard.csv tools/scanner/ergebnisse/gegenprobe/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/ergebnisse/gegenprobe
+          git commit -q -m "Scanner-Test: Gegenprobe (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test
