@@ -1,25 +1,116 @@
 {
-  "updated": "2026-12-18T11:56:06.535930+00:00",
+  "updated": "2026-12-18T13:15:10.148777+00:00",
   "articles": [
-    {
-      "title": "Bundesrat beschließt Plan zur Prüfung eines AfD-Verbotsverfahrens",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
-      "text": "Der Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen. Für einen entsprechenden Entschließungsantrag stimmte eine Mehrheit der insgesamt 16 Länder.",
-      "date": "Fri, 18 Dec 2026 12:50:40 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Absage in Gröden, Zwei Russen nicht zugelassen, Maier gewinnt",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Fri, 18 Dec 2026 12:50:31 +0100",
-      "category": "Sport"
-    },
     {
       "title": "Livestream: Wintersport im Ersten",
       "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-122.html",
       "text": "Der Wintersport im Ersten unter anderem mit Skicross, der Nordischen Kombination und Skispringen.",
-      "date": "Fri, 18 Dec 2026 12:49:57 +0100",
+      "date": "Fri, 18 Dec 2026 14:12:30 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
+      "uri": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
+      "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und F. Flade.",
+      "date": "Fri, 18 Dec 2026 14:08:42 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG1vZ2k0TW9DOG40akt2QzZSanJMZmw4bEczZGZ3UmM0V3lyM0ZqS293eVdjdWQwS1pxS081dk90Z3F5VnNXTnRDYW9EWjI1WVRPMEVXUmFmSi05Y3Y5akpEaURVTkg1NU9EMjFvRVktR2ttaGdLdWMtYUVNYlZOVUo1R2FJbDZQeUg0eGpKYmt6QWxPZW5Yanl0eS0yem8yZFIzM3NrTDlISkxnZHpkZUFucWhlcVgybkxjT0dqaXl4cUMwRUt4MDI5VXRCQQ?oc=5",
+      "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
+      "date": "Fri, 18 Dec 2026 13:01:49 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop IT-Grundschutz-Praktiker mit Zertifikat",
+      "uri": "https://www.heise.de/news/iX-Workshop-IT-Grundschutz-Praktiker-mit-Zertifikat-11548682.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Erhalten Sie einen umfassenden Einblick in die Praxis der IT-Grundschutz-Methodik des BSI. Mit anschließender Prüfung und Zertifizierung.",
+      "date": "2026-12-18T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Anonymisierendes Linux Tails 7.19.1 schließt Sicherheitslücken",
+      "uri": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein ungeplantes Zwischenrelease des anonymisierenden Linux Tails schließt Sicherheitslücken und bessert Fehler aus.",
+      "date": "2026-12-18T13:46:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
+      "uri": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
+      "date": "2026-12-18T13:42:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Super-G der Männer in Gröden abgesagt",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Fri, 18 Dec 2026 13:37:07 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Günstige Mini-PCs im Test: Asus NUC 16 gegen lüfterlose Zotac ZBox CI451 nano",
+      "uri": "https://www.heise.de/tests/Guenstige-Mini-PCs-im-Test-Asus-NUC-16-gegen-luefterlose-Zotac-ZBox-CI451-nano-11515439.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Mini-PCs mit Wildcat-Lake-CPUs bieten Wi-Fi 7 und Thunderbolt 4 zum moderaten Preis. Wir prüfen zwei davon auf Leistung, Lautstärke und Linux-Tauglichkeit.",
+      "date": "2026-12-18T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Darts-WM: Beau Greaves - angekommen im \"Men's Game\"",
+      "uri": "https://www.sportschau.de/darts/dartspielerin-beau-greaves-angekommen-im-mens-game,beau-greaves-darts-wm-100.html",
+      "text": "Beau Greaves, Gegnerin von Gabriel Clemens, überrascht bei der Darts-WM. Die Engländerin hat das Potenzial, als erste Spielerin die Weltspitze im Darts anzugreifen.",
+      "date": "Fri, 18 Dec 2026 13:27:17 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
+      "text": "Der Bundesrat hat für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Zwölf der 16 Bundesländer stimmten für einen entsprechenden Entschließungsantrag.",
+      "date": "Fri, 18 Dec 2026 13:25:41 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
+      "text": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
+      "date": "Fri, 18 Dec 2026 13:25:31 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html",
+      "text": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
+      "date": "Fri, 18 Dec 2026 13:21:59 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Mindestens 14 Tote bei Bootsunglück vor Lampedusa",
+      "uri": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html",
+      "text": "Kurz vor Erreichen der Küste Lampedusas ist ein Flüchtlingsboot untergegangen. Mindestens 14 Menschen starben, überwiegend Frauen und Kinder. Die Fluchtroute über das Mittelmeer gilt immer noch als die gefährlichste auf dem Weg nach Europa.",
+      "date": "Fri, 18 Dec 2026 13:20:17 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
+      "uri": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Seit zwei Jahrzehnten streiten Abgeordnete über die sogenannte Vorratsdatenspeicherung. Sie soll bald wieder gelten, allerdings in deutlich abgespeckter Form.",
+      "date": "2026-12-18T13:11:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen",
+      "uri": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Anthropic veröffentlicht einen großen Katalog KI-generierter Hypothesen aus der Biologie und fördert deren Überprüfung mit bis zu 100 Millionen US-Dollar.",
+      "date": "2026-12-18T12:59:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Pech für Aicher und Weidle-Winkelmann beim Super-G in St. Moritz",
+      "uri": "https://www.sportschau.de/wintersport/ski-alpin/dsv-duo-hat-pech-in-st-moritz-macuga-gewinnt,ski-alpin-superg-stmoritz-freitag-100.html",
+      "text": "Beim Super-G in St. Moritz hatte Kira Weidle-Winkelmann Wetter-Pech, Emma Aicher schied aus. Lauren Macuga feierte einen Comeback-Sieg.",
+      "date": "Fri, 18 Dec 2026 12:57:21 +0100",
       "category": "Sport"
     },
     {
@@ -37,7 +128,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "„Dirty Wrap“: Linux-Lücke verschafft Root-Rechte",
+      "title": "Linux-Lücke „Dirty Wrap“ ermöglicht Rechteausweitung",
       "uri": "https://www.heise.de/news/Dirty-Wrap-Linux-Luecke-verschafft-Root-Rechte-11565544.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Lokale Nutzer können sich unter Linux aufgrund einer Schwachstelle Root-Rechte verschaffen. Der Entdecker nennt sie „Dirty Wrap“.",
       "date": "2026-12-18T12:30:00+01:00",
@@ -63,13 +154,6 @@
       "text": "So etwas wie der Stern DESI 1917 wurde noch nie beobachtet. Sein Eisengehalt weist auf ein extremes Alter hin, andere Elemente widersprechen dem.",
       "date": "2026-12-18T12:07:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOVZmd01NSFdsYklKZTRIenRaTjVHa1p3VWtNQW84TUZIeWRsU3VHV2hOX3RXcW05bG5hakhXejljZVhYcVR6aVZVSE5sUHdOSlozTGpjbDI1WF82X1o4WWlLUkswNGR3VXpqY29RZlNrQlFhQWpxT2NvX0JOMEZZa3FFbllOVHBhTlRQSTVIekpsb1VvWUVGanFSTkwzY2hZMmlnMFhMcXpJS014NXNMWlZOemRQRnJhVVBGVnMxQ3E0cjZFUG9ZSmlWVjVqYWtDZlE?oc=5",
-      "text": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm  RP Online",
-      "date": "Fri, 18 Dec 2026 11:03:47 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "heise+ | Plattenspieler richtig einstellen: Kleine Justage, große Wirkung",
@@ -144,7 +228,7 @@
     {
       "title": "Regionalligareform: DFB-Bundestag beschließt Kompassmodell",
       "uri": "https://www.sportschau.de/fussball/kompassmodell-einziger-antrag-beim-dfb-bundestag,regionalliga-reform-kompassmodell-zugestimmt-100.html",
-      "text": "Das Kompassmodell für die Regionalliga kommt, der DFB-Bundestag hat der Reform für die vierte deutschen Spielklasse zugestimmt. Künftig gilt: Meister steigen auf.",
+      "text": "Das Kompassmodell für die Regionalliga kommt, der DFB-Bundestag hat der Reform für die vierte deutsche Spielklasse zugestimmt. Künftig gilt: Meister steigen auf.",
       "date": "Fri, 18 Dec 2026 11:08:30 +0100",
       "category": "Sport"
     },
@@ -168,13 +252,6 @@
       "text": "Audi lässt im Scout-Werk in South Carolina ein SUV für Nordamerika bauen. Basis ist Scouts Leiterrahmenplattform, über Antriebe ist noch nichts bekannt.",
       "date": "2026-12-18T10:48:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDVHbWh3TTJtREdvSkJITXRwNnp6RU8wZUpPOUhuMWxxSWhrM1ZKamFwTlFwZ1JKa2w5aHg5NS1ya3JucTFKbmw3TG10RnpTRi1GYlowUDMzWUJZNFAtMFlsdVVqSURydVpaeXR3Zllab1k0Q3dkdzF5WHdSUl92Yk0ybm5naWNDbUZCNDhtOFEzVmhiSE1XcnpsNkNORnZyTXBNMzMtTW45WDdRQWpLMFNWTHNqLWJURGM1M3RvbVNfTTU0b0hB?oc=5",
-      "text": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben  RP Online",
-      "date": "Fri, 18 Dec 2026 09:48:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
@@ -275,13 +352,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
-      "text": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
-      "date": "Fri, 18 Dec 2026 09:16:14 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
       "text": "Kann dieses Treffen Bewegung in festgefahrene diplomatische Bemühungen bringen? Außenminister Wadephul empfängt heute seine Amtskollegen im Format E4-R4. Was sich hinter dem Kürzel verbirgt und was das Treffen bringen soll. Von Christina Nagel.",
@@ -301,13 +371,6 @@
       "text": "680.000 Menschen leben in der Sin City. In ihrem Alltag haben sie zur Fortbewegung mit „Public Transit“ viele Möglichkeiten. Wir sind mitgefahren.",
       "date": "2026-12-18T09:13:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
-      "uri": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
-      "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und F. Flade.",
-      "date": "Fri, 18 Dec 2026 09:00:16 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "heise+ | Repeater als Fritzbox-Ersatz: Fritz-Mesh-Set 2700 getestet",
@@ -366,13 +429,6 @@
       "category": "Technik"
     },
     {
-      "title": "Debütant Paul Krohne verpasst Überraschung im \"Ally Pally\"",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-muensteraner-paul-krohne-verpasst-ueberraschung-im-ally-pally-100.html",
-      "text": "Der Münsteraner Paul Krohne hat sein Erstrundenspiel bei der Darts-WM im Londoner Alexandra Palace knapp verloren.",
-      "date": "Fri, 18 Dec 2026 07:36:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
       "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
@@ -387,13 +443,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise+ | Eigene Abnehm-App mit KI-Agent bauen",
-      "uri": "https://www.heise.de/ratgeber/Eigene-Abnehm-App-mit-KI-Agent-bauen-11532503.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Die perfekte Abnehm-App gibt es nicht? Dann bauen Sie sie eben selbst – mit Claude Code, Android Studio und unserem Kilocoach-Projekt als Vorlage.",
-      "date": "2026-12-18T07:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "NSU-Opfer-Anwältin Basay-Yıldız kandidiert  für Steinmeier-Nachfolge",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
       "text": "Seda Başay-Yıldız wurde als Anwältin der NSU-Opfer bekannt. Nun nominiert Die Linke die Hessin als Kandidatin für das Amt der Bundespräsidentin. In der ARD spricht sie über ihre Kandidatur. Von Alexander Budweg.",
@@ -401,46 +450,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Das passiert mit allen Informationen, die man Muse, dots und ChatGPT gibt",
-      "uri": "https://www.heise.de/news/Das-passiert-mit-allen-Informationen-die-man-Muse-dots-und-ChatGPT-gibt-11556128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Datenschutzrichtlinien von Muse, dots und ChatGPT haben es in sich. Was jeder über sie wissen sollte – wir haben es zusammengetragen.",
-      "date": "2026-12-18T07:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Erstmals in den USA: New York zwingt Amazon zu Regeln für Paketboten",
-      "uri": "https://www.heise.de/news/Erstmals-in-den-USA-New-York-zwingt-Amazon-zu-Regeln-fuer-Paketboten-11565408.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Amazon macht Subunternehmen strikte Vorgaben, übernimmt aber keine Verantwortung. Das soll ein neues Gesetz in New York City bald ändern.",
-      "date": "2026-12-18T06:57:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Freitag: Google beschränkt Suchergebnisse, US-Senat lädt Nvidia-Vorstände vor",
-      "uri": "https://www.heise.de/news/Freitag-Google-beschraenkt-Suchergebnisse-US-Senat-laedt-Nvidia-Vorstaende-vor-11565396.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Googeln mit nur 30 Treffern + Vorladung wegen Chipschmuggel + Datenlecks etlicher Plattformen + Teenager-Limits bei IG & Facebook + Verbraucherschutz-Podcast",
-      "date": "2026-12-18T06:15:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Börsenskandale: Was können die Anleger daraus lernen?",
       "uri": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
       "text": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
       "date": "Fri, 18 Dec 2026 06:08:12 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Heimkino-Jahresrückblick: Diese Filme klangen 2026 am besten",
-      "uri": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-klangen-2026-am-besten-11563487.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Walgeräusche, Hyperakusis, Breitwand-Surround aus den 70ern: Diese Filme brachten 2026 den besten Sound ins Wohnzimmer.",
-      "date": "2026-12-18T06:02:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Vorsicht, Kunde: Rechte bei Produktrückrufen kennen und durchsetzen",
-      "uri": "https://www.heise.de/news/Vorsicht-Kunde-Rechte-bei-Produktrueckrufen-kennen-und-durchsetzen-11563734.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ruft ein Hersteller ein Produkt zurück, muss er die Mängel kostenlos beheben. Wer organisiert und zahlt den Transport, und wann gibt es Ersatz oder Geld zurück?",
-      "date": "2026-12-18T06:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
@@ -478,10 +492,24 @@
       "category": "Sport"
     },
     {
+      "title": "Endspiel gegen Dresden? KSC-Trainer Senft gibt sich gelassen",
+      "uri": "https://www.sportschau.de/regional/swr/swr-endspiel-gegen-dresden-ksc-trainer-senft-gibt-sich-gelassen-100.html",
+      "text": "Nach dem Sturz ans Tabellenende der 2. Liga steht Trainer Maximilian Senft beim Karlsruher SC mächtig unter Druck. Gelingt gegen Dynamo Dresden die Wende?",
+      "date": "Thu, 17 Dec 2026 23:48:56 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
       "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
       "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
       "date": "Thu, 17 Dec 2026 23:38:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Herthas vier Phasen für ein Halleluja",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-hertha-zum-abschluss-bei-st-pauli-vier-phasen-fuer-ein-halleluja-100.html",
+      "text": "Hertha BSC ist zum Jahresabschluss beim FC St. Pauli zu Gast. Trainer Stefan Leitl setzt dabei auf die vier Phasen des Fußballs.",
+      "date": "Thu, 17 Dec 2026 23:28:02 +0100",
       "category": "Sport"
     },
     {
@@ -541,13 +569,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Reporter Ekkehard Wolff berichtet aus Remscheid über den Fall des vermissten Zehnjährigen - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdVpDOGttNHhPWWF0cFZid2NqWjBKelZWdzNyd2VKTlF2c2xRNVFzYTJHMjVVSVVnNnI3SGRiSFlBNWIxM0dvNXQyT19WZzI3U2ZKU2NaampZZ1BDR01sNmlFbnhQVFIwbDV1MHdNN3NCQTdXQWxHdm42eEFUcXB3VDc0Y1NFaDRqemRZdE5qeVZZWEM5TU9EVFhEeHFoODh1OGNGY1owYWRnMkxTeVIzNWdqeW8wdVBfSGcwSXhyVU82ZmFpYzd6dmo0QUo2dkxmZUh6bXloVlhFMTZMZURCSkxqaFpXV1RPZFJsa29BVVFzRGto0gHzAUFVX3lxTE9vM0FiZlFUc2loQVBDNG5pVzd4OWJzOEI4OXAwMEs4SEhCMXN1cWRwNnl4UTNMUFp4bTRKSGJEOEtMQjVaN1ZnR2FzQ2p0SkdkRm1tekFoUFlWdVNXQ1pWUmp3b2pCUi1lcFJrZElRY20yM21kSkc2VDlLSVFnSkVzbjlNdlczZnMyaDluRDhRbXFtWUpqZHJJeWljMEFCekp4VVA4bTBzbG1vdlVJX0U4THhfNC0xc2dyZXZ1NGJZQl9xLVNnT1JMUThoUk1hYUk4TFpjMDNGakt5NVB4VjFrNjMyOVNUcGw2Q3FXeHQtbm9oYw?oc=5",
-      "text": "Reporter Ekkehard Wolff berichtet aus Remscheid über den Fall des vermissten Zehnjährigen  WDR",
-      "date": "Thu, 17 Dec 2026 18:41:38 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
       "text": "Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um Milliardeninvestitionen.",
@@ -560,6 +581,13 @@
       "text": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.",
       "date": "Thu, 17 Dec 2026 19:30:17 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Missbrauch von Zehnjährigem?: Vermisster Junge wieder da - Sexualstraftäter unter Verdacht - DIE ZEIT",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2RSSDE5YzNTSldkWmo2aV9STHl5cXZIa1R3bUJrMVNMdjg0SE8tY2lVUkpLUkswX1NTUDJMd0VwYlkzeGpwSm9aWXIzWWY5T2M3MFdPSFgtMmNCcThFVjlvQXpkb3V6dm9wSHJkVXhkRE82SjNfVGZPLXdVdm9zUnQ1NVFQcXdpb044UkNXRnpVSzVCOENkZA?oc=5",
+      "text": "Missbrauch von Zehnjährigem?: Vermisster Junge wieder da - Sexualstraftäter unter Verdacht  DIE ZEIT",
+      "date": "Thu, 17 Dec 2026 18:30:06 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
@@ -581,6 +609,13 @@
       "text": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
       "date": "Thu, 17 Dec 2026 18:52:20 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
+      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
+      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Vingegaard startet neuen Angriff auf Gelb",
@@ -688,13 +723,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Spektakulärer Schmuggelfall: Fünf gestohlene Baobabs wieder eingepflanzt",
-      "uri": "https://www.tagesschau.de/ausland/afrika/baobabs-schmuggel-pflanzung-100.html",
-      "text": "Fünf jahrhundertealte Baumgiganten sollten von Südafrika nach Georgien geschmuggelt werden. In letzter Sekunde vereitelte der Zoll den Coup. Nun sind die streng geschützten Affenbrotbäume wieder in heimischer Erde. Von S. Ueberbach.",
-      "date": "Thu, 17 Dec 2026 16:08:29 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Zehnjähriger aus Remscheid wieder da: 55-jähriger Sexualstraftäter festgenommen - Ruhr Nachrichten",
       "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZFRDR3pxeWJCUGFSeUdzWWExb0o5R00yMkFwdHg0amVEZXAwNjFESk1nbVN2dWN2QzBBUmVvQzVTcGdYUHphMWlRSVBLZFFpcjgwM0FCYmI3eHVlamJGZHlVZmstaTVYLTJuLURYQmc3QWsxX2hEb0RtekxSZlF2c2s3TTRsU2w1OUpGZFM2UXNzWmt5cm85UHRVY1NrZUpwdERYbVU1T01CM2JQdlJEWUFtdFFDODVDWHQtY2RpVll6bFRaYnFRNGtqbG5HUGE2X3dOeHQwM1dSSGtlLUxieDEwWXNNV3c?oc=5",
       "text": "Zehnjähriger aus Remscheid wieder da: 55-jähriger Sexualstraftäter festgenommen  Ruhr Nachrichten",
@@ -713,7 +741,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
       "text": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
       "date": "Thu, 17 Dec 2026 15:42:50 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
@@ -728,13 +756,6 @@
       "text": "Sturmgewehr, Maschinenpistolen und Munition für bis zu 14.000 Schüsse: Ein Mann aus Mittelhessen muss drei Jahre und vier Monate in Haft. Ermittler rechnen ihn der Reichsbürgerszene zu.",
       "date": "Thu, 17 Dec 2026 15:37:08 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
-      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
-      "date": "Thu, 17 Dec 2026 14:20:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Junge (10) nach Weihnachtsmarkt-Besuch in Remscheid vermisst - FOCUS online",
@@ -758,6 +779,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
+      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
+      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
+      "date": "Thu, 17 Dec 2026 13:40:56 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "So schlagen Tages- und Festgeld die Inflation",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
       "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
@@ -777,13 +805,6 @@
       "text": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
       "date": "Thu, 17 Dec 2026 13:52:34 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "DSV-Duo in St. Moritz im Pech - Lauren Macuga holt Sieg",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/dsv-duo-hat-pech-in-st-moritz-macuga-gewinnt,ski-alpin-superg-stmoritz-freitag-100.html",
-      "text": "Beim Super-G in St. Moritz hatte Kira Weidle-Winkelmann Wetter-Pech, Emma Aicher schied aus. Lauren Macuga feierte einen sensationellen Comeback-Sieg.",
-      "date": "Thu, 17 Dec 2026 13:48:57 +0100",
-      "category": "Sport"
     },
     {
       "title": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
@@ -828,6 +849,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "2. Bundesliga: Der beste Hofmann, den es beim VfL Bochum je gab",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-der-beste-hofmann-den-es-beim-vfl-bochum-je-gab-100.html",
+      "text": "Der VfL Bochum rockt gerade die 2. Liga. Auch weil Mittelstürmer Philipp Hofmann in der Form seines Lebens spielt.",
+      "date": "Thu, 17 Dec 2026 13:28:03 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress",
       "uri": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
       "text": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider.",
@@ -854,13 +882,6 @@
       "text": "Das Landgericht Berlin hat Ex-Verkehrsminister Scheuer wegen Falschaussage zu einer Bewährungsstrafe verurteilt. Laut Gericht hat er vor dem Untersuchungsausschuss im Zusammenhang mit der gescheiterten Pkw-Maut unwahre Angaben gemacht.",
       "date": "Thu, 17 Dec 2026 11:07:42 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Pleiten und Pech - Schafft es der HC Hamburg aus der Krise?",
-      "uri": "https://www.sportschau.de/regional/ndr/Handball-HC-Hamburg-Abstiegskampf,hc-hamburg-handball-148.html",
-      "text": "Die Hamburger Handballer sind Vorletzter der Bundesliga-Tabelle. Sie hoffen auf die zwei letzten Spiele des Jahres und auf die Winterpause.",
-      "date": "Thu, 17 Dec 2026 11:04:54 +0100",
-      "category": "Sport"
     },
     {
       "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
@@ -896,13 +917,6 @@
       "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
       "date": "Thu, 17 Dec 2026 10:08:27 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "MT Melsungen legt Protest nach Pokal-Aus gegen den THW Kiel ein",
-      "uri": "https://www.sportschau.de/regional/hr/hr-mt-melsungen-legt-protest-nach-pokal-aus-gegen-den-thw-kiel-ein-100.html",
-      "text": "Die MT Melsungen scheitert im DHB-Pokal-Viertelfinale am THW Kiel. Völlig zurecht, sagen die MT-Profis selbstkritisch. Dennoch legen die Nordhessen Protest ein.",
-      "date": "Thu, 17 Dec 2026 09:44:26 +0100",
-      "category": "Sport"
     },
     {
       "title": "Was kann die AfD in der Bildungspolitik in Sachsen-Anhalt ändern?",
@@ -1059,13 +1073,6 @@
       "category": "Welt"
     },
     {
-      "title": "Nordische Kombination der Frauen",
-      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen,livestream-noko-freitag-100.html",
-      "text": "Die Nordische Kombination macht Station in Ramsau. Linda Striebing kommentiert den Massenstart der Frauen.",
-      "date": "Wed, 16 Dec 2026 12:22:30 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Geschäft in Lennep schließt - RGA",
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0Z5VU95M2VKQmNBWThERTYtMWF5cm0zWTdLX19ZdG5VVjFKUGpvMC1xVldoci1ZcWgwV29EcUQzSm4xWGZXc211Sjd0MzVSNlJwUHpPZEVKQ3hhcjdiQW1mQkpCX0twZm9TRFYtT2xxdlRwVTBIWnN4dGNSWXpTSldvRW9PZjVpbXl5MUw4TjRXaURubXA0cGstTVl5b0nSAbsBQVVfeXFMT0FndzNXNkZRNWlFdGJWdkhfdnJkeVd4VzFYUi1BQ2VnTU41dWphajFtS2F0Mjl2Y0FGSHpVOEJmUVQ0cDQycjNPakNkeVRVd2pQNFE4eFF4MlE5WFRXME1TSF9jRDJBTnZKVUZYQlctcE1uak9JSXB4WXYwZ0hkVGsxdkJyZVA4OVZUTHR1ODdBeWhtSnE4b29NQ1BSaUtlcjJ2YndWRm12OGxMN2ZhS2wtT1g0U0xuZjR5aw?oc=5",
       "text": "Geschäft in Lennep schließt  RGA",
@@ -1073,25 +1080,18 @@
       "category": "Remscheid"
     },
     {
-      "title": "Ab heute gilt der digitale Führerschein",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/digitaler-fuehrerschein-116.html",
-      "text": "Ab jetzt können Autofahrer bei der Verkehrskontrolle ihr Handy zücken: Der digitale Führerschein ist an den Start gegangen. Bisher gilt er nur innerhalb Deutschlands, an einer EU-weiten Lösung wird aber schon gearbeitet.",
-      "date": "Wed, 16 Dec 2026 11:48:37 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Nicos schwieriger Kampf um eine Sportprothese",
-      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
-      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
-      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "KI-Firmen stoppen russisches Anwerbeprogramm für Ukraine-Krieg",
       "uri": "https://www.tagesschau.de/ausland/amerika/us-tech-desinformationskampagne-russland-100.html",
       "text": "Eine russische Firma soll mit Hilfe von KI junge Männer aus Simbabwe und Ecuador mit falschen Jobangeboten geködert und in den Ukraine-Krieg geschickt haben. Anthropic, OpenAI und Meta wollen das Programm aufgedeckt haben. Von G. Biesinger.",
       "date": "Wed, 16 Dec 2026 10:54:19 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Monobob der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/bob/monobob-der-frauen,monobob-frauen-cortina-1lauf-100.html",
+      "text": "Der Bob-Weltcup macht Station in Cortina. Im Livestream gibt es hier den 1. Lauf im Monobob der Frauen.",
+      "date": "Wed, 16 Dec 2026 10:10:26 +0100",
+      "category": "Sport"
     },
     {
       "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
@@ -1105,13 +1105,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html",
       "text": "Bei neuen russischen Raketenangriffen auf die ukrainische Hauptstadt Kiew sind mindestens sieben Menschen getötet worden. Außerdem gibt es laut Bürgermeister Klitschko Schäden an der kritischen Infrastruktur.",
       "date": "Wed, 16 Dec 2026 08:28:26 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "Die Lehren aus dem G20-Gipfel",
-      "uri": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html",
-      "text": "Beim G20-Gipfel ging es vor allem um KI und Energie - Klimaschutz und der Krieg gegen die Ukraine werden in der Abschlusserklärung nicht erwähnt. Europa ließ aufhorchen, doch das Verhältnis zu Russland dürfte schlechter geworden sein. Von S. Fritz.",
-      "date": "Wed, 16 Dec 2026 07:42:07 +0100",
       "category": "Welt"
     },
     {
