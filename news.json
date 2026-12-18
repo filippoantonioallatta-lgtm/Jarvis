@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-17T23:49:51.442325+00:00",
+  "updated": "2026-12-18T01:22:09.471213+00:00",
   "articles": [
+    {
+      "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
+      "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zusätzlich soll die Reserve bis 2033 mindestens 200.000 Menschen aufgestockt werden.",
+      "date": "Fri, 18 Dec 2026 01:07:46 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Darts-WM: Mitfavorit Price scheitert in erster Runde an Raymond Smith",
       "uri": "https://www.sportschau.de/darts/mitfavorit-price-scheitert-in-erster-runde,price-scheitert-darts-wm-100.html",
@@ -366,16 +373,16 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Frankreich bringt neues Social-Media-Verbot auf den Weg",
-      "uri": "https://www.heise.de/news/Frankreich-bringt-neues-Social-Media-Verbot-auf-den-Weg-11564889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Um Kinder vor süchtig machenden Netzwerken zu schützen, nimmt Frankreich erneut Anlauf auf ein Verbot. Ein erstes Gesetz war gestoppt worden.",
+      "title": "Wie ein kleiner Backensensor unhörbares Gemurmel versteht",
+      "uri": "https://www.heise.de/news/Wie-ein-kleiner-Backensensor-unhoerbares-Gemurmel-versteht-11564804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein Gadget in der Backentasche ermöglicht Privatgespräche mit der KI, die keiner mithört. Forscher der ETH Zürich wollen ihre Erfindung alltagstauglich machen.",
       "date": "2026-12-17T16:11:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Wie ein kleiner Backensensor unhörbares Gemurmel versteht",
-      "uri": "https://www.heise.de/news/Wie-ein-kleiner-Backensensor-unhoerbares-Gemurmel-versteht-11564804.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein Gadget in der Backentasche ermöglicht Privatgespräche mit der KI, die keiner mithört. Forscher der ETH Zürich wollen ihre Erfindung alltagstauglich machen.",
+      "title": "Frankreich bringt neues Social-Media-Verbot auf den Weg",
+      "uri": "https://www.heise.de/news/Frankreich-bringt-neues-Social-Media-Verbot-auf-den-Weg-11564889.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Um Kinder vor süchtig machenden Netzwerken zu schützen, nimmt Frankreich erneut Anlauf auf ein Verbot. Ein erstes Gesetz war gestoppt worden.",
       "date": "2026-12-17T16:11:00+01:00",
       "category": "Technik"
     },
@@ -569,13 +576,6 @@
       "category": "Sport"
     },
     {
-      "title": "Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVhkS3Q4UGFRbmNjSE5OQ3lTNnRsVm1GOXZGM3NmdldvTjJPelFJc21iT0pzRGlreFA4X1I1MF9pNFlBMXl1UjZDTENEWW81cGVzNm9xVWdqVklMRWNPY2tsT09oemhiSjFTUWh0MEVnVWdXb2NHaVV6MDBHMU43Q0Y1WlZmLURRcDNCMUxiSTJVQkl1b0o0SnI4SUk5U3FWQk4tQUlJQnlCSWNNZXhwRmNSeXR3WksxYTdvdm1vUlNtdV9reklLX2N6Yw?oc=5",
-      "text": "Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
-      "date": "Thu, 17 Dec 2026 13:16:39 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Google stellt Dialog-KI mit Vollduplex-Fähigkeit vor",
       "uri": "https://www.heise.de/news/Googles-neue-Dialog-KI-kann-gleichzeitig-zuhoeren-sprechen-und-zuschauen-11564588.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Google zieht bei Vollduplex-Sprachmodellen mit OpenAI gleich und erweitert das Konzept um eine visuelle Komponente.",
@@ -615,7 +615,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
       "text": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
       "date": "Thu, 17 Dec 2026 13:52:34 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Paris sorgt in Gröden für Überraschung - Drei Deutsche punkten",
@@ -798,6 +798,13 @@
       "text": "Google hat Funktionen mit Künstlicher Intelligenz in seine Suchmaschinen für Schulen in den USA integriert. Dafür muss das Unternehmen nun eine Milliarde Dollar Strafe zahlen.",
       "date": "Thu, 17 Dec 2026 08:19:47 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Junge (10) verschwindet vom Weihnachtsmarkt in Remscheid - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQmlucHY5TzJ5SFFhajZUQ09oVjk0NlFGN24zMFNHcFc5bFJyOFpBXzlZbk5ON2JEX0RTUzU2QkhjMFFiVm8xc3N5ODJFU0pvZkhaX2JfMzB0RWhRbzh0S0NZcjJZX1FjVG96N0ZaS0c5eExsaXB0YzRYNXhRZnFJLUxhR0ZDOGFWV28wQkZXRWJEQm1wUE9vYVNMbnlsSUZfRFlES3kwS1l1RkthSFU1TGlsYnRkNTVLR0I0?oc=5",
+      "text": "Junge (10) verschwindet vom Weihnachtsmarkt in Remscheid  RTL.de",
+      "date": "Thu, 17 Dec 2026 07:14:59 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "11KM-Podcast: AfD und Hells Angels: Wie tief sind die Verbindungen?",
@@ -1140,13 +1147,6 @@
       "uri": "https://www.tagesschau.de/inland/afd-einstufung-104.html",
       "text": "Im Rechtsstreit um die Hochstufung der AfD hat der Verfassungsschutz dem Kölner Gericht umfangreiches Material vorgelegt. Im März soll der Fall dann verhandelt werden. Die Entscheidung könnte weitreichende Folgen haben. Von Iris Sayram.",
       "date": "Tue, 15 Dec 2026 17:29:54 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Regierungserklärung in Sachsen-Anhalt: \"Eindruck einer wohlgefälligen Inszenierung\"",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-interview-lembcke-100.html",
-      "text": "Was ist von der Regierungserklärung des AfD-Ministerpräsidenten Siegmund zu halten? Politikwissenschaftler Lembcke bilanziert auf tagesschau24, die Haushaltslage werde dramatisiert, um schnell eigene Ziele durchzusetzen.",
-      "date": "Tue, 15 Dec 2026 16:19:12 +0100",
       "category": "Deutschland"
     },
     {
