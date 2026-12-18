@@ -1,0 +1,41 @@
+name: Scanner-Test Kursdaten (temporaer)
+
+# Laedt oeffentliche Kursdaten fuer den Papier-Test des Trend-Scanners.
+# Schreibt nichts in D1. Laeuft nur auf dem Test-Branch oder von Hand.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/fetch_*.py', '.github/workflows/scanner-data.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scanner-data
+  cancel-in-progress: true
+
+jobs:
+  daten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas requests yfinance
+      - name: Kraken EUR-Paare
+        run: python tools/scanner/fetch_kraken.py out
+      - name: Krypto 1h (Binance-Archiv)
+        run: python tools/scanner/fetch_binance.py out
+      - name: Aktien 1d (Yahoo Finance)
+        continue-on-error: true
+        run: python tools/scanner/fetch_stocks.py out
+      - run: ls -la out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scanner-data
+          path: out/
+          retention-days: 2
+          compression-level: 0
