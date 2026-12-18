@@ -1,0 +1,273 @@
+{
+ "scanner_h4_mittel": null,
+ "zufall_h4_mittel": {
+  "trades": 18414,
+  "treffer": 24.731182795698924,
+  "netto_je_trade": -1.0141960584163627,
+  "summe_eur": -18675.406219678902,
+  "eur_je_tag": -17.535592694534184,
+  "tage_im_plus": 7.511737089201878,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 18663.54298514358,
+  "bester_tag": 36.38218801063095,
+  "schlechtester_tag": -86.82528839793443,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -7403.597534285464,
+   "2025": -7126.623966404875,
+   "2026": -4145.184718988564
+  }
+ },
+ "scanner_h4_niedrig": null,
+ "zufall_h4_niedrig": {
+  "trades": 18414,
+  "treffer": 32.230911263169325,
+  "netto_je_trade": -0.6174534062058236,
+  "summe_eur": -11369.787021874035,
+  "eur_je_tag": -10.675856358567168,
+  "tage_im_plus": 18.30985915492958,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 11365.491583509869,
+  "bester_tag": 45.19851367452087,
+  "schlechtester_tag": -75.54986958261327,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -4401.963632109718,
+   "2025": -4377.591161167939,
+   "2026": -2590.2322285963774
+  }
+ },
+ "scanner_h4_hoch": null,
+ "zufall_h4_hoch": {
+  "trades": 18414,
+  "treffer": 14.684479200608234,
+  "netto_je_trade": -1.8029629170232424,
+  "summe_eur": -33199.759154065985,
+  "eur_je_tag": -31.17348277377088,
+  "tage_im_plus": 1.1267605633802817,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 33172.85033071068,
+  "bester_tag": 19.358459353385324,
+  "schlechtester_tag": -109.24202788607535,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -13371.167016708203,
+   "2025": -12591.995430533014,
+   "2026": -7236.596706824767
+  }
+ },
+ "scanner_h12_mittel": null,
+ "zufall_h12_mittel": {
+  "trades": 10737,
+  "treffer": 27.53096768184782,
+  "netto_je_trade": -1.0608842907410456,
+  "summe_eur": -11390.714629686609,
+  "eur_je_tag": -10.695506694541415,
+  "tage_im_plus": 22.44131455399061,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 11388.324993684024,
+  "bester_tag": 57.07832910255117,
+  "schlechtester_tag": -67.73115379061416,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -3917.0551215824626,
+   "2025": -4152.860947548,
+   "2026": -3320.798560556146
+  }
+ },
+ "scanner_h12_niedrig": null,
+ "zufall_h12_niedrig": {
+  "trades": 10737,
+  "treffer": 31.740709695445656,
+  "netto_je_trade": -0.6643287685267478,
+  "summe_eur": -7132.897987671691,
+  "eur_je_tag": -6.69755679593586,
+  "tage_im_plus": 31.173708920187792,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 7133.304427217334,
+  "bester_tag": 60.51356441812223,
+  "schlechtester_tag": -58.39285311061787,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -2313.0913550792875,
+   "2025": -2610.765068141185,
+   "2026": -2209.041564451218
+  }
+ },
+ "scanner_h12_hoch": null,
+ "zufall_h12_hoch": {
+  "trades": 10737,
+  "treffer": 20.13597839247462,
+  "netto_je_trade": -1.8492791148856265,
+  "summe_eur": -19855.70985652697,
+  "eur_je_tag": -18.643859020213117,
+  "tage_im_plus": 10.7981220657277,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 19847.76132305196,
+  "bester_tag": 50.24871359904715,
+  "schlechtester_tag": -86.31580227553145,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -7105.906772331096,
+   "2025": -7218.712616616453,
+   "2026": -5531.090467579424
+  }
+ },
+ "scanner_h24_mittel": null,
+ "zufall_h24_mittel": {
+  "trades": 8703,
+  "treffer": 25.12926577042399,
+  "netto_je_trade": -1.0798920740772366,
+  "summe_eur": -9398.300720694191,
+  "eur_je_tag": -8.824695512388912,
+  "tage_im_plus": 27.605633802816904,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 9415.61941388017,
+  "bester_tag": 72.7568618078772,
+  "schlechtester_tag": -70.32240098741036,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -3089.4368238652623,
+   "2025": -3377.6648445787378,
+   "2026": -2931.1990522501915
+  }
+ },
+ "scanner_h24_niedrig": null,
+ "zufall_h24_niedrig": {
+  "trades": 8703,
+  "treffer": 28.541882109617372,
+  "netto_je_trade": -0.6834127365083441,
+  "summe_eur": -5947.741045832118,
+  "eur_je_tag": -5.5847333763681855,
+  "tage_im_plus": 34.178403755868544,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 5971.330610425435,
+  "bester_tag": 76.65574550575988,
+  "schlechtester_tag": -64.42474647542011,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -1815.6278460704657,
+   "2025": -2136.2741016099694,
+   "2026": -1995.8390981516834
+  }
+ },
+ "scanner_h24_hoch": null,
+ "zufall_h24_hoch": {
+  "trades": 8703,
+  "treffer": 19.36113983683787,
+  "netto_je_trade": -1.8681354349922008,
+  "summe_eur": -16258.382690737128,
+  "eur_je_tag": -15.266087033555987,
+  "tage_im_plus": 16.24413145539906,
+  "tage_mit_trades": 100.0,
+  "max_rueckgang_eur": 16263.61065321754,
+  "bester_tag": 65.00546369295866,
+  "schlechtester_tag": -85.6990073015387,
+  "tage": 1065,
+  "je_jahr": {
+   "2024": -5621.905415992479,
+   "2025": -5845.682515931908,
+   "2026": -4790.794758812738
+  }
+ },
+ "markt_halten_prozent": 40.34711774573765,
+ "auswahl": [],
+ "top10_nach_lernzeitraum": [
+  {
+   "signal": "Kerze 3inside nach Abverkauf, bestaetigt",
+   "lern_n": 944,
+   "lern_netto": -0.3045269475212802,
+   "test_n": 786,
+   "test_netto": -1.0814122830369293,
+   "test_treffer": 28.24427480916031
+  },
+  {
+   "signal": "Kerze piercing",
+   "lern_n": 569,
+   "lern_netto": -0.5079347324476718,
+   "test_n": 465,
+   "test_netto": -0.9033361122614884,
+   "test_treffer": 27.741935483870968
+  },
+  {
+   "signal": "Kerze 3inside nach Abverkauf",
+   "lern_n": 2655,
+   "lern_netto": -0.5884513695952864,
+   "test_n": 2288,
+   "test_netto": -1.02168826242375,
+   "test_treffer": 26.96678321678322
+  },
+  {
+   "signal": "Kerze morningstar nach Abverkauf, bestaetigt",
+   "lern_n": 1466,
+   "lern_netto": -0.6208625739208874,
+   "test_n": 1111,
+   "test_netto": -1.147666984885532,
+   "test_treffer": 27.9027902790279
+  },
+  {
+   "signal": "Kerze invertedhammer nach Abverkauf, bestaetigt",
+   "lern_n": 588,
+   "lern_netto": -0.6255927627416099,
+   "test_n": 444,
+   "test_netto": -1.4740051024285292,
+   "test_treffer": 27.027027027027028
+  },
+  {
+   "signal": "Kerze invertedhammer nach Abverkauf",
+   "lern_n": 3973,
+   "lern_netto": -0.7187865754927456,
+   "test_n": 3446,
+   "test_netto": -1.1144167778596956,
+   "test_treffer": 26.84271619268717
+  },
+  {
+   "signal": "Kerze morningdojistar nach Abverkauf",
+   "lern_n": 1503,
+   "lern_netto": -0.8149851338734498,
+   "test_n": 1129,
+   "test_netto": -1.125149384876946,
+   "test_treffer": 28.255093002657215
+  },
+  {
+   "signal": "Kerze morningstar nach Abverkauf",
+   "lern_n": 4257,
+   "lern_netto": -0.8268843478202299,
+   "test_n": 3390,
+   "test_netto": -1.1171731719219795,
+   "test_treffer": 27.90560471976401
+  },
+  {
+   "signal": "Kerze harami nach Abverkauf, bestaetigt",
+   "lern_n": 14423,
+   "lern_netto": -0.8298605353086167,
+   "test_n": 13427,
+   "test_netto": -1.1158786709947743,
+   "test_treffer": 27.325538094883445
+  },
+  {
+   "signal": "Kerze longline nach Abverkauf",
+   "lern_n": 64119,
+   "lern_netto": -0.8314113497704229,
+   "test_n": 59150,
+   "test_netto": -1.1437280138101085,
+   "test_treffer": 26.027049873203715
+  }
+ ],
+ "meta": {
+  "symbole": 618,
+  "halte_max_h": 24,
+  "atr_k": 2.0,
+  "liquiditaet_usdt_tag": 5000000.0,
+  "plaetze": 4,
+  "einsatz_eur": 100.0,
+  "kosten_je_seite": {
+   "mittel": 0.005,
+   "niedrig": 0.003,
+   "hoch": 0.009
+  },
+  "modus": "krypto",
+  "test_ab": "2024-01-01",
+  "sekunden": 52
+ }
+}

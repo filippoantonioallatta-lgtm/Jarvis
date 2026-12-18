@@ -1,0 +1,49 @@
+Modus aktien | Symbole 541 | Test ab 2021-01-01 | Kosten je Seite {'mittel': 0.001, 'niedrig': 0.0005, 'hoch': 0.0025}
+
+== Ausbrueche, Formationen, Vergleiche ==
+                                         signal  lern_n  lern_treffer  lern_netto  lern_ci_lo  test_n  test_treffer  test_netto  test_ci_lo  test_ci_hi  test_brutto
+              Ausbruch nach Ruhephase + Volumen    1433         41.59       -0.27       -0.37    1381         45.62       -0.20       -0.34       -0.07        -0.00
+Ausbruch nach Ruhephase + Volumen, Markt steigt    1329         41.16       -0.29       -0.41    1233         45.50       -0.19       -0.33       -0.03         0.01
+                           Volumen-Ausbruch 48h    1016         48.23       -0.13       -0.30     941         47.40       -0.10       -0.30        0.11         0.10
+             Volumen-Ausbruch 48h, Markt steigt     940         47.77       -0.12       -0.29     829         47.77       -0.12       -0.33        0.10         0.08
+            Vergleich: Ausbruch 20h ohne Filter   63336         41.99       -0.23       -0.27   61618         43.80       -0.21       -0.26       -0.16        -0.01
+  Vergleich: Trend laeuft schon (EMA 20>50>200)  296962         42.39       -0.20       -0.23  274791         43.77       -0.21       -0.24       -0.17        -0.01
+             Vergleich: Zufall (1 % der Kerzen)    7358         43.79       -0.20       -0.25    7676         43.98       -0.20       -0.26       -0.14        -0.00
+                         Formation: Doppelboden    5788         43.99       -0.17       -0.23    6632         43.76       -0.20       -0.27       -0.14        -0.00
+           Formation: Doppelboden, Markt steigt    5314         43.53       -0.18       -0.25    5826         43.25       -0.22       -0.29       -0.16        -0.02
+   Formation: umgekehrte Schulter-Kopf-Schulter    2002         42.66       -0.20       -0.27    2143         44.00       -0.22       -0.30       -0.13        -0.02
+        Formation: umgekehrte SKS, Markt steigt    1846         42.31       -0.20       -0.27    1925         43.38       -0.23       -0.32       -0.14        -0.03
+
+== Kerzenmuster: 183 Varianten; im Lernzeitraum netto > 0: 20, im Testzeitraum netto > 0: 14, beide > 0: 4
+Beste 12 nach Lernzeitraum (mind. 300 Trades):
+                                         signal  lern_n  lern_treffer  lern_netto  lern_ci_lo  test_n  test_treffer  test_netto  test_ci_lo  test_ci_hi  test_brutto
+   Kerze morningstar nach Abverkauf, bestaetigt     553         44.48        0.26       -0.46     489         45.60       -0.30       -0.60       -0.00        -0.10
+Kerze invertedhammer nach Abverkauf, bestaetigt     399         50.38        0.10       -0.35     353         47.59       -0.02       -0.43        0.40         0.18
+      Kerze marubozu nach Abverkauf, bestaetigt    1254         44.58        0.01       -0.38    1517         46.28       -0.12       -0.29        0.06         0.08
+      Kerze longline nach Abverkauf, bestaetigt    5090         44.75       -0.01       -0.28    6289         45.48       -0.15       -0.28       -0.02         0.05
+       Kerze 3inside nach Abverkauf, bestaetigt     573         42.41       -0.01       -0.29     555         48.29        0.00       -0.22        0.25         0.20
+                    Kerze hammer nach Abverkauf    2371         48.00       -0.01       -0.21    3623         45.63       -0.17       -0.34        0.02         0.03
+                              Kerze 3linestrike     421         49.64       -0.02       -0.17     428         51.40       -0.09       -0.37        0.14         0.11
+                         Kerze gapsidesidewhite    1764         47.00       -0.02       -0.15    1720         43.84       -0.20       -0.30       -0.11        -0.00
+       Kerze hikkake nach Abverkauf, bestaetigt    1849         46.02       -0.03       -0.27    2030         42.41       -0.26       -0.40       -0.10        -0.06
+               Kerze morningstar nach Abverkauf    1207         47.97       -0.03       -0.66    1197         48.04       -0.12       -0.31        0.07         0.08
+      Kerze belthold nach Abverkauf, bestaetigt    3256         45.21       -0.04       -0.26    3986         45.06       -0.18       -0.34       -0.04         0.02
+                   Kerze hikkake nach Abverkauf    6351         47.09       -0.05       -0.24    7074         45.67       -0.16       -0.28       -0.05         0.04
+Hoechste Trefferquote im Testzeitraum (mind. 300 Trades):
+                                       signal  lern_n  lern_treffer  lern_netto  lern_ci_lo  test_n  test_treffer  test_netto  test_ci_lo  test_ci_hi  test_brutto
+                            Kerze 3linestrike     421         49.64       -0.02       -0.17     428         51.40       -0.09       -0.37        0.14         0.11
+    Kerze piercing nach Abverkauf, bestaetigt     276         35.51       -0.52       -1.03     325         51.38        0.06       -0.20        0.31         0.26
+                Kerze 3outside nach Abverkauf    1066         43.62       -0.22       -0.39    1408         49.79       -0.01       -0.20        0.17         0.19
+         Kerze separatinglines nach Abverkauf     349         40.40       -0.24       -0.57     373         48.79       -0.06       -0.26        0.15         0.14
+             Kerze haramicross nach Abverkauf    2708         47.01       -0.15       -0.33    3020         48.58       -0.05       -0.19        0.08         0.15
+Kerze homingpigeon nach Abverkauf, bestaetigt     800         46.38       -0.10       -0.51     979         48.52       -0.00       -0.21        0.20         0.20
+
+== Auswahl nach Lernzeitraum == 0
+
+== Scanner-Simulation im Testzeitraum (max. 4 Positionen zu 100 EUR) ==
+             lauf  trades  treffer  netto_je_trade  summe_eur  eur_je_tag  tage_im_plus  max_rueckgang_eur  bester_tag  schlechtester_tag
+ zufall_h1_mittel    5379    44.54           -0.19   -1027.85       -0.47         29.20            1035.64       37.87             -24.25
+zufall_h1_niedrig    5379    47.76           -0.09    -490.70       -0.23         32.28             510.01       38.30             -23.88
+   zufall_h1_hoch    5379    35.53           -0.49   -2636.05       -1.21         21.49            2641.73       36.56             -25.38
+
+Markt kaufen und halten im Testzeitraum (%): 132.1156060422573

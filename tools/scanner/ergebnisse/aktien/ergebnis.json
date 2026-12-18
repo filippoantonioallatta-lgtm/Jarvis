@@ -1,0 +1,168 @@
+{
+ "scanner_h1_mittel": null,
+ "zufall_h1_mittel": {
+  "trades": 5379,
+  "treffer": 44.543595463840866,
+  "netto_je_trade": -0.1910848270925131,
+  "summe_eur": -1027.8452849306277,
+  "eur_je_tag": -0.4727749197430135,
+  "tage_im_plus": 29.201101928374655,
+  "tage_mit_trades": 68.9623507805326,
+  "max_rueckgang_eur": 1035.6384387437597,
+  "bester_tag": 37.866645299628416,
+  "schlechtester_tag": -24.254733305255115,
+  "tage": 2178,
+  "je_jahr": {
+   "2021": -178.86134681669157,
+   "2022": -152.47491459435992,
+   "2023": -174.5988125313113,
+   "2024": -194.25361667321067,
+   "2025": -158.6646008216499,
+   "2026": -168.99199349340464
+  }
+ },
+ "scanner_h1_niedrig": null,
+ "zufall_h1_niedrig": {
+  "trades": 5379,
+  "treffer": 47.75980665551218,
+  "netto_je_trade": -0.09122593254288346,
+  "summe_eur": -490.70429114817006,
+  "eur_je_tag": -0.22629237422585985,
+  "tage_im_plus": 32.277318640955,
+  "tage_mit_trades": 68.9623507805326,
+  "max_rueckgang_eur": 510.0079370838726,
+  "bester_tag": 38.30473120692464,
+  "schlechtester_tag": -23.87879988388294,
+  "tage": 2178,
+  "je_jahr": {
+   "2021": -88.5950298718772,
+   "2022": -62.38229815442598,
+   "2023": -84.6283811429328,
+   "2024": -103.40239925556607,
+   "2025": -69.87882814324558,
+   "2026": -81.8173545801224
+  }
+ },
+ "scanner_h1_hoch": null,
+ "zufall_h1_hoch": {
+  "trades": 5379,
+  "treffer": 35.52704963747909,
+  "netto_je_trade": -0.49006385152215237,
+  "summe_eur": -2636.0534573376576,
+  "eur_je_tag": -1.2107473490395084,
+  "tage_im_plus": 21.487603305785125,
+  "tage_mit_trades": 68.9623507805326,
+  "max_rueckgang_eur": 2641.726406695522,
+  "bester_tag": 36.55500953828214,
+  "schlechtester_tag": -25.38028359378227,
+  "tage": 2178,
+  "je_jahr": {
+   "2021": -449.12005036767385,
+   "2022": -422.2135562347208,
+   "2023": -443.97163029911013,
+   "2024": -466.2635209914742,
+   "2025": -424.49053268621816,
+   "2026": -429.9941667584606
+  }
+ },
+ "markt_halten_prozent": 132.1156060422573,
+ "auswahl": [],
+ "top10_nach_lernzeitraum": [
+  {
+   "signal": "Kerze morningstar nach Abverkauf, bestaetigt",
+   "lern_n": 553,
+   "lern_netto": 0.25967614169261727,
+   "test_n": 489,
+   "test_netto": -0.29807282755614883,
+   "test_treffer": 45.603271983640084
+  },
+  {
+   "signal": "Kerze invertedhammer nach Abverkauf, bestaetigt",
+   "lern_n": 399,
+   "lern_netto": 0.09754491852375027,
+   "test_n": 353,
+   "test_netto": -0.01743431186209821,
+   "test_treffer": 47.59206798866856
+  },
+  {
+   "signal": "Kerze marubozu nach Abverkauf, bestaetigt",
+   "lern_n": 1254,
+   "lern_netto": 0.010074191313919564,
+   "test_n": 1517,
+   "test_netto": -0.11779536424857945,
+   "test_treffer": 46.27554383651945
+  },
+  {
+   "signal": "Kerze longline nach Abverkauf, bestaetigt",
+   "lern_n": 5090,
+   "lern_netto": -0.007327873754031046,
+   "test_n": 6289,
+   "test_netto": -0.1499114850130356,
+   "test_treffer": 45.476228335188424
+  },
+  {
+   "signal": "Kerze 3inside nach Abverkauf, bestaetigt",
+   "lern_n": 573,
+   "lern_netto": -0.0119334373833039,
+   "test_n": 555,
+   "test_netto": 0.003670384523268764,
+   "test_treffer": 48.28828828828829
+  },
+  {
+   "signal": "Kerze hammer nach Abverkauf",
+   "lern_n": 2371,
+   "lern_netto": -0.014160610117354457,
+   "test_n": 3623,
+   "test_netto": -0.17185768732845982,
+   "test_treffer": 45.625172508970465
+  },
+  {
+   "signal": "Kerze 3linestrike",
+   "lern_n": 421,
+   "lern_netto": -0.01637923285574175,
+   "test_n": 428,
+   "test_netto": -0.0943447690886502,
+   "test_treffer": 51.4018691588785
+  },
+  {
+   "signal": "Kerze gapsidesidewhite",
+   "lern_n": 1764,
+   "lern_netto": -0.018471528758859185,
+   "test_n": 1720,
+   "test_netto": -0.2019321534060308,
+   "test_treffer": 43.83720930232558
+  },
+  {
+   "signal": "Kerze hikkake nach Abverkauf, bestaetigt",
+   "lern_n": 1849,
+   "lern_netto": -0.03302028009651254,
+   "test_n": 2030,
+   "test_netto": -0.2553844437417396,
+   "test_treffer": 42.41379310344828
+  },
+  {
+   "signal": "Kerze morningstar nach Abverkauf",
+   "lern_n": 1207,
+   "lern_netto": -0.033753541872145694,
+   "test_n": 1197,
+   "test_netto": -0.11642292754808303,
+   "test_treffer": 48.03675856307435
+  }
+ ],
+ "meta": {
+  "symbole": 541,
+  "halte_max_h": 1,
+  "atr_k": 2.0,
+  "liquiditaet_usdt_tag": 20000000.0,
+  "plaetze": 4,
+  "einsatz_eur": 100.0,
+  "kosten_je_seite": {
+   "mittel": 0.001,
+   "niedrig": 0.0005,
+   "hoch": 0.0025
+  },
+  "modus": "aktien",
+  "test_ab": "2021-01-01",
+  "sekunden": 14
+ }
+}
