@@ -1,9 +1,12 @@
 name: JARVIS Kraken Datenimport
 
+# ABGESCHALTET am 18.12.2026 (D1-Tageslimit): 20.000 Kerzen pro Nacht = 40.000 geschriebene
+# Zeilen (Tabelle + Index). Importiert wurden 5-Minuten-Kerzen von Hunderten Nebencoins;
+# das Training nutzt nur 4-Stunden- und Tageskerzen. Von Hand startbar, aber mit Bremse.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 2 * * *'
+  # schedule:
+  #   - cron: '17 2 * * *'
 
 permissions:
   contents: read
@@ -31,7 +34,7 @@ jobs:
           import urllib.request, urllib.error
           from datetime import datetime, timezone
 
-          DAILY_LIMIT = 20000
+          DAILY_LIMIT = 5000
           BATCH_SIZE = 100
 
           api = (

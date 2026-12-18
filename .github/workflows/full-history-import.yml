@@ -1,8 +1,13 @@
 name: JARVIS Vollstaendige Kurshistorie
+# PAUSIERT am 18.12.2026 (D1-Tageslimit): Dieser Lauf schrieb jede Nacht 50.000 Zeilen
+# in D1 und las danach per COUNT(*) rund 900.000 Zeilen. Zusammen mit anderen Jobs lag
+# D1 damit jeden Tag ueber dem Free-Limit (100.000 geschriebene Zeilen pro Tag).
+# Stand beim Pausieren: Daten bis 22.11.2021 importiert; kein Job nutzt die alten Daten.
+# Weitermachen: Zeitplan unten einkommentieren (jetzt nur noch 20.000 Zeilen pro Tag).
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 2 * * *'
+  # schedule:
+  #   - cron: '10 0 * * *'   # kurz nach dem D1-Tageswechsel (00:00 UTC)
 permissions:
   contents: read
 concurrency:
@@ -223,7 +228,7 @@ jobs:
                   if len(batch)==100:
                       save_batch()
 
-                  if count>=50000:
+                  if count>=20000:
                       break
 
               else:
@@ -235,8 +240,7 @@ jobs:
           print('Heute verarbeitet:',count)
 
           print(query('''
-              SELECT COUNT(*) AS anzahl,
-              MIN(timestamp) AS erster,
+              SELECT MIN(timestamp) AS erster,
               MAX(timestamp) AS letzter
               FROM kraken_btc_eur_5m
           '''))

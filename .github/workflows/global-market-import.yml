@@ -1,9 +1,13 @@
 name: JARVIS Globaler Marktimport
 
+# ABGESCHALTET am 18.12.2026 (D1-Tageslimit): schrieb jeden Tag die komplette Liste von
+# ca. 7.400 Werten neu (~15.000 Zeilen), obwohl sich fast nichts aendert. Die Folgejobs
+# (Kurs- und Aktienimport) sind ohnehin deaktiviert. Von Hand startbar: schreibt nur noch
+# Zeilen, die sich wirklich geaendert haben.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 5 * * *'
+  # schedule:
+  #   - cron: '17 5 * * 0'   # wenn gewuenscht: nur sonntags
 
 permissions:
   contents: read
@@ -154,6 +158,12 @@ jobs:
               quote_currency = excluded.quote_currency,
               status = excluded.status,
               updated_at = unixepoch()
+          WHERE jarvis_market_assets.name IS NOT excluded.name
+             OR jarvis_market_assets.asset_type IS NOT excluded.asset_type
+             OR jarvis_market_assets.exchange IS NOT excluded.exchange
+             OR jarvis_market_assets.base_currency IS NOT excluded.base_currency
+             OR jarvis_market_assets.quote_currency IS NOT excluded.quote_currency
+             OR jarvis_market_assets.status IS NOT excluded.status
           """
 
           total = 0

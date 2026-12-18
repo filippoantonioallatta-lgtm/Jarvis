@@ -1,9 +1,12 @@
 name: JARVIS KI Mustertraining KNN
 
+# ABGESCHALTET am 18.12.2026: Der Zeitplan lief seit Tagen und brach jeden Lauf mit
+# HTTP 400 von Cloudflare D1 ab (nach dem Erreichen des Tageslimits). Er liess D1 nur
+# unnoetig lesen. Von Hand startbar; Zeitplan erst wieder an, wenn der Job laeuft.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '45 12 * * *'
+  # schedule:
+  #   - cron: '45 12 * * *'
 
 permissions:
   contents: read
