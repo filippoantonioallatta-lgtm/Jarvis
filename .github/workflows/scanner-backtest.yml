@@ -1,0 +1,79 @@
+name: Scanner-Test Auswertung (temporaer)
+
+# Rechnet den Papier-Test des Trend-Scanners auf den Daten des Datenlaufs und legt nur die
+# zusammengefassten Ergebnisse (Tabellen, keine Kursdaten) im Test-Branch ab. Nichts in D1.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/backtest.py', 'tools/scanner/report.py', '.github/workflows/scanner-backtest.yml']
+  workflow_dispatch:
+    inputs:
+      daten_lauf:
+        description: 'Run-ID des Datenlaufs'
+        required: false
+        default: '50336632078'
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: scanner-backtest
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        modus: [krypto, aktien]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas TA-Lib
+      - uses: actions/download-artifact@v4
+        with:
+          name: scanner-data
+          path: data
+          run-id: ${{ inputs.daten_lauf || '50336632078' }}
+          github-token: ${{ github.token }}
+      - name: Test ${{ matrix.modus }}
+        run: |
+          f=data/binance_1h.npz
+          if [ "${{ matrix.modus }}" = aktien ]; then f=data/stocks_1d.npz; fi
+          python tools/scanner/backtest.py "$f" "res/${{ matrix.modus }}" ${{ matrix.modus }}
+          python tools/scanner/report.py "res/${{ matrix.modus }}" > "res/${{ matrix.modus }}/bericht.txt"
+          cat "res/${{ matrix.modus }}/bericht.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ergebnis-${{ matrix.modus }}
+          path: res/
+          retention-days: 2
+
+  ablegen:
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ergebnis-*
+          path: res
+          merge-multiple: true
+      - name: Ergebnisse im Test-Branch ablegen
+        run: |
+          mkdir -p tools/scanner/ergebnisse
+          cp -r res/* tools/scanner/ergebnisse/ 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/ergebnisse
+          git commit -q -m "Scanner-Test: Ergebnisse (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test
