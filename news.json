@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-18T19:07:56.797306+00:00",
+  "updated": "2026-12-18T19:57:20.890537+00:00",
   "articles": [
+    {
+      "title": "Frankfurt hat keine Probleme gegen Freiburg",
+      "uri": "https://www.sportschau.de/regional/hr/hr-ungefaehrdeter-sieg-zum-jahresende-eintracht-jubelt-zum-jahresende-100.html",
+      "text": "Eintracht Frankfurt hat auch sein fünftes Pflichtspiel in Folge gewonnen. Gegen Freiburg war das Spiel schon nach der ersten Halbzeit entschieden.",
+      "date": "Fri, 18 Dec 2026 20:56:10 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Spitzenreiter Viktoria schlägt auch Mannheim",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242974/viktoria-koeln_waldhof-mannheim/liveticker",
+      "text": "Viktoria Köln scheint nicht zu stoppen. Der Tabellenführer der 3. Liga schlug auch Waldhof Mannheim und wird Weihnachten an der Spitze verbringen.",
+      "date": "Fri, 18 Dec 2026 20:51:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Final Four: Flensburg im Halbfinale gegen Füchse, Kiel muss abwarten",
+      "uri": "https://www.sportschau.de/regional/ndr/final-four-flensburg-im-halbfinale-gegen-fuechse-kiel-muss-abwarten,handball-final-four-108.html",
+      "text": "Der THW Kiel trifft beim Finalturnier in Köln am 10. und 11. April auf Meister Magdeburg - falls der Protest der MT Melsungen abgewiesen wird.",
+      "date": "Fri, 18 Dec 2026 20:49:44 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Energie Cottbus profitiert von Kieler Missverständnis",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/energie-cottbus-profitiert-von-holsteins-missverstaendnis,spielbericht-energie-cottbus-holstein-kiel-100.html",
+      "text": "Mangelnden Einsatz konnte man Energie Cottbus und Holstein Kiel nicht vorwerfen. Am Ende gab ein Kieler Fehler den Ausschlag für Cottbus.",
+      "date": "Fri, 18 Dec 2026 20:45:29 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Diaz trifft für angeschlagene Bayern gegen Bremen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194236/bayern-muenchen_werder-bremen/liveticker",
+      "text": "Nach zuletzt zwei Niederlagen in der Champions League und in der Meisterschaft ist für Bayern gegen Bremen ein Sieg Pflicht. Das wird angesichts der angespannten Personallage kein Selbstläufer.",
+      "date": "Fri, 18 Dec 2026 20:31:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
+      "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
+      "date": "Fri, 18 Dec 2026 20:25:47 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Der 1. FC Nürnberg hat das Siegen verlernt - auch gegen Osnabrück",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/nuernberg-laesst-auch-gegen-osnabrueck-punkte-liegen,spielbericht-nuernberg-osnabrueck-100.html",
+      "text": "Der 1. FC Nürnberg kommt nicht mehr richtig in Tritt. Gegen Osnabrück verspielt der \"Club\" eine Führung und kann am Ende froh sein, noch einen Punkt mitzunehmen.",
+      "date": "Fri, 18 Dec 2026 20:25:29 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Live hören: Bayern München gegen Werder Bremen - Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga/bayern-muenchen-gegen-werder-bremen,audiostream-bayern-muenchen-gegen-werder-bremen-108.html",
@@ -16,25 +65,11 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Frankfurt hat keine Probleme gegen Freiburg",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306367/eintracht-frankfurt_sc-freiburg/liveticker",
-      "text": "Eintracht Frankfurt wird wohl auch sein fünftes Pflichtspiel in Folge gewinnen. Gegen Freiburg führt die SGE schon seit der ersten Halbzeit komfortabel.",
-      "date": "Fri, 18 Dec 2026 20:02:27 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
       "uri": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
       "date": "2026-12-18T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Jetzt live - Opitz dreht das Spiel in Nürnberg, Cottbus hält die Null",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4173/",
-      "text": "Nürnberg droht im Heimspiel gegen Osnabrück der nächste Rückschlag im Aufstiegskampf. Im Abstiegsduell zwischen Cottbus und Kiel sind noch keine Tore gefallen - dafür gibt rassige Zweikämpfe ohne Ende.",
-      "date": "Fri, 18 Dec 2026 19:59:41 +0100",
-      "category": "Sport"
     },
     {
       "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
@@ -51,6 +86,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Was macht der Fall Remscheid mit Familien? - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRfNnhUeUFaa0JyWFVVY0VXTHk4c3hZTVVvWW1FbWJQRldXbmRudVpOMXE2N0dsR21fUG1TOUNMTUNtY0xMb3ZqaEd3Y3ZMSWNvM1REX2g3TUE3bTRvdUdNUExZY2VuV2NqQjlMSWE0cTd1cWJKM3lhMW1QaWFRaVFNSlZlZndYV2JReXlIcVQwS0ZzOEh1dGY3MnJaRWxfVzVYN0p30gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
+      "text": "Was macht der Fall Remscheid mit Familien?  WDR",
+      "date": "Fri, 18 Dec 2026 18:49:06 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Deutschland kämpft sich gegen Ungarn ins EM-Finale",
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-kaempft-sich-gegen-ungarn-ins-em-finale,spielbericht-ungarn-deutschland-100.html",
       "text": "Deutschlands Handballerinnen stehen im Finale der Europameisterschaft. Das Team von Bundestrainer Markus Gaugisch ließ Ungarn keine Chance.",
@@ -58,7 +100,7 @@
       "category": "Sport"
     },
     {
-      "title": "Kartellamt: Öffentlich-Rechtliche dürfen gemeinsame Streaming-Tochter gründen",
+      "title": "Öffentlich-Rechtliche im Weihnachtsstreamingglück",
       "uri": "https://www.heise.de/news/Kartellamt-Oeffentlich-Rechtliche-duerfen-gemeinsame-Streaming-Tochter-gruenden-11566766.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "ARD, ZDF und Deutschlandradio dürfen zusammen streamen – nachdem eine Behörde ihnen „Streaming OS“ erlaubt hat.",
       "date": "2026-12-18T19:45:00+01:00",
@@ -107,6 +149,13 @@
       "category": "Technik"
     },
     {
+      "title": "Junge (10) mit Süßigkeiten in Wohnung gelockt: U-Haft für Verdächtigen von Remscheid angeordnet - Merkur.de",
+      "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2JsZkYxLVZKMXdRQk92Rk83TnEyQkFRbmN0QWtFY1RJZEZmNEtnbzF3Q3pkdENabnpRcVgyU01uN1h0VFU4dl9zZDN3ODVCTGVFajVoZzh3Y0NQb3JZaUN1UVlYci1tV0VIaVhnRWZUd1U5Umc3bGdhWl8xanpJal9wcmFQNlg3ekpfQlhhck41RV9BSjd0U040LTNkZEF1WnN3UWpraThzZw?oc=5",
+      "text": "Junge (10) mit Süßigkeiten in Wohnung gelockt: U-Haft für Verdächtigen von Remscheid angeordnet  Merkur.de",
+      "date": "Fri, 18 Dec 2026 18:05:17 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
       "uri": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Astra 6.3 soll Handgeschriebenes erkennen, Handy-PINs erraten, Würfel im Becher simulieren und vieles mehr. Wir haben die Clips reproduziert und gefactcheckt.",
@@ -142,13 +191,6 @@
       "category": "Technik"
     },
     {
-      "title": "Jetzt live - Spitzenreiter Viktoria empfängt Waldhof Mannheim",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-3-liga/ma12242974/viktoria-koeln_waldhof-mannheim/liveticker",
-      "text": "Schon wieder Freitag, schon wieder Heimspiel für Viktoria Köln. Am 18. Spieltag der 3. Liga ist Waldhof Mannheim zu Gast im Sportpark Höhenberg.",
-      "date": "Fri, 18 Dec 2026 18:48:29 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZhVUlhSFFNWU1iZ2FsM2JvRTR3WjJGNkVYeS1mVTloaXRIUDIweVRmMC02SzNuUzE4U3dZQlVoU3NYR2kwOXE3SXBOZ0hWdTlrVV9qb3RRb09Nb05hLXFmekxvaTktV0Z0RE5veS1nUG9iNXhNdXBCRl9JMDBsYlRUM19aTk9xWlFkcWRUMFF3SGRXaFFVYXlUZ0FKTnBveEpTVlJFLWxqZElFV25BdHVQM0dCM1ExaXdPOHlNUzN2RVNYWTVpaTM0ek1SY3ZQd2JBTGJaV3JySTVoVFhDc3FGUnVKTk02?oc=5",
       "text": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht  RTL.de",
@@ -163,6 +205,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
+      "date": "Fri, 18 Dec 2026 18:21:59 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Darts-WM: Peter Wright chancenlos gegen Henry Coates",
       "uri": "https://www.sportschau.de/darts/youngster-coates-entzaubert-altstar-wright,peter-wright-henry-coates-darts-wm-100.html",
       "text": "Nach Gerwyn Price fliegt der nächste sprücheklopfende Ex-Weltmeister früh aus der Darts-WM. Peter Wright war chancenlos gegen den 36 Jahre jüngeren Henry Coates.",
@@ -174,27 +223,6 @@
       "uri": "https://www.sportschau.de/wintersport/skispringen/schritt-aus-der-krise-dsv-adler-ueberstehen-qualifikation,engelberg-grossschanze-maenner-qualifikation-freitag-100.html",
       "text": "Der Skisprung-Weltcup am Samstag in Engelberg wird mit sechs deutschen Startern stattfinden. Alle DSV-Adler überstanden die Qualifikation.",
       "date": "Fri, 18 Dec 2026 18:15:58 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Die Konferenz - 16. Spieltag | Fußball 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/16-spieltag-die-konferenz,audiostream-16-spieltag-die-konferenz-134.html",
-      "text": "2. Bundesliga live - alle Spiele am 18.12.2026 um 18:30 Uhr in der Konferenz.",
-      "date": "Fri, 18 Dec 2026 18:15:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Energie Cottbus gegen Holstein Kiel - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/energie-cottbus-gegen-holstein-kiel,audiostream-energie-cottbus-gegen-holstein-kiel-100.html",
-      "text": "16. Spieltag: Anpfiff des Spiels ist am 18.12.2026 um 18:30 Uhr. Holstein Kiel spielt in Cottbus.",
-      "date": "Fri, 18 Dec 2026 18:15:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: 1. FC Nürnberg gegen VfL Osnabrück - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/1-fc-nuernberg-gegen-vfl-osnabrueck,audiostream-1-fc-nuernberg-gegen-vfl-osnabrueck-102.html",
-      "text": "16. Spieltag: Anpfiff des Spiels ist am 18.12.2026 um 18:30 Uhr. VfL Osnabrück spielt in Nürnberg. Reporter: Dirk Feustel",
-      "date": "Fri, 18 Dec 2026 18:15:00 +0100",
       "category": "Sport"
     },
     {
@@ -324,32 +352,11 @@
       "category": "Technik"
     },
     {
-      "title": "Final Four: Flensburg im Halbfinale gegen Füchse, Kiel muss abwarten",
-      "uri": "https://www.sportschau.de/regional/ndr/final-four-flensburg-im-halbfinale-gegen-fuechse-kiel-muss-abwarten,handball-final-four-108.html",
-      "text": "Der THW Kiel trifft beim Finalturnier in Köln am 10. und 11. April auf Meister Magdeburg - falls der Protest der MT Melsungen abgewiesen wird.",
-      "date": "Fri, 18 Dec 2026 15:54:15 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "E-Auto-Förderung: Meiste Bewilligungen für Autos aus China",
       "uri": "https://www.heise.de/news/E-Auto-Praemie-Autos-aus-China-und-Deutschland-Kopf-an-Kopf-11566233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Laut einer Auswertung von T&E entfallen zurzeit etwas mehr bewilligte E-Auto-Förderfälle auf in China gebaute Fahrzeuge als auf solche aus deutschen Werken.",
       "date": "2026-12-18T15:53:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXJqclptMnQ3aFotNmxscHRubWRMdUplTHRWTW92cnBhNWxKRV9rWHhQaFA2WGdpQXhfcUFIRHFsSFVLRktlWFFNWlB6ZW56QU96R1ZXVTBmT0dmYTZNemtQaEg2SVprMG1uemtOZGo4YW9pT19IaEdHZXNkekFFaGlZeW1LQ2xveHNmRE91RUpERW9WYTNGbFZhNFY2UW1PYVl1NjNtVzBPTUFIdVRhTTF2aG5WLTRHX3dLSTVVSU5mZnRUdG5ZZFloVERLTmZNaXNfa2paWUN1cFRqcGc?oc=5",
-      "text": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
-      "date": "Fri, 18 Dec 2026 14:47:12 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Ab 20.30 Uhr live - Auch Pavlovic fällt gegen Bremen aus",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194236/bayern-muenchen_werder-bremen/liveticker",
-      "text": "In der Bundesliga trifft Bayern München im Traditionsduell auf Thiounes Bremer. Gelingt den Bayern vor der Winterpause noch ein Sieg?",
-      "date": "Fri, 18 Dec 2026 15:38:01 +0100",
-      "category": "Sport"
     },
     {
       "title": "Pech für Aicher und Weidle-Winkelmann beim Super-G in St. Moritz",
@@ -520,13 +527,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Junge (10) mit Süßigkeiten in Wohnung gelockt: U-Haft für Verdächtigen von Remscheid angeordnet - Merkur.de",
-      "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV2JsZkYxLVZKMXdRQk92Rk83TnEyQkFRbmN0QWtFY1RJZEZmNEtnbzF3Q3pkdENabnpRcVgyU01uN1h0VFU4dl9zZDN3ODVCTGVFajVoZzh3Y0NQb3JZaUN1UVlYci1tV0VIaVhnRWZUd1U5Umc3bGdhWl8xanpJal9wcmFQNlg3ekpfQlhhck41RV9BSjd0U040LTNkZEF1WnN3UWpraThzZw?oc=5",
-      "text": "Junge (10) mit Süßigkeiten in Wohnung gelockt: U-Haft für Verdächtigen von Remscheid angeordnet  Merkur.de",
-      "date": "Fri, 18 Dec 2026 13:12:53 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Sabotage-Urteile: Reichen die Gesetze gegen \"Wegwerfagenten\"?",
       "uri": "https://www.tagesschau.de/investigativ/ndr-wdr/urteile-wegwerfagenten-100.html",
       "text": "Deutschland will sich für die Abwehr im hybriden Krieg besser aufstellen. Nach dem Militär werden nun die Nachrichtendienste gestärkt. Doch es gibt Stimmen, die noch an anderer Stelle Nachholbedarf sehen: bei der Justiz. Von M. Bewarder und F. Flade.",
@@ -539,6 +539,13 @@
       "text": "Ein Leaker hat im sozialen Netzwerk X Fotos von Dummies veröffentlicht, die Aufschluss über Bauform und Kameras geben.",
       "date": "2026-12-18T14:08:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG1vZ2k0TW9DOG40akt2QzZSanJMZmw4bEczZGZ3UmM0V3lyM0ZqS293eVdjdWQwS1pxS081dk90Z3F5VnNXTnRDYW9EWjI1WVRPMEVXUmFmSi05Y3Y5akpEaURVTkg1NU9EMjFvRVktR2ttaGdLdWMtYUVNYlZOVUo1R2FJbDZQeUg0eGpKYmt6QWxPZW5Yanl0eS0yem8yZFIzM3NrTDlISkxnZHpkZUFucWhlcVgybkxjT0dqaXl4cUMwRUt4MDI5VXRCQQ?oc=5",
+      "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
+      "date": "Fri, 18 Dec 2026 13:06:13 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "heise-Angebot: iX-Workshop IT-Grundschutz-Praktiker mit Zertifikat",
@@ -580,7 +587,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
       "text": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
       "date": "Fri, 18 Dec 2026 13:25:31 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Bundestag beschließt dreimonatige Speicherpflicht von IP-Adressen",
@@ -625,13 +632,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Spieltage 19 bis 22 terminiert - Bayern gegen Schalke, Gladbach empfängt Köln",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/se121877/2026-2027/ro320912/spieltag/md19/spiele-und-ergebnisse",
-      "text": "Spieltage 19 bis 22 terminiert - Bayern gegen Schalke, Gladbach empfängt Köln",
-      "date": "Fri, 18 Dec 2026 11:53:55 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Missbrauchsverdacht in Remscheid: Die lange Nacht der Suche nach einem vermissten Kind - RP Online",
       "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFdrME1TNzd4S1kzckdzM09sZmEtQkxQYWN1M3dGMjVzVUFHZ2VDSzNqZVBZb3lncjdvZmRjVUVPRmlrczVTd0l0YXgyeW1KZnVMMjUwRndRWEktV24yUDFTVXFCbWQ2UUZKS0VXZWhRaEU1SHl4WGNMOEowSDIzcTdVLXdqQ0hwMWViWlhScl9UVUVYU3gwRG9Sb0ViZl9GM1E?oc=5",
       "text": "Missbrauchsverdacht in Remscheid: Die lange Nacht der Suche nach einem vermissten Kind  RP Online",
@@ -665,13 +665,6 @@
       "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
       "date": "Fri, 18 Dec 2026 10:39:20 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Ende einer umstrittenen Ära - ist Hoffenheim ohne Hopp zukunftsfähig?",
-      "uri": "https://www.sportschau.de/regional/swr/swr-ende-einer-umstrittenen-aera-hat-hoffenheim-ohne-hopp-noch-zukunft-100.html",
-      "text": "Dietmar Hopp beendet sein Engagement als Hauptgesellschafter bei der TSG Hoffenheim zum Ende der Saison. Ohne den als Fußballförderer umstrittenen SAP-Mitbegründer könnte der Bundesligist ins Wanken geraten, meint SWR-Sportredakteur Kersten Eichhorn.",
-      "date": "Fri, 18 Dec 2026 10:32:24 +0100",
-      "category": "Sport"
     },
     {
       "title": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen - FAZ",
@@ -807,6 +800,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Endspiel gegen Dresden? KSC-Trainer Senft gibt sich gelassen",
+      "uri": "https://www.sportschau.de/regional/swr/swr-endspiel-gegen-dresden-ksc-trainer-senft-gibt-sich-gelassen-100.html",
+      "text": "Nach dem Sturz ans Tabellenende der 2. Liga steht Trainer Maximilian Senft beim Karlsruher SC mächtig unter Druck. Gelingt gegen Dynamo Dresden die Wende?",
+      "date": "Thu, 17 Dec 2026 23:48:56 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
       "uri": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
       "text": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
@@ -849,13 +849,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Missbrauch von Zehnjährigem?: Vermisster Junge wieder da - Sexualstraftäter unter Verdacht - DIE ZEIT",
-      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2RSSDE5YzNTSldkWmo2aV9STHl5cXZIa1R3bUJrMVNMdjg0SE8tY2lVUkpLUkswX1NTUDJMd0VwYlkzeGpwSm9aWXIzWWY5T2M3MFdPSFgtMmNCcThFVjlvQXpkb3V6dm9wSHJkVXhkRE82SjNfVGZPLXdVdm9zUnQ1NVFQcXdpb044UkNXRnpVSzVCOENkZA?oc=5",
-      "text": "Missbrauch von Zehnjährigem?: Vermisster Junge wieder da - Sexualstraftäter unter Verdacht  DIE ZEIT",
-      "date": "Thu, 17 Dec 2026 18:30:06 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
       "uri": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
       "text": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
@@ -868,6 +861,13 @@
       "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
       "date": "Thu, 17 Dec 2026 17:56:20 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter - n-tv.de",
+      "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMm9SQnB4bjl4ZmpWczl3Q0xHZUZhNFd6LTJxLVJNRC0yR0c1N3kxVDRqRVVFbzdodm9JUHhiQjljWUxIemhQLW5WT3UtZlpDQ19wYm42Z1VjbXpudjRhd2V0dkJSN1N4cWdmMWZxZ19FUFpwTXkyUkFmVWVHZDNGV0IySTZqNm4xT3M5cVVNMlZkUnRLZHViMWk0TkVhZHUtZXNlMjR0VWJQM2VUQmVVTV9Pbl9Odw?oc=5",
+      "text": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter  n-tv.de",
+      "date": "Thu, 17 Dec 2026 16:53:25 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
@@ -889,13 +889,6 @@
       "text": "Er betrieb die einst weltweit größte Drogenplattform im Darknet - und verdiente damit Millionen. Nun hat das Landgericht Frankfurt einen 31-Jährigen dafür zu einer langen Haftstrafe verurteilt.",
       "date": "Thu, 17 Dec 2026 16:42:58 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Remscheid: Verdacht auf Missbrauch - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORFRjYnVjazM5UTFvdnh4MEJwUkxHc0NtZWNwbmpWWWw5c0FwZklKNjJySjBYVXNpVXJjQTFkcEJUYjFJY0ZOQlBFbDZjcXdTV2EzSGFtX21pcVNNNjBTWDFyMXdGN2FRblJhRkxMdkhEelNabElfZ2ExbW05ZTA1bDJuZXZ0S1NqOFpGUldsb9IBjgFBVV95cUxPeG9yUWVQZnFjTE50OTlSTUlMZDVIRmFUcHFpY05xRDNmdHdtaDRhUFFyTV9ZMjNvcVhteXVELXBUakFYY0hQNVVoVjFWX0VXU2p5RUF0dVg4aFRXY09FVUU0aW1PX0NJVWhxdkFfV0hIR1RQXzVKSUoySHRqYVltaFRsQW9UdGRocGdaRFFR?oc=5",
-      "text": "Remscheid: Verdacht auf Missbrauch  WDR",
-      "date": "Thu, 17 Dec 2026 15:17:12 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
@@ -945,13 +938,6 @@
       "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
       "date": "Thu, 17 Dec 2026 14:36:49 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Reformpaket für mehr Mieterschutz: Bundestag verschärft Mietrecht",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-mietrecht-aenderungen-100.html",
-      "text": "Der Bundestag hat ein Reformpaket für einen besseren Mieterschutz beschlossen. Vorgesehen sind etwa strengere Regeln für Indexmieten, Kurzzeit-Mietverträge und die Vermietung möbilierter Wohnungen.",
-      "date": "Thu, 17 Dec 2026 13:52:34 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
@@ -1122,6 +1108,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Nicos schwieriger Kampf um eine Sportprothese",
+      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
+      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
+      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
       "uri": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html",
       "text": "In Sachsen-Anhalt berät der Landtag auf Antrag der AfD-Minderheitsregierung über den öffentlich-rechtlichen Rundfunk. Die AfD will einen \"Grundfunk\" schaffen. Journalisten in der Slowakei kommt das bekannt vor. Von M. Allweiss.",
@@ -1171,6 +1164,13 @@
       "category": "Welt"
     },
     {
+      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
+      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei ARD Sounds.",
+      "date": "Tue, 15 Dec 2026 12:06:12 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
       "text": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López.",
@@ -1190,6 +1190,13 @@
       "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Das Radsportjahr 2026: Die größten Höhepunkte und schönsten Emotionen",
+      "uri": "https://www.sportschau.de/podcasts/tourfunk/das-radsportjahr-2026-die-groessten-hoehepunkte-und-schoensten-emotionen,audio-tourfunk-rueckblick-100.html",
+      "text": "Pechvogel Lipowitz. Königin Koch. Dominatorin Vollering. Dominator Pogacar! Das Radsportjahr 2026 hatte wieder so unglaublich viel zu bieten. Wir nehmen euch nochmal mit zu den größten Momenten. Und wir sprechen exklusiv mit Florian Lipowitz: warum fährt er im kommenden Jahr den Giro und nicht die Tour? Seid dabei: am 18. März sind wir mit dem Tourfunk beim \"ARD Sounds Festival\" in Mannheim auf der Bühne. Tickets bekommt ihr hier: https://www.swrticketservice.de/veranstaltungen/ard-sounds-festival",
+      "date": "Mon, 14 Dec 2026 20:01:50 +0100",
+      "category": "Sport"
     },
     {
       "title": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
@@ -1302,13 +1309,6 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Livestream - Bundesliga-Highlights: Die Sportschau am Freitag mit Bayern gegen Bremen",
-      "uri": "https://www.sportschau.de/fussball/die-sportschau-am-freitag-mit-bayern-gegen-bremen,livestream-sportschau-am-freitag-186.html",
-      "text": "Im Freitagsspiel des 14. Spieltags trifft der FC Bayern München auf den SV Werder Bremen. Die Highlights in der Sportschau. Dazu: die 2. Bundesliga.",
-      "date": "Tue, 01 Dec 2026 10:22:59 +0100",
-      "category": "Sport"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
