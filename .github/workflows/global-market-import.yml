@@ -1,7 +1,7 @@
 name: JARVIS Globaler Marktimport
 
 # ABGESCHALTET am 18.12.2026 (D1-Tageslimit): schrieb jeden Tag die komplette Liste von
-# ca. 7.400 Werten neu (~15.000 Zeilen), obwohl sich fast nichts aendert. Die Folgejobs
+# ca. 15.000 Eintraegen neu (~15.000 Zeilen), obwohl sich fast nichts aendert. Die Folgejobs
 # (Kurs- und Aktienimport) sind ohnehin deaktiviert. Von Hand startbar: schreibt nur noch
 # Zeilen, die sich wirklich geaendert haben.
 on:
