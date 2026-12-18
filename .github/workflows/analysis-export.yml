@@ -1,0 +1,141 @@
+name: Analyse-Datenexport (temporaer)
+
+# Temporaerer Zweig "analysis-export": liest Kursdaten NUR LESEND aus D1 und legt sie
+# als komprimierte CSV-Dateien unter data/ ab, damit Strategien offline getestet werden
+# koennen. Schreibt nichts in D1. Der Zweig kann nach der Auswertung geloescht werden.
+
+on:
+  push:
+    branches: [analysis-export]
+    paths: ['.github/workflows/analysis-export.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: analysis-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kursdaten aus D1 lesen (nur lesend)
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CF_DATABASE: ${{ secrets.CLOUDFLARE_DATABASE_ID }}
+        run: |
+          mkdir -p data
+          python3 - <<'PYCODE'
+          import os, json, gzip, csv, time, hashlib
+          import urllib.request, urllib.error
+          from datetime import datetime, timezone
+
+          def query(sql, params=()):
+              url = ('https://api.cloudflare.com/client/v4/accounts/'
+                     + os.environ['CF_ACCOUNT'] + '/d1/database/'
+                     + os.environ['CF_DATABASE'] + '/query')
+              body = json.dumps({'sql': sql, 'params': list(params)}).encode()
+              for attempt in range(6):
+                  req = urllib.request.Request(
+                      url, method='POST', data=body,
+                      headers={'Authorization': 'Bearer ' + os.environ['CF_TOKEN'],
+                               'Content-Type': 'application/json'})
+                  try:
+                      with urllib.request.urlopen(req, timeout=120) as r:
+                          d = json.load(r)
+                      if not d['success'] or not all(x['success'] for x in d['result']):
+                          raise RuntimeError('D1-Antwort nicht erfolgreich')
+                      return d['result'][0]['results']
+                  except urllib.error.HTTPError as e:
+                      if e.code in (429, 500, 502, 503, 504) and attempt < 5:
+                          time.sleep(2 ** attempt)
+                          continue
+                      raise RuntimeError('D1 HTTP %s' % e.code)
+                  except urllib.error.URLError:
+                      if attempt < 5:
+                          time.sleep(2 ** attempt)
+                          continue
+                      raise
+
+          def ms(y, m=1, d=1):
+              return int(datetime(y, m, d, tzinfo=timezone.utc).timestamp() * 1000)
+
+          def day(t):
+              return datetime.fromtimestamp(t / 1000, timezone.utc).strftime('%Y-%m-%d %H:%M')
+
+          manifest = []
+
+          def write(name, header, rows):
+              path = 'data/' + name
+              with gzip.open(path, 'wt', newline='') as f:
+                  w = csv.writer(f)
+                  w.writerow(header)
+                  w.writerows(rows)
+              sha = hashlib.sha256(open(path, 'rb').read()).hexdigest()[:16]
+              line = '%s: %d Zeilen, %s bis %s, sha256 %s' % (
+                  name, len(rows),
+                  day(rows[0][0]) if rows else '-', day(rows[-1][0]) if rows else '-', sha)
+              manifest.append(line)
+              print(line, flush=True)
+
+          HOURLY = ("SELECT timestamp/3600000 AS h,"
+                    " MIN(printf('%014d|%.4f',timestamp,open)) AS o,"
+                    " MAX(printf('%014d|%.4f',timestamp,close)) AS c,"
+                    " MAX(high) AS hi, MIN(low) AS lo, SUM(volume) AS v, COUNT(*) AS n"
+                    " FROM {src} WHERE {cond} GROUP BY h ORDER BY h")
+
+          def hourly(src, cond, params):
+              out = []
+              for x in query(HOURLY.format(src=src, cond=cond), params):
+                  out.append([x['h'] * 3600000, float(x['o'].split('|')[1]), x['hi'], x['lo'],
+                              float(x['c'].split('|')[1]), round(x['v'] or 0, 6), x['n']])
+              return out
+
+          # 1) BTC/EUR 2013 bis 22.11.2021 als Stundenkerzen (jahresweise, damit die Antworten klein bleiben)
+          rows = []
+          for y in range(2013, 2022):
+              rows += hourly('kraken_btc_eur_5m', 'timestamp>=? AND timestamp<?',
+                             [max(ms(2013, 9, 1), ms(y)), min(ms(2021, 12, 1), ms(y + 1))])
+          write('btceur_1h_2013_2021.csv.gz', ['t', 'o', 'h', 'l', 'c', 'v', 'n'], rows)
+
+          # 2) BTC/EUR 5-Minuten-Kerzen 2026 (Januar bis September)
+          rows = []
+          for m in range(1, 11):
+              a = ms(2026, m)
+              b = ms(2026, m + 1) if m < 12 else ms(2027)
+              for x in query('SELECT timestamp,open,high,low,close,volume FROM kraken_btc_eur_5m'
+                             ' WHERE timestamp>=? AND timestamp<? ORDER BY timestamp', [a, b]):
+                  rows.append([x['timestamp'], x['open'], x['high'], x['low'], x['close'], x['volume']])
+          write('btceur_5m_2026.csv.gz', ['t', 'o', 'h', 'l', 'c', 'v'], rows)
+
+          # 3) Live-Kerzen des Trading-Workers (26.11. bis heute)
+          rows = [[x['timestamp'], x['open'], x['close'], x['volume']] for x in query(
+              'SELECT timestamp,open,close,volume FROM trading_market ORDER BY timestamp')]
+          write('btceur_5m_live.csv.gz', ['t', 'o', 'c', 'v'], rows)
+
+          # 4) Weitere Coins 2026 als Stundenkerzen (zur Gegenprobe der Strategien)
+          for pair in ['ETH/EUR', 'SOL/EUR', 'XRP/EUR', 'ADA/EUR', 'DOGE/EUR', 'LTC/EUR', 'LINK/EUR', 'DOT/EUR']:
+              rows = hourly('trading_candles', 'pair=? AND timeframe=5 AND timestamp>=? AND timestamp<?',
+                            [pair, ms(2026, 1), ms(2026, 10)])
+              if len(rows) > 1000:
+                  write(pair.replace('/', '') .lower() + '_1h_2026.csv.gz',
+                        ['t', 'o', 'h', 'l', 'c', 'v', 'n'], rows)
+              else:
+                  print(pair, 'uebersprungen (%d Stunden)' % len(rows), flush=True)
+
+          open('data/MANIFEST.txt', 'w').write('\n'.join(manifest) + '\n')
+          PYCODE
+
+      - name: Daten auf den Analyse-Zweig committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Analyse-Daten (nur Kursdaten, lesend aus D1 exportiert)" || echo "nichts zu committen"
+          git push origin HEAD:analysis-export
