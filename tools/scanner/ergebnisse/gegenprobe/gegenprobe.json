@@ -1,0 +1,57 @@
+{
+ "btc": {
+  "von": "2021-01-01 00:00:00",
+  "bis": "2026-11-30 23:00:00",
+  "schluss_erster": 28995.130859375,
+  "schluss_letzter": 59612.76171875,
+  "kerzen": 51826,
+  "luecken_ueber_1h": 7
+ },
+ "symbole_je_jahr": {
+  "2025": 476,
+  "2026": 487,
+  "2024": 419,
+  "2023": 371,
+  "2021": 301,
+  "2022": 339
+ },
+ "symbole_mit_aktuellen_daten_nov_2026": 434,
+ "gegenrechnung": {
+  "Vergleich: Ausbruch 20h ohne Filter": {
+   "lern": {
+    "schleife_n": 4803,
+    "schleife_netto": -1.2956,
+    "schleife_treffer": 23.59,
+    "motor_n": 4803,
+    "motor_netto": -1.2956,
+    "motor_treffer": 23.59
+   },
+   "test": {
+    "schleife_n": 5183,
+    "schleife_netto": -1.1678,
+    "schleife_treffer": 21.78,
+    "motor_n": 5183,
+    "motor_netto": -1.1678,
+    "motor_treffer": 21.78
+   }
+  },
+  "Kerze engulfing nach Abverkauf": {
+   "lern": {
+    "schleife_n": 2301,
+    "schleife_netto": -0.9517,
+    "schleife_treffer": 26.6,
+    "motor_n": 2301,
+    "motor_netto": -0.9517,
+    "motor_treffer": 26.6
+   },
+   "test": {
+    "schleife_n": 2634,
+    "schleife_netto": -1.0785,
+    "schleife_treffer": 24.87,
+    "motor_n": 2634,
+    "motor_netto": -1.0785,
+    "motor_treffer": 24.87
+   }
+  }
+ }
+}
