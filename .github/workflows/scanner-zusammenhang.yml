@@ -1,0 +1,43 @@
+name: Scanner-Test Zusammenhaenge (temporaer)
+
+# Zusammenhaenge und wichtige Termine (Altcoins folgen BTC? BTC folgt Aktien? Zinsentscheidungen, Kursspruenge,
+# verwandte Coins/Aktien ziehen nach?). Legt nur Ergebnisse ab. Nichts in D1.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/zusammenhang.py', '.github/workflows/scanner-zusammenhang.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  zusammenhang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas
+      - uses: actions/download-artifact@v4
+        with:
+          name: scanner-data
+          path: data
+          run-id: '50336632078'
+          github-token: ${{ github.token }}
+      - run: python tools/scanner/zusammenhang.py data/binance_1h.npz data/stocks_1d.npz res | tee res_log.txt
+      - name: Ergebnis ablegen
+        run: |
+          mkdir -p tools/scanner/ergebnisse/zusammenhang
+          cp res/zusammenhang.json tools/scanner/ergebnisse/zusammenhang/
+          cp res_log.txt tools/scanner/ergebnisse/zusammenhang/protokoll.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/ergebnisse/zusammenhang
+          git commit -q -m "Scanner-Test: Zusammenhaenge (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test
