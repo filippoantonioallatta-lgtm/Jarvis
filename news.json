@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-19T18:13:23.522527+00:00",
+  "updated": "2026-12-19T18:58:57.256347+00:00",
   "articles": [
     {
       "title": "Live hören: VfL Bochum gegen 1. FC Magdeburg - 2. Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/vfl-bochum-gegen-1-fc-magdeburg,audiostream-vfl-bochum-gegen-1-fc-magdeburg-102.html",
       "text": "16. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 20:30 Uhr. 1. FC Magdeburg spielt in Bochum. Reporter: Sara Schwedmann",
       "date": "Sat, 19 Dec 2026 20:15:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Burkardt wird Torschütze des Monats November 2026",
+      "uri": "https://www.sportschau.de/tor-des-monats/archiv/chronik20er/jonathan-burkardt-erzielt-tor-des-monats-november-2026,tdm-november-2026-104.html",
+      "text": "Jonathan Burkardt gewinnt die Abstimmung zum Tor des Monats November 2026. Sein Treffer mit der Hacke zum 2:2 gegen Paderborn bekommt über 31 Prozent der Stimmen.",
+      "date": "Sat, 19 Dec 2026 19:30:00 +0100",
       "category": "Sport"
     },
     {
@@ -95,7 +102,7 @@
     {
       "title": "Skispringen: Roth sorgt für Lichtblick - Geiger und Wellinger enttäuschen",
       "uri": "https://www.sportschau.de/wintersport/skispringen/raimund-und-roth-machen-mut-geiger-und-wellinger-enttaeuschen,maenner-engelberg-100.html",
-      "text": "Die deutschen Skispringer bleiben vor der Vierschanzentournee weiter hinter den eigenen Erwartungen zurück. Für einen Lichtblick sorgte immerhin Luca Roth.",
+      "text": "Die deutschen Skispringer bleiben vor der Vierschanzentournee weiter hinter den eigenen Erwartungen zurück. Für einen Lichtblick in Engelberg sorgte immerhin Luca Roth.",
       "date": "Sat, 19 Dec 2026 17:42:10 +0100",
       "category": "Sport"
     },
@@ -163,7 +170,7 @@
       "category": "Sport"
     },
     {
-      "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten vorsorglich fest",
+      "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
       "text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
       "date": "Sat, 19 Dec 2026 16:33:42 +0100",
@@ -310,9 +317,9 @@
       "category": "Remscheid"
     },
     {
-      "title": "Jetzt live - Leipzig führt, Rot für Dortmunds Anton",
+      "title": "Jetzt live - Leipzig führt gegen dezimierte Dortmunder",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/liveticker",
-      "text": "Im Topspiel am Samstagabend tritt Borussia Dortmund bei RB Leipzig an. Nkunku bringt starke Leipziger früh in Führung.",
+      "text": "Im Topspiel am Samstagabend führt RB Leipzig durch ein Tor von Christopher Nkunku gegen den BVB. Waldemar Anton sieht von Schiri Robert Schröder die Rote Karte.",
       "date": "Sat, 19 Dec 2026 10:53:41 +0100",
       "category": "Sport"
     },
@@ -345,16 +352,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
-      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
@@ -371,6 +378,13 @@
       "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
       "date": "Sat, 19 Dec 2026 09:21:55 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Geschäft in Lennep schließt - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0Z5VU95M2VKQmNBWThERTYtMWF5cm0zWTdLX19ZdG5VVjFKUGpvMC1xVldoci1ZcWgwV29EcUQzSm4xWGZXc211Sjd0MzVSNlJwUHpPZEVKQ3hhcjdiQW1mQkpCX0twZm9TRFYtT2xxdlRwVTBIWnN4dGNSWXpTSldvRW9PZjVpbXl5MUw4TjRXaURubXA0cGstTVl5b0nSAbsBQVVfeXFMT0FndzNXNkZRNWlFdGJWdkhfdnJkeVd4VzFYUi1BQ2VnTU41dWphajFtS2F0Mjl2Y0FGSHpVOEJmUVQ0cDQycjNPakNkeVRVd2pQNFE4eFF4MlE5WFRXME1TSF9jRDJBTnZKVUZYQlctcE1uak9JSXB4WXYwZ0hkVGsxdkJyZVA4OVZUTHR1ODdBeWhtSnE4b29NQ1BSaUtlcjJ2YndWRm12OGxMN2ZhS2wtT1g0U0xuZjR5aw?oc=5",
+      "text": "Geschäft in Lennep schließt  RGA",
+      "date": "Sat, 19 Dec 2026 07:59:59 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
@@ -807,6 +821,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDVHbWh3TTJtREdvSkJITXRwNnp6RU8wZUpPOUhuMWxxSWhrM1ZKamFwTlFwZ1JKa2w5aHg5NS1ya3JucTFKbmw3TG10RnpTRi1GYlowUDMzWUJZNFAtMFlsdVVqSURydVpaeXR3Zllab1k0Q3dkdzF5WHdSUl92Yk0ybm5naWNDbUZCNDhtOFEzVmhiSE1XcnpsNkNORnZyTXBNMzMtTW45WDdRQWpLMFNWTHNqLWJURGM1M3RvbVNfTTU0b0hB?oc=5",
+      "text": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben  RP Online",
+      "date": "Fri, 18 Dec 2026 09:48:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
       "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
@@ -996,18 +1017,18 @@
       "category": "Deutschland"
     },
     {
-      "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVhTWEQ4TmF4dDFWaG5qb3pUY1ZIbVV6RWVLZlMteWRBSExTV05PcUdLQlM1WEQtdmhaZW81Sll6aGpwelpGN0c1U1NPM0ZjdXlDTERkOV9ycWRzb1BJS1BnN2cwdk9TcklmcGFnNTl0Vnh6WG12cE9HejV1cHRxZnRycXhBMnFiSm1nU1p6WmtBSVpJMFZZNTdObnNtUGEwTFdfRUZEZlpOX0lvVDZ4R1NqVlJtcXVXazd6ZHFtWkNaXzFId1lLSG85TzBHaVc4LVpZMkVDT2lQdw?oc=5",
-      "text": "Nordrhein-Westfalen: Junge in Remscheid missbraucht  tagesschau.de",
-      "date": "Thu, 17 Dec 2026 15:17:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
       "uri": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
       "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
       "date": "Thu, 17 Dec 2026 16:12:55 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONzhtVEpuakJNNTZLclZSQ3U5a1pUR0lOOEUyeDdKdmlaSl91UVN0cW9JbFFTRFJ1eW9JdWpXWVUtNXUzWnNDbmVzbW9ubnlVanoyOHRQdS10elp2VHRDSDFwcnRzTXNFT1NnYW5wRHN1eHBPUldQLVpCY1dDYVlwZ2JqTmdXcjJlR1lXaFBOWUU1UXFFdUN6eHdOY0lldGFyc1ktSlVMNjdEZDVURFNfTVhlMXljWVd3bm1UMFNMZ0kwUXBrZ1Z1Y21EMV92MExlTThPbGVhZHN2VlpjbDhnYnFYbWpHM3h3dGxOOEpIeDRVcEhtVWFiZmluZW1TQQ?oc=5",
+      "text": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen  Spiegel",
+      "date": "Thu, 17 Dec 2026 15:02:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Premier Burnham will britisches Parlament reformieren",
@@ -1024,18 +1045,18 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
+      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
+      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
+      "date": "Thu, 17 Dec 2026 14:27:46 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
       "text": "Die Explosion in der Sprengstofffabrik in Baric hat fast das ganze Werk zerstört. Das hat nicht nur Folgen für die serbische Industrie - es könnte auch ein Rückschlag für die Aufrüstung Europas sein. Von Silke Hahne.",
       "date": "Thu, 17 Dec 2026 15:17:13 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Remscheid - Polizei: Zehnjähriger verbrachte Nacht bei Sexualtäter - n-tv.de",
-      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRHg1OUdRUThlSDdCMmpEQmEwcG45LXpKc2tpNFJuRTZfYkUxV0lCLThLVXZ2NW1fMDV0SWdwa1kxNEJCbXhCcnNiVnp3ZlNla2FyM2pWME9ZcmtkUVBjcGFWa3pYaENpSjZMOVlQdF9aYUlZVVhlcTktOGpramhLMWVRazVFTjJYOU4temcwZHV0cHJnSlUxZUx3OVoxckEyNHZHb3AyQ3ExaHhuTnlUYXhQanZ6ZFFDX0J0SHl5dlU1R1g5NHc?oc=5",
-      "text": "Remscheid - Polizei: Zehnjähriger verbrachte Nacht bei Sexualtäter  n-tv.de",
-      "date": "Thu, 17 Dec 2026 14:06:50 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "So schlagen Tages- und Festgeld die Inflation",
@@ -1084,13 +1105,6 @@
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTdpQ3ltMmlfYkJkSDJ1RURNWGNidjdqUFFmNW56aGk0VkZsSGpGakFrbkV0aEhvMlJMVFM3UzdaU2ZGamZaa1VkTURxdWV2TGRJcWRpOFNHeE1qOGpYaEdaT3ItQl9wdzFWeTZ1ci13Z1dRaHJrSWloeHJyUkdpZkR3d0UzQXRWaFE5Ylk4b1AtMUdqN1dyOV9DZ0RQOEhlcWJVWHRWY2xYYzA5VXJjWVBZWTRSUU44Um15WXpDUmxGZWx4STVLNmNFckU5WGJoRnhVcnVZTXB0UQ?oc=5",
       "text": "Remscheid: Polizei findet verschwundenen Zehnjährigen nach Großeinsatz  Spiegel",
       "date": "Thu, 17 Dec 2026 09:45:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUk9pbXZtYkhzSkZJNWlIaWF3azNKVlNzZnFBUlU2OXBjVTFFZEM3ZDZBd1dJZkhjdEhIUGNtcFRWQmctUUw1WjBYaGhyOEU3c0JTN05Yc2hRWFp3dzZVMUtfVTI3NXNDMXduTFJWdlBDRmR1Q2s1T1BCdU5MQXdrd3ItSUFGZkVqZ1pWR3lyZmhsS2xaT2hCU3NyRGYyT2JpRDFFN1M2eGUtLVdUbkVCUzJROFR5UFV3OXQ2ZGN6ZGxLdmxudVpEa2xxREVsVGQ2OEJjX0NCTVVWQ1k5eXdIQlVrNHFodEhNcGc?oc=5",
-      "text": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst  T-Online",
-      "date": "Thu, 17 Dec 2026 07:36:16 GMT",
       "category": "Remscheid"
     },
     {
@@ -1162,13 +1176,6 @@
       "text": "Die britische Regierung hat Änderungen bei der Finanzierung der öffentlich-rechtlichen Rundfunkanstalt BBC angekündigt. Künftig soll jeder Haushalt im Vereinigten Königreich einen Beitrag zahlen.",
       "date": "Wed, 16 Dec 2026 12:59:54 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Geschäft in Lennep schließt - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOd0Z5VU95M2VKQmNBWThERTYtMWF5cm0zWTdLX19ZdG5VVjFKUGpvMC1xVldoci1ZcWgwV29EcUQzSm4xWGZXc211Sjd0MzVSNlJwUHpPZEVKQ3hhcjdiQW1mQkpCX0twZm9TRFYtT2xxdlRwVTBIWnN4dGNSWXpTSldvRW9PZjVpbXl5MUw4TjRXaURubXA0cGstTVl5b0nSAbsBQVVfeXFMT0FndzNXNkZRNWlFdGJWdkhfdnJkeVd4VzFYUi1BQ2VnTU41dWphajFtS2F0Mjl2Y0FGSHpVOEJmUVQ0cDQycjNPakNkeVRVd2pQNFE4eFF4MlE5WFRXME1TSF9jRDJBTnZKVUZYQlctcE1uak9JSXB4WXYwZ0hkVGsxdkJyZVA4OVZUTHR1ODdBeWhtSnE4b29NQ1BSaUtlcjJ2YndWRm12OGxMN2ZhS2wtT1g0U0xuZjR5aw?oc=5",
-      "text": "Geschäft in Lennep schließt  RGA",
-      "date": "Wed, 16 Dec 2026 11:08:28 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Wie der Rundfunk in der Slowakei zum Sprachrohr der Regierung wurde",
@@ -1248,7 +1255,7 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Jetzt live - Liverpool führt gegen Tottenham",
+      "title": "Jetzt live - Spurs gleichen in Liverpool aus",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153616/liverpool-fc_tottenham-hotspur/liveticker",
       "text": "Der FC Liverpool bekommt es in der Premier League mit Tottenham zu tun und will nach zwei sieglosen Ligaspielen in Folge wieder einen Sieg einfahren.",
       "date": "Sun, 13 Dec 2026 21:55:25 +0100",
@@ -1323,13 +1330,6 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Livestream - Bundesliga-Highlights: Die Sportschau am Samstag mit der Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-mit-der-bundesliga,livestream-sportschau-am-samstag-208.html",
-      "text": "Die Sportschau am Samstag mit den Highlights der Nachmittagsspiele der Bundesliga, 2. Liga und 3. Liga.",
-      "date": "Tue, 01 Dec 2026 10:38:20 +0100",
-      "category": "Sport"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
