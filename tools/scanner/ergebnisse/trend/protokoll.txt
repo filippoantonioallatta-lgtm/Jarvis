@@ -1,0 +1,45 @@
+[  743s] Tageskerzen: (2160, 618) 2021-01-01 -> 2026-11-30
+[  743s] BTC kaufen und halten                                      gesamt     49.6%  Lern     6.1%  Test    41.0%  MaxRueck  76.6%  Monate+   53%  Trades 0
+[  743s] BTC mit 200-Tage-Filter (Kosten mittel)                    gesamt     67.6%  Lern    21.4%  Test    38.0%  MaxRueck  37.7%  Monate+   36%  Trades 25
+[  743s] BTC mit 200-Tage-Filter (Kosten niedrig)                   gesamt     85.3%  Lern    26.6%  Test    46.3%  MaxRueck  37.0%  Monate+   36%  Trades 25
+[  743s] BTC mit 200-Tage-Filter (Kosten hoch)                      gesamt     37.0%  Lern    11.6%  Test    22.8%  MaxRueck  40.7%  Monate+   34%  Trades 25
+[  743s] BTC mit 50-Tage-Filter                                     gesamt     97.8%  Lern    21.6%  Test    62.7%  MaxRueck  61.8%  Monate+   36%  Trades 55
+[  743s] BTC EMA 20/50                                              gesamt     71.6%  Lern    22.5%  Test    40.0%  MaxRueck  53.2%  Monate+   36%  Trades 17
+[  743s] BTC Donchian 20/10                                         gesamt     93.5%  Lern    22.6%  Test    57.9%  MaxRueck  56.0%  Monate+   36%  Trades 40
+[  743s] Rotation Top 5, 28 Tage, 200-Tage-Filter (Kosten mittel)   gesamt    -96.0%  Lern   -11.5%  Test   -95.5%  MaxRueck  99.0%  Monate+   20%  Trades 396
+[  743s] Rotation Top 5, 28 Tage, 200-Tage-Filter (Kosten niedrig)  gesamt    -94.5%  Lern     0.3%  Test   -94.5%  MaxRueck  98.6%  Monate+   20%  Trades 396
+[  743s] Rotation Top 5, 28 Tage, 200-Tage-Filter (Kosten hoch)     gesamt    -97.9%  Lern   -31.3%  Test   -97.0%  MaxRueck  99.4%  Monate+   20%  Trades 396
+[  744s] Rotation Top 3, 14 Tage, 200-Tage-Filter                   gesamt    -99.8%  Lern   -82.6%  Test   -98.6%  MaxRueck  99.9%  Monate+   16%  Trades 334
+[  744s] Rotation Top 3, 14 Tage, 50-Tage-Filter                    gesamt    -98.2%  Lern   -73.4%  Test   -93.4%  MaxRueck  98.8%  Monate+   19%  Trades 340
+[  744s] Rotation Top 3, 14 Tage, ohne Filter                       gesamt   -100.0%  Lern   -98.0%  Test   -99.9%  MaxRueck 100.0%  Monate+   25%  Trades 599
+[  744s] Rotation Top 3, 28 Tage, 200-Tage-Filter                   gesamt    -99.6%  Lern   -64.4%  Test   -98.9%  MaxRueck  99.9%  Monate+   22%  Trades 267
+[  744s] Rotation Top 3, 28 Tage, 50-Tage-Filter                    gesamt    -98.4%  Lern   -17.7%  Test   -98.0%  MaxRueck  99.6%  Monate+   23%  Trades 290
+[  744s] Rotation Top 3, 28 Tage, ohne Filter                       gesamt   -100.0%  Lern   -91.0%  Test   -99.9%  MaxRueck 100.0%  Monate+   28%  Trades 463
+[  744s] Rotation Top 3, 56 Tage, 200-Tage-Filter                   gesamt    -99.8%  Lern   -70.9%  Test   -99.2%  MaxRueck  99.9%  Monate+   20%  Trades 208
+[  744s] Rotation Top 3, 56 Tage, 50-Tage-Filter                    gesamt    -99.6%  Lern   -37.5%  Test   -99.4%  MaxRueck  99.9%  Monate+   22%  Trades 252
+[  744s] Rotation Top 3, 56 Tage, ohne Filter                       gesamt   -100.0%  Lern   -97.5%  Test   -99.8%  MaxRueck 100.0%  Monate+   28%  Trades 330
+[  744s] Rotation Top 5, 14 Tage, 200-Tage-Filter                   gesamt    -99.0%  Lern   -78.9%  Test   -95.1%  MaxRueck  99.4%  Monate+   19%  Trades 520
+[  745s] Rotation Top 5, 14 Tage, 50-Tage-Filter                    gesamt    -97.0%  Lern   -63.2%  Test   -91.8%  MaxRueck  98.5%  Monate+   25%  Trades 547
+[  745s] Rotation Top 5, 14 Tage, ohne Filter                       gesamt   -100.0%  Lern   -96.4%  Test   -99.2%  MaxRueck 100.0%  Monate+   30%  Trades 913
+[  745s] Rotation Top 5, 28 Tage, 50-Tage-Filter                    gesamt    -91.4%  Lern    10.6%  Test   -92.3%  MaxRueck  97.2%  Monate+   27%  Trades 460
+[  745s] Rotation Top 5, 28 Tage, ohne Filter                       gesamt    -99.9%  Lern   -82.7%  Test   -99.2%  MaxRueck 100.0%  Monate+   27%  Trades 687
+[  745s] Rotation Top 5, 56 Tage, 200-Tage-Filter                   gesamt    -99.5%  Lern   -66.0%  Test   -98.6%  MaxRueck  99.8%  Monate+   17%  Trades 305
+[  745s] Rotation Top 5, 56 Tage, 50-Tage-Filter                    gesamt    -99.1%  Lern   -43.3%  Test   -98.3%  MaxRueck  99.6%  Monate+   23%  Trades 391
+[  745s] Rotation Top 5, 56 Tage, ohne Filter                       gesamt   -100.0%  Lern   -97.7%  Test   -99.8%  MaxRueck 100.0%  Monate+   22%  Trades 486
+[  745s] Rotation Top 10, 14 Tage, 200-Tage-Filter                  gesamt    -95.6%  Lern   -47.3%  Test   -91.7%  MaxRueck  97.7%  Monate+   22%  Trades 920
+[  746s] Rotation Top 10, 14 Tage, 50-Tage-Filter                   gesamt    -85.6%  Lern    -1.9%  Test   -85.4%  MaxRueck  94.6%  Monate+   30%  Trades 1008
+[  746s] Rotation Top 10, 14 Tage, ohne Filter                      gesamt    -99.4%  Lern   -83.4%  Test   -96.3%  MaxRueck  99.8%  Monate+   31%  Trades 1525
+[  746s] Rotation Top 10, 28 Tage, 200-Tage-Filter                  gesamt    -95.5%  Lern   -23.7%  Test   -94.1%  MaxRueck  98.0%  Monate+   19%  Trades 729
+[  746s] Rotation Top 10, 28 Tage, 50-Tage-Filter                   gesamt    -88.9%  Lern    12.6%  Test   -90.1%  MaxRueck  95.4%  Monate+   30%  Trades 858
+[  746s] Rotation Top 10, 28 Tage, ohne Filter                      gesamt    -99.6%  Lern   -83.8%  Test   -97.8%  MaxRueck  99.9%  Monate+   27%  Trades 1176
+[  747s] Rotation Top 10, 56 Tage, 200-Tage-Filter                  gesamt    -97.9%  Lern   -54.0%  Test   -95.4%  MaxRueck  98.8%  Monate+   19%  Trades 573
+[  747s] Rotation Top 10, 56 Tage, 50-Tage-Filter                   gesamt    -94.1%  Lern    -1.7%  Test   -94.0%  MaxRueck  97.5%  Monate+   25%  Trades 712
+[  747s] Rotation Top 10, 56 Tage, ohne Filter                      gesamt    -99.9%  Lern   -92.2%  Test   -98.7%  MaxRueck 100.0%  Monate+   23%  Trades 848
+[  747s] Ausbruch + nachgezogener Stop, max. 20 Tage, 200-Tage-Filter (Kosten mittel) gesamt    -98.9%  Lern   -81.4%  Test   -94.3%  MaxRueck  99.2%  Monate+   22%  Trades 492
+[  747s] Ausbruch + nachgezogener Stop, max. 20 Tage, 200-Tage-Filter (Kosten niedrig) gesamt    -98.4%  Lern   -78.3%  Test   -92.8%  MaxRueck  98.8%  Monate+   25%  Trades 492
+[  747s] Ausbruch + nachgezogener Stop, max. 20 Tage, 200-Tage-Filter (Kosten hoch) gesamt    -99.5%  Lern   -86.4%  Test   -96.4%  MaxRueck  99.6%  Monate+   20%  Trades 492
+[  748s] Ausbruch + nachgezogener Stop, max. 20 Tage, ohne Filter   gesamt    -99.9%  Lern   -97.5%  Test   -96.2%  MaxRueck  99.9%  Monate+   23%  Trades 733
+[  748s] Ausbruch + nachgezogener Stop, max. 5 Tage, 200-Tage-Filter gesamt    -96.6%  Lern   -66.1%  Test   -90.0%  MaxRueck  96.8%  Monate+   25%  Trades 934
+[  748s] Ausbruch + nachgezogener Stop, max. 1 Tag, 200-Tage-Filter gesamt    -99.8%  Lern   -93.1%  Test   -97.5%  MaxRueck  99.9%  Monate+   17%  Trades 2913
+[  748s] Rotation-Varianten: 26 davon im Test im Plus: 0 | BTC halten im Test: 41.0
+[  748s] Gegenprobe BTC 200: {'vektor_gesamt_prozent': 67.5878875246334, 'schleife_gesamt_prozent': 67.58788752463299}
