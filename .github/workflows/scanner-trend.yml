@@ -1,0 +1,42 @@
+name: Scanner-Test Trendfolge (temporaer)
+
+# Trendfolge mit mehreren Tagen Haltedauer auf den Tageskerzen des Datenlaufs. Legt nur Ergebnisse ab. Nichts in D1.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/trend.py', '.github/workflows/scanner-trend.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  trend:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas
+      - uses: actions/download-artifact@v4
+        with:
+          name: scanner-data
+          path: data
+          run-id: '50336632078'
+          github-token: ${{ github.token }}
+      - run: python tools/scanner/trend.py data/binance_1h.npz res | tee res_log.txt
+      - name: Ergebnis ablegen
+        run: |
+          mkdir -p tools/scanner/ergebnisse/trend
+          cp res/trend.json tools/scanner/ergebnisse/trend/
+          cp res_log.txt tools/scanner/ergebnisse/trend/protokoll.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/ergebnisse/trend
+          git commit -q -m "Scanner-Test: Trendfolge-Ergebnisse (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test
