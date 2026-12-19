@@ -1,0 +1,89 @@
+[  401s] Stundenmatrix (51840, 618) liquide Altcoins im Schnitt je Stunde: 109.81527777777778
+[  402s] A fertig
+[  419s] B fertig
+[  419s] C fertig
+[  423s] E: Nachzieh-Kandidaten 32296 | Gegenrichtung 7726
+[  461s] E/F fertig
+
+== A_altcoins_folgen_btc
+  BTC unter -2 %: stunden: 417 | altcoins_naechste_stunde_prozent: 0.213
+  -2 bis -1 %: stunden: 1559 | altcoins_naechste_stunde_prozent: 0.069
+  -1 bis -0,5 %: stunden: 3930 | altcoins_naechste_stunde_prozent: 0.060
+  -0,5 bis 0 %: stunden: 19664 | altcoins_naechste_stunde_prozent: -0.004
+  0 bis +0,5 %: stunden: 19942 | altcoins_naechste_stunde_prozent: -0.023
+  +0,5 bis +1 %: stunden: 4085 | altcoins_naechste_stunde_prozent: -0.010
+  +1 bis +2 %: stunden: 1555 | altcoins_naechste_stunde_prozent: 0.045
+  BTC ueber +2 %: stunden: 395 | altcoins_naechste_stunde_prozent: 0.256
+  korrelation_btc_stunde_zu_altcoins_naechste_stunde: -0.014
+  Altcoin-Korb kaufen nach BTC-Stunde ueber +1 %, 1 h halten: brutto: +0.09% (n=1950, 95%: +0.03 bis +0.14, im Plus 54%) | netto: -0.91% (n=1950, 95%: -0.96 bis -0.85, im Plus 16%)
+  Altcoin-Korb kaufen nach BTC-Stunde ueber +1 %, 4 h halten: brutto: +0.11% (n=1948, 95%: -0.04 bis +0.24, im Plus 56%) | netto: -0.89% (n=1948, 95%: -1.03 bis -0.75, im Plus 30%)
+  Altcoin-Korb kaufen nach BTC-Stunde ueber +1 %, 24 h halten: brutto: +0.51% (n=1950, 95%: +0.04 bis +0.96, im Plus 56%) | netto: -0.49% (n=1950, 95%: -0.96 bis -0.04, im Plus 47%)
+  Altcoin-Korb kaufen nach BTC-Stunde unter -1 %, 1 h halten: brutto: +0.10% (n=1976, 95%: +0.03 bis +0.17, im Plus 59%) | netto: -0.90% (n=1976, 95%: -0.97 bis -0.83, im Plus 24%)
+  Altcoin-Korb kaufen nach BTC-Stunde unter -1 %, 4 h halten: brutto: +0.34% (n=1974, 95%: +0.19 bis +0.48, im Plus 59%) | netto: -0.66% (n=1974, 95%: -0.81 bis -0.52, im Plus 41%)
+  Altcoin-Korb kaufen nach BTC-Stunde unter -1 %, 24 h halten: brutto: +1.15% (n=1975, 95%: +0.68 bis +1.66, im Plus 60%) | netto: +0.15% (n=1975, 95%: -0.32 bis +0.65, im Plus 52%)
+  Vergleich: Altcoin-Korb zu jeder Zeit, 1 h halten: brutto: +0.02% (n=7363, 95%: -0.01 bis +0.04, im Plus 53%) | netto: -0.98% (n=7363, 95%: -1.00 bis -0.96, im Plus 9%)
+  Vergleich: Altcoin-Korb zu jeder Zeit, 4 h halten: brutto: +0.02% (n=7361, 95%: -0.03 bis +0.06, im Plus 53%) | netto: -0.98% (n=7361, 95%: -1.02 bis -0.93, im Plus 23%)
+  Vergleich: Altcoin-Korb zu jeder Zeit, 24 h halten: brutto: +0.02% (n=7362, 95%: -0.14 bis +0.18, im Plus 52%) | netto: -0.98% (n=7362, 95%: -1.13 bis -0.82, im Plus 40%)
+
+== B_btc_folgt_aktien
+  handelstage: 1483
+  korrelation_gleicher_tag: 0.345
+  korrelation_naechste_24h: -0.044
+  BTC 24 h kaufen nach Aktien-Tag ueber +1 %: brutto: +0.07% (n=194, 95%: -0.34 bis +0.49, im Plus 48%) | netto: -0.93% (n=194, 95%: -1.33 bis -0.51, im Plus 34%)
+  BTC 24 h kaufen nach Aktien-Tag im Plus: brutto: -0.08% (n=795, 95%: -0.28 bis +0.12, im Plus 48%) | netto: -1.07% (n=795, 95%: -1.28 bis -0.88, im Plus 30%)
+  BTC 24 h kaufen nach Aktien-Tag im Minus: brutto: +0.17% (n=673, 95%: -0.06 bis +0.40, im Plus 53%) | netto: -0.83% (n=673, 95%: -1.06 bis -0.60, im Plus 33%)
+  BTC 24 h kaufen nach Aktien-Tag unter -1 %: brutto: +0.21% (n=159, 95%: -0.28 bis +0.73, im Plus 54%) | netto: -0.79% (n=159, 95%: -1.27 bis -0.27, im Plus 35%)
+  BTC 24 h kaufen Vergleich: jeder Handelstag: brutto: +0.04% (n=1483, 95%: -0.10 bis +0.19, im Plus 51%) | netto: -0.95% (n=1483, 95%: -1.10 bis -0.80, im Plus 32%)
+  korrelation_gleicher_tag_je_jahr: 2021: 0.245 | 2022: 0.554 | 2023: 0.171 | 2024: 0.413 | 2025: 0.347 | 2026: 0.281
+
+== C_zinsentscheidungen
+  1 h nach Bekanntgabe: fomc_bewegung_betrag_prozent: 1.151 | normal_bewegung_betrag_prozent: 0.431 | verhaeltnis: 2.669 | fomc_richtung: +0.33% (n=47, 95%: -0.11 bis +0.77, im Plus 51%) | normal_richtung: -0.01% (n=1306, 95%: -0.05 bis +0.02, im Plus 52%)
+  4 h nach Bekanntgabe: fomc_bewegung_betrag_prozent: 1.892 | normal_bewegung_betrag_prozent: 0.759 | verhaeltnis: 2.493 | fomc_richtung: +0.19% (n=47, 95%: -0.55 bis +0.90, im Plus 55%) | normal_richtung: +0.06% (n=1306, 95%: -0.00 bis +0.12, im Plus 54%)
+  24 h nach Bekanntgabe: fomc_bewegung_betrag_prozent: 2.961 | normal_bewegung_betrag_prozent: 2.111 | verhaeltnis: 1.403 | fomc_richtung: -0.16% (n=47, 95%: -1.25 bis +1.00, im Plus 49%) | normal_richtung: +0.07% (n=1306, 95%: -0.09 bis +0.23, im Plus 52%)
+  24 h vor Bekanntgabe: fomc: +0.26% (n=47, 95%: -0.51 bis +1.01, im Plus 60%) | fomc_bewegung_betrag_prozent: 1.926
+  Bot-artige Trades (Stop 2 %, Ziel 4 %, max. 24 h), Einstieg bis 12 h um den Termin: netto: -1.12% (n=1175, 95%: -1.57 bis -0.63, im Plus 32%) | schwankung_prozent: 2.689
+  Bot-artige Trades, Einstieg mehr als 48 h vom Termin entfernt: netto: -0.97% (n=47239, 95%: -1.05 bis -0.90, im Plus 29%) | schwankung_prozent: 2.336
+  termine: 47
+
+== D_kursspruenge
+  nach Sprung nach oben (> 3 Std.-Abw.): Anzahl: 482
+  nach Sprung nach oben (> 3 Std.-Abw.): davon bis 2 h um eine Zinsentscheidung: 8
+  nach Sprung nach oben (> 3 Std.-Abw.), BTC kaufen, 1 h halten: brutto: +0.12% (n=482, 95%: +0.01 bis +0.22, im Plus 50%) | netto: -0.88% (n=482, 95%: -0.99 bis -0.78, im Plus 15%)
+  nach Sprung nach oben (> 3 Std.-Abw.), BTC kaufen, 4 h halten: brutto: +0.12% (n=482, 95%: -0.07 bis +0.30, im Plus 54%) | netto: -0.87% (n=482, 95%: -1.06 bis -0.70, im Plus 24%)
+  nach Sprung nach oben (> 3 Std.-Abw.), BTC kaufen, 24 h halten: brutto: +0.63% (n=482, 95%: +0.19 bis +1.05, im Plus 57%) | netto: -0.37% (n=482, 95%: -0.81 bis +0.04, im Plus 41%)
+  nach Sprung nach oben (> 3 Std.-Abw.), Altcoin-Korb kaufen, 4 h halten: brutto: +0.14% (n=482, 95%: -0.16 bis +0.41, im Plus 58%) | netto: -0.85% (n=482, 95%: -1.15 bis -0.59, im Plus 32%)
+  nach Sprung nach oben (> 3 Std.-Abw.), Altcoin-Korb kaufen, 24 h halten: brutto: +0.63% (n=482, 95%: -0.08 bis +1.28, im Plus 57%) | netto: -0.37% (n=482, 95%: -1.08 bis +0.28, im Plus 46%)
+  nach Sprung nach unten (< -3 Std.-Abw.): Anzahl: 528
+  nach Sprung nach unten (< -3 Std.-Abw.): davon bis 2 h um eine Zinsentscheidung: 15
+  nach Sprung nach unten (< -3 Std.-Abw.), BTC kaufen, 1 h halten: brutto: +0.02% (n=528, 95%: -0.09 bis +0.11, im Plus 55%) | netto: -0.98% (n=528, 95%: -1.08 bis -0.88, im Plus 12%)
+  nach Sprung nach unten (< -3 Std.-Abw.), BTC kaufen, 4 h halten: brutto: +0.12% (n=528, 95%: -0.07 bis +0.30, im Plus 55%) | netto: -0.88% (n=528, 95%: -1.07 bis -0.70, im Plus 26%)
+  nach Sprung nach unten (< -3 Std.-Abw.), BTC kaufen, 24 h halten: brutto: +0.38% (n=528, 95%: -0.10 bis +0.85, im Plus 54%) | netto: -0.62% (n=528, 95%: -1.10 bis -0.16, im Plus 39%)
+  nach Sprung nach unten (< -3 Std.-Abw.), Altcoin-Korb kaufen, 4 h halten: brutto: +0.28% (n=528, 95%: -0.03 bis +0.60, im Plus 56%) | netto: -0.71% (n=528, 95%: -1.03 bis -0.40, im Plus 36%)
+  nach Sprung nach unten (< -3 Std.-Abw.), Altcoin-Korb kaufen, 24 h halten: brutto: +0.83% (n=528, 95%: -0.03 bis +1.69, im Plus 59%) | netto: -0.18% (n=528, 95%: -1.02 bis +0.68, im Plus 48%)
+  Vergleich: BTC zu jeder Stunde kaufen, 1 h halten: brutto: +0.00% (n=51793, 95%: -0.00 bis +0.01, im Plus 50%) | netto: -0.99% (n=51793, 95%: -1.00 bis -0.99, im Plus 4%)
+  Vergleich: BTC zu jeder Stunde kaufen, 4 h halten: brutto: +0.01% (n=51786, 95%: -0.01 bis +0.03, im Plus 51%) | netto: -0.98% (n=51786, 95%: -1.00 bis -0.96, im Plus 12%)
+  Vergleich: BTC zu jeder Stunde kaufen, 24 h halten: brutto: +0.08% (n=51786, 95%: -0.02 bis +0.18, im Plus 51%) | netto: -0.92% (n=51786, 95%: -1.02 bis -0.82, im Plus 30%)
+
+== E_verwandte_coins_ziehen_nach
+  kandidaten: 32296
+  anfuehrer: 393
+  tage: 1391
+  verwandter Coin nach Anstieg des Anfuehrers: kaufen, 4 h halten: brutto: +0.12% (n=32289, 95%: -0.02 bis +0.27, im Plus 50%) | netto: -0.87% (n=32289, 95%: -1.01 bis -0.73, im Plus 31%) | vorsprung_gegen_alle_coins: +0.07% (n=32289, 95%: +0.04 bis +0.10, im Plus 47%)
+  verwandter Coin nach Anstieg des Anfuehrers: kaufen, 24 h halten: brutto: +0.37% (n=32280, 95%: -0.19 bis +0.93, im Plus 50%) | netto: -0.63% (n=32280, 95%: -1.18 bis -0.08, im Plus 42%) | vorsprung_gegen_alle_coins: +0.20% (n=32280, 95%: +0.09 bis +0.31, im Plus 46%)
+  verwandter Coin nach Absturz des Anfuehrers: kaufen, 4 h halten: brutto: +0.13% (n=7726, 95%: -0.16 bis +0.43, im Plus 52%) | netto: -0.87% (n=7726, 95%: -1.16 bis -0.57, im Plus 36%) | vorsprung_gegen_alle_coins: -0.09% (n=7726, 95%: -0.21 bis +0.02, im Plus 44%)
+  verwandter Coin nach Absturz des Anfuehrers: kaufen, 24 h halten: brutto: +0.47% (n=7726, 95%: -0.73 bis +1.75, im Plus 53%) | netto: -0.53% (n=7726, 95%: -1.72 bis +0.74, im Plus 45%) | vorsprung_gegen_alle_coins: -0.37% (n=7726, 95%: -0.66 bis -0.12, im Plus 42%)
+  netto_24h_je_jahr: 2021: -0.690 | 2022: -0.300 | 2023: -0.388 | 2024: -0.465 | 2025: -1.032 | 2026: -1.318
+  haeufigste_anfuehrer: AAVEUSDT: 471 | CRVUSDT: 399 | BONKUSDT: 357 | AXSUSDT: 345 | FTMUSDT: 322 | WIFUSDT: 319 | ENSUSDT: 309 | AVAXUSDT: 307
+
+== F_verwandte_aktien_ziehen_nach
+  kandidaten: 29220
+  verwandte Aktie am naechsten Tag kaufen (Eroeffnung bis Schluss): brutto: +0.02% (n=28619, 95%: -0.11 bis +0.14, im Plus 51%) | netto: -0.18% (n=28619, 95%: -0.31 bis -0.06, im Plus 46%) | vorsprung_gegen_alle_aktien: -0.01% (n=28619, 95%: -0.06 bis +0.03, im Plus 50%)
+  netto_je_jahr: 2014: -0.109 | 2015: -0.042 | 2016: -0.064 | 2017: -0.073 | 2018: -0.224 | 2019: -0.003 | 2020: -0.344 | 2021: -0.398 | 2022: -0.157 | 2023: -0.001 | 2024: -0.224 | 2025: -0.216 | 2026: -0.115
+  Vergleich: jede Aktie an jedem Tag (Eroeffnung bis Schluss): brutto_prozent: 0.021 | netto_prozent: -0.179
+
+== _meta
+  stunden: 51840
+  symbole: 618
+  kosten_je_seite: 0.005
+  fomc_termine: 47
+  sekunden: 461
