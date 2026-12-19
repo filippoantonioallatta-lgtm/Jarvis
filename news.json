@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:45:55.893001+00:00",
+  "updated": "2026-12-19T18:13:23.522527+00:00",
   "articles": [
     {
       "title": "Live hören: VfL Bochum gegen 1. FC Magdeburg - 2. Bundesliga",
@@ -7,6 +7,20 @@
       "text": "16. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 20:30 Uhr. 1. FC Magdeburg spielt in Bochum. Reporter: Sara Schwedmann",
       "date": "Sat, 19 Dec 2026 20:15:00 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
+      "text": "Wegen eines Brandes an Bord hat ein ICE kurz vor Bielefeld auf offener Strecke gehalten. Es kam zu zahlreichen Verspätungen und Ausfällen im Bahnverkehr.",
+      "date": "Sat, 19 Dec 2026 19:11:38 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
+      "uri": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
+      "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug wurde laut Polizei niemand verletzt. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
+      "date": "Sat, 19 Dec 2026 19:02:19 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
@@ -91,13 +105,6 @@
       "text": "Rund 560.000 Euro Nachzahlungen: Baden-Württembergs Fiskus prüft Influencer. Auch Gratis-Reisen und Geschenke können steuerliche Folgen haben.",
       "date": "2026-12-19T17:39:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Snowboard in Davos",
-      "uri": "https://www.sportschau.de/wintersport/snowboard/snowboard-in-davos,livestream-snowboard-118.html",
-      "text": "Der Snowboard-Weltcup macht Station in der Schweiz. Jan Wiecken kommentiert den Parallel-Slalom in Davos.",
-      "date": "Sat, 19 Dec 2026 17:36:30 +0100",
-      "category": "Sport"
     },
     {
       "title": "Bayer Leverkusen setzt Siegesserie fort",
@@ -205,6 +212,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Rettenegger feiert Double vor heimischem Publikum",
+      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/rettenegger-feiert-double-vor-heimischem-publikum,gundersen-maenner-ramsau-100.html",
+      "text": "Er bleibt der beste Kombinierer in diesem Winter. Stefan Rettenegger hat nach dem Massenstart am Freitag auch den Gundersen am Samstag für sich entschieden.",
+      "date": "Sat, 19 Dec 2026 15:15:52 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Skispringen: Maruyama verhindert ersten Weltcup-Sieg von Reisch",
       "uri": "https://www.sportschau.de/wintersport/skispringen/maruyama-verhindert-ersten-weltcup-sieg-von-reisch,frauen-engelberg-100.html",
       "text": "Neun Tage vor dem Beginn der ersten Frauen-Vierschanzentournee hat Agnes Reisch einen starken Auftritt gezeigt und für das beste deutsche Saisonergebnis gesorgt.",
@@ -237,13 +251,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
       "date": "Sat, 19 Dec 2026 13:25:03 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-      "uri": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-      "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-      "date": "Sat, 19 Dec 2026 13:24:12 +0100",
       "category": "Allgemein"
     },
     {
@@ -303,9 +310,9 @@
       "category": "Remscheid"
     },
     {
-      "title": "Jetzt live - Nkunku bringt Leipzig gegen Dortmund in Führung",
+      "title": "Jetzt live - Leipzig führt, Rot für Dortmunds Anton",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194251/rb-leipzig_borussia-dortmund/liveticker",
-      "text": "Im Topspiel am Samstagabend tritt Borussia Dortmund bei RB Leipzig an. Kann der BVB die Leverkusener von Platz eins verdrängen?",
+      "text": "Im Topspiel am Samstagabend tritt Borussia Dortmund bei RB Leipzig an. Nkunku bringt starke Leipziger früh in Führung.",
       "date": "Sat, 19 Dec 2026 10:53:41 +0100",
       "category": "Sport"
     },
@@ -338,16 +345,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
-      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
@@ -723,13 +730,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Netanjahu-Lager mobilisiert nach Krawallen gegen Eisenkot",
-      "uri": "https://www.tagesschau.de/ausland/asien/israel-proteste-eisenkot-100.html",
-      "text": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
-      "date": "Fri, 18 Dec 2026 14:45:53 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft - Frankfurter Rundschau",
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0t3MXpzdGxiWVZ2Z1BqanY4dGVrcHhsdkJwUE5QT0tDU2ZmMXp0VG9penZUdnl5cjJWVlJNMEJVeElTRmU0aXJPZEtkZlhwaTNZRTZzTV9WYVJwMGF3ZjdjSmp2MEZ2Zk54TFdONmd5N1lDNmZSYlFpZXpQcFc5aVA2NTRkZzdoZGZPMjdTTHpwaTBkQURqbXFTSnFKSm8?oc=5",
       "text": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft  Frankfurter Rundschau",
@@ -1024,13 +1024,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
-      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
-      "date": "Thu, 17 Dec 2026 14:27:46 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
       "text": "Die Explosion in der Sprengstofffabrik in Baric hat fast das ganze Werk zerstört. Das hat nicht nur Folgen für die serbische Industrie - es könnte auch ein Rückschlag für die Aufrüstung Europas sein. Von Silke Hahne.",
@@ -1091,6 +1084,13 @@
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTdpQ3ltMmlfYkJkSDJ1RURNWGNidjdqUFFmNW56aGk0VkZsSGpGakFrbkV0aEhvMlJMVFM3UzdaU2ZGamZaa1VkTURxdWV2TGRJcWRpOFNHeE1qOGpYaEdaT3ItQl9wdzFWeTZ1ci13Z1dRaHJrSWloeHJyUkdpZkR3d0UzQXRWaFE5Ylk4b1AtMUdqN1dyOV9DZ0RQOEhlcWJVWHRWY2xYYzA5VXJjWVBZWTRSUU44Um15WXpDUmxGZWx4STVLNmNFckU5WGJoRnhVcnVZTXB0UQ?oc=5",
       "text": "Remscheid: Polizei findet verschwundenen Zehnjährigen nach Großeinsatz  Spiegel",
       "date": "Thu, 17 Dec 2026 09:45:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst - T-Online",
+      "uri": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUk9pbXZtYkhzSkZJNWlIaWF3azNKVlNzZnFBUlU2OXBjVTFFZEM3ZDZBd1dJZkhjdEhIUGNtcFRWQmctUUw1WjBYaGhyOEU3c0JTN05Yc2hRWFp3dzZVMUtfVTI3NXNDMXduTFJWdlBDRmR1Q2s1T1BCdU5MQXdrd3ItSUFGZkVqZ1pWR3lyZmhsS2xaT2hCU3NyRGYyT2JpRDFFN1M2eGUtLVdUbkVCUzJROFR5UFV3OXQ2ZGN6ZGxLdmxudVpEa2xxREVsVGQ2OEJjX0NCTVVWQ1k5eXdIQlVrNHFodEhNcGc?oc=5",
+      "text": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst  T-Online",
+      "date": "Thu, 17 Dec 2026 07:36:16 GMT",
       "category": "Remscheid"
     },
     {
@@ -1248,7 +1248,7 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Jetzt live - Liverpool und Wirtz empfangen die Spurs",
+      "title": "Jetzt live - Liverpool führt gegen Tottenham",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153616/liverpool-fc_tottenham-hotspur/liveticker",
       "text": "Der FC Liverpool bekommt es in der Premier League mit Tottenham zu tun und will nach zwei sieglosen Ligaspielen in Folge wieder einen Sieg einfahren.",
       "date": "Sun, 13 Dec 2026 21:55:25 +0100",
