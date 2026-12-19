@@ -1,32 +1,81 @@
 {
-  "updated": "2026-12-19T08:23:40.972917+00:00",
+  "updated": "2026-12-19T09:19:16.791202+00:00",
   "articles": [
-    {
-      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
-      "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetz auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
-      "date": "Sat, 19 Dec 2026 09:21:55 +0100",
-      "category": "Allgemein"
-    },
     {
       "title": "Livestream: Wintersport im Ersten",
       "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-124.html",
       "text": "Der Wintersport im Ersten unter anderem mit Skispringen, Eishockey, Rodeln und der Nordischen Kombination.",
-      "date": "Sat, 19 Dec 2026 09:13:36 +0100",
+      "date": "Sat, 19 Dec 2026 10:17:56 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "So läuft der Wintersport heute und morgen in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Das letzte Wintersport-Wochenende vor Weihnachten bringt viele Highlights.",
+      "date": "Sat, 19 Dec 2026 10:08:56 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wendl/Arlt geben in China Sieg aus der Hand",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sat, 19 Dec 2026 10:02:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt im Ticker - Nordische Kombination der Frauen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co6196/ramsau-a-d/ma12318988/liveticker-list",
+      "text": "Letzter Wettkampf vor Weihnachten: Wie schlagen sich die deutschen Kombiniererinnen?",
+      "date": "Sat, 19 Dec 2026 10:00:05 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "date": "2026-12-19T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "date": "2026-12-19T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Skicross der Männer und Frauen",
+      "uri": "https://www.sportschau.de/wintersport/freestyle/skicross-der-maenner-und-frauen,livestream-skicross-samstag-100.html",
+      "text": "Skicross-Weltcup in Innichen. Moritz Kühn kommentiert die Rennen der Frauen und Männer.",
+      "date": "Sat, 19 Dec 2026 09:48:55 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jahrelang nur Enttäuschungen, jetzt Weltspitze: Das Erfolgsrezept der DHB-Frauen",
+      "uri": "https://www.sportschau.de/handball/nationalmannschaft/wie-bei-dhb-frauen-aus-frust-freude-wurde,vorbericht-finale-100.html",
+      "text": "Dass die WM-Silbermedaille aus dem vergangenen Jahr kein Ausrutscher war, das stellen die deutschen Handballerinnen gerade bei der EM unter Beweis. Im Finale spielen sie um Gold. Wie hat das DHB-Team den Sprung in die Weltspitze geschafft?",
+      "date": "Sat, 19 Dec 2026 09:44:24 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+      "uri": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+      "date": "Sat, 19 Dec 2026 09:27:03 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+      "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+      "date": "Sat, 19 Dec 2026 09:21:55 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Müller mit Vancouver erstmals MLS-Champion",
       "uri": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-mit-vancouver-erstmals-mls-champion,mueller-holt-mls-titel-100.html",
       "text": "Thomas Müller hat mit den Vancouver Whitecaps vor einer Rekordkulisse erstmals den Titel in der Major League Soccer gewonnen.",
       "date": "Sat, 19 Dec 2026 09:11:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt im Ticker - Nordische Kombination der Männer",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co812/ramsau-a-d/ma12318985/liveticker-list",
-      "text": "Letzter Wettkampf vor Weihnachten: Wie schlagen sich die deutschen Kombinierer?",
-      "date": "Sat, 19 Dec 2026 09:03:02 +0100",
       "category": "Sport"
     },
     {
@@ -118,13 +167,6 @@
       "uri": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html",
       "text": "Deutschlands Handballerinnen treffen im Endspiel der Europameisterschaft auf Frankreich. Der Olympiazweite gewann das Halbfinale gegen Topfavorit Norwegen.",
       "date": "Fri, 18 Dec 2026 23:38:36 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Mit TV-Übersicht: Spielplan zur Handball-EM der Frauen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/mit-tv-uebersicht-spielplan-der-handball-em-der-frauen,handball-em-frauen-spielplan-tv-100.html",
-      "text": "Seit dem 3. Dezember geht es für das deutsche Handball-Frauen-Nationalteam um den Europameistertitel. Alle deutschen Spiele sind live im TV zu sehen, darunter ein mögliches Finale.",
-      "date": "Fri, 18 Dec 2026 22:28:04 +0100",
       "category": "Sport"
     },
     {
@@ -247,13 +289,6 @@
       "category": "Technik"
     },
     {
-      "title": "Hannawald erklärt Geigers Probleme: \"Hat ihn ausgezeichnet\"",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/hannawald-erklaert-geigers-probleme,karl-geiger-sven-hannawald-probleme-erklaerung-100.html",
-      "text": "Karl Geiger kämpft auch in der Qualifikation in Engelberg mit Problemen. Sportschau-Experte Sven Hannawald erklärt, warum.",
-      "date": "Fri, 18 Dec 2026 18:55:54 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
       "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
@@ -289,13 +324,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Schritt aus der Krise: Alle DSV-Adler überstehen Quali in Engelberg",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/schritt-aus-der-krise-dsv-adler-ueberstehen-qualifikation,engelberg-grossschanze-maenner-qualifikation-freitag-100.html",
-      "text": "Der Skisprung-Weltcup am Samstag in Engelberg wird mit sechs deutschen Startern stattfinden. Alle DSV-Adler überstanden die Qualifikation.",
-      "date": "Fri, 18 Dec 2026 18:15:58 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
       "uri": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
       "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
@@ -315,6 +343,13 @@
       "text": "Der DAX hat eine turbulente Woche versöhnlich abgeschlossen und zugelegt. Damit wird es für den Rest des Jahres wieder spannend. Kommt die Weihnachtsrally doch noch?",
       "date": "Fri, 18 Dec 2026 18:10:23 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGlqbGFDeENyV2todTlNTUZQcDZKdnZnT3MtLWFlY1E1cnZTRGVlMEsxWGdwRFk1Mjk5UXpiNGR1QWdMNHQxMmIteUxieEtNWXRUdy1mTUFqQzViQlltLXlRVFBJTTNtdlU3UHo4UnpEeGZweGhBSjVtU21McnVYSdIBf0FVX3lxTFBweWJJa25BNmJxTUhqOXpOX3A3R2lFV3ZUck15SFM4b2E3bHNPNEVmRXpSTm02elQ0NzFQbHdJVjJILXpYM2x1QUFPUXNOVF96d1FiNVB6LUVGYTdydDdiNUxiakUzY3cwOVI4THRqUXlxZGRXU2JqRVMzNkhHam8?oc=5",
+      "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  WDR",
+      "date": "Fri, 18 Dec 2026 16:46:08 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
@@ -350,13 +385,6 @@
       "text": "Nach einer Welle von Cyberattacken will Südkorea diese künftig härter bestrafen.",
       "date": "2026-12-18T17:17:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "So läuft der Wintersport ab Samstag in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Das letzte Wintersport-Wochenende vor Weihnachten bringt viele Highlights.",
-      "date": "Fri, 18 Dec 2026 17:14:03 +0100",
-      "category": "Sport"
     },
     {
       "title": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
@@ -485,6 +513,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaE9SMEVfMHhBVUpFNy00ZjVYUkdSblVqNXJqNENtRFduYTBKazJRcU1oVERkSFEyZDRjME9nNDNkeVhwUHdCMlZGRmJvaTUxUm5uN21Eb2pXZlpDUVBldy0zbDAzeFZ6TlpKZ3BWOWJ0bnNJbjFmR3FhRXdXYll2eXA4N3R0MExDejJhTlRtS3Y4MFQ2UlRKa3B3MVlFdmw4ekVBcnB2ZTVuRnRjMFRMUm9zWQ?oc=5",
+      "text": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft  STERN.de",
+      "date": "Fri, 18 Dec 2026 14:15:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
       "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
@@ -546,13 +581,6 @@
       "text": "Israels rechte Opposition will am Samstag erneut gegen die neue Regierung von Premier Eisenkot auf die Straße gehen. Am Donnerstag kam es bei Protesten zu gewaltsamen Ausschreitungen. Dutzende Menschen wurden festgenommen.",
       "date": "Fri, 18 Dec 2026 14:45:53 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter - WAZ",
-      "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHBJOXBPdXE4Z24tLWNXNkVTYVNlcHVNLUI4LTJFZUNjSVR2a2U0YXVvTmVmcWgzZ3p0MEladV9Bb3VoOVdINDY4TkhHeDNQdmFQQmRhc3BzVUZSel9ELTF6a1NFWjlhZVQzSXZ6LXlxSlN2dk9VTFY3TmVsQ1R2RldwU1FGcXhUcjFrNzJha2h4SmFJaTFpUFZmZXAwMHROcW44emJVR1dUWUNrTDFENFZQOE5RcmxNRmNNcTZ4ZG9WXzJ0ZU9IN3FkcnZ6aHd5Snc?oc=5",
-      "text": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter  WAZ",
-      "date": "Fri, 18 Dec 2026 13:45:26 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Ist Reverse Engineering wirklich so einfach? | c't 3003",
@@ -625,25 +653,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise-Angebot: iX-Workshop IT-Grundschutz-Praktiker mit Zertifikat",
-      "uri": "https://www.heise.de/news/iX-Workshop-IT-Grundschutz-Praktiker-mit-Zertifikat-11548682.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Erhalten Sie einen umfassenden Einblick in die Praxis der IT-Grundschutz-Methodik des BSI. Mit anschließender Prüfung und Zertifizierung.",
-      "date": "2026-12-18T14:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "BVB ohne den \"besten Mittelfeldspieler der Liga\" in Leipzig",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-bvb-ohne-den-besten-mittelfeldspieler-der-liga-in-leipzig-100.html",
       "text": "Schwere Auswärtsaufgabe für den BVB. Im Topspiel geht's bei RB Leipzig zur Sache. Ohne den \"besten Mittelfeldspieler der Liga\".",
       "date": "Fri, 18 Dec 2026 13:51:00 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Anonymisierendes Linux Tails 7.19.1 schließt Sicherheitslücken",
-      "uri": "https://www.heise.de/news/Anonymisierendes-Linux-Tails-7-19-1-schliesst-Sicherheitsluecken-11566079.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein ungeplantes Zwischenrelease des anonymisierenden Linux Tails schließt Sicherheitslücken und bessert Fehler aus.",
-      "date": "2026-12-18T13:46:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
@@ -723,13 +737,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Krim-Brücke: Ukraine greift offenbar erneut an",
-      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html",
-      "text": "Die Ukraine hat nach russischen Angaben erneut die Brücke zur annektierten Halbinsel Krim angegriffen. Der Verkehr wurde eingestellt. Die russische Armee transportiert über die Brücke unter anderem militärische Ausrüstung.",
-      "date": "Fri, 18 Dec 2026 10:14:17 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
@@ -769,13 +776,6 @@
       "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVm1pN3ZKTm05MTJSMkpxamNhNm82a3RXRHc4Sy1WS2pfSWs3QnhVRWxyTEhkU2U5ZjFfNS0xQXpJdnl6dFNNaGNFOFZiUlNXeldhN2FIaGlvcXVKOWhaalhxNTZZcjFfTnpwT2FRM3BSbXlsc3l3NkRqei1BNDc2U2hoVjlNN2prZlJhcTZCM2tMcEY4YnJ4VHNUc1F5cVpNb0RzUE5FVElaZXFp?oc=5",
       "text": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm  RP Online",
       "date": "Fri, 18 Dec 2026 07:17:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Verdächtiger nach mutmaßlichem Missbrauch eines Zehnjährigen vor Haftrichter - upday News",
-      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTVXSXV3bWFrZTdaLXdfalRNWGtnNWcxTXR4Y1Zad0c0S2VtQkhtRF92MnNKTHo3UW9tbV9CSTNfbWNNb1BSZHFfa1RZTldfQVRIZlNteTBGTnhnSmRUcHZVTklGQ3NvNnE2bERoLUdQdzM5eEFNNjFZcFhqRlMtcGJJSjN6YXpEWlZnQmNfd0x5NU1qd3hWZjlOYXBKMDNlSUxJOVN6TXhSX0I0NkU3VGJmWQ?oc=5",
-      "text": "Remscheid: Verdächtiger nach mutmaßlichem Missbrauch eines Zehnjährigen vor Haftrichter  upday News",
-      "date": "Fri, 18 Dec 2026 07:16:27 GMT",
       "category": "Remscheid"
     },
     {
@@ -877,10 +877,10 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
-      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1lOQklfMUxWQklHUzVKRE5icWFxR0NNWWdQb3RfSmpWeWhxN3lGZjBvXzNmX05SSUFHR1ZweDdZX2JjMmpRSFR4Wk8wclhuUDV2dXZsUWE0UnpIXy0tYVRCSDgzWlJvRGZYb0ZQZ1c0SjdZa29femFzeWtYTWhMUWxGdkZFM3NQSkJzcWRTVHJualJjMm1QcjBJM3F5TDdjTEE5Y01td1YyZ2ZXR1ktX2I4dkJRRWdQazFvcnJBX3JpQ0phcXJYanFTQ0J1OVRIdHA5U0VPZTZIUlctc21Gd2RzWHV0TUhzYmFNdEllS0xvYVZvNFJBV3hlZFR2UQ?oc=5",
-      "text": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus  Spiegel",
-      "date": "Thu, 17 Dec 2026 17:23:00 GMT",
+      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
+      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
+      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
       "category": "Remscheid"
     },
     {
@@ -905,6 +905,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Junge in Remscheid missbraucht - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0gza0JyeTFBQ3BWTjAzVlJqemRCODZva2JUTWNKM2xRUzRySDY4VGpNN3h3Nk9qUW5tLXM5OHQxMUltTWRqNlVEd3MzMGJKSngwaEpyZjhYOWwtSUh0UklCaXRXTFU5YVdWNHhkbW1DcDVIbFcycHhONlA3MDA3RWtKQktId3p6MU5qSXgzbm1uallCRDJDaGpBdzlzVVdldVF4QmxScw?oc=5",
+      "text": "Junge in Remscheid missbraucht  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 15:38:32 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
       "uri": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
       "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
@@ -917,13 +924,6 @@
       "text": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen  Spiegel",
       "date": "Thu, 17 Dec 2026 15:02:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Skicross der Männer und Frauen",
-      "uri": "https://www.sportschau.de/wintersport/freestyle/skicross-der-maenner-und-frauen,livestream-skicross-samstag-100.html",
-      "text": "Skicross-Weltcup in Innichen. Moritz Kühn kommentiert die Rennen der Frauen und Männer.",
-      "date": "Thu, 17 Dec 2026 15:51:14 +0100",
-      "category": "Sport"
     },
     {
       "title": "Premier Burnham will britisches Parlament reformieren",
@@ -966,13 +966,6 @@
       "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
       "date": "Thu, 17 Dec 2026 14:36:49 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVhkS3Q4UGFRbmNjSE5OQ3lTNnRsVm1GOXZGM3NmdldvTjJPelFJc21iT0pzRGlreFA4X1I1MF9pNFlBMXl1UjZDTENEWW81cGVzNm9xVWdqVklMRWNPY2tsT09oemhiSjFTUWh0MEVnVWdXb2NHaVV6MDBHMU43Q0Y1WlZmLURRcDNCMUxiSTJVQkl1b0o0SnI4SUk5U3FWQk4tQUlJQnlCSWNNZXhwRmNSeXR3WksxYTdvdm1vUlNtdV9reklLX2N6Yw?oc=5",
-      "text": "Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
-      "date": "Thu, 17 Dec 2026 13:16:39 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
@@ -1056,13 +1049,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
       "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
       "date": "Thu, 17 Dec 2026 05:41:32 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "UN-Generalsekretär Guterres verabschiedet sich mit Kritik an USA und Russland",
-      "uri": "https://www.tagesschau.de/ausland/amerika/guterres-kritik-100.html",
-      "text": "Zehn Jahre stand Guterres an der Spitze der Vereinten Nationen. Als \"zutiefst besorgt\" äußerte er sich über den Zustand der Welt. Gleichzeitig verteidigte er sich gegen Kritiker. Von M. Ganslmeier.",
-      "date": "Thu, 17 Dec 2026 01:40:22 +0100",
       "category": "Welt"
     },
     {
@@ -1323,6 +1309,13 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
+      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin und Skispringen.",
+      "date": "Tue, 01 Dec 2026 12:23:54 +0100",
+      "category": "Sport"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
