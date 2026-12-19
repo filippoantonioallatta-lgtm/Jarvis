@@ -4,7 +4,7 @@ name: Scanner-Test Trendfolge (temporaer)
 on:
   push:
     branches: [scanner-test]
-    paths: ['tools/scanner/trend.py', '.github/workflows/scanner-trend.yml']
+    paths: ['tools/scanner/trend.py', 'tools/scanner/diag_trend.py', '.github/workflows/scanner-trend.yml']
   workflow_dispatch:
 
 permissions:
@@ -27,12 +27,11 @@ jobs:
           path: data
           run-id: '50336632078'
           github-token: ${{ github.token }}
-      - run: python tools/scanner/trend.py data/binance_1h.npz res | tee res_log.txt
+      - run: python tools/scanner/diag_trend.py data/binance_1h.npz res | tee res_log.txt
       - name: Ergebnis ablegen
         run: |
           mkdir -p tools/scanner/ergebnisse/trend
-          cp res/trend.json tools/scanner/ergebnisse/trend/
-          cp res_log.txt tools/scanner/ergebnisse/trend/protokoll.txt
+          cp res/diag.json tools/scanner/ergebnisse/trend/
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add tools/scanner/ergebnisse/trend
