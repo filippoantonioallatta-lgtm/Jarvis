@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-19T05:18:27.055700+00:00",
+  "updated": "2026-12-19T06:19:06.612663+00:00",
   "articles": [
+    {
+      "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+      "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
+      "date": "Sat, 19 Dec 2026 07:14:04 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kommentar: Die KI-Revolution frisst ihre Kinder",
+      "uri": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
+      "date": "2026-12-19T07:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Der optimale Selbstbau-PC – trotz Speicherkrise | c’t uplink",
+      "uri": "https://www.heise.de/news/Der-optimale-Selbstbau-PC-trotz-Speicherkrise-c-t-uplink-11565258.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Podcast erklärt, wie ihr euren PC auf Engpässe checkt und passend  aufrüstet. Als Selbstbauvorschlag stellen wir einen besonders leisen  Allrounder vor.",
+      "date": "2026-12-19T06:30:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Heimkino-Jahresrückblick: Diese Filme sahen 2026 am besten aus",
       "uri": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-sahen-2026-am-besten-aus-11565042.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -13,13 +34,6 @@
       "uri": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
       "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier, K. Moeck.",
       "date": "Sat, 19 Dec 2026 05:00:25 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
-      "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-      "date": "Sat, 19 Dec 2026 04:31:37 +0100",
       "category": "Allgemein"
     },
     {
@@ -46,14 +60,14 @@
     {
       "title": "Bayern-Boss Max Eberl - \"Eine sehr intensive Abschlussphase\"",
       "uri": "https://www.sportschau.de/fussball/bundesliga/bayern-boss-max-eberl-eine-sehr-intensive-abschlussphase,video-schalte-max-eberl-bayern-muenchen-100.html",
-      "text": "Der FC Bayern steckt in unsicheren Phase, geplagt von Verletzungssorgen. Nach dem letzten Spiel vor der Winterpause äußert sich Max Eberl im Sportschau-Interview zur Situation.",
+      "text": "Der FC Bayern steckt in einer unsicheren Phase, geplagt von Verletzungssorgen. Nach dem letzten Spiel vor der Winterpause äußert sich Max Eberl im Sportschau-Interview zur Situation.",
       "date": "Fri, 18 Dec 2026 23:49:13 +0100",
       "category": "Sport"
     },
     {
       "title": "Iserlohn knackt Spitzenreiter München - die Highlights",
       "uri": "https://www.sportschau.de/eishockey/del/iserlohn-knackt-spitzenreiter-muenchen-die-highlights,video-iserlohn-muenchen-100.html",
-      "text": "In der DEL haben die Iserlohn Roosters zu Hause mit 6:3 gegen den EHC aus München gewonnen, die weiter die Führung in der Tabelle inne haben.",
+      "text": "In der DEL haben die Iserlohn Roosters zu Hause mit 6:3 gegen den EHC aus München gewonnen, der weiter die Führung in der Tabelle innehat.",
       "date": "Fri, 18 Dec 2026 23:48:40 +0100",
       "category": "Sport"
     },
@@ -100,7 +114,7 @@
       "category": "Sport"
     },
     {
-      "title": "Der 1. FC Nürnberg hat das Siegen verlernt - auch gegen Osnabrück",
+      "title": "Nürnberg hat das Siegen verlernt - auch gegen Osnabrück",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/nuernberg-laesst-auch-gegen-osnabrueck-punkte-liegen,spielbericht-nuernberg-osnabrueck-100.html",
       "text": "Der 1. FC Nürnberg kommt nicht mehr richtig in Tritt. Gegen Osnabrück verspielt der \"Club\" eine Führung und kann am Ende froh sein, noch einen Punkt mitzunehmen.",
       "date": "Fri, 18 Dec 2026 21:12:24 +0100",
@@ -280,6 +294,13 @@
       "text": "Der DAX hat eine turbulente Woche versöhnlich abgeschlossen und zugelegt. Damit wird es für den Rest des Jahres wieder spannend. Kommt die Weihnachtsrally doch noch?",
       "date": "Fri, 18 Dec 2026 18:10:23 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGlqbGFDeENyV2todTlNTUZQcDZKdnZnT3MtLWFlY1E1cnZTRGVlMEsxWGdwRFk1Mjk5UXpiNGR1QWdMNHQxMmIteUxieEtNWXRUdy1mTUFqQzViQlltLXlRVFBJTTNtdlU3UHo4UnpEeGZweGhBSjVtU21McnVYSdIBf0FVX3lxTFBweWJJa25BNmJxTUhqOXpOX3A3R2lFV3ZUck15SFM4b2E3bHNPNEVmRXpSTm02elQ0NzFQbHdJVjJILXpYM2x1QUFPUXNOVF96d1FiNVB6LUVGYTdydDdiNUxiakUzY3cwOVI4THRqUXlxZGRXU2JqRVMzNkhHam8?oc=5",
+      "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  WDR",
+      "date": "Fri, 18 Dec 2026 16:46:08 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
@@ -653,20 +674,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Vorratsdatenspeicherung: Bundestag beschließt Speicherpflicht für IP-Adressen",
-      "uri": "https://www.heise.de/news/Vorratsdatenspeicherung-Bundestag-beschliesst-Speicherpflicht-fuer-IP-Adressen-11566043.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Seit zwei Jahrzehnten streiten Abgeordnete über die sogenannte Vorratsdatenspeicherung. Sie soll bald wieder gelten, allerdings in deutlich abgespeckter Form.",
-      "date": "2026-12-18T13:11:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Anthropics neue Forschungsinitiative: Claude vermutet, Wissenschaftler testen",
-      "uri": "https://www.heise.de/news/Anthropics-neuer-Forschungsansatz-KI-liefert-Ideen-Wissenschaftler-pruefen-sie-11566009.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Anthropic veröffentlicht einen großen Katalog KI-generierter Hypothesen aus der Biologie und fördert deren Überprüfung mit bis zu 100 Millionen US-Dollar.",
-      "date": "2026-12-18T12:59:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
       "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
       "text": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
@@ -783,13 +790,6 @@
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTVXSXV3bWFrZTdaLXdfalRNWGtnNWcxTXR4Y1Zad0c0S2VtQkhtRF92MnNKTHo3UW9tbV9CSTNfbWNNb1BSZHFfa1RZTldfQVRIZlNteTBGTnhnSmRUcHZVTklGQ3NvNnE2bERoLUdQdzM5eEFNNjFZcFhqRlMtcGJJSjN6YXpEWlZnQmNfd0x5NU1qd3hWZjlOYXBKMDNlSUxJOVN6TXhSX0I0NkU3VGJmWQ?oc=5",
       "text": "Remscheid: Verdächtiger nach mutmaßlichem Missbrauch eines Zehnjährigen vor Haftrichter  upday News",
       "date": "Fri, 18 Dec 2026 07:16:27 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Vermisster Zehnjähriger in Remscheid gefunden – 55-Jähriger wegen Missbrauchsverdachts festgenommen - Wuppertal total",
-      "uri": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmw3MFVEMnJqd2NxNmdJaTd6c3RwRU5GcFlUc0ppam5pczRnRGNOaWIxc3FtaDRlWXRIUHRRVGYxMVFUUDY2NzVGWkxnWHNmOEdRUDRldllTSU1qalU2QkZRa0czZzYydHpWVkJEQ01OSnFINTJUVDFBZXo1Q25VaU9DcUdGM091UlJxRGxac0F2ZEVvM0pHMUc5SzRRZ2ZJQ09lUkp0WEFsLUhpTVQwVEpJTHh2WEFZMEtodmcyVlhxZGdaZTRmUkx6R3ZZX215NUpIeg?oc=5",
-      "text": "Vermisster Zehnjähriger in Remscheid gefunden – 55-Jähriger wegen Missbrauchsverdachts festgenommen  Wuppertal total",
-      "date": "Fri, 18 Dec 2026 07:13:29 GMT",
       "category": "Remscheid"
     },
     {
