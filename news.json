@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-19T20:51:23.785321+00:00",
+  "updated": "2026-12-19T21:48:39.382832+00:00",
   "articles": [
     {
-      "title": "Jetzt live - Ausgleich! Hofmann überlistet FCM-Abwehr",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195343/vfl-bochum_1-fc-magdeburg/liveticker",
-      "text": "Es macht aktuell Spaß, Magdeburg beim Fußballspielen zuzusehen. Setzt der FCM auch in Bochum seine Erfolgsserie fort?",
-      "date": "Sat, 19 Dec 2026 21:50:33 +0100",
+      "title": "Viermal Alu, aber kein Tor - Hansa Rostock unterliegt Preußen Münster",
+      "uri": "https://www.sportschau.de/regional/ndr/Dritte-Liga-Hansa-Rostock-Preussen-Muenster-Niederlage,hansa-1092.html",
+      "text": "Es war wie verhext - am Ende stand aber die sechste Saisonniederlage. In der Tabelle ging es für die Mecklenburger weiter bergab.",
+      "date": "Sat, 19 Dec 2026 22:27:42 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Magdeburg gewinnt Schlagabtausch in Bochum",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-gewinnt-schlagabtausch-in-bochum,spielbericht-vfl-bochum-magdeburg-100.html",
+      "text": "Zweimal den Ausgleich kassiert und am Ende doch gewonnen - der 1. FC Magdeburg hat ein rasantes Spiel beim VfL Bochum für sich entscheiden.",
+      "date": "Sat, 19 Dec 2026 22:26:21 +0100",
       "category": "Sport"
     },
     {
@@ -32,7 +39,7 @@
     {
       "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
-      "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner heute berührende Worte gefunden. Der Bundespräsident kritisiert den damaligen Mangel an Hilfsangeboten.",
+      "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
       "date": "Sat, 19 Dec 2026 21:06:45 +0100",
       "category": "Allgemein"
     },
@@ -44,25 +51,11 @@
       "category": "Sport"
     },
     {
-      "title": "Viermal Alu, aber kein Tor - Hansa Rostock unterliegt Preußen Münster",
-      "uri": "https://www.sportschau.de/regional/ndr/Dritte-Liga-Hansa-Rostock-Preussen-Muenster-Niederlage,hansa-1092.html",
-      "text": "Es war wie verhext - am Ende stand aber die sechste Saisonniederlage. In der Tabelle ging es für die Mecklenburger weiter bergab.",
-      "date": "Sat, 19 Dec 2026 20:44:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
       "uri": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
       "text": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom Garus und Phillip Manske.",
       "date": "Sat, 19 Dec 2026 20:27:47 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Live hören: VfL Bochum gegen 1. FC Magdeburg - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/vfl-bochum-gegen-1-fc-magdeburg,audiostream-vfl-bochum-gegen-1-fc-magdeburg-102.html",
-      "text": "16. Spieltag: Anpfiff des Spiels ist am 19.12.2026 um 20:30 Uhr. 1. FC Magdeburg spielt in Bochum. Reporter: Sara Schwedmann",
-      "date": "Sat, 19 Dec 2026 20:15:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel",
@@ -240,6 +233,13 @@
       "category": "Sport"
     },
     {
+      "title": "War's das für Trainer Senft? KSC-Comeback endet mit bitterem Schlusspunkt",
+      "uri": "https://www.sportschau.de/regional/swr/swr-wars-das-fuer-trainer-senft-ksc-comeback-endet-mit-bitterem-schlusspunkt-100.html",
+      "text": "Der KSC zeigt gegen Dynamo starke Comeback-Qualitäten, leistet sich aber viel zu viele Fehler. Der Trainer wackelt.",
+      "date": "Sat, 19 Dec 2026 16:10:10 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Bluetti Elite 400 im Test: Leise Powerstation mit 2600 Watt und 3,84 kWh",
       "uri": "https://www.heise.de/bestenlisten/testbericht/bluetti-elite-400-im-test-leise-powerstation-mit-2600-watt-und-384-kwh/wh2f2xz?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Räder und Teleskopgriff machen die 40-kg-Powerstation auf ebenem Untergrund beweglich. Im Test: USV, Effizienz und App in der Praxis.",
@@ -387,16 +387,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
-      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
@@ -459,7 +459,7 @@
     {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
       "uri": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-      "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
+      "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
       "date": "Sat, 19 Dec 2026 05:00:25 +0100",
       "category": "Allgemein"
     },
@@ -884,6 +884,13 @@
       "category": "Welt"
     },
     {
+      "title": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVm1pN3ZKTm05MTJSMkpxamNhNm82a3RXRHc4Sy1WS2pfSWs3QnhVRWxyTEhkU2U5ZjFfNS0xQXpJdnl6dFNNaGNFOFZiUlNXeldhN2FIaGlvcXVKOWhaalhxNTZZcjFfTnpwT2FRM3BSbXlsc3l3NkRqei1BNDc2U2hoVjlNN2prZlJhcTZCM2tMcEY4YnJ4VHNUc1F5cVpNb0RzUE5FVElaZXFp?oc=5",
+      "text": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm  RP Online",
+      "date": "Fri, 18 Dec 2026 07:17:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
       "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
@@ -1045,13 +1052,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen - Spiegel",
-      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONzhtVEpuakJNNTZLclZSQ3U5a1pUR0lOOEUyeDdKdmlaSl91UVN0cW9JbFFTRFJ1eW9JdWpXWVUtNXUzWnNDbmVzbW9ubnlVanoyOHRQdS10elp2VHRDSDFwcnRzTXNFT1NnYW5wRHN1eHBPUldQLVpCY1dDYVlwZ2JqTmdXcjJlR1lXaFBOWUU1UXFFdUN6eHdOY0lldGFyc1ktSlVMNjdEZDVURFNfTVhlMXljWVd3bm1UMFNMZ0kwUXBrZ1Z1Y21EMV92MExlTThPbGVhZHN2VlpjbDhnYnFYbWpHM3h3dGxOOEpIeDRVcEhtVWFiZmluZW1TQQ?oc=5",
-      "text": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen  Spiegel",
-      "date": "Thu, 17 Dec 2026 15:02:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Premier Burnham will britisches Parlament reformieren",
       "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
       "text": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
@@ -1064,13 +1064,6 @@
       "text": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
       "date": "Thu, 17 Dec 2026 15:40:59 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
-      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
-      "date": "Thu, 17 Dec 2026 14:27:46 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
@@ -1119,6 +1112,13 @@
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTdpQ3ltMmlfYkJkSDJ1RURNWGNidjdqUFFmNW56aGk0VkZsSGpGakFrbkV0aEhvMlJMVFM3UzdaU2ZGamZaa1VkTURxdWV2TGRJcWRpOFNHeE1qOGpYaEdaT3ItQl9wdzFWeTZ1ci13Z1dRaHJrSWloeHJyUkdpZkR3d0UzQXRWaFE5Ylk4b1AtMUdqN1dyOV9DZ0RQOEhlcWJVWHRWY2xYYzA5VXJjWVBZWTRSUU44Um15WXpDUmxGZWx4STVLNmNFckU5WGJoRnhVcnVZTXB0UQ?oc=5",
       "text": "Remscheid: Polizei findet verschwundenen Zehnjährigen nach Großeinsatz  Spiegel",
       "date": "Thu, 17 Dec 2026 09:45:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst - T-Online",
+      "uri": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUk9pbXZtYkhzSkZJNWlIaWF3azNKVlNzZnFBUlU2OXBjVTFFZEM3ZDZBd1dJZkhjdEhIUGNtcFRWQmctUUw1WjBYaGhyOEU3c0JTN05Yc2hRWFp3dzZVMUtfVTI3NXNDMXduTFJWdlBDRmR1Q2s1T1BCdU5MQXdrd3ItSUFGZkVqZ1pWR3lyZmhsS2xaT2hCU3NyRGYyT2JpRDFFN1M2eGUtLVdUbkVCUzJROFR5UFV3OXQ2ZGN6ZGxLdmxudVpEa2xxREVsVGQ2OEJjX0NCTVVWQ1k5eXdIQlVrNHFodEhNcGc?oc=5",
+      "text": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst  T-Online",
+      "date": "Thu, 17 Dec 2026 07:36:16 GMT",
       "category": "Remscheid"
     },
     {
