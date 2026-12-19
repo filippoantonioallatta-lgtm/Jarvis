@@ -1,15 +1,29 @@
 {
-  "updated": "2026-12-19T06:19:06.612663+00:00",
+  "updated": "2026-12-19T07:34:16.283039+00:00",
   "articles": [
     {
+      "title": "Rodeln der Doppelsitzer",
+      "uri": "https://www.sportschau.de/wintersport/rodeln/rodeln-der-frauen,livestream-rodeln-dsf-2lauf-100.html",
+      "text": "Der Rodel-Weltcup macht Station in China. Thomas Kunze kommentiert den 2. Lauf der Doppelsitzer .",
+      "date": "Sat, 19 Dec 2026 08:14:24 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Licht und Farben halten inne: Die Bilder der Woche 51",
+      "uri": "https://www.heise.de/news/Licht-und-Farben-halten-inne-Die-Bilder-der-Woche-51-11565724.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bilder, die die Zeit anhalten: Die Auswahl dieser Woche zeigt stille Momente zwischen winterlichen Gipfeln, Wäldern und Wasser.",
+      "date": "2026-12-19T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
       "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bahn-ice-unfall-100.html",
+      "uri": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
       "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
       "date": "Sat, 19 Dec 2026 07:14:04 +0100",
       "category": "Allgemein"
     },
     {
-      "title": "Kommentar: Die KI-Revolution frisst ihre Kinder",
+      "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
       "uri": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
       "date": "2026-12-19T07:00:00+01:00",
@@ -44,9 +58,16 @@
       "category": "Allgemein"
     },
     {
+      "title": "Die Sportschau am Freitag in voller Länge",
+      "uri": "https://www.sportschau.de/fussball/die-sportschau-am-freitag-in-voller-laenge,sportschau-am-freitag-re-live-1812-100.html",
+      "text": "Sehen Sie hier die Sportschau am Freitag mit den Highlights vom Spiel Bayern München gegen Werder Bremen, der 2. Bundesliga und der Handball-EM der Frauen.",
+      "date": "Sat, 19 Dec 2026 00:15:03 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-      "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte Tschentscher in den tagesthemen.",
+      "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
       "date": "Sat, 19 Dec 2026 00:02:23 +0100",
       "category": "Allgemein"
     },
@@ -76,13 +97,6 @@
       "uri": "https://www.sportschau.de/handball/frauen-em/dhb-frauen-im-em-finale-gegen-frankreich,norwegen-frankreich-deutscher-finalgegner-100.html",
       "text": "Deutschlands Handballerinnen treffen im Endspiel der Europameisterschaft auf Frankreich. Der Olympiazweite gewann das Halbfinale gegen Topfavorit Norwegen.",
       "date": "Fri, 18 Dec 2026 23:38:36 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
-      "date": "Fri, 18 Dec 2026 23:38:09 +0100",
       "category": "Sport"
     },
     {
@@ -118,13 +132,6 @@
       "uri": "https://www.sportschau.de/fussball/bundesliga2/nuernberg-laesst-auch-gegen-osnabrueck-punkte-liegen,spielbericht-nuernberg-osnabrueck-100.html",
       "text": "Der 1. FC Nürnberg kommt nicht mehr richtig in Tritt. Gegen Osnabrück verspielt der \"Club\" eine Führung und kann am Ende froh sein, noch einen Punkt mitzunehmen.",
       "date": "Fri, 18 Dec 2026 21:12:24 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Final Four: Flensburg im Halbfinale gegen Füchse, Kiel muss abwarten",
-      "uri": "https://www.sportschau.de/regional/ndr/final-four-flensburg-im-halbfinale-gegen-fuechse-kiel-muss-abwarten,handball-final-four-108.html",
-      "text": "Der THW Kiel trifft beim Finalturnier in Köln am 10. und 11. April auf Meister Magdeburg - falls der Protest der MT Melsungen abgewiesen wird.",
-      "date": "Fri, 18 Dec 2026 20:49:44 +0100",
       "category": "Sport"
     },
     {
@@ -247,6 +254,13 @@
       "category": "Technik"
     },
     {
+      "title": "Skispringen der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/skispringen-der-frauen,livestream-skispringen-frauen-samstag-106.html",
+      "text": "Tournee-Generalprobe in Engelberg. Philipp Sohmer kommentiert den 1. Durchgang beim Skispringen der Frauen.",
+      "date": "Fri, 18 Dec 2026 18:46:56 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZhVUlhSFFNWU1iZ2FsM2JvRTR3WjJGNkVYeS1mVTloaXRIUDIweVRmMC02SzNuUzE4U3dZQlVoU3NYR2kwOXE3SXBOZ0hWdTlrVV9qb3RRb09Nb05hLXFmekxvaTktV0Z0RE5veS1nUG9iNXhNdXBCRl9JMDBsYlRUM19aTk9xWlFkcWRUMFF3SGRXaFFVYXlUZ0FKTnBveEpTVlJFLWxqZElFV25BdHVQM0dCM1ExaXdPOHlNUzN2RVNYWTVpaTM0ek1SY3ZQd2JBTGJaV3JySTVoVFhDc3FGUnVKTk02?oc=5",
       "text": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht  RTL.de",
@@ -259,13 +273,6 @@
       "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
       "date": "Fri, 18 Dec 2026 18:22:37 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Darts-WM: Peter Wright chancenlos gegen Henry Coates",
-      "uri": "https://www.sportschau.de/darts/youngster-coates-entzaubert-altstar-wright,peter-wright-henry-coates-darts-wm-100.html",
-      "text": "Nach Gerwyn Price fliegt der nächste sprücheklopfende Ex-Weltmeister früh aus der Darts-WM. Peter Wright war chancenlos gegen den 36 Jahre jüngeren Henry Coates.",
-      "date": "Fri, 18 Dec 2026 18:19:50 +0100",
-      "category": "Sport"
     },
     {
       "title": "Schritt aus der Krise: Alle DSV-Adler überstehen Quali in Engelberg",
@@ -296,25 +303,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGlqbGFDeENyV2todTlNTUZQcDZKdnZnT3MtLWFlY1E1cnZTRGVlMEsxWGdwRFk1Mjk5UXpiNGR1QWdMNHQxMmIteUxieEtNWXRUdy1mTUFqQzViQlltLXlRVFBJTTNtdlU3UHo4UnpEeGZweGhBSjVtU21McnVYSdIBf0FVX3lxTFBweWJJa25BNmJxTUhqOXpOX3A3R2lFV3ZUck15SFM4b2E3bHNPNEVmRXpSTm02elQ0NzFQbHdJVjJILXpYM2x1QUFPUXNOVF96d1FiNVB6LUVGYTdydDdiNUxiakUzY3cwOVI4THRqUXlxZGRXU2JqRVMzNkhHam8?oc=5",
-      "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  WDR",
-      "date": "Fri, 18 Dec 2026 16:46:08 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Hackerangriff trifft Polens Energiekonzern Orlen in mehreren Ländern",
       "uri": "https://www.heise.de/news/Cyberangriff-auf-Mineraloelkonzern-Orlen-stoert-Kartenzahlungen-11566595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Eine Cyberattacke auf Polens größten Energiekonzern stört Kartenzahlungen, Tanklager und den Flughafen Warschau. Die Raffinerien laufen weiter.",
       "date": "2026-12-18T17:42:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Vinzenz Geiger stürzt in Ramsau ab - Ganzes DSV-Team mit Problemen",
-      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/vinzenz-geiger-stuerzt-in-ramsau-ab-dsv-team-mit-problemen-an-der-schanze,weltcup-ramsau-a-d-massenstart-maenner-freitag-100.html",
-      "text": "Die deutschen Starter können ihre gute Ausgangspositionen im Massenstart der Kombinierer in Ramsau nicht nutzen. Im Skispringen fällt das DSV-Team zurück.",
-      "date": "Fri, 18 Dec 2026 17:41:36 +0100",
-      "category": "Sport"
     },
     {
       "title": "Mindestens 16 Tote bei Bootsunglück vor Lampedusa",
@@ -639,20 +632,6 @@
       "category": "Technik"
     },
     {
-      "title": "Developer-Häppchen: Tracebit lenkt KI-Agenten mit Videospielen ab",
-      "uri": "https://www.heise.de/news/Developer-Haeppchen-Tracebit-lenkt-KI-Agenten-mit-Videospielen-ab-11562726.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu OpenSilver, ADK, PHP, TensorFlow, Eclipse Theia, Kubernetes, Tracebit, KubeLB und log4cxx.",
-      "date": "2026-12-18T13:42:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Darts-WM: Beau Greaves - angekommen im \"Men's Game\"",
-      "uri": "https://www.sportschau.de/darts/dartspielerin-beau-greaves-angekommen-im-mens-game,beau-greaves-darts-wm-100.html",
-      "text": "Beau Greaves, Gegnerin von Gabriel Clemens, überrascht bei der Darts-WM. Die Engländerin hat das Potenzial, als erste Spielerin die Weltspitze im Darts anzugreifen.",
-      "date": "Fri, 18 Dec 2026 13:27:17 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
       "text": "Der Bundesrat hat für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Zwölf der 16 Bundesländer stimmten für einen entsprechenden Entschließungsantrag.",
@@ -721,13 +700,6 @@
       "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
       "date": "Fri, 18 Dec 2026 10:39:20 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Ende einer umstrittenen Ära - ist Hoffenheim ohne Hopp zukunftsfähig?",
-      "uri": "https://www.sportschau.de/regional/swr/swr-ende-einer-umstrittenen-aera-hat-hoffenheim-ohne-hopp-noch-zukunft-100.html",
-      "text": "Dietmar Hopp beendet sein Engagement als Hauptgesellschafter bei der TSG Hoffenheim zum Ende der Saison. Ohne den als Fußballförderer umstrittenen SAP-Mitbegründer könnte der Bundesligist ins Wanken geraten, meint SWR-Sportredakteur Kersten Eichhorn.",
-      "date": "Fri, 18 Dec 2026 10:32:24 +0100",
-      "category": "Sport"
     },
     {
       "title": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen - FAZ",
@@ -933,6 +905,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Skicross der Männer und Frauen",
+      "uri": "https://www.sportschau.de/wintersport/freestyle/skicross-der-maenner-und-frauen,livestream-skicross-samstag-100.html",
+      "text": "Skicross-Weltcup in Innichen. Moritz Kühn kommentiert die Rennen der Frauen und Männer.",
+      "date": "Thu, 17 Dec 2026 15:51:14 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Premier Burnham will britisches Parlament reformieren",
       "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
       "text": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
@@ -973,6 +952,13 @@
       "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
       "date": "Thu, 17 Dec 2026 14:36:49 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVhkS3Q4UGFRbmNjSE5OQ3lTNnRsVm1GOXZGM3NmdldvTjJPelFJc21iT0pzRGlreFA4X1I1MF9pNFlBMXl1UjZDTENEWW81cGVzNm9xVWdqVklMRWNPY2tsT09oemhiSjFTUWh0MEVnVWdXb2NHaVV6MDBHMU43Q0Y1WlZmLURRcDNCMUxiSTJVQkl1b0o0SnI4SUk5U3FWQk4tQUlJQnlCSWNNZXhwRmNSeXR3WksxYTdvdm1vUlNtdV9reklLX2N6Yw?oc=5",
+      "text": "Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
+      "date": "Thu, 17 Dec 2026 13:16:39 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Bundestag beschließt Beschleunigung des Glasfaserausbaus",
@@ -1028,6 +1014,13 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/pflegebeduerftige-anzahl-gestiegen-100.html",
       "text": "In Deutschland waren laut Statistischem Bundesamt Ende 2025 etwa 6,4 Millionen Menschen auf Pflege angewiesen - mehr als doppelt so viel wie noch 2015. Die neue Pflegereform könnte die Zahl jedoch wieder sinken lassen.",
       "date": "Thu, 17 Dec 2026 10:34:13 +0100",
+      "category": "Deutschland"
+    },
+    {
+      "title": "Schwesig stellt sich hinter Koalition und Kanzler",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-100.html",
+      "text": "Als Ministerpräsidentin hat Schwesig wiederholt Kritik an der Bundesregierung und Kanzler Merz geübt. Als voraussichtlich künftige SPD-Chefin bekennt sie sich nun zur Koalition - und kritisiert öffentlich ausgetragene Debatten.",
+      "date": "Thu, 17 Dec 2026 10:08:27 +0100",
       "category": "Deutschland"
     },
     {
@@ -1115,10 +1108,24 @@
       "category": "Remscheid"
     },
     {
-      "title": "Nicos schwieriger Kampf um eine Sportprothese",
-      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
-      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
-      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
+      "title": "Nordische Kombination der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/nordische-kombination/nordische-kombination-der-frauen,livestream-noko-samstag-100.html",
+      "text": "Die Nordische Kombination macht Station in Ramsau. Linda Striebing kommentiert das Springen der Frauen.",
+      "date": "Wed, 16 Dec 2026 10:25:21 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zweierbob der Männer",
+      "uri": "https://www.sportschau.de/wintersport/bob/zweierbob-der-maenner,livestream-zweierbob-110.html",
+      "text": "Der Bob-Weltcup macht Stadion in Cortina d'Ampezzo. Eik Galley kommentiert den Zweierbob der Männer.",
+      "date": "Wed, 16 Dec 2026 10:22:07 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Skeleton der Männer",
+      "uri": "https://www.sportschau.de/wintersport/skeleton/skeleton-der-maenner,livestream-skeleton-124.html",
+      "text": "Der Skeleton-Weltcup macht Station in Cortina d'Ampezzo. Eik Galley überträgt das Rennen der Männer.",
+      "date": "Wed, 16 Dec 2026 10:12:48 +0100",
       "category": "Sport"
     },
     {
@@ -1276,13 +1283,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Tor des Monats - hier abstimmen!",
-      "uri": "https://www1.sportschau.de/tdm/tdm",
-      "text": "Und? Haben Sie sich entschieden? Dann stimmen Sie jetzt hier für Ihr Tor.",
-      "date": "Fri, 04 Dec 2026 18:00:22 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Abstimmung: Tor des Monats November 2026",
       "uri": "https://www.sportschau.de/tor-des-monats/abstimmung",
       "text": "Videos und Informationen zur Abstimmung für das Sportschau-Tor des Monats November 2026.",
@@ -1309,6 +1309,13 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-124.html",
+      "text": "Der Wintersport im Ersten unter anderem mit Skispringen, Rodeln und der Nordischen Kombination.",
+      "date": "Tue, 01 Dec 2026 12:23:52 +0100",
+      "category": "Sport"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
