@@ -1,18 +1,53 @@
 {
-  "updated": "2026-12-19T19:49:27.758620+00:00",
+  "updated": "2026-12-19T20:51:23.785321+00:00",
   "articles": [
     {
-      "title": "Viermal Alu, aber kein Tor - Hansa Rostock unterliegt Preußen Münster",
-      "uri": "https://www.sportschau.de/regional/ndr/Dritte-Liga-Hansa-Rostock-Preussen-Muenster-Niederlage,hansa-1092.html",
-      "text": "Es war wie verhext - am Ende stand aber die sechste Saisonniederlage. In der Tabelle ging es für die Mecklenburger weiter bergab.",
-      "date": "Sat, 19 Dec 2026 20:44:00 +0100",
+      "title": "Jetzt live - Ausgleich! Hofmann überlistet FCM-Abwehr",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195343/vfl-bochum_1-fc-magdeburg/liveticker",
+      "text": "Es macht aktuell Spaß, Magdeburg beim Fußballspielen zuzusehen. Setzt der FCM auch in Bochum seine Erfolgsserie fort?",
+      "date": "Sat, 19 Dec 2026 21:50:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt live - Barca hat San Sebastian zu Gast",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188287/fc-barcelona_real-sociedad-san-sebastian/liveticker",
+      "text": "Der FC Barcelona zieht in La Liga einsam seine Kreise an der Tabellenspitze - der ambitionierte Gast aus San Sebastian möchte da natürlich intervenieren.",
+      "date": "Sat, 19 Dec 2026 21:24:56 +0100",
       "category": "Sport"
     },
     {
       "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
       "uri": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-      "text": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst den inoffiziellen Titel des Wintermeisters.",
-      "date": "Sat, 19 Dec 2026 20:40:51 +0100",
+      "text": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
+      "date": "Sat, 19 Dec 2026 21:14:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
+      "uri": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
+      "text": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
+      "date": "Sat, 19 Dec 2026 21:11:20 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Berlin: Gedenken und Mahnung zehn Jahre nach Attentat am Breitscheidplatz",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
+      "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner heute berührende Worte gefunden. Der Bundespräsident kritisiert den damaligen Mangel an Hilfsangeboten.",
+      "date": "Sat, 19 Dec 2026 21:06:45 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Gakpo lässt Liverpool gegen die \"Spurs\" jubeln",
+      "uri": "https://www.sportschau.de/fussball/premier-league/gakpo-laesst-liverpool-gegen-die-spurs-jubeln,liverpool-tottenham-bericht-100.html",
+      "text": "Der FC Liverpool hat dank zweier Treffer von Cody Gakpo gegen Tottenham einen wichtigen Sieg in der Premier League gefeiert und hält den Anschluss an die Spitze.",
+      "date": "Sat, 19 Dec 2026 21:04:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Viermal Alu, aber kein Tor - Hansa Rostock unterliegt Preußen Münster",
+      "uri": "https://www.sportschau.de/regional/ndr/Dritte-Liga-Hansa-Rostock-Preussen-Muenster-Niederlage,hansa-1092.html",
+      "text": "Es war wie verhext - am Ende stand aber die sechste Saisonniederlage. In der Tabelle ging es für die Mecklenburger weiter bergab.",
+      "date": "Sat, 19 Dec 2026 20:44:00 +0100",
       "category": "Sport"
     },
     {
@@ -317,13 +352,6 @@
       "category": "Technik"
     },
     {
-      "title": "Jetzt live - Bochum gegen Überraschungsteam Magdeburg",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-2-bundesliga/ma12195343/vfl-bochum_1-fc-magdeburg/liveticker",
-      "text": "Es macht aktuell Spaß, Magdeburg beim Fußballspielen zuzusehen. Setzt der FCM auch in Bochum seine Erfolgsserie fort?",
-      "date": "Sat, 19 Dec 2026 11:04:25 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte - STERN.de",
       "uri": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW80R0VGWk00SGpHalRYd09OUy1tc2lJbGdzcktkVGhmRGUzTWRKVXB6bW1aNUptVDFRVEVNdFdmTkJpeXpTOU9FTnNSVWJqcTRLR0pPbGs1R0FTa2tyUTItc0hvSDJyOHE1WmFBa2Q5U1ltdllLYkh1c0MwZnhZUmlFN0lFczJBa3Bud25WeWl2clVXa3ZjbmlBNFdqYmFnaXdPc3l1MGgwejZ5aThNN0JKeWY3a3c?oc=5",
       "text": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte  STERN.de",
@@ -359,16 +387,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
-      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
@@ -377,13 +405,6 @@
       "uri": "https://www.sportschau.de/handball/nationalmannschaft/wie-bei-dhb-frauen-aus-frust-freude-wurde,vorbericht-finale-100.html",
       "text": "Dass die WM-Silbermedaille aus dem vergangenen Jahr kein Ausrutscher war, das stellen die deutschen Handballerinnen gerade bei der EM unter Beweis. Im Finale spielen sie um Gold. Wie hat das DHB-Team den Sprung in die Weltspitze geschafft?",
       "date": "Sat, 19 Dec 2026 09:44:24 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Ab 21 Uhr live - Barca hat San Sebastian zu Gast",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188287/fc-barcelona_real-sociedad-san-sebastian/liveticker",
-      "text": "Der FC Barcelona zieht in La Liga einsam seine Kreise an der Tabellenspitze - der ambitionierte Gast aus San Sebastian möchte da natürlich intervenieren.",
-      "date": "Sat, 19 Dec 2026 09:30:29 +0100",
       "category": "Sport"
     },
     {
@@ -723,18 +744,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Kommentar zur AfD: Eine Gefahr für den Rechtsstaat",
-      "uri": "https://www.tagesschau.de/kommentar/afd-sachsen-anhalt-rechtstaat-100.html",
-      "text": "Der AfD-Regierungsantritt in Sachsen-Anhalt ist ein Stresstest für den Rechtsstaat. Wo demokratische Institutionen unter Druck geraten, rückt das schärfste Mittel des Grundgesetzes näher: ein Parteiverbot, meint Max Bauer.",
-      "date": "Fri, 18 Dec 2026 15:08:44 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
       "text": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt. Nun wurde das Gesetz geändert und klargestellt, dass das nur im Spannungs- und Verteidigungsfall gilt.",
       "date": "Fri, 18 Dec 2026 15:05:26 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
@@ -868,13 +882,6 @@
       "text": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben. Mindestens 19 Menschen starben, unter ihnen viele Kinder. Rettungskräfte suchen weiter nach Verschütteten.",
       "date": "Fri, 18 Dec 2026 08:53:06 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVm1pN3ZKTm05MTJSMkpxamNhNm82a3RXRHc4Sy1WS2pfSWs3QnhVRWxyTEhkU2U5ZjFfNS0xQXpJdnl6dFNNaGNFOFZiUlNXeldhN2FIaGlvcXVKOWhaalhxNTZZcjFfTnpwT2FRM3BSbXlsc3l3NkRqei1BNDc2U2hoVjlNN2prZlJhcTZCM2tMcEY4YnJ4VHNUc1F5cVpNb0RzUE5FVElaZXFp?oc=5",
-      "text": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm  RP Online",
-      "date": "Fri, 18 Dec 2026 07:17:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
@@ -1017,6 +1024,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Junge in Remscheid missbraucht - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0gza0JyeTFBQ3BWTjAzVlJqemRCODZva2JUTWNKM2xRUzRySDY4VGpNN3h3Nk9qUW5tLXM5OHQxMUltTWRqNlVEd3MzMGJKSngwaEpyZjhYOWwtSUh0UklCaXRXTFU5YVdWNHhkbW1DcDVIbFcycHhONlA3MDA3RWtKQktId3p6MU5qSXgzbm1uallCRDJDaGpBdzlzVVdldVF4QmxScw?oc=5",
+      "text": "Junge in Remscheid missbraucht  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 15:38:32 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVhTWEQ4TmF4dDFWaG5qb3pUY1ZIbVV6RWVLZlMteWRBSExTV05PcUdLQlM1WEQtdmhaZW81Sll6aGpwelpGN0c1U1NPM0ZjdXlDTERkOV9ycWRzb1BJS1BnN2cwdk9TcklmcGFnNTl0Vnh6WG12cE9HejV1cHRxZnRycXhBMnFiSm1nU1p6WmtBSVpJMFZZNTdObnNtUGEwTFdfRUZEZlpOX0lvVDZ4R1NqVlJtcXVXazd6ZHFtWkNaXzFId1lLSG85TzBHaVc4LVpZMkVDT2lQdw?oc=5",
       "text": "Nordrhein-Westfalen: Junge in Remscheid missbraucht  tagesschau.de",
@@ -1092,13 +1106,6 @@
       "text": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream. Von Anne Schneider.",
       "date": "Thu, 17 Dec 2026 13:21:23 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html",
-      "text": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags. Unterzeichnern eines offenen Briefs geht das nicht weit genug. Sie fordern einen sofortigen Antrag.",
-      "date": "Thu, 17 Dec 2026 12:23:16 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
@@ -1260,13 +1267,6 @@
       "text": "Millionen Menschen haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nun ist der Anbieter insolvent und ein US-Gericht entscheidet über den Verkauf der Chatverläufe. Der Fall zeigt, wie wertvoll diese Daten sind. Von Pascal Kiss.",
       "date": "Mon, 14 Dec 2026 11:23:02 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Doppelpacker Gakpo schießt Liverpool zum Sieg",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153616/liverpool-fc_tottenham-hotspur/liveticker",
-      "text": "Der FC Liverpool hat in der Premier League nach zwei sieglosen Ligaspielen in Folge wieder gewonnen. Gegen Tottenham traf Cody Gakpo doppelt.",
-      "date": "Sun, 13 Dec 2026 21:55:25 +0100",
-      "category": "Sport"
     },
     {
       "title": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
