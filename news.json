@@ -1,11 +1,32 @@
 {
-  "updated": "2026-12-19T07:34:16.283039+00:00",
+  "updated": "2026-12-19T08:23:40.972917+00:00",
   "articles": [
     {
-      "title": "Rodeln der Doppelsitzer",
-      "uri": "https://www.sportschau.de/wintersport/rodeln/rodeln-der-frauen,livestream-rodeln-dsf-2lauf-100.html",
-      "text": "Der Rodel-Weltcup macht Station in China. Thomas Kunze kommentiert den 2. Lauf der Doppelsitzer .",
-      "date": "Sat, 19 Dec 2026 08:14:24 +0100",
+      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+      "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetz auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+      "date": "Sat, 19 Dec 2026 09:21:55 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-124.html",
+      "text": "Der Wintersport im Ersten unter anderem mit Skispringen, Eishockey, Rodeln und der Nordischen Kombination.",
+      "date": "Sat, 19 Dec 2026 09:13:36 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Müller mit Vancouver erstmals MLS-Champion",
+      "uri": "https://www.sportschau.de/fussball/mehr-internationale-ligen/mueller-mit-vancouver-erstmals-mls-champion,mueller-holt-mls-titel-100.html",
+      "text": "Thomas Müller hat mit den Vancouver Whitecaps vor einer Rekordkulisse erstmals den Titel in der Major League Soccer gewonnen.",
+      "date": "Sat, 19 Dec 2026 09:11:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt im Ticker - Nordische Kombination der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/nordische-kombination/co812/ramsau-a-d/ma12318985/liveticker-list",
+      "text": "Letzter Wettkampf vor Weihnachten: Wie schlagen sich die deutschen Kombinierer?",
+      "date": "Sat, 19 Dec 2026 09:03:02 +0100",
       "category": "Sport"
     },
     {
@@ -16,9 +37,9 @@
       "category": "Technik"
     },
     {
-      "title": "Kollision an Bahnübergang: Zwei Tote bei ICE-Unfall in Brandenburg",
+      "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
       "uri": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-      "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
+      "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
       "date": "Sat, 19 Dec 2026 07:14:04 +0100",
       "category": "Allgemein"
     },
@@ -46,7 +67,7 @@
     {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
       "uri": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
-      "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier, K. Moeck.",
+      "text": "Heute jährt sich der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer heute zurück? Von E. Neumeier und K. Moeck.",
       "date": "Sat, 19 Dec 2026 05:00:25 +0100",
       "category": "Allgemein"
     },
@@ -191,13 +212,6 @@
       "category": "Technik"
     },
     {
-      "title": "Cyberangriff im Biathlon, Selina Freitag gestürzt",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Fri, 18 Dec 2026 19:35:37 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Deutsche Handballerinnen erreichen EM-Finale",
       "uri": "https://www.tagesschau.de/sport/handball-em-frauen-finale-102.html",
       "text": "Deutschlands Handballerinnen stehen erstmals seit 32 Jahren im EM-Finale und haben damit die Silbermedaille sicher. Sie gewannen im Halbfinale gegen Ungarn mit 29:25. Nächster Gegner am Sonntag ist Norwegen oder Frankreich.",
@@ -324,7 +338,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "Quishing-Masche: Betrüger verschicken gefälschte apoBank-Schreiben",
+      "title": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
       "uri": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Kriminelle verschicken erneut gefälschte Briefe im Namen der apoBank, sogar als Einschreiben und mit anderen Maschen. Aber auch andere Banken sind betroffen.",
       "date": "2026-12-18T17:32:00+01:00",
@@ -336,6 +350,13 @@
       "text": "Nach einer Welle von Cyberattacken will Südkorea diese künftig härter bestrafen.",
       "date": "2026-12-18T17:17:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "So läuft der Wintersport ab Samstag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Generalprobe für die Skispringer in Engelberg, der Alpin-Klassiker in Gröden und heiße Duelle in der Bobbahn in Cortina. Das letzte Wintersport-Wochenende vor Weihnachten bringt viele Highlights.",
+      "date": "Fri, 18 Dec 2026 17:14:03 +0100",
+      "category": "Sport"
     },
     {
       "title": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
@@ -420,13 +441,6 @@
       "text": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
       "date": "Fri, 18 Dec 2026 14:47:12 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Pech für Aicher und Weidle-Winkelmann beim Super-G in St. Moritz",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/dsv-duo-hat-pech-in-st-moritz-macuga-gewinnt,ski-alpin-superg-stmoritz-freitag-100.html",
-      "text": "Beim Super-G in St. Moritz hatte Kira Weidle-Winkelmann Wetter-Pech, Emma Aicher schied aus. Lauren Macuga feierte einen Comeback-Sieg.",
-      "date": "Fri, 18 Dec 2026 15:36:52 +0100",
-      "category": "Sport"
     },
     {
       "title": "AfD-Antrag abgelehnt: Brandenburg gegen Medienstaatsvertrag-Kündigung",
@@ -734,7 +748,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/diplomatie-treffen-berlin-100.html",
       "text": "Kann dieses Treffen Bewegung in festgefahrene diplomatische Bemühungen bringen? Außenminister Wadephul empfängt heute seine Amtskollegen im Format E4-R4. Was sich hinter dem Kürzel verbirgt und was das Treffen bringen soll. Von Christina Nagel.",
       "date": "Fri, 18 Dec 2026 09:14:40 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
@@ -891,18 +905,18 @@
       "category": "Deutschland"
     },
     {
-      "title": "Junge in Remscheid missbraucht - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa0gza0JyeTFBQ3BWTjAzVlJqemRCODZva2JUTWNKM2xRUzRySDY4VGpNN3h3Nk9qUW5tLXM5OHQxMUltTWRqNlVEd3MzMGJKSngwaEpyZjhYOWwtSUh0UklCaXRXTFU5YVdWNHhkbW1DcDVIbFcycHhONlA3MDA3RWtKQktId3p6MU5qSXgzbm1uallCRDJDaGpBdzlzVVdldVF4QmxScw?oc=5",
-      "text": "Junge in Remscheid missbraucht  tagesschau.de",
-      "date": "Thu, 17 Dec 2026 15:38:32 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
       "uri": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
       "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
       "date": "Thu, 17 Dec 2026 16:12:55 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONzhtVEpuakJNNTZLclZSQ3U5a1pUR0lOOEUyeDdKdmlaSl91UVN0cW9JbFFTRFJ1eW9JdWpXWVUtNXUzWnNDbmVzbW9ubnlVanoyOHRQdS10elp2VHRDSDFwcnRzTXNFT1NnYW5wRHN1eHBPUldQLVpCY1dDYVlwZ2JqTmdXcjJlR1lXaFBOWUU1UXFFdUN6eHdOY0lldGFyc1ktSlVMNjdEZDVURFNfTVhlMXljWVd3bm1UMFNMZ0kwUXBrZ1Z1Y21EMV92MExlTThPbGVhZHN2VlpjbDhnYnFYbWpHM3h3dGxOOEpIeDRVcEhtVWFiZmluZW1TQQ?oc=5",
+      "text": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen  Spiegel",
+      "date": "Thu, 17 Dec 2026 15:02:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Skicross der Männer und Frauen",
@@ -1115,6 +1129,13 @@
       "category": "Sport"
     },
     {
+      "title": "Snowboard in Davos",
+      "uri": "https://www.sportschau.de/wintersport/snowboard/snowboard-in-davos,livestream-snowboard-118.html",
+      "text": "Der Snowboard-Weltcup macht Station in der Schweiz. Jan Wiecken kommentiert den Parallel-Slalom in Davos.",
+      "date": "Wed, 16 Dec 2026 10:22:38 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Zweierbob der Männer",
       "uri": "https://www.sportschau.de/wintersport/bob/zweierbob-der-maenner,livestream-zweierbob-110.html",
       "text": "Der Bob-Weltcup macht Stadion in Cortina d'Ampezzo. Eik Galley kommentiert den Zweierbob der Männer.",
@@ -1283,13 +1304,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Abstimmung: Tor des Monats November 2026",
-      "uri": "https://www.sportschau.de/tor-des-monats/abstimmung",
-      "text": "Videos und Informationen zur Abstimmung für das Sportschau-Tor des Monats November 2026.",
-      "date": "Fri, 04 Dec 2026 18:00:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Facharzt-Termine & IGel-Leistungen",
       "uri": "https://www.tagesschau.de/video/video-1694796.html",
       "text": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen.",
@@ -1309,13 +1323,6 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Livestream: Wintersport im Ersten",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-124.html",
-      "text": "Der Wintersport im Ersten unter anderem mit Skispringen, Rodeln und der Nordischen Kombination.",
-      "date": "Tue, 01 Dec 2026 12:23:52 +0100",
-      "category": "Sport"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
