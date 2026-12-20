@@ -28,10 +28,11 @@ jobs:
           run-id: '50336632078'
           github-token: ${{ github.token }}
       - run: python tools/scanner/muster_hist.py data/binance_1h.npz muster_binance.json
+      - run: python tools/scanner/muster_hist.py data/binance_1h.npz muster_binance_c35.json 0.0035
       - name: Ergebnis ablegen
         run: |
           mkdir -p tools/scanner/ergebnisse/muster
-          cp muster_binance.json tools/scanner/ergebnisse/muster/
+          cp muster_binance.json muster_binance_c35.json tools/scanner/ergebnisse/muster/
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add tools/scanner/ergebnisse/muster
