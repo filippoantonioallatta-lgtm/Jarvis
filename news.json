@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-20T08:26:32.534886+00:00",
+  "updated": "2026-12-20T09:19:27.146009+00:00",
   "articles": [
+    {
+      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Die Skispringer sind in Engelberg gefragt, die Alpinen fahren in Alta Badia. Außerdem gibts Bob in Cortina. Alle Highlights im Überblick.",
+      "date": "Sun, 20 Dec 2026 10:04:17 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Buchungsplattform Trivago Deals: Offenbar Datenleck",
+      "uri": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Phishing-Nachrichten zu Hotelbuchungen treffen nun auch Kunden, die bei Trivago Deals gebucht haben. Offenbar gab es einen IT-Vorfall.",
+      "date": "2026-12-20T10:01:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
+      "uri": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.",
+      "date": "2026-12-20T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Ab 10.30 Uhr im Ticker - Riesenslalom der Männer in Alta Badia",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co794/alta-badia/ma12539487/liveticker-list",
+      "text": "Die deutschen Männer sind im Riesenslalom so gut wie lange nicht. Wie läuft es für die DSV-Asse in Alta Badia?",
+      "date": "Sun, 20 Dec 2026 09:49:40 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zweierbob der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/bob/zweierbob-der-frauen,livestream-zweierbob-108.html",
+      "text": "Der Bob-Weltcup macht Stadion in Cortina d'Ampezzo. Eik Galley kommentiert den Zweierbob der Frauen.",
+      "date": "Sun, 20 Dec 2026 09:38:19 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Livestream: Wintersport im Ersten",
       "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
@@ -28,20 +63,6 @@
       "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
       "date": "Sun, 20 Dec 2026 08:46:03 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Die Skispringer sind in Engelberg gefragt, die Alpinen fahren in Alta Badia. Außerdem gibts Bob in Cortina. Alle Highlights im Überblick.",
-      "date": "Sun, 20 Dec 2026 08:36:15 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
-      "date": "Sun, 20 Dec 2026 08:30:24 +0100",
-      "category": "Sport"
     },
     {
       "title": "Über 3 Millionen Batteriespeicher in Deutschland registriert",
@@ -674,13 +695,6 @@
       "category": "Technik"
     },
     {
-      "title": "Südkorea will Strafmaß für Cyberattacken verdoppeln",
-      "uri": "https://www.heise.de/news/Suedkorea-will-Strafmass-fuer-Cyberattacken-verdoppeln-11566412.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach einer Welle von Cyberattacken will Südkorea diese künftig härter bestrafen.",
-      "date": "2026-12-18T17:17:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
       "uri": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html",
       "text": "Die Angriffe auf Handelsschiffe in der Golf-Region halten an, Vermittlungsbemühungen der USA treten auf der Stelle. Europäer und Regionalmächte beraten nun in Berlin - und rufen zu Deeskalation und Dialog auf.",
@@ -693,13 +707,6 @@
       "text": "Nach Schwesig hat sich auch ihr Wunschpartner an der SPD-Spitze, Hubertus Heil, klar zur Koalition mit der Union bekannt. Spekulationen über einen Koalitionsbruch nannte Schwesig \"absurd\".",
       "date": "Fri, 18 Dec 2026 16:58:41 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "BGH: Cookie-Anbieter können selbst für fehlende Einwilligung haften",
-      "uri": "https://www.heise.de/news/BGH-Cookie-Anbieter-koennen-selbst-fuer-fehlende-Einwilligung-haften-11566035.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Der BGH stellt fest, dass neben einem Webseitenbetreiber auch die Anbieter der Cookies selbst für TDDDG-Verstöße haften können. Es kommt auf den Einzelfall an.",
-      "date": "2026-12-18T16:53:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Nordrhein-Westfalen: Was wissen wir über den mutmaßlichen Täter? - tagesschau.de",
@@ -905,6 +912,13 @@
       "category": "Welt"
     },
     {
+      "title": "Zehnjähriger in Remscheid einen Tag vermisst: Sexualstraftäter soll vor Haftrichter - Onetz",
+      "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3lHWnM3bHNhQ2tBb1ZCUkl3eEFJZ3FLblRNeDgxYWZ0ZXJHSFduZTQycThpVVdFUU5uRmxTZjdodHcwdk1YM1hpcEh1LUJWaHhiSW0zd08xVXBHM2ZpOW9YX3VYOXRZVmtBRVZ1b1lpeUhtdXRGTFhxNTRGcURNbTd5TXhMbDk0M2RzbEZBOVE3Z2xBT2hBZWZhS0pJTEVUMTEwZjhEbXVyZTdmRms1cGJEUnBtZ3RmUVVhMTFmMnl5RVppdWpqVGpEcTBmWXNEUkE?oc=5",
+      "text": "Zehnjähriger in Remscheid einen Tag vermisst: Sexualstraftäter soll vor Haftrichter  Onetz",
+      "date": "Fri, 18 Dec 2026 07:11:32 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
       "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
@@ -1010,13 +1024,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
-      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
-      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
       "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
@@ -1036,13 +1043,6 @@
       "text": "Er betrieb die einst weltweit größte Drogenplattform im Darknet - und verdiente damit Millionen. Nun hat das Landgericht Frankfurt einen 31-Jährigen dafür zu einer langen Haftstrafe verurteilt.",
       "date": "Thu, 17 Dec 2026 16:42:58 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Keine Entschädigung für Gastarbeiterfamilien: DFB räumt Lücken ein",
-      "uri": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
-      "text": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist.",
-      "date": "Thu, 17 Dec 2026 16:26:16 +0100",
-      "category": "Sport"
     },
     {
       "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
