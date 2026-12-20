@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T10:16:07.445605+00:00",
+  "updated": "2026-12-20T10:53:20.816691+00:00",
   "articles": [
     {
       "title": "Live hören: FC Schalke 04 gegen Borussia Mönchengladbach - Bundesliga",
@@ -37,10 +37,45 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt im Ticker - Riesenslalom der Männer in Alta Badia",
+      "title": "Selina Freitag kann wieder nicht springen - Riesenslalom abgesagt",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sun, 20 Dec 2026 11:50:03 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
+      "text": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
+      "date": "Sun, 20 Dec 2026 11:42:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
+      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin, Rodeln, Bob und Skispringen.",
+      "date": "Sun, 20 Dec 2026 11:36:38 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Raspberry Pi Store schließt: Pop-up-Stores sollen die Lücke füllen",
+      "uri": "https://www.heise.de/news/Raspberry-Pi-Store-schliesst-Pop-up-Stores-sollen-die-Luecke-fuellen-11567152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Abschied von einem Techniktreffpunkt: Der Raspberry Pi Store in Cambridge schließt. Pop-up-Stores sollen die Community weiterhin unterstützen.",
+      "date": "2026-12-20T11:20:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Jetzt im Ticker - Grammel bei Riesenslalom eine Sekunde zurück",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co794/alta-badia/ma12539487/liveticker-list",
-      "text": "Die deutschen Männer sind im Riesenslalom so gut wie lange nicht. Wie läuft es für die DSV-Asse in Alta Badia?",
-      "date": "Sun, 20 Dec 2026 11:14:14 +0100",
+      "text": "Anton Grammel, Alexander Schmid und Fabian Gratz haben im Regen von Alta Badia gute Leistungen gezeigt. Den Riesenslalom führt Lucas Pinheiro Braathen an.",
+      "date": "Sun, 20 Dec 2026 11:19:02 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "So läuft der Wintersport am Sonntag in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Die Skispringer sind in Engelberg gefragt, die Alpinen fahren in Alta Badia. Außerdem gibts Bob in Cortina. Alle Highlights im Überblick.",
+      "date": "Sun, 20 Dec 2026 11:09:24 +0100",
       "category": "Sport"
     },
     {
@@ -49,13 +84,6 @@
       "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
       "date": "Sun, 20 Dec 2026 10:57:16 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Selina Freitag kann wieder nicht springen - Riesenslalom abgesagt",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 20 Dec 2026 10:51:47 +0100",
-      "category": "Sport"
     },
     {
       "title": "Langenhan gewinnt in Tausendstel-Krimi",
@@ -98,20 +126,6 @@
       "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
       "date": "Sun, 20 Dec 2026 10:35:21 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Rodeln der Mixed-Doubles",
-      "uri": "https://www.sportschau.de/wintersport/rodeln/rodeln-der-mixed-doubles-und-singles,livestream-rodeln-mixed-100.html",
-      "text": "Der Rodel-Weltcup macht Station in China. Thomas Kunze kommentiert die Wettkämpfe der Mixed Doubles.",
-      "date": "Sun, 20 Dec 2026 10:32:52 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Livestream: Wintersport im Ersten",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
-      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin, Rodeln, Bob und Skispringen.",
-      "date": "Sun, 20 Dec 2026 10:24:56 +0100",
-      "category": "Sport"
     },
     {
       "title": "Ab 13.30 Uhr live - Kellerduell in Darmstadt, 96 gegen Lautern",
@@ -207,7 +221,7 @@
     {
       "title": "Magdeburg gewinnt Schlagabtausch in Bochum",
       "uri": "https://www.sportschau.de/fussball/bundesliga2/magdeburg-gewinnt-schlagabtausch-in-bochum,spielbericht-vfl-bochum-magdeburg-100.html",
-      "text": "Zweimal den Ausgleich kassiert und am Ende doch gewonnen - der 1. FC Magdeburg hat ein rasantes Spiel beim VfL Bochum für sich entscheiden.",
+      "text": "Zweimal den Ausgleich kassiert und am Ende doch gewonnen - der 1. FC Magdeburg hat ein rasantes Spiel beim VfL Bochum für sich entschieden.",
       "date": "Sat, 19 Dec 2026 23:25:19 +0100",
       "category": "Sport"
     },
@@ -457,16 +471,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
-      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
@@ -598,7 +612,7 @@
     },
     {
       "title": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRfNnhUeUFaa0JyWFVVY0VXTHk4c3hZTVVvWW1FbWJQRldXbmRudVpOMXE2N0dsR21fUG1TOUNMTUNtY0xMb3ZqaEd3Y3ZMSWNvM1REX2g3TUE3bTRvdUdNUExZY2VuV2NqQjlMSWE0cTd1cWJKM3lhMW1QaWFRaVFNSlZlZndYV2JReXlIcVQwS0ZzOEh1dGY3MnJaRWxfVzVYN0p30gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
+      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdF9hWHNaU2pCQUN4QmVKb1kwMzExUDExemw4RlVDU05sMnJHMEowQ1YxNUxaU0NiOXRrQkxvM3VvTnlILTlrTllaRkFBc0daOEhYTkQzNFpVOFhUR2RJeEg4OGFSZ2tEOHRyZHQ2a19seUZaSmRrcllvelBTcmpxQ1dTLUZ4Ny1XUVVFV2xKRFQxOGpRN0c4Mkt0UjB4RWtC0gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
       "text": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde  WDR",
       "date": "Fri, 18 Dec 2026 18:49:06 GMT",
       "category": "Remscheid"
@@ -643,7 +657,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
       "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
       "date": "Fri, 18 Dec 2026 18:54:31 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Viele Lücken, erste Exploits: Apple-Nutzer sollten dringend patchen",
@@ -707,13 +721,6 @@
       "text": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen.",
       "date": "Fri, 18 Dec 2026 17:33:43 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
-      "uri": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Kriminelle verschicken erneut gefälschte Briefe im Namen der apoBank, sogar als Einschreiben und mit anderen Maschen. Aber auch andere Banken sind betroffen.",
-      "date": "2026-12-18T17:32:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
