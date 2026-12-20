@@ -1,0 +1,21 @@
+name: scanner-bitvavo
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  api-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bitvavo public API test (nur lesen)
+        run: |
+          set -u
+          B=https://api.bitvavo.com/v2
+          echo "== Serverzeit"; curl -s $B/time; echo
+          echo "== BTC-EUR 5m, limit 3 (Header + Body)"; curl -s -D - "$B/BTC-EUR/candles?interval=5m&limit=3"; echo
+          echo "== BTC-EUR 5m, limit 1440: Anzahl, erste/letzte Zeit, Luecken"
+          curl -s "$B/BTC-EUR/candles?interval=5m&limit=1440" | python3 -c "import json,sys,time;a=json.load(sys.stdin);t=[x[0] for x in a];print(len(a),'neueste',t[0],'aelteste',t[-1],'jetzt',int(time.time()*1000));d=[t[i]-t[i+1] for i in range(len(t)-1)];print('Abstaende !=300000:',sum(1 for x in d if x!=300000),'max',max(d));print('Beispiel',a[0])"
+          echo "== Tickerpreis"; curl -s "$B/ticker/price?market=BTC-EUR"; echo
+          echo "== Ticker book"; curl -s "$B/ticker/book?market=BTC-EUR"; echo
+          for m in ETH-EUR SOL-EUR XRP-EUR ADA-EUR DOGE-EUR LINK-EUR; do echo "== $m 15m limit 2"; curl -s "$B/$m/candles?interval=15m&limit=2"; echo; done
+          echo "== Fehlerfall: falscher Markt"; curl -s -w ' HTTP %{http_code}' "$B/FOO-EUR/candles?interval=5m&limit=2"; echo
+          echo "== nochmal BTC 5m limit 2 nach 0s"; date -u +%s%3N; curl -s "$B/BTC-EUR/candles?interval=5m&limit=2"; echo
