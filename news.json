@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-20T18:01:42.726784+00:00",
+  "updated": "2026-12-20T19:04:40.323865+00:00",
   "articles": [
+    {
+      "title": "TSV Hannover-Burgdorf unterliegt SC Magdeburg",
+      "uri": "https://www.sportschau.de/regional/ndr/grosser-kampf-kein-lohn-tsv-hannover-burgdorf-unterliegt-sc-magdeburg,recken-hannover-284.html",
+      "text": "Der niedersächsische Handball-Bundesligst bot am Sonntag gegen den Spitzenreiter eine starke Leistung, kassierte aber eine weitere Niederlage.",
+      "date": "Sun, 20 Dec 2026 19:57:10 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Premier League: Arsenal macht United zum \"Weihnachts-Schlusslicht\"",
+      "uri": "https://www.sportschau.de/fussball/premier-league/arsenal-macht-united-zum-weihnachts-schlusslicht,pl-arsenal-manchester-united-100.html",
+      "text": "Während der FC Arsenal mit seinem Heimsieg gegen Manchester United den Vorsprung an der Tabellenspitze hält, gibt es für United-Fans eine bittere Nachricht zum Fest.",
+      "date": "Sun, 20 Dec 2026 19:52:36 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
+      "text": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
+      "date": "Sun, 20 Dec 2026 19:50:54 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "HSV-Frauen überwintern auf Abstiegsplatz",
+      "uri": "https://www.sportschau.de/regional/ndr/Bundesliga-Frauen-HSV-Bayern-Muenchen,hsv-frauen-422.html",
+      "text": "Auch gegen eine Münchner B-Mannschaft konnten die Hamburgerinnen von Trainer Rodolfo Cardoso allenfalls kurz auf etwas Zählbares hoffen.",
+      "date": "Sun, 20 Dec 2026 19:47:29 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Germania Wuppertal bleibt im Keller, FK Jugoslavija siegt in Remscheid [WZ+] - Westdeutsche Zeitung",
+      "uri": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzFLMGZwQkVPNXNJWU5ldWJ4R29FanRKdjRxcUoyWjZMUkowYncyWmlkZk5BazRoekVKeUloVUtWbmNhbVNsbkUtWGZ2bFc2WHFiUVlNTU9DMHZOeWdQbTFtTG9HNkRmd0p0Y0ZoWnFES1BLU0tDNy13YTBYbThKSE9nYUNqUG5WaFRHb3pTZkNIY1JSb0V6azVtTjVzd3R4eDhSQUNGZklLRjc3ZU13NmUwdy1SUnVfVTFnZ3Rkc2M3ckV5?oc=5",
+      "text": "Germania Wuppertal bleibt im Keller, FK Jugoslavija siegt in Remscheid [WZ+]  Westdeutsche Zeitung",
+      "date": "Sun, 20 Dec 2026 18:45:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Handball-EM:",
+      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
+      "text": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille.",
+      "date": "Sun, 20 Dec 2026 19:36:36 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Handball-EM: Ungarn holt Bronze nach 79-Tore-Krimi gegen Norwegen",
+      "uri": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html",
+      "text": "Ungarns Handballerinnen haben bei der EM Bronze geholt. Der Außenseiter gewann das kleine Finale nach einem 79-Tore-Krimi nach Verlängerung gegen Norwegen.",
+      "date": "Sun, 20 Dec 2026 19:34:22 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Live hören: FC Schalke 04 gegen Borussia Mönchengladbach - Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga/fc-schalke-04-gegen-borussia-moenchengladbach,audiostream-fc-schalke-04-gegen-borussia-moenchengladbach-100.html",
@@ -9,25 +58,18 @@
       "category": "Sport"
     },
     {
+      "title": "Dreistellig gegen Vechta: Alba Berlin setzt Aufwärtstrend fort",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-dreistellig-gegen-vechta-alba-berlin-setzt-aufwaertstrend-fort-100.html",
+      "text": "Alba Berlin hat in der Basketball-Bundesliga den vierten Sieg in Serie geholt. Der deutsche Meister gewann am Sonntagnachmittag gegen Rasta Vechta.",
+      "date": "Sun, 20 Dec 2026 19:06:20 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
       "uri": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
       "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
       "date": "Sun, 20 Dec 2026 18:56:12 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Science City chancenlos gegen Bayern - Halle verpasst Überraschung",
-      "uri": "https://www.sportschau.de/regional/mdr/science-city-jena-halfit-lions-mbc-,bericht-scj-mbc-100.html",
-      "text": "Science City Jena ist im Duell mit Spitzenreiter München von einer Sensation weit entfernt gewesen. Ganz anders sie Situation in Halle, wo die haltfit Lions Meister Keltern einen beherzten Kampf lieferten.",
-      "date": "Sun, 20 Dec 2026 18:45:39 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "HSV-Frauen überwintern auf Abstiegsplatz",
-      "uri": "https://www.sportschau.de/regional/ndr/Bundesliga-Frauen-HSV-Bayern-Muenchen,hsv-frauen-422.html",
-      "text": "Auch gegen eine Münchner B-Mannschaft konnten die Hamburgerinnen von Trainer Rodolfo Cardoso allenfalls kurz auf etwas Zählbares hoffen.",
-      "date": "Sun, 20 Dec 2026 18:17:17 +0100",
-      "category": "Sport"
     },
     {
       "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
@@ -44,31 +86,10 @@
       "category": "Technik"
     },
     {
-      "title": "Jetzt live - 0:4! Union geht zu Hause gegen die TSG unter",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194308/1-fc-union-berlin_tsg-hoffenheim/liveticker",
-      "text": "Union Berlin steckt tief im Abstiegskampf der Bundesliga und liegt gegen Hoffenheim mit 0:4 zurück.",
-      "date": "Sun, 20 Dec 2026 17:54:07 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Man United schafft den Anschluss gegen Arsenal",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153598/arsenal-fc_manchester-united/liveticker",
-      "text": "Schwere Aufgabe für das geplagte Manchester United: Beim Spitzenreiter FC Arsenal hängen die Trauben sehr hoch.",
-      "date": "Sun, 20 Dec 2026 17:53:42 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "SC Freiburg überwintert auf Platz zwei",
       "uri": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
       "text": "Der SC Freiburg hat mit einem Tor in letzter Sekunde den Sprung auf den zweiten Tabellenplatz geschafft - und den engagierten VfB Stuttgart geschockt.",
       "date": "Sun, 20 Dec 2026 17:53:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Handball-EM: Ungarn holt Bronze nach 79-Tore-Krimi gegen Norwegen",
-      "uri": "https://www.sportschau.de/handball/frauen-em/ungarn-holt-bronze-nach-79-tore-krimi-gegen-norwegen,spielbericht-norwegen-ungarn-100.html",
-      "text": "Ungarns Handballerinnen haben bei der EM Bronze geholt. Der Außenseiter gewann das kleine Finale nach einem 79-Tore-Krimi nach Verlängerung gegen Norwegen.",
-      "date": "Sun, 20 Dec 2026 17:36:54 +0100",
       "category": "Sport"
     },
     {
@@ -289,16 +310,16 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Leverkusen führt bei Schlusslicht Mainz",
+      "title": "Jetzt live - Mainz gelingt gegen Leverkusen der Ausgleich",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/liveticker",
       "text": "Die Frauen von Bayer Leverkusen wollen in der Bundesliga den Anschluss an die internationalen Plätze halten. Drei Punkte beim Schlusslicht in Mainz sollten Pflicht sein.",
       "date": "Sun, 20 Dec 2026 10:47:01 +0100",
       "category": "Sport"
     },
     {
-      "title": "Ab 19.30 Uhr live - Abstiegskampf zwischen Schalke und Gladbach",
+      "title": "Jetzt live - Erstes Heimtor! Schalke führt gegen Gladbach",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194317/fc-schalke-04_borussia-moenchengladbach/liveticker",
-      "text": "Bevor es in die Winterpause geht kommt es noch zum Kellerduell zwischen Schalke und Mönchengladbach in der Bundesliga.",
+      "text": "Bevor es in die Winterpause geht kommt es in der Bundesliga noch zum Kellerduell zwischen Schalke und Mönchengladbach.",
       "date": "Sun, 20 Dec 2026 10:45:04 +0100",
       "category": "Sport"
     },
@@ -583,9 +604,9 @@
       "category": "Technik"
     },
     {
-      "title": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte - STERN.de",
+      "title": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte - STERN.de",
       "uri": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW80R0VGWk00SGpHalRYd09OUy1tc2lJbGdzcktkVGhmRGUzTWRKVXB6bW1aNUptVDFRVEVNdFdmTkJpeXpTOU9FTnNSVWJqcTRLR0pPbGs1R0FTa2tyUTItc0hvSDJyOHE1WmFBa2Q5U1ltdllLYkh1c0MwZnhZUmlFN0lFczJBa3Bud25WeWl2clVXa3ZjbmlBNFdqYmFnaXdPc3l1MGgwejZ5aThNN0JKeWY3a3c?oc=5",
-      "text": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte  STERN.de",
+      "text": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte  STERN.de",
       "date": "Sat, 19 Dec 2026 09:56:00 GMT",
       "category": "Remscheid"
     },
@@ -611,9 +632,9 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
-      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
@@ -662,15 +683,8 @@
     {
       "title": "Livestream - Handball-EM der Frauen: Finale - Deutschland gegen Frankreich",
       "uri": "https://www.sportschau.de/handball/frauen-em/finale-deutschland-gegen-norwegen,livestream-handball-em-finale-100.html",
-      "text": "Im Finale der Handball-EM der Frauen trifft Deutschland auf Frankreich - in der Hauptrunde haben die DHB-Frauen das Duell knapp gewonnen. Das Spiel im Sportschau-Livestream.",
+      "text": "Die deutsche Handball-Nationalmannschaft hat das EM-Finale gegen Frankreich deutlich verloren. Stimmen und Analysen jetzt im Sportschau-Livestream.",
       "date": "Fri, 18 Dec 2026 23:11:29 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Finale - Deutschland gegen Frankreich",
-      "uri": "https://www.sportschau.de/handball/frauen-em/finale-deutschland-gegen-frankreich,audiostream-handball-em-deutschland-100.html",
-      "text": "Bei der Handball-EM der Frauen trifft Deutschland im Finale auf Frankreich. Das Spiel in der Vollreportage von MDR-Aktuell.",
-      "date": "Fri, 18 Dec 2026 23:05:01 +0100",
       "category": "Sport"
     },
     {
@@ -716,13 +730,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Jetzt live - DHB-Frauen im Finale gegen Frankreich",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000389/frankreich_deutschland/liveticker",
-      "text": "Die DHB-Frauen treffen im Finale der Handball-EM auf Frankreich. In der Hauptrunde hatte es gegen die Französinnen ein spannendes 23:22 (13:9) gegeben.",
-      "date": "Fri, 18 Dec 2026 18:46:06 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZhVUlhSFFNWU1iZ2FsM2JvRTR3WjJGNkVYeS1mVTloaXRIUDIweVRmMC02SzNuUzE4U3dZQlVoU3NYR2kwOXE3SXBOZ0hWdTlrVV9qb3RRb09Nb05hLXFmekxvaTktV0Z0RE5veS1nUG9iNXhNdXBCRl9JMDBsYlRUM19aTk9xWlFkcWRUMFF3SGRXaFFVYXlUZ0FKTnBveEpTVlJFLWxqZElFV25BdHVQM0dCM1ExaXdPOHlNUzN2RVNYWTVpaTM0ek1SY3ZQd2JBTGJaV3JySTVoVFhDc3FGUnVKTk02?oc=5",
       "text": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht  RTL.de",
@@ -742,6 +749,13 @@
       "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
       "date": "Fri, 18 Dec 2026 18:14:48 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Mehr Gerechtigkeit für Kinder im RSG-Land - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmo5ZWdiY3BKdDNQemVuT2V1dnlfckxFazM4QW9kRGEyVHdrLVYyLW1sUGE2VklabnRnc1BOSlBxMEpva09QOVZybVNicF9qM2QtVWo1aXBxYndwNDdOQmg0UGNFcnZXZTJndGJ1SzZTRjBVSXRiTlp1aDVPRWdxS1ZiaElvQ0FrWUE?oc=5",
+      "text": "Mehr Gerechtigkeit für Kinder im RSG-Land  Radio RSG",
+      "date": "Fri, 18 Dec 2026 16:53:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - WDR",
@@ -825,13 +839,6 @@
       "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
       "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
       "date": "Fri, 18 Dec 2026 13:53:38 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft - FOCUS online",
-      "uri": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS3hHLThETEp1amZLbXpycXR3RDI1emVLak9JSlEyNEgtR2RXU0Y3aURuekRSamI0OElwZFE0RThyTzZ0MDVwTjRkUE44UEJrem1sWURYa0dXUmV6cFZkYV80M2ZrN1FHLUd5UzdKVjYycU5jWWNPX1JEbWtxeW9QdGd3NnBsb0FZbWwzeHU3LWFCblNWZGZRS0xPblp6b3N6cXRXWkxta2ZNR0pwTVJ2Rm5GWHpQek00RTRhZUNOWkRRQkczWjNlNTBSSkY1Qjln?oc=5",
-      "text": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft  FOCUS online",
-      "date": "Fri, 18 Dec 2026 13:49:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -926,6 +933,13 @@
       "category": "Welt"
     },
     {
+      "title": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen - FAZ",
+      "uri": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWkt6YmZLdWJkYlNrVVhMcVd6b3VFUUxqMEt2YWRqU1ZhYjJlTFYweEdFUmM3eTVIeTZSanA2dWNCZXI0MURwS2JLRkRDclAxa3lPWm5LVHZGaDhzeWI1LWFyRkxHSUZxUFBpSThTWEQyaTFiWWdEMjJpLXZHd0dmU29uX2RvcER4M1ZiY210alRIZEJLUnJGNUJiVVNkSThsMHVaeGJvdmJDNWFlTjItUHFURnhfdzRxcDZJblZ5Q0VUWUp1dl84dE5pTUtZdE1YdUI0cTFQaU5DNURBLVV3MkZfMUlkRDAxbWRYU01XSV94cG1NQWpRMFVpY0lCOUx1TGc?oc=5",
+      "text": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen  FAZ",
+      "date": "Fri, 18 Dec 2026 09:31:01 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
@@ -973,13 +987,6 @@
       "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
       "date": "Fri, 18 Dec 2026 07:32:50 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Gefasst: Sexualstraftäter lockte Jungen (10) vom Aldi in seine Wohnung - BILD",
-      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONUx2VEJzV203VXVSZzZubU05ZVBSX3dQbVZTVi0zUFlYbkhwRXlPYTc2Rkl2c3NILUZnZUFGTmxoNTNVQ2hwc19NS2hMYWVUcWlhcl9aZHJmUzdnZ3VkeUFNZTNXeDgyeHdISXZoaExVekgwTm90T2lBRk5KRl8zZU81VVFCR1lYQmZNekJLaU9TTFBoNXF4ZmEyU0RGeGVEMkpyX3FFWWp5ZmN5UHF1ekk1QzJSRE5sbmF5TUFNSWtTNjZBMWtIcFN2aFdLS0RxcW9UQVZNcENTUQ?oc=5",
-      "text": "Gefasst: Sexualstraftäter lockte Jungen (10) vom Aldi in seine Wohnung  BILD",
-      "date": "Fri, 18 Dec 2026 06:21:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "NSU-Opfer-Anwältin Başay-Yıldız kandidiert  für Steinmeier-Nachfolge",
@@ -1031,6 +1038,13 @@
       "category": "Welt"
     },
     {
+      "title": "Junge in Remscheid missbraucht - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWF4WEZMUTg0TGFHU2lxd1A3RkJqVTZ4NGREZEFMMFkxWU9RWmhZY2hXZ0hqeVRmdkh6aG9JZDJPT3Q0UEpsWGJIa3pfb1NYTTF5U1k3bE9STlZYUnE0QXltVW9kckpndmx3UXpIQ3o2cTNHQU1kV0h3dDlUdmpqd3RRbEY1SG9lOEdPRjZTNNIBjgFBVV95cUxQRVVDWTFYZkdWNDB5UDFibWRVZWVsS21aNGZ0TkQ3NzdKeDBiMmFVc3RUTWdZck1hZHotQ2lEMDhIaGczRlNBVEhnZVB6dW9nU1JzNFZ6dWRUeGFiRC1xUFdpQnEwTTk1alZ4d1QyNDhGcmtqVDdaZ0JydTNIRFNXekVtNEhyQXFITTJFTkZR?oc=5",
+      "text": "Junge in Remscheid missbraucht  WDR",
+      "date": "Thu, 17 Dec 2026 20:00:12 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Junge in Remscheid missbraucht | Aktuelle Stunde - tagesschau.de",
       "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY1NOTlNqWmVpRkpSdDNzUnlDdTljMThNMDZfTUo2VWFDYW5jaEp0QnBqY0lXcWhLMmJ0Tlh3NklCejVKTmpWcDJvN0VtZU5WV3g4X0xxeG1Cd0ktajZTSjJjZUpxLWZMOHNkVDFNUGU1OEhrdWgza2dnVWw0a2J6b2pVSGJXbFk0NGJtNmkzTjF6YXlyRHZyOUxwQUdWOWtYOVBEa0I4Z1VaMjRqNDBWNnNQVUFoQW4zMHRZSFln?oc=5",
       "text": "Junge in Remscheid missbraucht | Aktuelle Stunde  tagesschau.de",
@@ -1052,13 +1066,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Missbrauch von Zehnjährigem?: Vermisster Junge wieder da - Sexualstraftäter unter Verdacht - DIE ZEIT",
-      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2RSSDE5YzNTSldkWmo2aV9STHl5cXZIa1R3bUJrMVNMdjg0SE8tY2lVUkpLUkswX1NTUDJMd0VwYlkzeGpwSm9aWXIzWWY5T2M3MFdPSFgtMmNCcThFVjlvQXpkb3V6dm9wSHJkVXhkRE82SjNfVGZPLXdVdm9zUnQ1NVFQcXdpb044UkNXRnpVSzVCOENkZA?oc=5",
-      "text": "Missbrauch von Zehnjährigem?: Vermisster Junge wieder da - Sexualstraftäter unter Verdacht  DIE ZEIT",
-      "date": "Thu, 17 Dec 2026 18:30:06 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
       "uri": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
       "text": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
@@ -1066,10 +1073,10 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
-      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
-      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
+      "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1lOQklfMUxWQklHUzVKRE5icWFxR0NNWWdQb3RfSmpWeWhxN3lGZjBvXzNmX05SSUFHR1ZweDdZX2JjMmpRSFR4Wk8wclhuUDV2dXZsUWE0UnpIXy0tYVRCSDgzWlJvRGZYb0ZQZ1c0SjdZa29femFzeWtYTWhMUWxGdkZFM3NQSkJzcWRTVHJualJjMm1QcjBJM3F5TDdjTEE5Y01td1YyZ2ZXR1ktX2I4dkJRRWdQazFvcnJBX3JpQ0phcXJYanFTQ0J1OVRIdHA5U0VPZTZIUlctc21Gd2RzWHV0TUhzYmFNdEllS0xvYVZvNFJBV3hlZFR2UQ?oc=5",
+      "text": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus  Spiegel",
+      "date": "Thu, 17 Dec 2026 17:23:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1084,13 +1091,6 @@
       "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMm9SQnB4bjl4ZmpWczl3Q0xHZUZhNFd6LTJxLVJNRC0yR0c1N3kxVDRqRVVFbzdodm9JUHhiQjljWUxIemhQLW5WT3UtZlpDQ19wYm42Z1VjbXpudjRhd2V0dkJSN1N4cWdmMWZxZ19FUFpwTXkyUkFmVWVHZDNGV0IySTZqNm4xT3M5cVVNMlZkUnRLZHViMWk0TkVhZHUtZXNlMjR0VWJQM2VUQmVVTV9Pbl9Odw?oc=5",
       "text": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter  n-tv.de",
       "date": "Thu, 17 Dec 2026 16:53:25 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVhTWEQ4TmF4dDFWaG5qb3pUY1ZIbVV6RWVLZlMteWRBSExTV05PcUdLQlM1WEQtdmhaZW81Sll6aGpwelpGN0c1U1NPM0ZjdXlDTERkOV9ycWRzb1BJS1BnN2cwdk9TcklmcGFnNTl0Vnh6WG12cE9HejV1cHRxZnRycXhBMnFiSm1nU1p6WmtBSVpJMFZZNTdObnNtUGEwTFdfRUZEZlpOX0lvVDZ4R1NqVlJtcXVXazd6ZHFtWkNaXzFId1lLSG85TzBHaVc4LVpZMkVDT2lQdw?oc=5",
-      "text": "Nordrhein-Westfalen: Junge in Remscheid missbraucht  tagesschau.de",
-      "date": "Thu, 17 Dec 2026 15:17:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1122,6 +1122,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
+      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
+      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
+      "date": "Thu, 17 Dec 2026 14:27:46 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
       "text": "Die Explosion in der Sprengstofffabrik in Baric hat fast das ganze Werk zerstört. Das hat nicht nur Folgen für die serbische Industrie - es könnte auch ein Rückschlag für die Aufrüstung Europas sein. Von Silke Hahne.",
@@ -1147,13 +1154,6 @@
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTdpQ3ltMmlfYkJkSDJ1RURNWGNidjdqUFFmNW56aGk0VkZsSGpGakFrbkV0aEhvMlJMVFM3UzdaU2ZGamZaa1VkTURxdWV2TGRJcWRpOFNHeE1qOGpYaEdaT3ItQl9wdzFWeTZ1ci13Z1dRaHJrSWloeHJyUkdpZkR3d0UzQXRWaFE5Ylk4b1AtMUdqN1dyOV9DZ0RQOEhlcWJVWHRWY2xYYzA5VXJjWVBZWTRSUU44Um15WXpDUmxGZWx4STVLNmNFckU5WGJoRnhVcnVZTXB0UQ?oc=5",
       "text": "Remscheid: Polizei findet verschwundenen Zehnjährigen nach Großeinsatz  Spiegel",
       "date": "Thu, 17 Dec 2026 09:45:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUk9pbXZtYkhzSkZJNWlIaWF3azNKVlNzZnFBUlU2OXBjVTFFZEM3ZDZBd1dJZkhjdEhIUGNtcFRWQmctUUw1WjBYaGhyOEU3c0JTN05Yc2hRWFp3dzZVMUtfVTI3NXNDMXduTFJWdlBDRmR1Q2s1T1BCdU5MQXdrd3ItSUFGZkVqZ1pWR3lyZmhsS2xaT2hCU3NyRGYyT2JpRDFFN1M2eGUtLVdUbkVCUzJROFR5UFV3OXQ2ZGN6ZGxLdmxudVpEa2xxREVsVGQ2OEJjX0NCTVVWQ1k5eXdIQlVrNHFodEhNcGc?oc=5",
-      "text": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst  T-Online",
-      "date": "Thu, 17 Dec 2026 07:36:16 GMT",
       "category": "Remscheid"
     },
     {
