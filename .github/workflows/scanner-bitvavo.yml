@@ -1,5 +1,9 @@
 name: scanner-bitvavo
-on: workflow_dispatch
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['.github/workflows/scanner-bitvavo.yml']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
