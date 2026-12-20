@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-20T19:04:40.323865+00:00",
+  "updated": "2026-12-20T19:52:29.452328+00:00",
   "articles": [
+    {
+      "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
+      "uri": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
+      "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
+      "date": "Sun, 20 Dec 2026 20:21:40 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Premier League: Arsenal macht United zum \"Weihnachts-Schlusslicht\"",
+      "uri": "https://www.sportschau.de/fussball/premier-league/arsenal-macht-united-zum-weihnachts-schlusslicht,pl-arsenal-manchester-united-100.html",
+      "text": "Während der FC Arsenal mit seinem Heimsieg gegen Manchester United den Vorsprung an der Tabellenspitze hält, gibt es für United-Fans eine bittere Nachricht zum Fest.",
+      "date": "Sun, 20 Dec 2026 20:07:43 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping",
+      "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mobile Solargeneratoren liefern netzunabhängig Strom – unterwegs oder daheim. Wir zeigen die besten zehn Powerstations aus über 60 Tests.",
+      "date": "2026-12-20T20:00:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "TSV Hannover-Burgdorf unterliegt SC Magdeburg",
       "uri": "https://www.sportschau.de/regional/ndr/grosser-kampf-kein-lohn-tsv-hannover-burgdorf-unterliegt-sc-magdeburg,recken-hannover-284.html",
@@ -9,10 +30,17 @@
       "category": "Sport"
     },
     {
-      "title": "Premier League: Arsenal macht United zum \"Weihnachts-Schlusslicht\"",
-      "uri": "https://www.sportschau.de/fussball/premier-league/arsenal-macht-united-zum-weihnachts-schlusslicht,pl-arsenal-manchester-united-100.html",
-      "text": "Während der FC Arsenal mit seinem Heimsieg gegen Manchester United den Vorsprung an der Tabellenspitze hält, gibt es für United-Fans eine bittere Nachricht zum Fest.",
-      "date": "Sun, 20 Dec 2026 19:52:36 +0100",
+      "title": "Re-Live Handball-EM: Deutschland gegen Frankreich",
+      "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-frankreich-re-live,video-re-live-handball-deutschland-frankreich-100.html",
+      "text": "Bei der Handball-EM 2026 treffen Deutschland und Frankreich im Finale aufeinander. Die Partie in voller Länge.",
+      "date": "Sun, 20 Dec 2026 19:53:45 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Bundestrainer Gaugisch - \"Tolle Mannschaft, tolle Entwicklung\"",
+      "uri": "https://www.sportschau.de/handball/frauen-em/bundestrainer-gaugisch-tolle-mannschaft-tolle-entwicklung,video-handball-em-stimme-markus-gaugisch-100.html",
+      "text": "Nach der Finale-Niederlage der deutschen Handballerinnen bei der EM spricht Bundestrainer Markus Gaugisch im Interview mit Maike Elger.",
+      "date": "Sun, 20 Dec 2026 19:51:50 +0100",
       "category": "Sport"
     },
     {
@@ -37,7 +65,7 @@
       "category": "Remscheid"
     },
     {
-      "title": "Handball-EM:",
+      "title": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
       "text": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille.",
       "date": "Sun, 20 Dec 2026 19:36:36 +0100",
@@ -90,6 +118,13 @@
       "uri": "https://www.sportschau.de/regional/swr/swr-freiburg-jubelt-gegen-den-vfb-spaet-sport-club-ueberwintert-auf-platz-zwei-100.html",
       "text": "Der SC Freiburg hat mit einem Tor in letzter Sekunde den Sprung auf den zweiten Tabellenplatz geschafft - und den engagierten VfB Stuttgart geschockt.",
       "date": "Sun, 20 Dec 2026 17:53:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Gladiators Trier kassieren zweite Heimniederlage gegen Rostock",
+      "uri": "https://www.sportschau.de/regional/swr/swr-gladiators-trier-kassieren-zweite-heimniederlage-gegen-rostock-100.html",
+      "text": "Zuerst flogen Tausende Kuscheltiere aufs Feld. Dann wurde hitzig zwischen den Gladiators Trier und den Seawolves Rostock. Trier musste sich am Ende mit 73:94 geschlagen geben.",
+      "date": "Sun, 20 Dec 2026 17:52:01 +0100",
       "category": "Sport"
     },
     {
@@ -310,16 +345,16 @@
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Mainz gelingt gegen Leverkusen der Ausgleich",
+      "title": "Zweiter Saisonsieg - Mainz dreht Spiel gegen Leverkusen",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga-frauen/ma12306364/1-fsv-mainz-05_bayer-leverkusen/liveticker",
-      "text": "Die Frauen von Bayer Leverkusen wollen in der Bundesliga den Anschluss an die internationalen Plätze halten. Drei Punkte beim Schlusslicht in Mainz sollten Pflicht sein.",
+      "text": "Die Mainzer Fußballerinnen haben in der Frauen-Bundesliga den zweiten Saisonsieg geholt. Gegen Leverkusen siegten die Mainzerinnen noch nach einem 0:1-Rückstand.",
       "date": "Sun, 20 Dec 2026 10:47:01 +0100",
       "category": "Sport"
     },
     {
-      "title": "Jetzt live - Erstes Heimtor! Schalke führt gegen Gladbach",
+      "title": "Jetzt live - Kleindienst bringt Gladbach zurück ins Spiel",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194317/fc-schalke-04_borussia-moenchengladbach/liveticker",
-      "text": "Bevor es in die Winterpause geht kommt es in der Bundesliga noch zum Kellerduell zwischen Schalke und Mönchengladbach.",
+      "text": "Bevor es in die Winterpause geht darf Schalke das erste Heimtor der Saison feiern. Aber Gladbach startet stark in den zweiten Abschnitt und gleicht durch Tim Kleindienst aus.",
       "date": "Sun, 20 Dec 2026 10:45:04 +0100",
       "category": "Sport"
     },
@@ -408,13 +443,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Die Sportschau am Samstag in voller Länge",
-      "uri": "https://www.sportschau.de/fussball/die-sportschau-am-samstag-in-voller-laenge,sportschau-am-samstag-re-live-1912-100.html",
-      "text": "Sehen Sie hier die Sportschau am Samstag mit den Highlights der Bundesliga, der 2. Bundesliga, der 3. Liga und der Premier League.",
-      "date": "Sun, 20 Dec 2026 00:00:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "FC Barcelona festigt Tabellenführung",
       "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/fc-barcelona-festigt-tabellenfuehrung,fc-barcelona-real-sociedad-104.html",
       "text": "Der FC Barcelona hat einen klaren Heimsieg gegen Real Sociedad San Sebastian gefeiert und damit seinen Vorsprung zunächst ausgebaut.",
@@ -455,13 +483,6 @@
       "text": "Egal, ob Macbook oder Windows-Laptop: Anschlüsse für LAN, USB-A oder HDMI sind Mangelware. Wir zeigen die zehn besten USB-C-Dockingstations.",
       "date": "2026-12-19T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-      "uri": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-      "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug wurde laut Polizei niemand verletzt. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-      "date": "Sat, 19 Dec 2026 19:02:19 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Premier League: Manchester City nach zwei Patzern zurück in der Spur",
@@ -632,13 +653,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
-      "date": "2026-12-19T10:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
       "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
@@ -667,25 +681,11 @@
       "category": "Welt"
     },
     {
-      "title": "Die Sportschau am Freitag in voller Länge",
-      "uri": "https://www.sportschau.de/fussball/die-sportschau-am-freitag-in-voller-laenge,sportschau-am-freitag-re-live-1812-100.html",
-      "text": "Sehen Sie hier die Sportschau am Freitag mit den Highlights vom Spiel Bayern München gegen Werder Bremen, der 2. Bundesliga und der Handball-EM der Frauen.",
-      "date": "Sat, 19 Dec 2026 00:15:03 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
       "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
       "date": "Sat, 19 Dec 2026 00:02:23 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Livestream - Handball-EM der Frauen: Finale - Deutschland gegen Frankreich",
-      "uri": "https://www.sportschau.de/handball/frauen-em/finale-deutschland-gegen-norwegen,livestream-handball-em-finale-100.html",
-      "text": "Die deutsche Handball-Nationalmannschaft hat das EM-Finale gegen Frankreich deutlich verloren. Stimmen und Analysen jetzt im Sportschau-Livestream.",
-      "date": "Fri, 18 Dec 2026 23:11:29 +0100",
-      "category": "Sport"
     },
     {
       "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
@@ -1029,13 +1029,6 @@
       "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden.",
       "date": "Fri, 18 Dec 2026 01:07:46 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "US-Handelsminister Lutnick streitet Vorwürfe im Nvidia-Skandal ab",
-      "uri": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html",
-      "text": "Der regierungsinterne Streit rund um den Nvidia-Skandal in den USA spitzt sich weiter zu: Handelsminister Lutnick wehrt sich gegen Vorwürfe von Finanzminister Bessent. Und auch mit Justizminister Blanche geriet er öffentlich aneinander.",
-      "date": "Thu, 17 Dec 2026 22:27:17 +0100",
-      "category": "Welt"
     },
     {
       "title": "Junge in Remscheid missbraucht - WDR",
