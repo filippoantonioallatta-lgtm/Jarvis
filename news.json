@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-20T07:37:36.852406+00:00",
+  "updated": "2026-12-20T08:26:32.534886+00:00",
   "articles": [
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
+      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin, Rodeln, Bob und Skispringen.",
+      "date": "Sun, 20 Dec 2026 09:22:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Schneesturm in St. Moritz - Riesenslalom abgesagt",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sun, 20 Dec 2026 09:20:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Neue Welle von Cyberangriffen in Australien",
+      "uri": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+      "date": "Sun, 20 Dec 2026 09:17:01 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+      "uri": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+      "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+      "date": "Sun, 20 Dec 2026 08:46:03 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "So läuft der Wintersport am Sonntag in der Sportschau",
       "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
@@ -9,10 +37,10 @@
       "category": "Sport"
     },
     {
-      "title": "Schneesturm in St. Moritz - Riesenslalom abgesagt",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 20 Dec 2026 08:30:09 +0100",
+      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
+      "date": "Sun, 20 Dec 2026 08:30:24 +0100",
       "category": "Sport"
     },
     {
@@ -86,10 +114,24 @@
       "category": "Sport"
     },
     {
+      "title": "Pietreczko als sechster Deutscher in Runde zwei der Darts-WM",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-darts-wm-pietreczko-als-sechster-deutscher-in-runde-zwei-100.html",
+      "text": "Ricardo Pietreczko hat bei der Darts-WM 2027 als sechster deutscher Spieler die zweite Runde erreicht.",
+      "date": "Sat, 19 Dec 2026 22:42:00 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Viermal Alu, aber kein Tor - Hansa Rostock unterliegt Preußen Münster",
       "uri": "https://www.sportschau.de/regional/ndr/Dritte-Liga-Hansa-Rostock-Preussen-Muenster-Niederlage,hansa-1092.html",
       "text": "Es war wie verhext - am Ende stand aber die sechste Saisonniederlage. In der Tabelle ging es für die Mecklenburger weiter bergab.",
       "date": "Sat, 19 Dec 2026 22:27:42 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ohne Zittern zum Heimsieg - THW Kiel bezwingt MT Melsungen",
+      "uri": "https://www.sportschau.de/regional/ndr/ohne-zittern-zum-heimsieg-thw-kiel-bezwingt-mt-melsungen,thw-kiel-618.html",
+      "text": "Drei Tage nach dem Erfolg im Pokal-Viertelfinale setzte sich der Handball-Rekordmeister auch im Duell um Punkte für die Bundesliga-Tabelle durch.",
+      "date": "Sat, 19 Dec 2026 22:25:27 +0100",
       "category": "Sport"
     },
     {
@@ -135,13 +177,6 @@
       "category": "Technik"
     },
     {
-      "title": "Burkardt wird Torschütze des Monats November 2026",
-      "uri": "https://www.sportschau.de/tor-des-monats/archiv/chronik20er/jonathan-burkardt-erzielt-tor-des-monats-november-2026,tdm-november-2026-104.html",
-      "text": "Jonathan Burkardt gewinnt die Abstimmung zum Tor des Monats November 2026. Sein Treffer mit der Hacke zum 2:2 gegen Paderborn bekommt über 31 Prozent der Stimmen.",
-      "date": "Sat, 19 Dec 2026 19:30:00 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
       "text": "Wegen eines Brandes an Bord hat ein ICE kurz vor Bielefeld auf offener Strecke gehalten. Es kam zu zahlreichen Verspätungen und Ausfällen im Bahnverkehr.",
@@ -154,20 +189,6 @@
       "text": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug wurde laut Polizei niemand verletzt. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
       "date": "Sat, 19 Dec 2026 19:02:19 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Köln holt nach Rückstand in Mainz noch einen Punkt",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/22-nach-02-koeln-holt-in-mainz-noch-einen-punkt,spielbericht-mainz-05-koeln-100.html",
-      "text": "Der 1. FC Köln hat bei Mainz 05 nach einem 0:2-Rückstand noch ein 2:2 geholt - beide Mannschaften lieferten ein rasantes Spiel.",
-      "date": "Sat, 19 Dec 2026 18:42:51 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Abwärtstrend hält an - SV Meppen verliert auch gegen Ingolstadt",
-      "uri": "https://www.sportschau.de/regional/ndr/abwaertstrend-haelt-an-sv-meppen-verliert-auch-gegen-ingolstadt,meppen-414.html",
-      "text": "Die Emsländer gehen mit einem unerfreulichen Erlebnis in die Winterpause. Meppen ist jetzt seit fünf Drittliga-Partien ohne Sieg.",
-      "date": "Sat, 19 Dec 2026 18:40:20 +0100",
-      "category": "Sport"
     },
     {
       "title": "Premier League: Manchester City nach zwei Patzern zurück in der Spur",
@@ -216,13 +237,6 @@
       "uri": "https://www.sportschau.de/regional/br/br-pfiffe-unterm-weihnachtsbaum-regensburg-verliert-kellerduell-102.html",
       "text": "Fortuna Köln hat das Auswärtsspiel beim SSV Jahn Regensburg mit 3:1 gewonnen. Die Hausherren leisteten sich drei Defensiv-Patzer. Ihnen dürfte nun eine ungemütliche Winterpause bevorstehen.",
       "date": "Sat, 19 Dec 2026 17:42:42 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Skispringen: Roth sorgt für Lichtblick - Geiger und Wellinger enttäuschen",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/raimund-und-roth-machen-mut-geiger-und-wellinger-enttaeuschen,maenner-engelberg-100.html",
-      "text": "Die deutschen Skispringer bleiben vor der Vierschanzentournee weiter hinter den eigenen Erwartungen zurück. Für einen Lichtblick in Engelberg sorgte immerhin Luca Roth.",
-      "date": "Sat, 19 Dec 2026 17:42:10 +0100",
       "category": "Sport"
     },
     {
@@ -301,13 +315,6 @@
       "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
       "date": "Sat, 19 Dec 2026 15:31:49 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Skispringen: Maruyama verhindert ersten Weltcup-Sieg von Reisch",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/maruyama-verhindert-ersten-weltcup-sieg-von-reisch,frauen-engelberg-100.html",
-      "text": "Neun Tage vor dem Beginn der ersten Frauen-Vierschanzentournee hat Agnes Reisch einen starken Auftritt gezeigt und für das beste deutsche Saisonergebnis gesorgt.",
-      "date": "Sat, 19 Dec 2026 14:51:21 +0100",
-      "category": "Sport"
     },
     {
       "title": "Frauen des 1. FC Köln glänzen im letzten Spiel des Jahres",
@@ -678,14 +685,14 @@
       "uri": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html",
       "text": "Die Angriffe auf Handelsschiffe in der Golf-Region halten an, Vermittlungsbemühungen der USA treten auf der Stelle. Europäer und Regionalmächte beraten nun in Berlin - und rufen zu Deeskalation und Dialog auf.",
       "date": "Fri, 18 Dec 2026 17:10:53 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "SPD-Kandidatenduo bekennt sich zur Koalition mit der Union",
       "uri": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html",
       "text": "Nach Schwesig hat sich auch ihr Wunschpartner an der SPD-Spitze, Hubertus Heil, klar zur Koalition mit der Union bekannt. Spekulationen über einen Koalitionsbruch nannte Schwesig \"absurd\".",
       "date": "Fri, 18 Dec 2026 16:58:41 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "BGH: Cookie-Anbieter können selbst für fehlende Einwilligung haften",
@@ -784,6 +791,13 @@
       "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
       "date": "Fri, 18 Dec 2026 13:06:13 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Darts-WM: Beau Greaves - angekommen im \"Men's Game\"",
+      "uri": "https://www.sportschau.de/darts/dartspielerin-beau-greaves-angekommen-im-mens-game,beau-greaves-darts-wm-100.html",
+      "text": "Beau Greaves, am Sonntagabend Gegnerin von Gabriel Clemens, überrascht bei der Darts-WM. Die Engländerin hat das Potenzial, als erste Spielerin die Weltspitze im Darts anzugreifen.",
+      "date": "Fri, 18 Dec 2026 13:27:17 +0100",
+      "category": "Sport"
     },
     {
       "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
@@ -1017,18 +1031,18 @@
       "category": "Remscheid"
     },
     {
-      "title": "US-Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-      "uri": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html",
-      "text": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben - in letzter Minute schob US-Präsident Trump dem einen Riegel vor - und legte sein Veto ein. Das will das Repräsentantenhaus aber nicht akzeptieren.",
-      "date": "Thu, 17 Dec 2026 17:34:16 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
       "text": "Er betrieb die einst weltweit größte Drogenplattform im Darknet - und verdiente damit Millionen. Nun hat das Landgericht Frankfurt einen 31-Jährigen dafür zu einer langen Haftstrafe verurteilt.",
       "date": "Thu, 17 Dec 2026 16:42:58 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Keine Entschädigung für Gastarbeiterfamilien: DFB räumt Lücken ein",
+      "uri": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
+      "text": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist.",
+      "date": "Thu, 17 Dec 2026 16:26:16 +0100",
+      "category": "Sport"
     },
     {
       "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
@@ -1073,13 +1087,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
-      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
-      "date": "Thu, 17 Dec 2026 14:27:46 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-explodierte-fabrik-100.html",
       "text": "Die Explosion in der Sprengstofffabrik in Baric hat fast das ganze Werk zerstört. Das hat nicht nur Folgen für die serbische Industrie - es könnte auch ein Rückschlag für die Aufrüstung Europas sein. Von Silke Hahne.",
@@ -1112,6 +1119,13 @@
       "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVTdpQ3ltMmlfYkJkSDJ1RURNWGNidjdqUFFmNW56aGk0VkZsSGpGakFrbkV0aEhvMlJMVFM3UzdaU2ZGamZaa1VkTURxdWV2TGRJcWRpOFNHeE1qOGpYaEdaT3ItQl9wdzFWeTZ1ci13Z1dRaHJrSWloeHJyUkdpZkR3d0UzQXRWaFE5Ylk4b1AtMUdqN1dyOV9DZ0RQOEhlcWJVWHRWY2xYYzA5VXJjWVBZWTRSUU44Um15WXpDUmxGZWx4STVLNmNFckU5WGJoRnhVcnVZTXB0UQ?oc=5",
       "text": "Remscheid: Polizei findet verschwundenen Zehnjährigen nach Großeinsatz  Spiegel",
       "date": "Thu, 17 Dec 2026 09:45:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst - T-Online",
+      "uri": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUk9pbXZtYkhzSkZJNWlIaWF3azNKVlNzZnFBUlU2OXBjVTFFZEM3ZDZBd1dJZkhjdEhIUGNtcFRWQmctUUw1WjBYaGhyOEU3c0JTN05Yc2hRWFp3dzZVMUtfVTI3NXNDMXduTFJWdlBDRmR1Q2s1T1BCdU5MQXdrd3ItSUFGZkVqZ1pWR3lyZmhsS2xaT2hCU3NyRGYyT2JpRDFFN1M2eGUtLVdUbkVCUzJROFR5UFV3OXQ2ZGN6ZGxLdmxudVpEa2xxREVsVGQ2OEJjX0NCTVVWQ1k5eXdIQlVrNHFodEhNcGc?oc=5",
+      "text": "Hunde und Hubschrauber im Einsatz: Zehnjähriger Junge in NRW vermisst  T-Online",
+      "date": "Thu, 17 Dec 2026 07:36:16 GMT",
       "category": "Remscheid"
     },
     {
@@ -1248,13 +1262,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
-      "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
-      "text": "Die Lager sind voll und viele spenden Blut - die Hilfsbereitschaft nach der Explosion in einer Sprengstofffabrik in Serbien ist weiterhin groß. Doch die Menschen stellen Fragen. Von Silke Hahne.",
-      "date": "Mon, 14 Dec 2026 18:56:55 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Insolvenz von Character.AI: Wenn KI-Chatverläufe verkauft werden",
       "uri": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html",
       "text": "Millionen Menschen haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nun ist der Anbieter insolvent und ein US-Gericht entscheidet über den Verkauf der Chatverläufe. Der Fall zeigt, wie wertvoll diese Daten sind. Von Pascal Kiss.",
@@ -1330,13 +1337,6 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Livestream: Wintersport im Ersten",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
-      "text": "Der Wintersport im Ersten unter anderem mit Ski Alpin und Skispringen.",
-      "date": "Tue, 01 Dec 2026 12:23:54 +0100",
-      "category": "Sport"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
