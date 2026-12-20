@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T14:05:07.983194+00:00",
+  "updated": "2026-12-20T15:00:13.607444+00:00",
   "articles": [
     {
       "title": "Live hören: FC Schalke 04 gegen Borussia Mönchengladbach - Bundesliga",
@@ -16,6 +16,76 @@
       "category": "Sport"
     },
     {
+      "title": "2. Liga: Darmstadt verschafft sich im Kellerduell mit Fürth Luft",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/darmstadt-setzt-gegen-fuerth-aufwaertstrend-fort,spielbericht-sv-darmstadt-spvgg-fuerth-100.html",
+      "text": "Mit dem Heimsieg gegen Greuther Fürth hat sich Darmstadt 98 in der 2. Liga vor der Weihnachtspause weiter Luft im Abstiegskampf verschafft. Für die SpVgg sieht es dagegen düsterer aus.",
+      "date": "Sun, 20 Dec 2026 15:54:47 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Der 1. FC Heidenheim bezwingt Eintracht Braunschweig",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/heidenheimer-energie-zwingt-braunschweig-in-die-knie,spielbericht-heidenheim-eintracht-braunschweig-102.html",
+      "text": "Starker Jahresabschluss für den 1. FC Heidenheim: Dank einer kämpferischen Glanzleistung wurde Eintracht Braunschweig bezwungen.",
+      "date": "Sun, 20 Dec 2026 15:50:48 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Livestream: Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
+      "text": "Der Wintersport im Ersten mit der Generalprobe der Skispringer für die Vierschanzentournee. Wer holt sich den Sieg in Engelberg?",
+      "date": "Sun, 20 Dec 2026 15:49:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ammour besiegt angeschlagenen Friedrich auch im Vierer",
+      "uri": "https://www.sportschau.de/wintersport/bob/ammour-besiegt-angeschlagenen-friedrich-auch-im-vierer,bob-vierer-cortina-100.html",
+      "text": "Bei den Olympischen Spielen in diesem Jahr fuhr Adam Ammour im Vierer noch knapp am Podest vorbei - zehn Monate später dominierte er auf der Olympiabahn.",
+      "date": "Sun, 20 Dec 2026 15:48:38 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa",
+      "uri": "https://www.heise.de/news/Wero-uebertrifft-Erwartungen-Mehr-Nutzer-und-Ausbau-in-Europa-11567284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Paypal-Alternative Wero erreicht in Deutschland 12,6 Millionen Registrierungen. Sie soll stärker mit Systemen in Südeuropa und Skandinavien zusammenspielen.",
+      "date": "2026-12-20T15:48:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Jetzt im Ticker - Skispringen der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co770/engelberg/ma12106957/liveticker-list",
+      "text": "Letzter Wettkampfsprung vor der Vierschanzentournee. Springen die DSV-Adler in Engelberg aus der Krise?",
+      "date": "Sun, 20 Dec 2026 15:45:51 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "96 triumphiert bei verrücktem Torwart-Debüt von Onohiol",
+      "uri": "https://www.sportschau.de/fussball/bundesliga2/96-triumphiert-bei-verruecktem-torwart-debuet-von-onohiol,spielbericht-hannover-96-kaiserslautern-100.html",
+      "text": "VAR-Panne, Torwart-Panne, zwei verschossene Elfmeter: Das Spiel zwischen Hannover 96 und dem 1. FC Kaiserslautern geht in die Geschichte der zweiten Bundesliga ein.",
+      "date": "Sun, 20 Dec 2026 15:37:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
+      "uri": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+      "text": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
+      "date": "Sun, 20 Dec 2026 15:23:16 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Österreich: Verfassungsgerichtshof kippt den Bundestrojaner",
+      "uri": "https://www.heise.de/news/Oesterreich-Verfassungsgerichtshof-kippt-den-Bundestrojaner-11567252.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Verfassungsgerichtshof in Wien hebt die Messenger-Überwachung auf. Ein Einsatz staatlicher Malware bleibt prinzipiell möglich, aber nur in engen Grenzen.",
+      "date": "2026-12-20T15:19:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
+      "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
+      "date": "Sun, 20 Dec 2026 15:15:49 +0100",
+      "category": "Allgemein"
+    },
+    {
       "title": "Live hören: SC Freiburg gegen VfB Stuttgart - Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga/sc-freiburg-gegen-vfb-stuttgart,audiostream-sc-freiburg-gegen-vfb-stuttgart-108.html",
       "text": "14. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 15:30 Uhr. VfB Stuttgart spielt in Freiburg. Reporter: Michael Bollenbacher",
@@ -23,18 +93,18 @@
       "category": "Sport"
     },
     {
-      "title": "Livestream: Wintersport im Ersten",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-im-ersten,livestream-wintersport-im-ersten-128.html",
-      "text": "Der Wintersport im Ersten unter anderem mit Bob in Cortina und Skispringen in Engelberg.",
-      "date": "Sun, 20 Dec 2026 15:02:01 +0100",
+      "title": "DSV-Frauen bei Tournee-Generalprobe nicht ganz vorn dabei",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,engelberg-frauen-sonntag-100.html",
+      "text": "Das letzte Springen vor Weihnachten und der Premiere der Frauen-Vierschanzentournee ist aus deutscher Sicht nicht vollends erfolgreich verlaufen.",
+      "date": "Sun, 20 Dec 2026 15:07:50 +0100",
       "category": "Sport"
     },
     {
-      "title": "Skispringen - Yuki Ito gewinnt, Reisch auf Platz sieben",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co11699/engelberg/ma12106963/liveticker-list",
-      "text": "Beim letzten Skispringen vor der Premiere der Vierschanzentournee hat Yuki Ito die Konkurrenz überflügelt. Agnes Reisch wurde als beste Deutsche Siebte.",
-      "date": "Sun, 20 Dec 2026 15:01:04 +0100",
-      "category": "Sport"
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "uri": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
+      "text": "Das Prestige-Projekt von Kremlchef Putin ist erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
+      "date": "Sun, 20 Dec 2026 15:06:43 +0100",
+      "category": "Allgemein"
     },
     {
       "title": "Filter und Njinkeu im All-Star-Team",
@@ -44,32 +114,11 @@
       "category": "Sport"
     },
     {
-      "title": "Prellungen zu stark: Freitag verpasst Generalprobe",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Sun, 20 Dec 2026 14:29:51 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Fast neun Minuten Unterbrechung nach Hannovers Tor zum 1:0",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/fast-neun-minuten-unterbrechung-nach-hannovers-tor-zum-10,spielbericht-hannover-96-kaiserslautern-100.html",
-      "text": "Technische Probleme bei der Video-Überprüfung haben im Spiel von Hannover 96 gegen den 1. FC Kaiserslautern zu einer fast neunminütigen Spielunterbrechung geführt.",
-      "date": "Sun, 20 Dec 2026 14:26:13 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
       "uri": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
       "date": "2026-12-20T14:13:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Wintersport kompakt - der Newsblock vom Sonntag",
-      "uri": "https://www.sportschau.de/wintersport/wintersport-kompakt-der-newsblock-vom-sonntag,video-highlights-kompakt-2012-100.html",
-      "text": "Die deutschen Rodler und Rodlerinnen sind in Yanqing gefragt, der Bob-Weltcup ist zu Gast in Cortina d'Ampezzo. Die Wintersport-News vom Sonntag im Video.",
-      "date": "Sun, 20 Dec 2026 13:51:17 +0100",
-      "category": "Sport"
     },
     {
       "title": "Samsung: Gehaltsstopp für 600 Manager nach Verlusten",
@@ -98,34 +147,6 @@
       "text": "Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute.",
       "date": "Sun, 20 Dec 2026 13:21:16 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Live hören: Die Konferenz - 16. Spieltag | Fußball 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/16-spieltag-die-konferenz,audiostream-16-spieltag-die-konferenz-138.html",
-      "text": "2. Bundesliga live - alle Spiele am 20.12.2026 um 13:30 Uhr in der Konferenz.",
-      "date": "Sun, 20 Dec 2026 13:10:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: Hannover 96 gegen 1. FC Kaiserslautern - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/hannover-96-gegen-1-fc-kaiserslautern,audiostream-hannover-96-gegen-1-fc-kaiserslautern-110.html",
-      "text": "16. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 13:30 Uhr. 1. FC Kaiserslautern spielt in Hannover. Reporter: Grothoff, Stefan",
-      "date": "Sun, 20 Dec 2026 13:10:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: SV Darmstadt 98 gegen SpVgg Greuther Fürth - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/sv-darmstadt-98-gegen-spvgg-greuther-fuerth,audiostream-sv-darmstadt-98-gegen-spvgg-greuther-fuerth-106.html",
-      "text": "16. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 13:30 Uhr. SpVgg Greuther Fürth spielt in Darmstadt. Reporter: Sven Litzenberg",
-      "date": "Sun, 20 Dec 2026 13:10:00 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live hören: 1. FC Heidenheim 1846 gegen Eintracht Braunschweig - 2. Bundesliga",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/1-fc-heidenheim-1846-gegen-eintracht-braunschweig,audiostream-1-fc-heidenheim-1846-gegen-eintracht-braunschweig-102.html",
-      "text": "16. Spieltag: Anpfiff des Spiels ist am 20.12.2026 um 13:30 Uhr. Eintracht Braunschweig spielt in Heidenheim. Reporter: Patrick Schmid",
-      "date": "Sun, 20 Dec 2026 13:10:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "heise-Angebot: secIT 2027: Workshops für Security-Einsteiger – von Bedrohungen bis Notfallplan",
@@ -191,10 +212,31 @@
       "category": "Allgemein"
     },
     {
+      "title": "Ab 15 Uhr live - Jena gegen Bayern in der BBL",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/basketball/deutschland-bbl/ma12415972/science-city-jena_fc-bayern-muenchen/liveticker",
+      "text": "Mehr Leistungsunterschied geht nicht: In der Basketball-Bundesliga tritt Tabellenführer Bayern München beim Tabellenletzten in Jena an.",
+      "date": "Sun, 20 Dec 2026 10:56:32 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Ab 15 Uhr live - Flensburg in Bietigheim gefordert",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12433736/sg-bbm-bietigheim_sg-flensburg-handewitt/liveticker",
       "text": "Fehltritt verboten: Die SG Flensburg-Handewitt sollte sich im Kampf um die internationalen Plätze keinen Ausrutscher beim Tabellenletzten in Bietigheim erlauben.",
       "date": "Sun, 20 Dec 2026 10:54:57 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 21 Uhr live - Real Madrid in A Coruna",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188281/deportivo-a-coruna_real-madrid/liveticker",
+      "text": "Der FC Barcelona ist im Titelkampf weit enteilt. Da sollte sich Real Madrid im äußersten Nordwesten des Landes keine Blöße zeigen und drei Punkte holen.",
+      "date": "Sun, 20 Dec 2026 10:49:08 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 17.30 Uhr live - Arsenal gegen Manchester United",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153598/arsenal-fc_manchester-united/liveticker",
+      "text": "Schwere Aufgabe für das geplagte Manchester United: Beim Spitzenreiter FC Arsenal hängen die Trauben sehr hoch.",
+      "date": "Sun, 20 Dec 2026 10:48:44 +0100",
       "category": "Sport"
     },
     {
@@ -212,14 +254,7 @@
       "category": "Sport"
     },
     {
-      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
-      "uri": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
-      "text": "Das Prestige-Projekt von Kremlchef Putin ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
-      "date": "Sun, 20 Dec 2026 10:43:35 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Ab 15.30 Uhr live - Freiburg kann auf Platz zwei klettern",
+      "title": "Jetzt live - Suzuki schießt Freiburg in Führung",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/deutschland-bundesliga/ma12194275/sc-freiburg_vfb-stuttgart/liveticker",
       "text": "Der SC Freiburg empfängt den VfB Stuttgart - und würde mit einem Sieg aufgrund der Dortmunder Niederlage auf Platz zwei überwintern.",
       "date": "Sun, 20 Dec 2026 10:43:25 +0100",
@@ -231,13 +266,6 @@
       "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
       "date": "Sun, 20 Dec 2026 10:35:21 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Live - Kuriositätenkabinett in Hannover, Heidenheim dreht auf",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/konferenz/ac4179/",
-      "text": "VAR-Panne, Torwartwechsel, Elfmeter-Slapstick - das Spiel zwischen Hannover und dem FCK ist reich an kuriosen Anekdoten. Darmstadt führt im Kellerduell, Heidenheim trifft gegen Braunschweig zum 3:1.",
-      "date": "Sun, 20 Dec 2026 10:13:53 +0100",
-      "category": "Sport"
     },
     {
       "title": "Buchungsplattform Trivago Deals: Offenbar Datenleck",
@@ -317,10 +345,10 @@
       "category": "Sport"
     },
     {
-      "title": "Borussia Dortmund verliert bei RB Leipzig die Nerven",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html",
-      "text": "Zwei Platzverweise und null Chance: Der BVB erlebt bei RB Leipzig einen bitteren Abend und verpasst damit die Wintermeisterschaft.",
-      "date": "Sat, 19 Dec 2026 21:14:27 +0100",
+      "title": "FC Barcelona festigt Tabellenführung",
+      "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/fc-barcelona-festigt-tabellenfuehrung,fc-barcelona-real-sociedad-104.html",
+      "text": "Der FC Barcelona hat einen klaren Heimsieg gegen Real Sociedad San Sebastian gefeiert und damit seinen Vorsprung zunächst ausgebaut.",
+      "date": "Sat, 19 Dec 2026 23:34:07 +0100",
       "category": "Sport"
     },
     {
@@ -336,6 +364,13 @@
       "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
       "date": "Sat, 19 Dec 2026 21:06:45 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Gakpo lässt Liverpool gegen die \"Spurs\" jubeln",
+      "uri": "https://www.sportschau.de/fussball/premier-league/gakpo-laesst-liverpool-gegen-die-spurs-jubeln,liverpool-tottenham-bericht-100.html",
+      "text": "Der FC Liverpool hat dank zweier Treffer von Cody Gakpo gegen Tottenham einen wichtigen Sieg in der Premier League gefeiert und hält den Anschluss an die Spitze.",
+      "date": "Sat, 19 Dec 2026 21:04:18 +0100",
+      "category": "Sport"
     },
     {
       "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
@@ -359,10 +394,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Hamburgs Ersatztorwart Tangvik nervt die SV Elversberg",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/hamburgs-ersatzkeeper-nervt-elversberg,spielbericht-sv-elversberg-hamburger-sv-100.html",
-      "text": "Sander Tangvik erhielt kurzfristig die Aufgabe, in Elversberg das Tor des Hamburger SV zu hüten. Der Norweger nutzte seine Chance eindrucksvoll.",
-      "date": "Sat, 19 Dec 2026 18:29:30 +0100",
+      "title": "Premier League: Manchester City nach zwei Patzern zurück in der Spur",
+      "uri": "https://www.sportschau.de/fussball/premier-league/manchester-city-nach-zwei-patzern-zurueck-in-der-spur,man-city-hull-city-bericht-100.html",
+      "text": "Manchester City hat sich im Titelrennen der Premier League mit einem Heimsieg gegen Hull City zurückgemeldet.",
+      "date": "Sat, 19 Dec 2026 18:39:32 +0100",
       "category": "Sport"
     },
     {
@@ -399,13 +434,6 @@
       "text": "Rund 560.000 Euro Nachzahlungen: Baden-Württembergs Fiskus prüft Influencer. Auch Gratis-Reisen und Geschenke können steuerliche Folgen haben.",
       "date": "2026-12-19T17:39:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Bayer Leverkusen setzt gegen Frankfurt Siegesserie fort",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/leverkusen-setzt-serie-fort,spielbericht-bayer-leverkusen-eintracht-frankfurt-106.html",
-      "text": "Bayer Leverkusen hat seine Siegesserie gegen Eintracht Frankfurt fortgesetzt, profitiert dabei aber auch von einer umstrittenen Elfmeterentscheidung.",
-      "date": "Sat, 19 Dec 2026 17:28:22 +0100",
-      "category": "Sport"
     },
     {
       "title": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
@@ -541,16 +569,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
+      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: Minimalistische Streetfotografie – c't Fotografie 1/27",
-      "uri": "https://www.heise.de/news/Minimalistische-Streetfotografie-c-t-Fotografie-1-27-11555736.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rote Fassade, Laternenschatten, viel Geduld: Guido Klumpe zeigt in c't Fotografie, wie an einem einzigen Platz in Hannover reduzierte Streetfotos entstehen.",
+      "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+      "uri": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
       "date": "2026-12-19T10:00:00+01:00",
       "category": "Technik"
     },
@@ -590,13 +618,6 @@
       "category": "Technik"
     },
     {
-      "title": "Heimkino-Jahresrückblick: Diese Filme sahen 2026 am besten aus",
-      "uri": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Diese-Filme-sahen-2026-am-besten-aus-11565042.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Alles Nolan, oder was? Während IMAX Millionen ins Kino lockt, zeigen zu Hause andere Filme, wie beeindruckend Heimkino aussehen kann – selbst in 16 mm.",
-      "date": "2026-12-19T06:02:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
       "uri": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
       "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer darauf zurück? Von E. Neumeier und K. Moeck.",
@@ -622,7 +643,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
       "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
       "date": "Sat, 19 Dec 2026 00:02:23 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Livestream - Handball-EM der Frauen: Finale - Deutschland gegen Frankreich",
@@ -651,13 +672,6 @@
       "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
       "date": "Fri, 18 Dec 2026 20:25:47 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
-      "uri": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
-      "date": "2026-12-18T20:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Aigner offiziell für Amt der Bundespräsidentin vorgeschlagen",
@@ -905,13 +919,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDVHbWh3TTJtREdvSkJITXRwNnp6RU8wZUpPOUhuMWxxSWhrM1ZKamFwTlFwZ1JKa2w5aHg5NS1ya3JucTFKbmw3TG10RnpTRi1GYlowUDMzWUJZNFAtMFlsdVVqSURydVpaeXR3Zllab1k0Q3dkdzF5WHdSUl92Yk0ybm5naWNDbUZCNDhtOFEzVmhiSE1XcnpsNkNORnZyTXBNMzMtTW45WDdRQWpLMFNWTHNqLWJURGM1M3RvbVNfTTU0b0hB?oc=5",
-      "text": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben  RP Online",
-      "date": "Fri, 18 Dec 2026 09:48:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
       "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
@@ -954,10 +961,10 @@
       "category": "Welt"
     },
     {
-      "title": "Zehnjähriger in Remscheid einen Tag vermisst: Sexualstraftäter soll vor Haftrichter - Onetz",
-      "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT3lHWnM3bHNhQ2tBb1ZCUkl3eEFJZ3FLblRNeDgxYWZ0ZXJHSFduZTQycThpVVdFUU5uRmxTZjdodHcwdk1YM1hpcEh1LUJWaHhiSW0zd08xVXBHM2ZpOW9YX3VYOXRZVmtBRVZ1b1lpeUhtdXRGTFhxNTRGcURNbTd5TXhMbDk0M2RzbEZBOVE3Z2xBT2hBZWZhS0pJTEVUMTEwZjhEbXVyZTdmRms1cGJEUnBtZ3RmUVVhMTFmMnl5RVppdWpqVGpEcTBmWXNEUkE?oc=5",
-      "text": "Zehnjähriger in Remscheid einen Tag vermisst: Sexualstraftäter soll vor Haftrichter  Onetz",
-      "date": "Fri, 18 Dec 2026 07:11:32 GMT",
+      "title": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVm1pN3ZKTm05MTJSMkpxamNhNm82a3RXRHc4Sy1WS2pfSWs3QnhVRWxyTEhkU2U5ZjFfNS0xQXpJdnl6dFNNaGNFOFZiUlNXeldhN2FIaGlvcXVKOWhaalhxNTZZcjFfTnpwT2FRM3BSbXlsc3l3NkRqei1BNDc2U2hoVjlNN2prZlJhcTZCM2tMcEY4YnJ4VHNUc1F5cVpNb0RzUE5FVElaZXFp?oc=5",
+      "text": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm  RP Online",
+      "date": "Fri, 18 Dec 2026 07:17:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1059,6 +1066,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
+      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
+      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
       "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
@@ -1071,13 +1085,6 @@
       "text": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter  n-tv.de",
       "date": "Thu, 17 Dec 2026 16:53:25 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Betreiber von Online-Drogenhandel im Darknet muss in Haft",
-      "uri": "https://www.tagesschau.de/inland/gesellschaft/haftstrafe-fuer-betreiber-von-drogenhandel-darknet-100.html",
-      "text": "Er betrieb die einst weltweit größte Drogenplattform im Darknet - und verdiente damit Millionen. Nun hat das Landgericht Frankfurt einen 31-Jährigen dafür zu einer langen Haftstrafe verurteilt.",
-      "date": "Thu, 17 Dec 2026 16:42:58 +0100",
-      "category": "Deutschland"
     },
     {
       "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
