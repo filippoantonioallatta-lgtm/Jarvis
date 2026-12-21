@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-21T08:09:21.005138+00:00",
+  "updated": "2026-12-21T09:22:26.678031+00:00",
   "articles": [
+    {
+      "title": "Marktbericht: DAX setzt Erholung fort",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+      "text": "Der DAX erholt sich zum Auftakt der Weihnachtswoche weiter. Experten trauen den Märkten nun wieder eine Jahresendrally zu - wenn auch in abgespeckter Form. Entscheidend könnten US-Inflationsdaten am Mittwoch sein.",
+      "date": "Mon, 21 Dec 2026 10:16:46 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Microsoft Purview – Daten klassifizieren und schützen",
+      "uri": "https://www.heise.de/news/iX-Workshop-Microsoft-Purview-Daten-klassifizieren-und-schuetzen-11550269.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie, sensible Daten in Microsoft 365 zu klassifizieren, zu schützen und Datenabflüsse zu verhindern.",
+      "date": "2026-12-21T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Max-Planck-Institut: Roboterbein reagiert in 0,1 bis 0,2 Millisekunden",
+      "uri": "https://www.heise.de/news/Max-Planck-Institut-Roboterbein-reagiert-in-0-1-bis-0-2-Millisekunden-11567570.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein Roboterbein soll möglichst schnell und selbstständig auf äußere Einflüsse reagieren können. Das funktioniert durch elektromechanische Reflexe.",
+      "date": "2026-12-21T09:43:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
+      "uri": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
+      "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
+      "date": "Mon, 21 Dec 2026 09:20:53 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
+      "date": "Mon, 21 Dec 2026 09:11:12 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Medizinregistergesetz: Freibrief für fette Konzernprofite auf Kosten der Bürger?",
+      "uri": "https://www.heise.de/news/Medizinregistergesetz-beschlossen-Kritik-an-Forschungspseudonym-und-KI-Nutzung-11567346.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Bundestag beschließt das Medizinregistergesetz. Die Kritik, unter anderem am einheitlichen Forschungspseudonym, das die Register verknüpfen soll, bleibt.",
+      "date": "2026-12-21T09:06:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Historisches Foto: Wo fuhren die Straßenbahnen? - RGA",
       "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFYZjhTZVY3blc4Y05BbFlTeHZNR0J6Q2JVQTRMXzlkUVVTb29ic0Q3UnVJRGFnOHE2NDB6dXJMMlpPSTVaYTlaNGU1c3oySXVlTGlVcWVIOE9iM3YwSmxfTUhabGZIWW4zbDdGXzZDQzgxUnBlWWd3dEVMdVRKNEhpSmNoZE80WkVNOEFYX285WGxGSEpVV0VLOGViT1hmZjlXWno5N0xqcEhxYV9sUFQ3d0hFZ9IB0gFBVV95cUxQcjBqanRwVTFPT1o2UEdSdDZhdnprYUJ5M2hYYWZPVjNwRmF2Nm9FN1hHUE5RMFZPajAteWJqVDhRRk5xOHhZUUpnQ3VGN3JNUWxsSHNGV3dqVW1IYjF3MXB5S0hMZ0t4TkpMRFptNGEtcUZlX28xeEJjT19ZMW9HWW9iclJUMFpWQ3A0TlVobERQcGVob0ZZUlExR091T1F3Z21GNkg1dkR2ak9Pa01NeWg1QW1PUlRpRFY1aHBCQmNxeWdBbVJrVklacktsSEZEX1E?oc=5",
@@ -45,23 +87,16 @@
     },
     {
       "title": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
-      "uri": "https://www.tagesschau.de/ausland/amerika/openai-experiment-ki-agent-100.html",
+      "uri": "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html",
       "text": "KI-Agenten sollten sich eigentlich mit Computerchips beschäftigen - fokussierten sich aber lieber auf Musik und Gedichte. Die Agenten schufen eine eigene, virtuelle Welt - und planten sogar eine Hochzeit.",
       "date": "Mon, 21 Dec 2026 07:31:41 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
       "text": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
       "date": "Mon, 21 Dec 2026 07:26:13 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Marktbericht: Letzte Chance für DAX-Endspurt",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
-      "text": "Dank starker US-Börsen dürfte der DAX seine Erholung zu Wochenbeginn zunächst fortsetzen. Doch wie nachhaltig die Gewinne sind, wird sich zeigen. Denn am Mittwoch stehen neue US-Inflationsdaten an.",
-      "date": "Mon, 21 Dec 2026 07:18:06 +0100",
       "category": "Allgemein"
     },
     {
@@ -172,14 +207,14 @@
     {
       "title": "Brisante Wende im griechischen Abhörskandal",
       "uri": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
-      "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Max Pompl.",
+      "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Moritz Pompl.",
       "date": "Mon, 21 Dec 2026 01:58:49 +0100",
       "category": "Allgemein"
     },
     {
       "title": "Zu viel Hype, zu wenig Liebe",
       "uri": "https://www.sportschau.de/vfb-gegen-leverkusen-einfach-aber-erfolgreich,bundesliga-update-rueckblick-spieltag-14-102.html",
-      "text": "Nach den ersten 14 Spieltagen beantwortet das Podcast-Team des Bundesliga Updates Fragen aus der Community. Eine Hörerin wollte wissen, welche Spieler in dieser Saison überbewertet und welche unterschätzt werden – auf Englisch \"overrated\" und \"underrated\".",
+      "text": "Sind Lukas Petkov von der SV Elversberg und Marco Grüll von Werder Bremen die unterschätztesten Spieler der Liga? Das \"Bundesliga Update\"-Team sieht es so.",
       "date": "Mon, 21 Dec 2026 01:23:26 +0100",
       "category": "Sport"
     },
@@ -520,13 +555,6 @@
       "category": "Technik"
     },
     {
-      "title": "Vier aus vier - Noltes Dominanz geht weiter",
-      "uri": "https://www.sportschau.de/wintersport/bob/vier-aus-vier-noltes-dominanz-geht-weiter,zweierbob-frauen-cortina-110.html",
-      "text": "Auch auf der Bahn ihres zweiten Olympiasieges war Laura Nolte nicht zu schlagen. Die Winterbergerin setzt damit ihre makellose Serie fort.",
-      "date": "Sun, 20 Dec 2026 12:20:57 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
       "uri": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html",
       "text": "Bei Protesten der rechten Opposition ist es in Israel erneut zu schweren Ausschreitungen gekommen. Der frühere Premier Netanjahu heizt diese an. Experten warnen vor einer Gefahr für die Stabilität des Landes.",
@@ -569,13 +597,6 @@
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Make.com und n8n – Geschäftsprozesse mit KI-Agenten automatisieren",
-      "uri": "https://www.heise.de/news/iX-Workshop-Make-com-und-n8n-Geschaeftsprozesse-mit-KI-Agenten-automatisieren-11550265.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie, wie Sie mit Make.com und n8n intelligente KI-Agenten für die Automatisierung Ihrer Geschäftsprozesse einsetzen, ohne selbst zu programmieren.",
-      "date": "2026-12-20T10:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Neue Welle von Cyberangriffen in Australien",
       "uri": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
       "text": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
@@ -588,20 +609,6 @@
       "text": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
       "date": "Sun, 20 Dec 2026 08:46:03 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Über 3 Millionen Batteriespeicher in Deutschland registriert",
-      "uri": "https://www.heise.de/news/Ueber-3-Millionen-Batteriespeicher-in-Deutschland-registriert-11567020.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "In Deutschland sind über drei Millionen Batteriespeicher aktiv. Vor allem Großspeicher verzeichnen laut Branchenverband BSB ein Rekordplus.",
-      "date": "2026-12-20T08:08:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Missing Link: Ein Ring, sie zu knechten – 25 Jahre „Der Herr der Ringe“ im Kino",
-      "uri": "https://www.heise.de/hintergrund/Missing-Link-Ein-Ring-sie-zu-knechten-25-Jahre-Der-Herr-der-Ringe-im-Kino-11565999.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Am 19. Dezember 2001 kommt „Der Herr der Ringe“ weltweit ins Kino – der erste von drei Teilen. Das Fantasy-Epos wird ein Milliarden-Erfolg mit enormem Einfluss.",
-      "date": "2026-12-20T07:51:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
