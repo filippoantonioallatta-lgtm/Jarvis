@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-21T12:32:28.482825+00:00",
+  "updated": "2026-12-21T13:46:46.710340+00:00",
   "articles": [
+    {
+      "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
+      "uri": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
+      "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
+      "date": "Mon, 21 Dec 2026 14:45:29 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Telekom plant riesiges KI-Rechenzentrum",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-telekom-rechenzentren-100.html",
+      "text": "Auch in Europa denken Unternehmen und Politik mit Blick auf Künstliche Intelligenz mittlerweile in größeren Dimensionen. Die Deutsche Telekom will nun in Bayern ihre erste \"KI-Gigafactory\" errichten.",
+      "date": "Mon, 21 Dec 2026 14:45:06 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Nach Machtwechsel in Serbien: Ex-Ministerpräsident wegen Korruptionsvorwürfen verhaftet",
+      "uri": "https://www.tagesschau.de/ausland/europa/serbien-vucevic-verhaftet-korruption-100.html",
+      "text": "Für Serbiens früheren Regierungschef Vucevic und weitere Verdächtige ist wegen Korruptionsvorwürfen U-Haft angeordnet worden. Bei den Ermittlungen geht es um mehr als 300.000 Euro und eine Straße, die nie gebaut wurde.",
+      "date": "Mon, 21 Dec 2026 14:44:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
+      "date": "Mon, 21 Dec 2026 14:04:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
+      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11550277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
+      "date": "2026-12-21T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Single-Sign-on-System Keycloak: Lücke ermöglicht Kontoübernahme",
+      "uri": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "In Keycloak klafft eine kritische Lücke, die Angreifern aus dem Netz die Übernahme von Konten ermöglicht. Ein Update ist verfügbar.",
+      "date": "2026-12-21T13:57:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "macOS 27.3: Wie Nutzer das neue Privacy-Icon loswerden",
+      "uri": "https://www.heise.de/news/macOS-27-3-Neues-Datenschutzsymbol-in-der-Menueleiste-nervt-Nutzer-11568180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nach dem Update auf macOS 27.3 taucht ein neues Symbol in der Menüleiste auf. Komplett abschalten lässt es sich nicht mit Bordmitteln, doch ein Tool hilft.",
+      "date": "2026-12-21T13:49:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Halo wird Kinofilm, Warcraft Serie: Erweiterte Skydance-Partnerschaft mit Xbox",
+      "uri": "https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Xbox und Skydance planen Neuauflagen von Warcraft und Halo – mit vertauschten Rollen: Halo wird ein Film, Warcraft eine Serie.",
+      "date": "2026-12-21T13:47:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Neuer Anspruch: Bayer 04 wartet nicht mehr auf schwache Bayern",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-bayer-wartet-nicht-mehr-auf-schwache-bayern-100.html",
+      "text": "Bei Bayer 04 Leverkusen wird längst am nächsten Titelgewinn gearbeitet. Dabei geht der Klub auch unpopuläre Wege.",
+      "date": "Mon, 21 Dec 2026 13:42:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise+ | Seestar S30 Plus: Günstiges und kompaktes Smart-Teleskop im Test",
+      "uri": "https://www.heise.de/tests/Seestar-S30-Plus-Guenstiges-und-kompaktes-Smart-Teleskop-im-Test-11542260.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Das Seestar S30 Plus findet und fotografiert Himmelsobjekte selbstständig. Im Test gelang das mit Nebeln und dem Mond. Das kleine Teleskop hat aber Grenzen.",
+      "date": "2026-12-21T13:30:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
       "uri": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
@@ -35,13 +105,6 @@
       "text": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
       "date": "Mon, 21 Dec 2026 12:40:50 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
-      "date": "Mon, 21 Dec 2026 12:39:52 +0100",
-      "category": "Sport"
     },
     {
       "title": "Made-in-Europe-Quoten für E-Autos weiter umstritten",
@@ -289,13 +352,6 @@
       "category": "Technik"
     },
     {
-      "title": "Heimkino-Jahresrückblick: Die schlimmsten Filme 2026",
-      "uri": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-schlimmsten-Filme-2026-11567078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Schlechte Filme gibts genug, aber welche Titel haben dieses Jahr am meisten versprochen und am wenigsten gehalten? Wir sortieren aus.",
-      "date": "2026-12-21T06:02:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Steigende Kurse sind nicht selbstverständlich",
       "uri": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
       "text": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
@@ -308,13 +364,6 @@
       "text": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
       "date": "Mon, 21 Dec 2026 05:09:14 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "GPT-Live-1.2: Vollduplex-KI kann neben zuhören und sprechen nun auch sehen",
-      "uri": "https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "ChatGPT bekommt neben virtuellen Ohren und Mund jetzt auch Augen. Das KI-Modell kann auf Smartphone-Kamera und -Bildschirm reagieren, aber nur mit Bezahl-Abo.",
-      "date": "2026-12-21T05:06:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
@@ -471,13 +520,6 @@
       "category": "Sport"
     },
     {
-      "title": "Top 10: Die beste Powerstation im Test – Energie für Stromausfall & Camping",
-      "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-powerstation-im-test-energie-fuer-stromausfall-und-camping/1f379f0?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Mobile Solargeneratoren liefern netzunabhängig Strom – unterwegs oder daheim. Wir zeigen die besten zehn Powerstations aus über 60 Tests.",
-      "date": "2026-12-20T20:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Re-Live Handball-EM: Deutschland gegen Frankreich",
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-gegen-frankreich-re-live,video-re-live-handball-deutschland-frankreich-100.html",
       "text": "Bei der Handball-EM 2026 treffen Deutschland und Frankreich im Finale aufeinander. Die Partie in voller Länge.",
@@ -520,20 +562,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "„Fast Tech“ als Weihnachtsgeschenk – die versteckten Risiken",
-      "uri": "https://www.heise.de/news/Fast-Tech-als-Weihnachtsgeschenk-die-versteckten-Risiken-11567324.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Viele solcher Gadgets haben einen unsichtbaren Preis.",
-      "date": "2026-12-20T18:01:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
-      "uri": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.",
-      "date": "2026-12-20T17:35:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Ski alpin in Alta Badia - Braathen im Regen zum nächsten Sieg",
       "uri": "https://www.sportschau.de/wintersport/ski-alpin/lucas-pinheiro-braathen-rast-zum-naechsten-sieg,ski-alpin-riesenslalom-alta-badia-100.html",
       "text": "Lucas Pinheiro Braathen ist auf der verregneten \"Gran Risa\"-Piste zum nächsten Sieg im Riesenslalom gerast. Die Deutschen verpassen die Top Ten.",
@@ -569,13 +597,6 @@
       "category": "Sport"
     },
     {
-      "title": "RB Leipzig: \"Unsere Mannschaft hat alles, um eine absolute Topmannschaft zu sein\"",
-      "uri": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
-      "text": "Nach den defensiv beunruhigenden Auftritten der letzten Wochen setzt RB Leipzig gegen Spitzenreiter Dortmund ein Ausrufezeichen. Sportchef Marcel Schäfer versieht sein Lob mit einem klaren Auftrag für das neue Jahr.",
-      "date": "Sun, 20 Dec 2026 14:51:37 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Filter und Njinkeu im All-Star-Team",
       "uri": "https://www.sportschau.de/handball/frauen-em/filter-und-njinkeu-im-all-star-team,allstar-handball-em-100.html",
       "text": "Große Ehre für Katharina Filter und Farrelle Njinkeu: Die deutschen Handball-Nationalspielerinnen wurden bei der EM für ihre Leistungen ausgezeichnet.",
@@ -601,7 +622,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
       "text": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
       "date": "Sun, 20 Dec 2026 12:36:08 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
@@ -653,18 +674,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Israel: Proteste gegen Regierung von Eisenkot in Tel Aviv",
-      "uri": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html",
-      "text": "Das zweite Wochenende in Folge haben Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung demonstriert. Die Demonstranten blockierten auch eine Straße. Es kam erneut zu Zusammenstößen mit der Polizei.",
-      "date": "Sun, 20 Dec 2026 03:36:21 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
       "text": "Nach den Explosionen in einer Sprengstofffabrik in Serbien starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times machen die US-Geheimdienste offenbar Russland für die Katastrophe verantwortlich.",
       "date": "Sun, 20 Dec 2026 02:08:18 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
@@ -723,9 +737,9 @@
       "category": "Welt"
     },
     {
-      "title": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte - STERN.de",
+      "title": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte - STERN.de",
       "uri": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW80R0VGWk00SGpHalRYd09OUy1tc2lJbGdzcktkVGhmRGUzTWRKVXB6bW1aNUptVDFRVEVNdFdmTkJpeXpTOU9FTnNSVWJqcTRLR0pPbGs1R0FTa2tyUTItc0hvSDJyOHE1WmFBa2Q5U1ltdllLYkh1c0MwZnhZUmlFN0lFczJBa3Bud25WeWl2clVXa3ZjbmlBNFdqYmFnaXdPc3l1MGgwejZ5aThNN0JKeWY3a3c?oc=5",
-      "text": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte  STERN.de",
+      "text": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte  STERN.de",
       "date": "Sat, 19 Dec 2026 09:56:00 GMT",
       "category": "Remscheid"
     },
@@ -828,13 +842,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-      "uri": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html",
-      "text": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist unter Dach und Fach. Deutschland und Frankreich halten künftig gleich viele Anteile. KNDS produziert unter anderem den Kampfpanzer \"Leopard 2\".",
-      "date": "Fri, 18 Dec 2026 18:22:37 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Estland stellt Schutzanlagen an der Grenze zu Russland fertig",
       "uri": "https://www.tagesschau.de/ausland/europa/estland-russland-grenze-104.html",
       "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
@@ -912,13 +919,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/china-profitiert-stark-von-e-auto-praemie-100.html",
-      "text": "Die staatliche Kaufprämie für Elektroautos kommt offenbar zahlreichen Herstellern außerhalb Europas zugute. Gut ein Drittel der geförderten E-Autos wird laut Studie außerhalb der EU produziert - vor allem in China.",
-      "date": "Fri, 18 Dec 2026 15:09:48 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Wehrpflichtgesetz geändert: Neue Regel für Auslandsaufenthalte",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-aenderung-wehrpflichtgesetz-100.html",
       "text": "Müssen sich junge Männer wegen des Wehrpflichtgesetzes längere Reisen ins Ausland genehmigen lassen? Diese Frage hatte im Frühjahr die Gemüter erhitzt. Nun wurde das Gesetz geändert und klargestellt, dass das nur im Spannungs- und Verteidigungsfall gilt.",
@@ -980,13 +980,6 @@
       "text": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
       "date": "Fri, 18 Dec 2026 13:21:59 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-      "text": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
-      "date": "Fri, 18 Dec 2026 12:30:51 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
@@ -1052,13 +1045,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Netflix sichert sich in den USA WM-Übertragungsrechte bis 2034",
-      "uri": "https://www.tagesschau.de/wirtschaft/digitales/netflix-wm-uebertragung-usa-100.html",
-      "text": "Netflix hat sich in den USA die Übertragungsrechte für die nächsten beiden Männer- und Frauen-Weltmeisterschaften bis 2034 gesichert. Dafür soll der Konzern mehrere Milliarden Dollar geboten haben.",
-      "date": "Fri, 18 Dec 2026 09:13:42 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Peru: Tote und Verletzte durch Erdrutsch",
       "uri": "https://www.tagesschau.de/ausland/amerika/peru-erdrutsch-tote-100.html",
       "text": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben. Mindestens 19 Menschen starben, unter ihnen viele Kinder. Rettungskräfte suchen weiter nach Verschütteten.",
@@ -1087,13 +1073,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Börsenskandale: Was können die Anleger daraus lernen?",
-      "uri": "https://www.tagesschau.de/wirtschaft/schwarzbuch-kapitalmarkt-skandale-100.html",
-      "text": "Falsche Zahlen, falsche Versprechen: Nicht immer geht in den börsennotierten Unternehmen alles mit rechten Dingen zu. Für die geschädigten Anleger geht es darum, den Verlust möglichst gering zu halten. Von Sebastian Schreiber.",
-      "date": "Fri, 18 Dec 2026 06:08:12 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
       "text": "Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Künftig werden auch nachträgliche Korrekturen berücksichtigt. Damit soll Altersarmut bekämpft werden, insbesondere bei Frauen.",
@@ -1120,13 +1099,6 @@
       "text": "Junge in Remscheid missbraucht | Aktuelle Stunde  tagesschau.de",
       "date": "Thu, 17 Dec 2026 19:52:56 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
-      "uri": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
-      "text": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
-      "date": "Thu, 17 Dec 2026 18:52:20 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
@@ -1171,13 +1143,6 @@
       "category": "Welt"
     },
     {
-      "title": "EZB hebt Leitzins zum dritten Mal an und erwartet mehr Inflation",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html",
-      "text": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
-      "date": "Thu, 17 Dec 2026 15:40:59 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Vermisster Zehnjähriger soll über Nacht bei Sexualstraftäter gewesen sein - STERN.de",
       "uri": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGJGaTVuUlFveGVJV3lmeXgtTXZiM0hMUTlFZzA5U2RtQlFDR2RocTZRcFhwSG52allYX0hPZm5ITnI4MXVxa3BnVjVsSW1PY1plM3BOeDlndXdrZnVXTi1ROF85QkZLWUNRR2Jfa2dsOXlWQWdRRGFqSGJXN1NnRkJIVUNucW1qcVJITVdpejk1ZUlvVW5faDJ4eFVnLTZnYkhKbUVPakp0bm9RUzYwYQ?oc=5",
       "text": "Vermisster Zehnjähriger soll über Nacht bei Sexualstraftäter gewesen sein  STERN.de",
@@ -1196,13 +1161,6 @@
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/tagesgeld-zinsen-100.html",
       "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
       "date": "Thu, 17 Dec 2026 14:36:49 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Ifo-Index: Stimmung in der Wirtschaft hellt sich leicht auf",
-      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
-      "text": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
-      "date": "Thu, 17 Dec 2026 11:21:37 +0100",
       "category": "Wirtschaft"
     },
     {
@@ -1227,13 +1185,6 @@
       "category": "Welt"
     },
     {
-      "title": "EU-Gipfel ernennt Hernández de Cos zum nächsten EZB-Chef",
-      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/ezb-chef-100.html",
-      "text": "Die EU-Staats- und Regierungschefs haben Pablo Hernández de Cos zum nächsten Präsidenten der Europäischen Zentralbank (EZB) ernannt. Der EU-Gipfel gab endgültig grünes Licht für den 55-jährigen Spanier als Nachfolger der Französin Lagarde.",
-      "date": "Thu, 17 Dec 2026 00:29:23 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
       "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
@@ -1241,32 +1192,11 @@
       "category": "Welt"
     },
     {
-      "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
-      "uri": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
-      "text": "Jahrelang wurde verhandelt, im Januar gab es die Einigung, nun steht die Unterschrift auf dem Papier: Die EU und Indien unterzeichneten ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
-      "date": "Wed, 16 Dec 2026 17:07:31 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
-      "text": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
-      "date": "Wed, 16 Dec 2026 16:27:13 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
       "text": "Erneut sind zwischen Russland und der Ukraine jeweils Hunderte Kriegsgefangene übergeben worden. Noch vor Weihnachten soll der bislang größte Gefangenenaustausch zwischen den Kriegsparteien fortgesetzt werden.",
       "date": "Wed, 16 Dec 2026 14:57:27 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
-      "text": "Die Märkte rechnen am Donnerstag wegen der hohen Inflation fest mit der dritten Zinserhöhung der EZB in diesem Jahr. Aber ist damit auch der Zinsgipfel erreicht? Es bleibt viel Verunsicherung.",
-      "date": "Wed, 16 Dec 2026 14:04:58 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Großbritannien: BBC soll nach deutschem Vorbild finanziert werden",
@@ -1287,13 +1217,6 @@
       "uri": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html",
       "text": "Der ukrainische Präsident Selenskyj hat angeboten, sich aus seinem Amt zurückzuziehen, falls Russland seinen blutigen Angriffskrieg beendet. Bundeskanzler Merz zollte ihm Respekt, US-Präsident Trump äußerte sich hingegen skeptisch.",
       "date": "Wed, 16 Dec 2026 02:32:05 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "ESA-Treffen in Rom: Europa will bei Raumfahrt unabhängiger werden",
-      "uri": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html",
-      "text": "Europas Raumfahrtbehörde ESA will schon bald Astronauten ins All schicken - eigenständig und ohne Hilfe der NASA. Ein Treffen in Rom soll jetzt den Grundstein dafür legen. Raumfahrtministerin Bär spricht von einer \"starken Botschaft\".",
-      "date": "Tue, 15 Dec 2026 17:32:44 +0100",
       "category": "Welt"
     },
     {
