@@ -1,0 +1,9 @@
+BTC Tageskerzen 2020-01-01 -> 2026-11-30 2526 | Funding-Monate 83 von 83 | Funding Summe 2021-08..2026-11: 39.6 %
+ETH Tageskerzen 2020-01-01 -> 2026-11-30 2526 | Funding-Monate 83 von 83 | Funding Summe 2021-08..2026-11: 36.6 %
+kosten_0.35 V3  Rendite    108.3 %  p.a.   14.8 %  Sharpe  0.59  MaxRueck  29.5 %  Trades  131  Gegenbew.   0.0 % | 2021-08..2022:    -9.6 % S -0.16 DD 29.3 | 2023..2024:   156.3 % S  1.38 DD 23.3 | 2025..2026-11:   -10.1 % S -0.08 DD 29.0
+kosten_0.35 S1  Rendite     91.8 %  p.a.   13.0 %  Sharpe  0.50  MaxRueck  42.8 %  Trades  336  Gegenbew.  16.6 % | 2021-08..2022:    20.5 % S  0.51 DD 36.2 | 2023..2024:    54.4 % S  0.71 DD 33.0 | 2025..2026-11:     3.1 % S  0.25 DD 34.1 | ohne Funding 80.2 % | Bootstrap besser 0.39
+kosten_0.35 S2  Rendite    130.4 %  p.a.   16.9 %  Sharpe  0.59  MaxRueck  37.5 %  Trades  283  Gegenbew.  31.1 % | 2021-08..2022:    32.1 % S  0.66 DD 37.5 | 2023..2024:    78.6 % S  0.92 DD 30.2 | 2025..2026-11:    -2.4 % S  0.14 DD 28.9 | ohne Funding 119.2 % | Bootstrap besser 0.49
+kosten_0.90 V3  Rendite     70.3 %  p.a.   10.5 %  Sharpe  0.47  MaxRueck  32.3 %  Trades  131  Gegenbew.   0.0 % | 2021-08..2022:   -13.0 % S -0.27 DD 30.5 | 2023..2024:   135.0 % S  1.27 DD 26.6 | 2025..2026-11:   -16.7 % S -0.22 DD 32.3
+kosten_0.90 S1  Rendite     20.9 %  p.a.    3.6 %  Sharpe  0.31  MaxRueck  54.8 %  Trades  336  Gegenbew.  16.6 % | 2021-08..2022:     8.4 % S  0.36 DD 38.8 | 2023..2024:    30.1 % S  0.52 DD 39.2 | 2025..2026-11:   -14.3 % S  0.05 DD 39.6 | ohne Funding 13.7 % | Bootstrap besser 0.33
+kosten_0.90 S2  Rendite     62.0 %  p.a.    9.5 %  Sharpe  0.43  MaxRueck  42.2 %  Trades  283  Gegenbew.  31.1 % | 2021-08..2022:    21.0 % S  0.52 DD 39.4 | 2023..2024:    57.2 % S  0.76 DD 34.0 | 2025..2026-11:   -14.8 % S -0.05 DD 32.4 | ohne Funding 54.2 % | Bootstrap besser 0.44
+Bestanden: {'S1': False, 'S2': False}
