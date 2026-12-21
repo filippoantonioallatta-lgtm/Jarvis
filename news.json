@@ -1,9 +1,30 @@
 {
-  "updated": "2026-12-21T04:15:29.654622+00:00",
+  "updated": "2026-12-21T05:21:04.221504+00:00",
   "articles": [
     {
+      "title": "„Avengers: Doomsday“: Infinity Vision und die fehlende Szene",
+      "uri": "https://www.heise.de/news/Avengers-Doomsday-Infinity-Vision-und-die-fehlende-Szene-11553233.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Der Marvel-Blockbuster „Avengers: Doomsday“ hat noch eine kurze Szene nach dem Abspann – doch manche Kinogänger sehen diese nicht. Disney hatte da eine Idee …",
+      "date": "2026-12-21T06:12:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Heimkino-Jahresrückblick: Die schlimmsten Filme 2026",
+      "uri": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-schlimmsten-Filme-2026-11567078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Schlechte Filme gibts genug, aber welche Titel haben dieses Jahr am meisten versprochen und am wenigsten gehalten? Wir sortieren aus.",
+      "date": "2026-12-21T06:02:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Steigende Kurse sind nicht selbstverständlich",
+      "uri": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
+      "text": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
+      "date": "Mon, 21 Dec 2026 05:40:55 +0100",
+      "category": "Allgemein"
+    },
+    {
       "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
-      "uri": "https://www.tagesschau.de/inland/roewekamp-explosionen-serbien-100.html",
+      "uri": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
       "text": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
       "date": "Mon, 21 Dec 2026 05:09:14 +0100",
       "category": "Allgemein"
@@ -53,7 +74,7 @@
     {
       "title": "Zu viel Hype, zu wenig Liebe",
       "uri": "https://www.sportschau.de/vfb-gegen-leverkusen-einfach-aber-erfolgreich,bundesliga-update-rueckblick-spieltag-14-102.html",
-      "text": "Nach den ersten 14 Spieltagen beantwortet das Podcast-Team des Bundesliga-Updates Fragen aus der Community. Eine Hörerin wollte wissen, welche Spieler in dieser Saison überbewertet und welche unterschätzt werden – auf Englisch „overrated“ und „underrated“.",
+      "text": "Nach den ersten 14 Spieltagen beantwortet das Podcast-Team des Bundesliga Updates Fragen aus der Community. Eine Hörerin wollte wissen, welche Spieler in dieser Saison überbewertet und welche unterschätzt werden – auf Englisch \"overrated\" und \"underrated\".",
       "date": "Mon, 21 Dec 2026 01:23:26 +0100",
       "category": "Sport"
     },
@@ -179,7 +200,7 @@
     {
       "title": "Katharina Filter - \"Wir haben uns das anders vorgestellt\"",
       "uri": "https://www.sportschau.de/handball/frauen-em/katharina-filter-wir-haben-uns-anders-vorgestellt,video-handball-em-stimme-katharina-filter-100.html",
-      "text": "Nach dem verlorenen Finale der Handball-EM spricht die ddeutsche Torhüterin Katharina Filter über die Leistung ihrer Mannschaft und den historischen Erfolg für die DHB-Auswahl.",
+      "text": "Nach dem verlorenen Finale der Handball-EM spricht die deutsche Torhüterin Katharina Filter über die Leistung ihrer Mannschaft und den historischen Erfolg für die DHB-Auswahl.",
       "date": "Sun, 20 Dec 2026 21:35:50 +0100",
       "category": "Sport"
     },
@@ -214,7 +235,7 @@
     {
       "title": "Bundestrainer Gaugisch - \"Tolle Mannschaft, tolle Entwicklung\"",
       "uri": "https://www.sportschau.de/handball/frauen-em/bundestrainer-gaugisch-tolle-mannschaft-tolle-entwicklung,video-handball-em-stimme-markus-gaugisch-100.html",
-      "text": "Nach der Finale-Niederlage der deutschen Handballerinnen bei der EM spricht Bundestrainer Markus Gaugisch im Interview mit Maike Elger.",
+      "text": "Nach der Final-Niederlage der deutschen Handballerinnen bei der EM spricht Bundestrainer Markus Gaugisch im Interview mit Maike Elger.",
       "date": "Sun, 20 Dec 2026 19:51:50 +0100",
       "category": "Sport"
     },
@@ -611,13 +632,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Kappt Israel die \"Lebensader\" palästinensischer Banken?",
-      "uri": "https://www.tagesschau.de/ausland/asien/westjordanland-israel-banken-100.html",
-      "text": "Die palästinensischen Gebiete haben keine eigene Währung. Viele Geschäfte werden mit dem israelischen Schekel gemacht - ein spezielles Abkommen ermöglicht das. Dem droht aber das Aus - mit dramatischen Folgen. Von J.-C. Kitzler.",
-      "date": "Sat, 19 Dec 2026 15:31:49 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Node.js 26.15.1 wird zum kritischen Sicherheitsupdate",
       "uri": "https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Das Node.js-Projekt sieht sich gezwungen, während der Randzeiten die neue Version 26.15.1 zum kritischen Sicherheitsupdate zu erklären.",
@@ -653,23 +667,9 @@
       "category": "Technik"
     },
     {
-      "title": "Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall",
-      "uri": "https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wer die Shelly Cloud etwa zur Fernsteuerung der Heimautomatisierung nutzt, muss wegen eines IT-Vorfalls neue Zugangsdaten erstellen.",
-      "date": "2026-12-19T12:49:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Gemini Helium: Google präsentiert die nächste KI",
-      "uri": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Googles neues KI-Modell Gemini Helium soll seinen Vorgänger Hydrogen in bestimmten Punkten deutlich toppen.",
-      "date": "2026-12-19T12:02:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte - STERN.de",
+      "title": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte - STERN.de",
       "uri": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW80R0VGWk00SGpHalRYd09OUy1tc2lJbGdzcktkVGhmRGUzTWRKVXB6bW1aNUptVDFRVEVNdFdmTkJpeXpTOU9FTnNSVWJqcTRLR0pPbGs1R0FTa2tyUTItc0hvSDJyOHE1WmFBa2Q5U1ltdllLYkh1c0MwZnhZUmlFN0lFczJBa3Bud25WeWl2clVXa3ZjbmlBNFdqYmFnaXdPc3l1MGgwejZ5aThNN0JKeWY3a3c?oc=5",
-      "text": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte  STERN.de",
+      "text": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte  STERN.de",
       "date": "Sat, 19 Dec 2026 09:56:00 GMT",
       "category": "Remscheid"
     },
