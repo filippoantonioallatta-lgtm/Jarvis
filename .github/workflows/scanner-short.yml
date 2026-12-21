@@ -1,0 +1,35 @@
+name: Scanner-Test Short-Seite Depot B (temporaer)
+
+# Laedt Spot-Tageskerzen und Funding-Raten (data.binance.vision) und testet Long/Short-Varianten. Nur Ergebnisse, nichts in D1.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/short_test.py', '.github/workflows/scanner-short.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas requests
+      - run: python tools/scanner/short_test.py res | tee res_log.txt
+      - name: Ergebnis ablegen
+        run: |
+          mkdir -p tools/scanner/ergebnisse/trend
+          cp res/short.json tools/scanner/ergebnisse/trend/
+          cp res_log.txt tools/scanner/ergebnisse/trend/short_log.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/ergebnisse/trend
+          git commit -q -m "Scanner-Test: Short-Seite Depot B (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test
