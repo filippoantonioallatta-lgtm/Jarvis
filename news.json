@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-21T03:09:16.411871+00:00",
+  "updated": "2026-12-21T04:15:29.654622+00:00",
   "articles": [
+    {
+      "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
+      "uri": "https://www.tagesschau.de/inland/roewekamp-explosionen-serbien-100.html",
+      "text": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
+      "date": "Mon, 21 Dec 2026 05:09:14 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "GPT-Live-1.2: Vollduplex-KI kann neben zuhören und sprechen nun auch sehen",
+      "uri": "https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "ChatGPT bekommt neben virtuellen Ohren und Mund jetzt auch Augen. Das KI-Modell kann auf Smartphone-Kamera und -Bildschirm reagieren, aber nur mit Bezahl-Abo.",
+      "date": "2026-12-21T05:06:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
+      "uri": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
+      "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
+      "date": "Mon, 21 Dec 2026 05:00:14 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
+      "text": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr.",
+      "date": "Mon, 21 Dec 2026 04:21:00 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
       "uri": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
@@ -562,13 +590,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
-      "uri": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
-      "text": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen. Der Mann soll gegen polizeiliche Auflagen verstoßen haben. Die Festnahme erfolgte in der Nacht zum zehnten Jahrestag des Terroranschlags am Breitscheidplatz.",
-      "date": "Sat, 19 Dec 2026 16:58:52 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
       "uri": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html",
       "text": "Die Sicherheitsvorkehrungen sind immens: In Frankreich sind wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise 70.000 Polizisten im Einsatz. An den Demonstrationen beteiligen sich bislang aber nur wenige Menschen.",
@@ -615,7 +636,7 @@
       "uri": "https://www.tagesschau.de/ausland/ghana-ki-biowaffen-labore-100.html",
       "text": "Jedermann kann mithilfe von KI entwickelte Biowaffen bestellen - davor warnt ein KI-Unternehmen aus Ghana. In einem Experiment konnte sein eigenes Modell in kurzer Zeit eigenständig Tausende neuer Substanzen entwickeln. Von Georg Restle.",
       "date": "Sat, 19 Dec 2026 13:09:38 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "heise-Angebot: iX-Workshop: BCM – Notfallplanung und Notfallübungen",
@@ -639,13 +660,6 @@
       "category": "Technik"
     },
     {
-      "title": "Angst vor neuer Gewalt bei Protesten des rechten Lagers",
-      "uri": "https://www.tagesschau.de/ausland/asien/israel-proteste-ausschreitungen-eisenkot-netanjahu-100.html",
-      "text": "Die israelische Polizei bereitet sich mit einem Großaufgebot auf erneute Proteste des rechten Lagers vor. Zuletzt wurden dort Parolen wie \"Tod den Arabern\" gerufen. Arabische Israelis leben in ständiger Angst vor Gewalt. Von F. Boeselager.",
-      "date": "Sat, 19 Dec 2026 12:12:25 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Gemini Helium: Google präsentiert die nächste KI",
       "uri": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Googles neues KI-Modell Gemini Helium soll seinen Vorgänger Hydrogen in bestimmten Punkten deutlich toppen.",
@@ -665,13 +679,6 @@
       "text": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
       "date": "Sat, 19 Dec 2026 10:53:39 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Handyticket.de-Ausfall: Deutschlandticket-App wieder lauffähig – Rest noch nicht",
-      "uri": "https://www.heise.de/news/Handyticket-de-Ausfall-Deutschlandticket-App-wieder-lauffaehig-Rest-noch-nicht-11566013.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Init Cloud Solutions hat ihre Deutschlandticket-App wieder zum Laufen gebracht. Es fehlen weiter Informationen über die Hintergründe des Ausfalls.",
-      "date": "2026-12-19T10:26:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Remscheid: Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter - Video - WELT",
@@ -867,13 +874,6 @@
       "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
       "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
       "date": "Fri, 18 Dec 2026 13:53:38 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft - FOCUS online",
-      "uri": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS3hHLThETEp1amZLbXpycXR3RDI1emVLak9JSlEyNEgtR2RXU0Y3aURuekRSamI0OElwZFE0RThyTzZ0MDVwTjRkUE44UEJrem1sWURYa0dXUmV6cFZkYV80M2ZrN1FHLUd5UzdKVjYycU5jWWNPX1JEbWtxeW9QdGd3NnBsb0FZbWwzeHU3LWFCblNWZGZRS0xPblp6b3N6cXRXWkxta2ZNR0pwTVJ2Rm5GWHpQek00RTRhZUNOWkRRQkczWjNlNTBSSkY1Qjln?oc=5",
-      "text": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft  FOCUS online",
-      "date": "Fri, 18 Dec 2026 13:49:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1073,17 +1073,17 @@
       "category": "Deutschland"
     },
     {
+      "title": "Junge in Remscheid missbraucht | Aktuelle Stunde - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY1NOTlNqWmVpRkpSdDNzUnlDdTljMThNMDZfTUo2VWFDYW5jaEp0QnBqY0lXcWhLMmJ0Tlh3NklCejVKTmpWcDJvN0VtZU5WV3g4X0xxeG1Cd0ktajZTSjJjZUpxLWZMOHNkVDFNUGU1OEhrdWgza2dnVWw0a2J6b2pVSGJXbFk0NGJtNmkzTjF6YXlyRHZyOUxwQUdWOWtYOVBEa0I4Z1VaMjRqNDBWNnNQVUFoQW4zMHRZSFln?oc=5",
+      "text": "Junge in Remscheid missbraucht | Aktuelle Stunde  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 19:52:56 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
       "text": "Streaminganbieter wie Netflix oder Amazon Prime machen mit Kunden aus Deutschland gute Geschäfte. Davon sollen nun auch deutsche Produktionen profitieren. Der Bundestag beschloss eine Investitionspflicht - es geht um Milliardeninvestitionen.",
       "date": "Thu, 17 Dec 2026 19:31:39 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-      "text": "Manuela Schwesig und Hubertus Heil stehen in den Startlöchern, um die neue SPD-Spitze zu bilden. Was könnte ihre Wahl für die Koalition in Berlin bedeuten? Und wie steht es um das Verhältnis von Schwesig zum Kanzler? Von Georg Schwarte.",
-      "date": "Thu, 17 Dec 2026 19:30:17 +0100",
       "category": "Deutschland"
     },
     {
@@ -1101,17 +1101,10 @@
       "category": "Remscheid"
     },
     {
-      "title": "Milliarden-Rüstungsdeal für Bundeswehr mit Israel geschlossen",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/milliarden-ruestungsdeal-deutschland-israel-raketen-bundeswehr-100.html",
-      "text": "Für Israel ist es eines der größten Rüstungsexportgeschäfte bislang: Die Bundeswehr soll Raketen geliefert bekommen, später sollen diese auch in Deutschland produziert werden. Es geht um rund 4,3 Milliarden Euro Gesamtwert.",
-      "date": "Thu, 17 Dec 2026 17:56:20 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter - n-tv.de",
-      "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMm9SQnB4bjl4ZmpWczl3Q0xHZUZhNFd6LTJxLVJNRC0yR0c1N3kxVDRqRVVFbzdodm9JUHhiQjljWUxIemhQLW5WT3UtZlpDQ19wYm42Z1VjbXpudjRhd2V0dkJSN1N4cWdmMWZxZ19FUFpwTXkyUkFmVWVHZDNGV0IySTZqNm4xT3M5cVVNMlZkUnRLZHViMWk0TkVhZHUtZXNlMjR0VWJQM2VUQmVVTV9Pbl9Odw?oc=5",
-      "text": "Remscheid: Vermisster Zehnjähriger übernachtete bei Sexualstraftäter  n-tv.de",
-      "date": "Thu, 17 Dec 2026 16:53:25 GMT",
+      "title": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaElseTJ6MUNQdi1Mc1d3dXhPVUJaQUtzc3pJSW1XcGF6RUlraUxuQlpVVHBzd2UtYWhXanpHUUFKbWI2NFBHYVYxTW1MUUdDSmFodERaSnBxTHJTRnByckp6NkpNUzBUN0ZFZDhKQnczV1Q4MlFLRHFMMzRFRzV5WDk3UTV4dzlyUHJaeXZwREtEY2RjV0Roc2gzanZkRUM3bDljSFNtdGhpeWxBYkJCRkZDZy1jVnJ6aGdfSnptTVB1MlRBd3FHRmtZTnMzbEQyLTQ3NHZyLWQybFRXWjVJVU11bTlhM0FDTkF4X282dV9NbmZtanptb0JVS0sxenZyNk9zUURkZXlDTmVCU1M2OVJsU3BXZGZ4Zkl2YWVpanlpZE9tUHdJ?oc=5",
+      "text": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters  WELT",
+      "date": "Thu, 17 Dec 2026 15:51:11 GMT",
       "category": "Remscheid"
     },
     {
