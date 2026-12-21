@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-21T01:48:02.624252+00:00",
+  "updated": "2026-12-21T03:09:16.411871+00:00",
   "articles": [
+    {
+      "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
+      "uri": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
+      "text": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artillerie-Geschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
+      "date": "Mon, 21 Dec 2026 03:27:05 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
       "uri": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
@@ -601,7 +608,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
       "text": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
       "date": "Sat, 19 Dec 2026 13:25:03 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Forschung aus Ghana: KI-Waffen auf Bestellung?",
@@ -863,6 +870,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft - FOCUS online",
+      "uri": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS3hHLThETEp1amZLbXpycXR3RDI1emVLak9JSlEyNEgtR2RXU0Y3aURuekRSamI0OElwZFE0RThyTzZ0MDVwTjRkUE44UEJrem1sWURYa0dXUmV6cFZkYV80M2ZrN1FHLUd5UzdKVjYycU5jWWNPX1JEbWtxeW9QdGd3NnBsb0FZbWwzeHU3LWFCblNWZGZRS0xPblp6b3N6cXRXWkxta2ZNR0pwTVJ2Rm5GWHpQek00RTRhZUNOWkRRQkczWjNlNTBSSkY1Qjln?oc=5",
+      "text": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft  FOCUS online",
+      "date": "Fri, 18 Dec 2026 13:49:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter - WAZ",
       "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHBJOXBPdXE4Z24tLWNXNkVTYVNlcHVNLUI4LTJFZUNjSVR2a2U0YXVvTmVmcWgzZ3p0MEladV9Bb3VoOVdINDY4TkhHeDNQdmFQQmRhc3BzVUZSel9ELTF6a1NFWjlhZVQzSXZ6LXlxSlN2dk9VTFY3TmVsQ1R2RldwU1FGcXhUcjFrNzJha2h4SmFJaTFpUFZmZXAwMHROcW44emJVR1dUWUNrTDFENFZQOE5RcmxNRmNNcTZ4ZG9WXzJ0ZU9IN3FkcnZ6aHd5Snc?oc=5",
       "text": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter  WAZ",
@@ -1038,13 +1052,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "US-Präsident unter Druck: Trump mit Epstein-Veto krachend gescheitert",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html",
-      "text": "Das US-Präsidenten-Veto wurde überwältigend überstimmt, bei zusammen nur sechs Gegenstimmen. Das zweite Epstein-Transparenz-Gesetz ist damit in Kraft. Seine Republikaner marschieren offenbar nicht mehr im Gleichschritt hinter ihm her. Von C. Kühntopp.",
-      "date": "Fri, 18 Dec 2026 05:00:39 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Bundestag schließt Lücke bei Rentenausgleich nach Scheidung",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/rentenausgleich-scheidung-bundestag-100.html",
       "text": "Eine Lücke beim Rentenausgleich zwischen geschiedenen Eheleuten wurde vom Bundestag geschlossen. Künftig werden auch nachträgliche Korrekturen berücksichtigt. Damit soll Altersarmut bekämpft werden, insbesondere bei Frauen.",
@@ -1108,6 +1115,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVhTWEQ4TmF4dDFWaG5qb3pUY1ZIbVV6RWVLZlMteWRBSExTV05PcUdLQlM1WEQtdmhaZW81Sll6aGpwelpGN0c1U1NPM0ZjdXlDTERkOV9ycWRzb1BJS1BnN2cwdk9TcklmcGFnNTl0Vnh6WG12cE9HejV1cHRxZnRycXhBMnFiSm1nU1p6WmtBSVpJMFZZNTdObnNtUGEwTFdfRUZEZlpOX0lvVDZ4R1NqVlJtcXVXazd6ZHFtWkNaXzFId1lLSG85TzBHaVc4LVpZMkVDT2lQdw?oc=5",
+      "text": "Nordrhein-Westfalen: Junge in Remscheid missbraucht  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 15:17:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
       "uri": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
       "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
@@ -1134,20 +1148,6 @@
       "text": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
       "date": "Thu, 17 Dec 2026 15:40:59 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest - T-Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS216M0RJVl9TdWZsY0tXeExXR1VXMzg5WnRGbzV1R3ZGTnRZX3pQTjVXOUI5UC10cWxPYTdHT0ctZkdZVk5LUVlSVXdxNE5xc0ZKR2dKRE4tX0xoRGpGUHlwc0dhYndVNnhQNktjUldOX3FzckJtV3BWa3daVFVFTGdaNTU0WWZSdl9DbnlqWjEwbElaRUF4UVVhOWVkamk0aVZwWndLeTEyZ1JaeTl4Z051U2RYd1YzRUo3V25DSUItUVVBemhZ?oc=5",
-      "text": "Remscheid: Vermisster Junge auf Weihnachtsmarkt – Polizei nimmt Mann fest  T-Online",
-      "date": "Thu, 17 Dec 2026 14:27:46 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "In Remscheid vermisst gemeldeter Junge soll bei Sexualstraftäter gewesen sein - RND.de",
-      "uri": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmFPenFTOTl3Y0VJc2tsZmFmSDJfUzRUa085cXpHa0tQYk5nbkgzcUZzd1QwV3UtcWdzSUcxYmhIX3hXTzNlU3JaSFd1bmxGMUl3ZGQtcmxxTnlmM0pkUTdSbDBGcjM2UVZhWFc5MWQ5V21hNVNvd3JMelVnZHBUNEtrUVQydzlORmtrUkJ6ajJvbVpPc0tJX1ZiZGZ3TmFDWTlMdVNvejZXMFR4ZDE3Y282NmpaS2RYR1JjdUxCRUVKRkx4?oc=5",
-      "text": "In Remscheid vermisst gemeldeter Junge soll bei Sexualstraftäter gewesen sein  RND.de",
-      "date": "Thu, 17 Dec 2026 14:23:24 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
