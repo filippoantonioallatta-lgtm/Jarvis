@@ -1,6 +1,48 @@
 {
-  "updated": "2026-12-21T06:45:00.765781+00:00",
+  "updated": "2026-12-21T08:09:21.005138+00:00",
   "articles": [
+    {
+      "title": "Historisches Foto: Wo fuhren die Straßenbahnen? - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFYZjhTZVY3blc4Y05BbFlTeHZNR0J6Q2JVQTRMXzlkUVVTb29ic0Q3UnVJRGFnOHE2NDB6dXJMMlpPSTVaYTlaNGU1c3oySXVlTGlVcWVIOE9iM3YwSmxfTUhabGZIWW4zbDdGXzZDQzgxUnBlWWd3dEVMdVRKNEhpSmNoZE80WkVNOEFYX285WGxGSEpVV0VLOGViT1hmZjlXWno5N0xqcEhxYV9sUFQ3d0hFZ9IB0gFBVV95cUxQcjBqanRwVTFPT1o2UEdSdDZhdnprYUJ5M2hYYWZPVjNwRmF2Nm9FN1hHUE5RMFZPajAteWJqVDhRRk5xOHhZUUpnQ3VGN3JNUWxsSHNGV3dqVW1IYjF3MXB5S0hMZ0t4TkpMRFptNGEtcUZlX28xeEJjT19ZMW9HWW9iclJUMFpWQ3A0TlVobERQcGVob0ZZUlExR091T1F3Z21GNkg1dkR2ak9Pa01NeWg1QW1PUlRpRFY1aHBCQmNxeWdBbVJrVklacktsSEZEX1E?oc=5",
+      "text": "Historisches Foto: Wo fuhren die Straßenbahnen?  RGA",
+      "date": "Mon, 21 Dec 2026 07:53:57 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
+      "uri": "https://www.heise.de/news/Angriffe-auf-Schwachstellen-in-Mitel-MiCollab-und-Acronis-Backup-11567506.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Weitere Sicherheitslecks werden im Internet attackiert. Acht davon stecken in Mitels Kommunikationssoftware, zwei im Backup-Plug-in von Acronis.",
+      "date": "2026-12-21T08:51:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "\"Dunesday\" stellt neuen Kinorekord in den USA und Kanada auf",
+      "uri": "https://www.tagesschau.de/kultur/usa-kanada-kino-rekord-dune-avengers-dunesday-barbenheimer-100.html",
+      "text": "In den USA und Kanada haben die Blockbuster \"Avengers: Doomsday\" und \"Dune: Part Three\" einen Umsatzrekord eingebracht. Das Phänomen erinnert an den Erfolg der Filme \"Barbie\" und \"Oppenheimer\" aus dem Jahr 2023.",
+      "date": "Mon, 21 Dec 2026 08:39:55 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Soundtrack für Generationen - Four-Seasons-Sänger Frankie Valli gestorben",
+      "uri": "https://www.tagesschau.de/kultur/saenger-frank-valli-tot-four-seasons-100.html",
+      "text": "Er hatte eine unverwechselbare Falsettstimme, und seine Gruppe Four Seasons galt als Antwort der amerikanischen Ostküste auf die Beach Boys. Nun ist der Sänger Frankie Valli gestorben.",
+      "date": "Mon, 21 Dec 2026 08:33:35 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: c’t-Webinar: Copilot kann mehr als chatten – Microsofts KI ausreizen",
+      "uri": "https://www.heise.de/news/c-t-Webinar-Copilot-kann-mehr-als-chatten-Microsofts-KI-ausreizen-11560919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wer Copilot nur für schnelle Antworten nutzt, verschenkt nützliche Funktionen. Das Webinar zeigt Vorlagen, Teamarbeit und Arbeitsbereiche.",
+      "date": "2026-12-21T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Bilger will Ticketschranken an deutschen Bahnhöfen testen",
+      "uri": "https://www.heise.de/news/Bilger-will-Ticketschranken-an-deutschen-Bahnhoefen-testen-11567476.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "In Frankreich oder Großbritannien geht es nur mit Ticket zum Gleis. In Deutschland wird meist erst im Zug geprüft. Der Verkehrsminister plant Tests.",
+      "date": "2026-12-21T07:43:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
       "uri": "https://www.tagesschau.de/ausland/amerika/openai-experiment-ki-agent-100.html",
@@ -10,7 +52,7 @@
     },
     {
       "title": "Prozess um Verbrechen im Schwarzwald: War es ein rassistischer Mord?",
-      "uri": "https://www.tagesschau.de/inland/getoeteter-tunesier-schwarzwald-prozess-100.html",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/getoeteter-tunesier-schwarzwald-prozess-100.html",
       "text": "Mahdi ben Nacer wurde 2023 in einer Geflüchtetenunterkunft erschossen. Hatte der Schütze ein rassistisches Motiv? Nein, urteilte das Landgericht - und verurteilte ihn wegen Totschlags. Jetzt wird der Prozess neu aufgerollt. Von Max Bauer.",
       "date": "Mon, 21 Dec 2026 07:26:13 +0100",
       "category": "Allgemein"
@@ -149,13 +191,6 @@
       "category": "Sport"
     },
     {
-      "title": "96 triumphiert gegen Lautern bei verrücktem Torwart-Debüt von Onohiol",
-      "uri": "https://www.sportschau.de/fussball/bundesliga2/96-triumphiert-bei-verruecktem-torwart-debuet-von-onohiol,spielbericht-hannover-96-kaiserslautern-100.html",
-      "text": "VAR-Panne, Torwart-Panne, zwei verschossene Elfmeter: Das Spiel zwischen Hannover 96 und dem 1. FC Kaiserslautern geht in die Geschichte der 2. Bundesliga ein.",
-      "date": "Mon, 21 Dec 2026 00:00:49 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Bundesliga: Hoffenheim überrollt überfordertes Union Berlin",
       "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheim-ueberrollt-ueberfordertes-union,video-bundesliga-1-fc-union-berlin-tsg-1899-hoffenheim-zusammenfassung-100.html",
       "text": "Die TSG Hoffenheim feiert bei Union Berlin einen 5:1-Kantersieg. Für die \"Eisernen\" wird die Lage immer düsterer.",
@@ -205,9 +240,9 @@
       "category": "Sport"
     },
     {
-      "title": "Hoffenheim schießt Union noch tiefer in den Tabellenkeller",
+      "title": "Hoffenheim schießt Union Berlin tiefer in den Tabellenkeller",
       "uri": "https://www.sportschau.de/fussball/bundesliga/hoffenheims-fruehstarter-schiessen-union-berlin-ab,spielbericht-union-berlin-tsg-hoffenheim-100.html",
-      "text": "Nach dem Sieg gegen die Bayern hatte die TSG Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
+      "text": "Nach dem Sieg gegen die Bayern hatte Hoffenheim auch mit Union Berlin wenig Mühe. Für die Köpenicker wird die Lage immer bedrohlicher.",
       "date": "Mon, 21 Dec 2026 00:00:09 +0100",
       "category": "Sport"
     },
@@ -301,6 +336,13 @@
       "text": "Nach der Final-Niederlage der deutschen Handballerinnen bei der EM spricht Bundestrainer Markus Gaugisch im Interview mit Maike Elger.",
       "date": "Sun, 20 Dec 2026 19:51:50 +0100",
       "category": "Sport"
+    },
+    {
+      "title": "Germania Wuppertal bleibt im Keller, FK Jugoslavija siegt in Remscheid [WZ+] - Westdeutsche Zeitung",
+      "uri": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzFLMGZwQkVPNXNJWU5ldWJ4R29FanRKdjRxcUoyWjZMUkowYncyWmlkZk5BazRoekVKeUloVUtWbmNhbVNsbkUtWGZ2bFc2WHFiUVlNTU9DMHZOeWdQbTFtTG9HNkRmd0p0Y0ZoWnFES1BLU0tDNy13YTBYbThKSE9nYUNqUG5WaFRHb3pTZkNIY1JSb0V6azVtTjVzd3R4eDhSQUNGZklLRjc3ZU13NmUwdy1SUnVfVTFnZ3Rkc2M3ckV5?oc=5",
+      "text": "Germania Wuppertal bleibt im Keller, FK Jugoslavija siegt in Remscheid [WZ+]  Westdeutsche Zeitung",
+      "date": "Sun, 20 Dec 2026 18:45:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Handball-EM: Ungarn holt Bronze nach 79-Tore-Krimi gegen Norwegen",
@@ -398,6 +440,13 @@
       "uri": "https://www.sportschau.de/wintersport/skispringen/bericht-skispringen-frauen,engelberg-frauen-sonntag-100.html",
       "text": "Das letzte Springen vor Weihnachten und der Premiere der Frauen-Vierschanzentournee ist aus deutscher Sicht nicht vollends erfolgreich verlaufen.",
       "date": "Sun, 20 Dec 2026 15:07:50 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "RB Leipzig: \"Unsere Mannschaft hat alles, um eine absolute Topmannschaft zu sein\"",
+      "uri": "https://www.sportschau.de/regional/mdr/rb-leipzig-3938.html",
+      "text": "Nach den defensiv beunruhigenden Auftritten der letzten Wochen setzt RB Leipzig gegen Spitzenreiter Dortmund ein Ausrufezeichen. Sportchef Marcel Schäfer versieht sein Lob mit einem klaren Auftrag für das neue Jahr.",
+      "date": "Sun, 20 Dec 2026 14:51:37 +0100",
       "category": "Sport"
     },
     {
@@ -555,13 +604,6 @@
       "category": "Technik"
     },
     {
-      "title": "Heimkino-Jahresrückblick: Die besten Restaurationen 2026",
-      "uri": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Die-besten-Restaurationen-2026-11566559.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wenn Streaming-Slop nervt, locken aufpolierte Klassiker in 4K. Wir stellen die wichtigsten Restaurationen des Jahres vor.",
-      "date": "2026-12-20T06:02:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Alarmbereitschaft in Berlin: Polizei nimmt Islamisten fest",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html",
       "text": "Zehn Jahre nach dem Anschlag auf den Weihnachtsmarkt an der Gedächtniskirche herrscht in Berlin erhöhte Alarmbereitschaft. Ein Gefährder soll trotz Auflagen Weihnachtsmärkte besucht haben und wurde nun festgenommen.",
@@ -611,13 +653,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Top 10: Die beste Dockingstation im Test – Strom, Bild & Daten über ein Kabel",
-      "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-die-beste-dockingstation-im-test-strom-bild-und-daten-per-usb-c/nvxfwxg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Egal, ob Macbook oder Windows-Laptop: Anschlüsse für LAN, USB-A oder HDMI sind Mangelware. Wir zeigen die zehn besten USB-C-Dockingstations.",
-      "date": "2026-12-19T20:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
       "text": "Wegen eines Brandes an Bord hat ein ICE kurz vor Bielefeld auf offener Strecke gehalten. Es kam zu zahlreichen Verspätungen und Ausfällen im Bahnverkehr.",
@@ -625,25 +660,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Bayern: Neue Doppelspitze der Freien Wähler",
-      "uri": "https://www.tagesschau.de/inland/regional/bayern-freie-waehler-neue-spitze-100.html",
-      "text": "Gut sechs Wochen nach dem plötzlichen Tod ihres langjährigen Vorsitzenden Hubert Aiwanger haben die Freien Wähler in Bayern eine neue Landesspitze gewählt: Digitalminister Mehring und Landrätin Rahm bilden das neue Führungsduo.",
-      "date": "Sat, 19 Dec 2026 18:23:07 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Baugenehmigung für Gigawatt-Batteriespeicher in Baden-Württemberg erteilt",
-      "uri": "https://www.heise.de/news/Europas-XXL-Batteriespeicher-kommt-nach-Baden-Wuerttemberg-11567026.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein gigantischer Batteriespeicher bei Pulverdingen soll eine Strommenge vorhalten, die dem Tagesstromverbrauch hunderttausender Einfamilienhäuser entspricht.",
-      "date": "2026-12-19T17:54:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
       "text": "Die SPD soll mit Schwesig und Heil eine neue Führung bekommen. Aber wer wird künftig hinter dieser Doppelspitze stehen? Die Plätze im Präsidium sind umkämpft, es gab Unstimmigkeiten. Jetzt wurde ein Personalpaket zusammengestellt. Von Moritz Rödle.",
       "date": "Sat, 19 Dec 2026 17:08:54 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Proteste gegen hohe Lebenshaltungskosten in Frankreich",
@@ -674,6 +695,13 @@
       "category": "Welt"
     },
     {
+      "title": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW80R0VGWk00SGpHalRYd09OUy1tc2lJbGdzcktkVGhmRGUzTWRKVXB6bW1aNUptVDFRVEVNdFdmTkJpeXpTOU9FTnNSVWJqcTRLR0pPbGs1R0FTa2tyUTItc0hvSDJyOHE1WmFBa2Q5U1ltdllLYkh1c0MwZnhZUmlFN0lFczJBa3Bud25WeWl2clVXa3ZjbmlBNFdqYmFnaXdPc3l1MGgwejZ5aThNN0JKeWY3a3c?oc=5",
+      "text": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte  STERN.de",
+      "date": "Sat, 19 Dec 2026 09:56:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
       "uri": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
       "text": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
@@ -681,11 +709,25 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Remscheid: Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter - Video - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMThkSnFMQk4yZUExWkJWWDI5SEZhWEdmdE1sSmNxXzlvc2FHSF94X0NsdWs5VWJXQXRRR29KbS1GTWV1TkZHWmcxTmN5NTBUbFRqYi1vSGpDWWltTTRZRmVGa0piTzB4ck1BZ0VMaDNkOTB0REJjNU1UZkJUS3g3ZEJnLTZNTjNTenVpVzREU0VEQjR5Y21lRHRuZEs2RG1OV24yNjlNNnFyajNNY2w2YV9CMGdXUHp4SkJLUVdTQkZ0eXdESnlPbjhEeEQzeVlCbEpFcGZVc2VkWVE?oc=5",
+      "text": "Remscheid: Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter - Video  WELT",
+      "date": "Sat, 19 Dec 2026 09:18:27 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
       "text": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
       "date": "Sat, 19 Dec 2026 09:21:55 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Mutmaßlicher Missbrauch eines Zehnjährigen in Remscheid: Was das KURS-Programm vorsieht - Merkur.de",
+      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmZRRjhFaHcyc0NxczhNQUQtYmViYnRJdE8yTDdsUXEydnhNc1FXdmFiV0ZGZkZNQ3RIWjlOSkRQZkpvay15ZmFGaHVLV21NczJ6UTR3U2hlMmozZWtUc0N4M0xhZGJ5aEYxMWZ0MmF2ZHo4SG0yRXI5bldLamkxX2FmektpX3kxajhudmItZTlpUkRJLXY1ZVdHTUFvRVY4VlVKWjBVa2lzc0xaTVU3V3hraU1CS2dELUJncjhRTl92NERKb0E?oc=5",
+      "text": "Mutmaßlicher Missbrauch eines Zehnjährigen in Remscheid: Was das KURS-Programm vorsieht  Merkur.de",
+      "date": "Sat, 19 Dec 2026 07:31:11 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
@@ -730,11 +772,32 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRfNnhUeUFaa0JyWFVVY0VXTHk4c3hZTVVvWW1FbWJQRldXbmRudVpOMXE2N0dsR21fUG1TOUNMTUNtY0xMb3ZqaEd3Y3ZMSWNvM1REX2g3TUE3bTRvdUdNUExZY2VuV2NqQjlMSWE0cTd1cWJKM3lhMW1QaWFRaVFNSlZlZndYV2JReXlIcVQwS0ZzOEh1dGY3MnJaRWxfVzVYN0p30gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
+      "text": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde  WDR",
+      "date": "Fri, 18 Dec 2026 18:49:06 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Outlet-Pläne: So erteilt Wuppertal Remscheid eine Absage - Westdeutsche Zeitung",
+      "uri": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXM1U1psNVhaMnV3NHo4YmtJcGpfaE5PQkphYnNhSzl5SVQ3ZnRaelNUZmNUVU5kTEptT2UzMmd1Z1JiY00zaF9sSWdJM2tHYlMzNlV2eVVKcXBjYTJqdXlFdHJSNHM0TjdFRXZWeHoteXo5ajdsZWhqUExxY0x0NEJNZEVBbFVReWR4UThxa0N1OE1xTUJZdk5QeEM0R2ZCUUhMVA?oc=5",
+      "text": "Outlet-Pläne: So erteilt Wuppertal Remscheid eine Absage  Westdeutsche Zeitung",
+      "date": "Fri, 18 Dec 2026 18:30:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Bundesrat zu AfD-Prüfverfahren: Lebhafte Debatte - klares Ergebnis",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html",
       "text": "Am Ende war die Mehrheit überdeutlich: Zwölf der 16 Bundesländer stimmten im Bundesrat für eine Arbeitsgruppe, die ein AfD-Verbot prüfen soll. Vorausgegangen war eine lange und lebhafte Debatte. Von Dagmar Pepping.",
       "date": "Fri, 18 Dec 2026 18:54:31 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZhVUlhSFFNWU1iZ2FsM2JvRTR3WjJGNkVYeS1mVTloaXRIUDIweVRmMC02SzNuUzE4U3dZQlVoU3NYR2kwOXE3SXBOZ0hWdTlrVV9qb3RRb09Nb05hLXFmekxvaTktV0Z0RE5veS1nUG9iNXhNdXBCRl9JMDBsYlRUM19aTk9xWlFkcWRUMFF3SGRXaFFVYXlUZ0FKTnBveEpTVlJFLWxqZElFV25BdHVQM0dCM1ExaXdPOHlNUzN2RVNYWTVpaTM0ek1SY3ZQd2JBTGJaV3JySTVoVFhDc3FGUnVKTk02?oc=5",
+      "text": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht  RTL.de",
+      "date": "Fri, 18 Dec 2026 17:43:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
@@ -749,6 +812,20 @@
       "text": "Dutzende Kilometer Zaun, Patrouillenwege und jede Menge Überwachungstechnik: Estland hat seine Schutzanlagen an der Grenze zu Russland fertiggestellt. Zuvor hatte das EU- und NATO-Land schon die Grenzübergänge nach Russland geschlossen.",
       "date": "Fri, 18 Dec 2026 18:14:48 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Mehr Gerechtigkeit für Kinder im RSG-Land - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdmo5ZWdiY3BKdDNQemVuT2V1dnlfckxFazM4QW9kRGEyVHdrLVYyLW1sUGE2VklabnRnc1BOSlBxMEpva09QOVZybVNicF9qM2QtVWo1aXBxYndwNDdOQmg0UGNFcnZXZTJndGJ1SzZTRjBVSXRiTlp1aDVPRWdxS1ZiaElvQ0FrWUE?oc=5",
+      "text": "Mehr Gerechtigkeit für Kinder im RSG-Land  Radio RSG",
+      "date": "Fri, 18 Dec 2026 16:53:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGlqbGFDeENyV2todTlNTUZQcDZKdnZnT3MtLWFlY1E1cnZTRGVlMEsxWGdwRFk1Mjk5UXpiNGR1QWdMNHQxMmIteUxieEtNWXRUdy1mTUFqQzViQlltLXlRVFBJTTNtdlU3UHo4UnpEeGZweGhBSjVtU21McnVYSdIBf0FVX3lxTFBweWJJa25BNmJxTUhqOXpOX3A3R2lFV3ZUck15SFM4b2E3bHNPNEVmRXpSTm02elQ0NzFQbHdJVjJILXpYM2x1QUFPUXNOVF96d1FiNVB6LUVGYTdydDdiNUxiakUzY3cwOVI4THRqUXlxZGRXU2JqRVMzNkhHam8?oc=5",
+      "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  WDR",
+      "date": "Fri, 18 Dec 2026 16:46:08 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
@@ -772,11 +849,39 @@
       "category": "Deutschland"
     },
     {
+      "title": "Nordrhein-Westfalen: Was wissen wir über den mutmaßlichen Täter? - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZnJyTkdjcGFTeDRnWXhXTWZ0NEhtTjJZUG1VRDJvNjYyRzA5WURybmZvOThPUGpmRk1BS2x4ZXBHbVN6TFVTSm1JNzJXTE9kX3B1OU82TGpna29IbnEtWng2YmpBbmk1V2V4ZmUtRGh5aGZadU5CVFdMSDhad3pGTWZtbXlYQUZFcWx3a2JqSkFma3UwWklfTG5KcTFsY3VDdGpscTkxM0o3dUYxeFpycWtPY1hNWlVJMEdPSHRxWWhiVGR5WWxHUDRud21xTGVnY3Nn?oc=5",
+      "text": "Nordrhein-Westfalen: Was wissen wir über den mutmaßlichen Täter?  tagesschau.de",
+      "date": "Fri, 18 Dec 2026 15:53:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Ermittlungen in Remscheid: Mutmaßliches Sexualdelikt: Wie Eltern Kinder schützen können - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQc1I1bE1xS1g1NDVVMXowUFlBOGVBY3hMbi05Wl93Wm40Y1hCYnE0ZEh5Mm44U2hYZ2c4WUI0OU5maW54emJoOGlYel9CVnE3R0JNWXI2eVdpN0Fsd0RtN0pRNGdxWmNNQ0RNM0J3SGZOajBtdlB2Q0lqbmhXUV9KNGRhQ0lmejh4VjVrR1FKMlktWmVhY2VJa3RtcjRyeFowcHg0RHpFR2wtR2tNaF9qWUg5LWJGWWdpWVNnb3VJakh1THZTV1MyS3NBWHRYODdzaEptcFl1cWx4QW5rS0c2aUlGdWF6QmdlVzlJUGJoQlZIbmQ3Y3JjOXVwMA?oc=5",
+      "text": "Ermittlungen in Remscheid: Mutmaßliches Sexualdelikt: Wie Eltern Kinder schützen können  STERN.de",
+      "date": "Fri, 18 Dec 2026 15:04:33 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXJqclptMnQ3aFotNmxscHRubWRMdUplTHRWTW92cnBhNWxKRV9rWHhQaFA2WGdpQXhfcUFIRHFsSFVLRktlWFFNWlB6ZW56QU96R1ZXVTBmT0dmYTZNemtQaEg2SVprMG1uemtOZGo4YW9pT19IaEdHZXNkekFFaGlZeW1LQ2xveHNmRE91RUpERW9WYTNGbFZhNFY2UW1PYVl1NjNtVzBPTUFIdVRhTTF2aG5WLTRHX3dLSTVVSU5mZnRUdG5ZZFloVERLTmZNaXNfa2paWUN1cFRqcGc?oc=5",
+      "text": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
+      "date": "Fri, 18 Dec 2026 14:47:12 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette Hyperglobus ruhen",
       "uri": "https://www.tagesschau.de/inland/gerhard-schroeder-hyperglobus-100.html",
       "text": "Erst vor zwei Monaten hatte er die Position im Aufsichtsrat der russischen Supermarktkette Hyperglobus angetreten - jetzt zieht Altkanzler Schröder sich wieder zurück. Grund sind neue EU-Sanktionen gegen Russland.",
       "date": "Fri, 18 Dec 2026 15:30:40 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Remscheid: Vorbestrafter Sexualstraftäter nach mutmaßlichem Missbrauch eines Zehnjährigen in U-Haft - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZWNvSmszN3J4Uk5qWHUwRWRwQnVhQnp3QWFiRzBuWlM4TVN1c29paUozZVIzQ1B0RElReUNlZE01S0QtMU1nMVVIZTBRMXhUcThvekFCblEzbDJVaUdGTUxzMlpheG9Ub1NGMDFncnM3VVdzbXhjWnV0cjI1UTBSc05JeTRNNDlYN1VON1hEeGF3WkhPNE0tbjVxLUFTTWxkQ0ViRWlrYkRldEFuWGNIVFVzcEo4VlhXX2s2YlRCNVRfU09OMHV6OUk2clhvdGZveEdROXk0a09vVXRBbk1FMzNoVmxmaTAtel9tSzVJeVhCY3FOTW92ZmpPVTQ5UXFxc2dtLTU2elMwX1FOOWhSQzVR?oc=5",
+      "text": "Remscheid: Vorbestrafter Sexualstraftäter nach mutmaßlichem Missbrauch eines Zehnjährigen in U-Haft  WELT",
+      "date": "Fri, 18 Dec 2026 14:17:11 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Chinas Autohersteller profitieren besonders von E-Auto-Prämie",
@@ -793,11 +898,39 @@
       "category": "Deutschland"
     },
     {
+      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
+      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
+      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
+      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter - WAZ",
+      "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHBJOXBPdXE4Z24tLWNXNkVTYVNlcHVNLUI4LTJFZUNjSVR2a2U0YXVvTmVmcWgzZ3p0MEladV9Bb3VoOVdINDY4TkhHeDNQdmFQQmRhc3BzVUZSel9ELTF6a1NFWjlhZVQzSXZ6LXlxSlN2dk9VTFY3TmVsQ1R2RldwU1FGcXhUcjFrNzJha2h4SmFJaTFpUFZmZXAwMHROcW44emJVR1dUWUNrTDFENFZQOE5RcmxNRmNNcTZ4ZG9WXzJ0ZU9IN3FkcnZ6aHd5Snc?oc=5",
+      "text": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter  WAZ",
+      "date": "Fri, 18 Dec 2026 13:45:26 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft - Frankfurter Rundschau",
+      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0t3MXpzdGxiWVZ2Z1BqanY4dGVrcHhsdkJwUE5QT0tDU2ZmMXp0VG9penZUdnl5cjJWVlJNMEJVeElTRmU0aXJPZEtkZlhwaTNZRTZzTV9WYVJwMGF3ZjdjSmp2MEZ2Zk54TFdONmd5N1lDNmZSYlFpZXpQcFc5aVA2NTRkZzdoZGZPMjdTTHpwaTBkQURqbXFTSnFKSm8?oc=5",
+      "text": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft  Frankfurter Rundschau",
+      "date": "Fri, 18 Dec 2026 13:17:33 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Marktbericht: EZB bleibt beim Zinsausblick vorsichtig",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/mb-mittag-ezb-zinsausblick-100.html",
       "text": "Die EZB erwartet weiter eine hartnäckige Inflation und fährt dabei auf Sicht. Entsprechend dürfte im kommenden Jahr mit einem weiteren Zinsschritt zu rechnen sein.",
       "date": "Fri, 18 Dec 2026 14:15:30 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG1vZ2k0TW9DOG40akt2QzZSanJMZmw4bEczZGZ3UmM0V3lyM0ZqS293eVdjdWQwS1pxS081dk90Z3F5VnNXTnRDYW9EWjI1WVRPMEVXUmFmSi05Y3Y5akpEaURVTkg1NU9EMjFvRVktR2ttaGdLdWMtYUVNYlZOVUo1R2FJbDZQeUg0eGpKYmt6QWxPZW5Yanl0eS0yem8yZFIzM3NrTDlISkxnZHpkZUFucWhlcVgybkxjT0dqaXl4cUMwRUt4MDI5VXRCQQ?oc=5",
+      "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
+      "date": "Fri, 18 Dec 2026 13:06:13 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Bundesrat für Plan zur Prüfung eines AfD-Verbotsverfahrens",
@@ -828,6 +961,20 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
+      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
+      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Missbrauchsverdacht in Remscheid: Die lange Nacht der Suche nach einem vermissten Kind - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOFdrME1TNzd4S1kzckdzM09sZmEtQkxQYWN1M3dGMjVzVUFHZ2VDSzNqZVBZb3lncjdvZmRjVUVPRmlrczVTd0l0YXgyeW1KZnVMMjUwRndRWEktV24yUDFTVXFCbWQ2UUZKS0VXZWhRaEU1SHl4WGNMOEowSDIzcTdVLXdqQ0hwMWViWlhScl9UVUVYU3gwRG9Sb0ViZl9GM1E?oc=5",
+      "text": "Missbrauchsverdacht in Remscheid: Die lange Nacht der Suche nach einem vermissten Kind  RP Online",
+      "date": "Fri, 18 Dec 2026 10:29:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
       "text": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
@@ -842,6 +989,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDVHbWh3TTJtREdvSkJITXRwNnp6RU8wZUpPOUhuMWxxSWhrM1ZKamFwTlFwZ1JKa2w5aHg5NS1ya3JucTFKbmw3TG10RnpTRi1GYlowUDMzWUJZNFAtMFlsdVVqSURydVpaeXR3Zllab1k0Q3dkdzF5WHdSUl92Yk0ybm5naWNDbUZCNDhtOFEzVmhiSE1XcnpsNkNORnZyTXBNMzMtTW45WDdRQWpLMFNWTHNqLWJURGM1M3RvbVNfTTU0b0hB?oc=5",
+      "text": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben  RP Online",
+      "date": "Fri, 18 Dec 2026 09:48:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
       "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
@@ -849,11 +1003,25 @@
       "category": "Welt"
     },
     {
+      "title": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen - FAZ",
+      "uri": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWkt6YmZLdWJkYlNrVVhMcVd6b3VFUUxqMEt2YWRqU1ZhYjJlTFYweEdFUmM3eTVIeTZSanA2dWNCZXI0MURwS2JLRkRDclAxa3lPWm5LVHZGaDhzeWI1LWFyRkxHSUZxUFBpSThTWEQyaTFiWWdEMjJpLXZHd0dmU29uX2RvcER4M1ZiY210alRIZEJLUnJGNUJiVVNkSThsMHVaeGJvdmJDNWFlTjItUHFURnhfdzRxcDZJblZ5Q0VUWUp1dl84dE5pTUtZdE1YdUI0cTFQaU5DNURBLVV3MkZfMUlkRDAxbWRYU01XSV94cG1NQWpRMFVpY0lCOUx1TGc?oc=5",
+      "text": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen  FAZ",
+      "date": "Fri, 18 Dec 2026 09:31:01 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
       "date": "Fri, 18 Dec 2026 10:08:15 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Sexualstraftäter lockt Zehnjährigen in Wohnung: „Süßigkeiten versprochen“ - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFlOMmVxc1M0Nk1FdG1Lc2FnSUhLUDJtaVozdWxxeGhnaXhRNVhvVHV1RVJyTHo2SU9XTGpvZWtaOEoyYmxrQVZiTzloR3gwc0NhZ0x5Q0pvOHhYbm5VaGdINmxmeExjVEhzQ0J5N3I4U2Z1SWVSUWxJeDJnc3NFdWxIMDZyR3p0ekdrUmp0UmJxUHpfSmdESDA5TThkR2Q3S0FxTWlWNA?oc=5",
+      "text": "Sexualstraftäter lockt Zehnjährigen in Wohnung: „Süßigkeiten versprochen“  STERN.de",
+      "date": "Fri, 18 Dec 2026 08:52:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Außenministertreffen in Berlin: Was das Format E4-R4 erreichen will",
@@ -875,6 +1043,13 @@
       "text": "Nach schweren Regenfällen haben sich in Peru Teile eines Hangs gelöst und mehrere Häuser unter sich begraben. Mindestens 19 Menschen starben, unter ihnen viele Kinder. Rettungskräfte suchen weiter nach Verschütteten.",
       "date": "Fri, 18 Dec 2026 08:53:06 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVm1pN3ZKTm05MTJSMkpxamNhNm82a3RXRHc4Sy1WS2pfSWs3QnhVRWxyTEhkU2U5ZjFfNS0xQXpJdnl6dFNNaGNFOFZiUlNXeldhN2FIaGlvcXVKOWhaalhxNTZZcjFfTnpwT2FRM3BSbXlsc3l3NkRqei1BNDc2U2hoVjlNN2prZlJhcTZCM2tMcEY4YnJ4VHNUc1F5cVpNb0RzUE5FVElaZXFp?oc=5",
+      "text": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm  RP Online",
+      "date": "Fri, 18 Dec 2026 07:17:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
@@ -919,6 +1094,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Junge in Remscheid missbraucht | Aktuelle Stunde - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY1NOTlNqWmVpRkpSdDNzUnlDdTljMThNMDZfTUo2VWFDYW5jaEp0QnBqY0lXcWhLMmJ0Tlh3NklCejVKTmpWcDJvN0VtZU5WV3g4X0xxeG1Cd0ktajZTSjJjZUpxLWZMOHNkVDFNUGU1OEhrdWgza2dnVWw0a2J6b2pVSGJXbFk0NGJtNmkzTjF6YXlyRHZyOUxwQUdWOWtYOVBEa0I4Z1VaMjRqNDBWNnNQVUFoQW4zMHRZSFln?oc=5",
+      "text": "Junge in Remscheid missbraucht | Aktuelle Stunde  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 19:52:56 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
       "uri": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
       "text": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N. Vack.",
@@ -926,11 +1108,39 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1lOQklfMUxWQklHUzVKRE5icWFxR0NNWWdQb3RfSmpWeWhxN3lGZjBvXzNmX05SSUFHR1ZweDdZX2JjMmpRSFR4Wk8wclhuUDV2dXZsUWE0UnpIXy0tYVRCSDgzWlJvRGZYb0ZQZ1c0SjdZa29femFzeWtYTWhMUWxGdkZFM3NQSkJzcWRTVHJualJjMm1QcjBJM3F5TDdjTEE5Y01td1YyZ2ZXR1ktX2I4dkJRRWdQazFvcnJBX3JpQ0phcXJYanFTQ0J1OVRIdHA5U0VPZTZIUlctc21Gd2RzWHV0TUhzYmFNdEllS0xvYVZvNFJBV3hlZFR2UQ?oc=5",
+      "text": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus  Spiegel",
+      "date": "Thu, 17 Dec 2026 17:23:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaElseTJ6MUNQdi1Mc1d3dXhPVUJaQUtzc3pJSW1XcGF6RUlraUxuQlpVVHBzd2UtYWhXanpHUUFKbWI2NFBHYVYxTW1MUUdDSmFodERaSnBxTHJTRnByckp6NkpNUzBUN0ZFZDhKQnczV1Q4MlFLRHFMMzRFRzV5WDk3UTV4dzlyUHJaeXZwREtEY2RjV0Roc2gzanZkRUM3bDljSFNtdGhpeWxBYkJCRkZDZy1jVnJ6aGdfSnptTVB1MlRBd3FHRmtZTnMzbEQyLTQ3NHZyLWQybFRXWjVJVU11bTlhM0FDTkF4X282dV9NbmZtanptb0JVS0sxenZyNk9zUURkZXlDTmVCU1M2OVJsU3BXZGZ4Zkl2YWVpanlpZE9tUHdJ?oc=5",
+      "text": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters  WELT",
+      "date": "Thu, 17 Dec 2026 15:51:11 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVhTWEQ4TmF4dDFWaG5qb3pUY1ZIbVV6RWVLZlMteWRBSExTV05PcUdLQlM1WEQtdmhaZW81Sll6aGpwelpGN0c1U1NPM0ZjdXlDTERkOV9ycWRzb1BJS1BnN2cwdk9TcklmcGFnNTl0Vnh6WG12cE9HejV1cHRxZnRycXhBMnFiSm1nU1p6WmtBSVpJMFZZNTdObnNtUGEwTFdfRUZEZlpOX0lvVDZ4R1NqVlJtcXVXazd6ZHFtWkNaXzFId1lLSG85TzBHaVc4LVpZMkVDT2lQdw?oc=5",
+      "text": "Nordrhein-Westfalen: Junge in Remscheid missbraucht  tagesschau.de",
+      "date": "Thu, 17 Dec 2026 15:17:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
       "uri": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
       "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
       "date": "Thu, 17 Dec 2026 16:12:55 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxONzhtVEpuakJNNTZLclZSQ3U5a1pUR0lOOEUyeDdKdmlaSl91UVN0cW9JbFFTRFJ1eW9JdWpXWVUtNXUzWnNDbmVzbW9ubnlVanoyOHRQdS10elp2VHRDSDFwcnRzTXNFT1NnYW5wRHN1eHBPUldQLVpCY1dDYVlwZ2JqTmdXcjJlR1lXaFBOWUU1UXFFdUN6eHdOY0lldGFyc1ktSlVMNjdEZDVURFNfTVhlMXljWVd3bm1UMFNMZ0kwUXBrZ1Z1Y21EMV92MExlTThPbGVhZHN2VlpjbDhnYnFYbWpHM3h3dGxOOEpIeDRVcEhtVWFiZmluZW1TQQ?oc=5",
+      "text": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen  Spiegel",
+      "date": "Thu, 17 Dec 2026 15:02:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Premier Burnham will britisches Parlament reformieren",
@@ -945,6 +1155,13 @@
       "text": "Die Europäische Zentralbank erwartet eine höhere Inflation im Euroraum. Um den Preisdruck zu dämpfen, hat sie zum dritten Mal in diesem Jahr den Leitzins angehoben.",
       "date": "Thu, 17 Dec 2026 15:40:59 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Vermisster Zehnjähriger soll über Nacht bei Sexualstraftäter gewesen sein - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGJGaTVuUlFveGVJV3lmeXgtTXZiM0hMUTlFZzA5U2RtQlFDR2RocTZRcFhwSG52allYX0hPZm5ITnI4MXVxa3BnVjVsSW1PY1plM3BOeDlndXdrZnVXTi1ROF85QkZLWUNRR2Jfa2dsOXlWQWdRRGFqSGJXN1NnRkJIVUNucW1qcVJITVdpejk1ZUlvVW5faDJ4eFVnLTZnYkhKbUVPakp0bm9RUzYwYQ?oc=5",
+      "text": "Vermisster Zehnjähriger soll über Nacht bei Sexualstraftäter gewesen sein  STERN.de",
+      "date": "Thu, 17 Dec 2026 14:40:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Explodierte Fabrik in Serbien: Welche Folgen hat das für die Rüstung?",
