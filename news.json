@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-21T09:22:26.678031+00:00",
+  "updated": "2026-12-21T10:37:53.086393+00:00",
   "articles": [
+    {
+      "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
+      "text": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
+      "date": "Mon, 21 Dec 2026 11:31:36 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
+      "uri": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.",
+      "date": "2026-12-21T11:23:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Handball-EM: Ein Triumph in Silber und ein Fest für die Fans",
+      "uri": "https://www.sportschau.de/handball/frauen-em/ein-triumph-in-silber-und-ein-geschenk-fuer-die-fans,analyse-turnier-100.html",
+      "text": "Die DHB-Frauen sind zwar nicht zum ersten Mal in der Verbandsgeschichte Europameisterinnen geworden, Silber und die Herzen der Handballfans haben sie dennoch gewonnen.",
+      "date": "Mon, 21 Dec 2026 11:22:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Meta will nun doch Muse-Chats für Werbung auf Facebook und Instagram nutzen",
+      "uri": "https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Muse soll nun doch Profile über die Persönlichkeit und Interessen seiner Nutzer für die Weiterverarbeitung erstellen. Das hatte Meta letzte Woche noch verneint.",
+      "date": "2026-12-21T11:20:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Android 18 Beta 2 bringt beliebige App-Shortcuts auf den Sperrbildschirm",
+      "uri": "https://www.heise.de/news/Android-18-Beta-2-bringt-beliebige-App-Shortcuts-auf-den-Sperrbildschirm-11567764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Mit Android 18 Beta 2 können Pixel-Nutzer beliebige Apps und App-Funktionen als Shortcuts auf den Sperrbildschirm legen.",
+      "date": "2026-12-21T11:19:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Neuer Ubuntu Core Manager: Klicken statt tippen",
+      "uri": "https://www.heise.de/news/Neuer-Ubuntu-Core-Manager-Klicken-statt-tippen-11567786.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Snaps verwalten, Updates zurücknehmen, Neustarts planen: Der neue Ubuntu Core Manager bündelt wichtige Admin-Aufgaben in einer grafischen Konsole.",
+      "date": "2026-12-21T11:11:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Linux-Kernel 7.4 erschienen",
+      "uri": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Am Sonntag hat Linus Torvalds den Linux-Kernel 7.4 freigegeben. Änderungen seien umfangreich, aber lediglich „mehr vom Gleichen“.",
+      "date": "2026-12-21T11:05:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Bundesumweltminister: Elektromobilität bleibt auf Wachstumskurs",
+      "uri": "https://www.heise.de/news/Bundesumweltminister-Elektromobilitaet-bleibt-auf-Wachstumskurs-11567760.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Nachfrage nach E-Autos war zuletzt hoch. Umweltminister Schneider blickt auch auf das kommende Jahr optimistisch.",
+      "date": "2026-12-21T11:03:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Zu viel Vertrauen, zu wenig Respekt: Wie Menschen Robo-Autos ausnutzen",
+      "uri": "https://www.heise.de/news/Zu-viel-Vertrauen-zu-wenig-Respekt-Wie-Menschen-Robo-Autos-ausnutzen-11567776.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Eine Studie der Uni Örebro systematisiert riskante Fahrfehler im Mischverkehr: von knappen Spurwechseln bis zur Provokation autonomer Fahrzeuge.",
+      "date": "2026-12-21T10:47:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
+      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
+      "text": "Obwohl sich die Aussichten für die deutsche Wirtschaft zuletzt verbessert haben, sinkt die Einstellungsbereitschaft der Firmen. Vor allem die Autoindustrie will Personal abbauen. Die Elektrobranche sucht dagegen weiter Fachkräfte.",
+      "date": "Mon, 21 Dec 2026 10:42:05 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "YouTube-App für Apple TV: Fix für nerviges Watchlist-Problem",
+      "uri": "https://www.heise.de/news/YouTube-App-fuer-Apple-TV-Fix-fuer-nerviges-Watchlist-Problem-11558663.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "YouTube gehört zu den beliebtesten Apps auf Apple-TV-Geräten. Google hat nun eine fehlende Funktion nachgereicht. Erledigt wurde das serverseitig.",
+      "date": "2026-12-21T10:24:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Baustelle Borner Straße in Remscheid verzögert sich - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM1JaQlhkdXRPMXdxTndaM2lncndDb29tc05LelI1WERrUU9FSmxKb3dGSktiZjQ2c0IxUkJmVjRPYXcyR0NpRnVNWTh6NkhoVlIyWEtOa09pZ0dvX1FPSkFGSnFPWTVPZWsxN29Ya1lhSV9rRTlzMEhrbmE3SHk5QmpWNldKRmE0aWEwbzB1Ml9CLXVHbnc5Xw?oc=5",
+      "text": "Baustelle Borner Straße in Remscheid verzögert sich  Radio RSG",
+      "date": "Mon, 21 Dec 2026 09:18:00 GMT",
+      "category": "Remscheid"
+    },
     {
       "title": "Marktbericht: DAX setzt Erholung fort",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
@@ -24,7 +108,7 @@
     },
     {
       "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html",
+      "uri": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
       "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
       "date": "Mon, 21 Dec 2026 09:20:53 +0100",
       "category": "Allgemein"
@@ -42,13 +126,6 @@
       "text": "Der Bundestag beschließt das Medizinregistergesetz. Die Kritik, unter anderem am einheitlichen Forschungspseudonym, das die Register verknüpfen soll, bleibt.",
       "date": "2026-12-21T09:06:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Historisches Foto: Wo fuhren die Straßenbahnen? - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQXzFYZjhTZVY3blc4Y05BbFlTeHZNR0J6Q2JVQTRMXzlkUVVTb29ic0Q3UnVJRGFnOHE2NDB6dXJMMlpPSTVaYTlaNGU1c3oySXVlTGlVcWVIOE9iM3YwSmxfTUhabGZIWW4zbDdGXzZDQzgxUnBlWWd3dEVMdVRKNEhpSmNoZE80WkVNOEFYX285WGxGSEpVV0VLOGViT1hmZjlXWno5N0xqcEhxYV9sUFQ3d0hFZ9IB0gFBVV95cUxQcjBqanRwVTFPT1o2UEdSdDZhdnprYUJ5M2hYYWZPVjNwRmF2Nm9FN1hHUE5RMFZPajAteWJqVDhRRk5xOHhZUUpnQ3VGN3JNUWxsSHNGV3dqVW1IYjF3MXB5S0hMZ0t4TkpMRFptNGEtcUZlX28xeEJjT19ZMW9HWW9iclJUMFpWQ3A0TlVobERQcGVob0ZZUlExR091T1F3Z21GNkg1dkR2ak9Pa01NeWg1QW1PUlRpRFY1aHBCQmNxeWdBbVJrVklacktsSEZEX1E?oc=5",
-      "text": "Historisches Foto: Wo fuhren die Straßenbahnen?  RGA",
-      "date": "Mon, 21 Dec 2026 07:53:57 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Angriffe auf Schwachstellen in Mitel MiCollab und Acronis Backup",
@@ -212,8 +289,8 @@
       "category": "Allgemein"
     },
     {
-      "title": "Zu viel Hype, zu wenig Liebe",
-      "uri": "https://www.sportschau.de/vfb-gegen-leverkusen-einfach-aber-erfolgreich,bundesliga-update-rueckblick-spieltag-14-102.html",
+      "title": "Sportschau Fußball-Podcast: Diese Bundesliga-Spieler sind überbewertet und unterschätzt",
+      "uri": "https://www.sportschau.de/diese-bundesliga-spieler-sind-ueberbewertet-und-unterschaetzt,bundesliga-update-rueckblick-spieltag-14-102.html",
       "text": "Sind Lukas Petkov von der SV Elversberg und Marco Grüll von Werder Bremen die unterschätztesten Spieler der Liga? Das \"Bundesliga Update\"-Team sieht es so.",
       "date": "Mon, 21 Dec 2026 01:23:26 +0100",
       "category": "Sport"
@@ -492,32 +569,11 @@
       "category": "Sport"
     },
     {
-      "title": "Werksleiter: Tesla stellt für Cybercab-Produktion massiv ein",
-      "uri": "https://www.heise.de/news/Tesla-plant-Tausende-neue-Mitarbeiter-fuer-Werksausbau-11567228.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Tesla will die Gigafactory für die Cybercab-Produktion ausbauen. Dafür sind 20.000 Pfähle und viele neue Beschäftigte geplant.",
-      "date": "2026-12-20T14:13:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Samsung: Gehaltsstopp für 600 Manager nach Verlusten",
-      "uri": "https://www.heise.de/news/Samsung-reagiert-auf-steigende-Kosten-Kein-Gehaltsanstieg-fuer-Fuehrungskraefte-11567208.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Rekordgewinne im Speicherbereich, Verluste bei Smartphones: Samsung friert die Gehälter von 600 Managern ein.",
-      "date": "2026-12-20T13:40:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "USA: Schule der Weihnachtsmänner",
       "uri": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
       "text": "Einen richtigen Weihnachtsmann zu spielen, verlangt mehr, als nur ein Kostüm überzuziehen. In den USA wird das seit 90 Jahren an einer Schule gelehrt - und auf dem Lehrplan steht nicht nur die richtige Art, \"Ho, Ho, Ho\" zu sagen. Von T. Börgers.",
       "date": "Sun, 20 Dec 2026 13:38:56 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Hugendubel und ebook.de erneut von Cyberangriff betroffen",
-      "uri": "https://www.heise.de/news/Hugendubel-und-ebook-de-erneut-von-Cyberangriff-betroffen-11567198.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach einer Attacke sind die Shops von Hugendubel und ebook.de vorerst nicht erreichbar. Schon im November gab es einen ähnlichen Vorfall.",
-      "date": "2026-12-20T13:29:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
@@ -527,32 +583,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "heise-Angebot: secIT 2027: Workshops für Security-Einsteiger – von Bedrohungen bis Notfallplan",
-      "uri": "https://www.heise.de/news/secIT-2027-Workshops-fuer-Security-Einsteiger-von-Bedrohungen-bis-Notfallplan-11564180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nicht nur für Profis: Die secIT im März 2027 zeigt Neulingen in der IT-Sicherheit, was sie über Ransomware, Social Engineering und KI-Risiken wissen müssen.",
-      "date": "2026-12-20T13:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Özdemir drängt auf Kooperation für Arbeitsgruppe zu AfD-Verbotsverfahren",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html",
       "text": "Seit der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremst Innenminister Dobrindt. Ministerpräsident Özdemir hält den Konflikt für lösbar. Und Ministerpräsident Wüst ruft zum Kompromiss auf.",
       "date": "Sun, 20 Dec 2026 12:36:08 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Booking.com warnt Kunden vor Datenleck bei Dienstleister",
-      "uri": "https://www.heise.de/news/Booking-com-warnt-Kunden-vor-Datenleck-bei-Dienstleister-11567156.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bei einem Partner von Booking.com könnten Ausweisdaten in fremde Hände gelangt sein. Betroffene sollten auf Phishing- und Betrugsversuche achten.",
-      "date": "2026-12-20T12:31:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Datenrettung nach Insolvenz: US-Sender sichert wertvolles Archiv",
-      "uri": "https://www.heise.de/news/Datenrettung-nach-Insolvenz-US-Sender-sichert-wertvolles-Archiv-11567182.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "50 Terabyte historischer TV-Daten waren durch die Pleite eines Cloudanbieters in Gefahr. Ein US-Sender konnte sie retten – mit großem Aufwand.",
-      "date": "2026-12-20T12:26:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Scharfe Kritik an Netanjahu nach Ausschreitungen in Israel",
@@ -569,13 +604,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Raspberry Pi Store schließt: Pop-up-Stores sollen die Lücke füllen",
-      "uri": "https://www.heise.de/news/Raspberry-Pi-Store-schliesst-Pop-up-Stores-sollen-die-Luecke-fuellen-11567152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Abschied von einem Techniktreffpunkt: Der Raspberry Pi Store in Cambridge schließt. Pop-up-Stores sollen die Community weiterhin unterstützen.",
-      "date": "2026-12-20T11:20:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
       "text": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
@@ -588,13 +616,6 @@
       "text": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
       "date": "Sun, 20 Dec 2026 10:35:21 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Buchungsplattform Trivago Deals: Offenbar Datenleck",
-      "uri": "https://www.heise.de/news/Buchungsplattform-Trivago-Deals-Offenbar-Datenleck-11567124.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Phishing-Nachrichten zu Hotelbuchungen treffen nun auch Kunden, die bei Trivago Deals gebucht haben. Offenbar gab es einen IT-Vorfall.",
-      "date": "2026-12-20T10:01:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Neue Welle von Cyberangriffen in Australien",
@@ -632,13 +653,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "FC Barcelona festigt Tabellenführung",
-      "uri": "https://www.sportschau.de/fussball/la-liga-primera-division/fc-barcelona-festigt-tabellenfuehrung,fc-barcelona-real-sociedad-104.html",
-      "text": "Der FC Barcelona hat einen klaren Heimsieg gegen Real Sociedad San Sebastian gefeiert und damit seinen Vorsprung zunächst ausgebaut.",
-      "date": "Sat, 19 Dec 2026 23:34:07 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Hunderte Festnahmen bei landesweiten Protesten in Frankreich",
       "uri": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html",
       "text": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich erneut Tausende Menschen gegen soziale Ungleichheit und hohe Preise demonstriert. Laut Innenminister Nuñez wurden fast 700 Menschen festgenommen.",
@@ -650,7 +664,7 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html",
       "text": "Beim Gedenken an die Opfer des Anschlags am Berliner Breitscheidplatz haben die Redner berührende Worte gefunden. Der Bundespräsident kritisierte den damaligen Mangel an Hilfsangeboten.",
       "date": "Sat, 19 Dec 2026 21:06:45 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
@@ -658,13 +672,6 @@
       "text": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom Garus und Phillip Manske.",
       "date": "Sat, 19 Dec 2026 20:27:47 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Großeinsatz in Bielefeld: Feuerwehr evakuiert ICE",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-brand-in-ice-bahnstrecke-von-brackwede-bis-bielefeld-gesperrt-100.html",
-      "text": "Wegen eines Brandes an Bord hat ein ICE kurz vor Bielefeld auf offener Strecke gehalten. Es kam zu zahlreichen Verspätungen und Ausfällen im Bahnverkehr.",
-      "date": "Sat, 19 Dec 2026 18:27:00 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "SPD-Präsidium einig bei weiterem Spitzenpersonal",
@@ -702,9 +709,9 @@
       "category": "Welt"
     },
     {
-      "title": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte - STERN.de",
+      "title": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte - STERN.de",
       "uri": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW80R0VGWk00SGpHalRYd09OUy1tc2lJbGdzcktkVGhmRGUzTWRKVXB6bW1aNUptVDFRVEVNdFdmTkJpeXpTOU9FTnNSVWJqcTRLR0pPbGs1R0FTa2tyUTItc0hvSDJyOHE1WmFBa2Q5U1ltdllLYkh1c0MwZnhZUmlFN0lFczJBa3Bud25WeWl2clVXa3ZjbmlBNFdqYmFnaXdPc3l1MGgwejZ5aThNN0JKeWY3a3c?oc=5",
-      "text": "Remscheid: Und dann berichtete der Junge, wo er die Nacht verbrachte  STERN.de",
+      "text": "Doch dann berichtete der Junge, wo er die Nacht verbracht hatte  STERN.de",
       "date": "Sat, 19 Dec 2026 09:56:00 GMT",
       "category": "Remscheid"
     },
@@ -996,13 +1003,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcDVHbWh3TTJtREdvSkJITXRwNnp6RU8wZUpPOUhuMWxxSWhrM1ZKamFwTlFwZ1JKa2w5aHg5NS1ya3JucTFKbmw3TG10RnpTRi1GYlowUDMzWUJZNFAtMFlsdVVqSURydVpaeXR3Zllab1k0Q3dkdzF5WHdSUl92Yk0ybm5naWNDbUZCNDhtOFEzVmhiSE1XcnpsNkNORnZyTXBNMzMtTW45WDdRQWpLMFNWTHNqLWJURGM1M3RvbVNfTTU0b0hB?oc=5",
-      "text": "Vermisster Junge aus Remscheid: Sexualstraftäter soll Zehnjährigen in Wohnung gelockt haben  RP Online",
-      "date": "Fri, 18 Dec 2026 09:48:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
       "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
@@ -1094,11 +1094,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Bundeswehr: Wehrübung für Reservisten zukünftig verpflichtend",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html",
-      "text": "Reservisten können künftig zu Wehrübungen verpflichtet werden: Der Bundestag beschloss dazu ein Gesetz zur Stärkung der Reserve. Zudem soll die Reserve bis 2033 auf mindestens 200.000 Menschen aufgestockt werden.",
-      "date": "Fri, 18 Dec 2026 01:07:46 +0100",
-      "category": "Deutschland"
+      "title": "Junge in Remscheid missbraucht - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWF4WEZMUTg0TGFHU2lxd1A3RkJqVTZ4NGREZEFMMFkxWU9RWmhZY2hXZ0hqeVRmdkh6aG9JZDJPT3Q0UEpsWGJIa3pfb1NYTTF5U1k3bE9STlZYUnE0QXltVW9kckpndmx3UXpIQ3o2cTNHQU1kV0h3dDlUdmpqd3RRbEY1SG9lOEdPRjZTNNIBjgFBVV95cUxQRVVDWTFYZkdWNDB5UDFibWRVZWVsS21aNGZ0TkQ3NzdKeDBiMmFVc3RUTWdZck1hZHotQ2lEMDhIaGczRlNBVEhnZVB6dW9nU1JzNFZ6dWRUeGFiRC1xUFdpQnEwTTk1alZ4d1QyNDhGcmtqVDdaZ0JydTNIRFNXekVtNEhyQXFITTJFTkZR?oc=5",
+      "text": "Junge in Remscheid missbraucht  WDR",
+      "date": "Thu, 17 Dec 2026 20:00:12 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Junge in Remscheid missbraucht | Aktuelle Stunde - tagesschau.de",
