@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T05:09:21.458651+00:00",
+  "updated": "2026-12-22T06:03:59.904850+00:00",
   "articles": [
+    {
+      "title": "Starship: Fangversuch bei 16. Testflug gelungen",
+      "uri": "https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Elon Musk ist seinem Ziel, den Mars zu erschließen, näher gekommen. Der 16. Testflug begann mit einem Teilerfolg.",
+      "date": "2026-12-22T06:41:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Dienstag: OpenAI beschränkt Zugang zu Spitzen-KI, AT&T zahlt viele Millionen",
+      "uri": "https://www.heise.de/news/Dienstag-OpenAI-beschraenkt-Zugang-zu-Spitzen-KI-AT-T-zahlt-viele-Millionen-11568874.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zugang zu KI-Modellen + Millionen für Sicherheit + Bargeldvorrat wegen Cyberattacken + Überwachungsklausel verlängert + Zweifel an kryptografischen Verfahren",
+      "date": "2026-12-22T06:15:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Heimkino-Jahresrückblick: Unsere liebsten Filme 2026",
       "uri": "https://www.heise.de/meinung/Heimkino-Jahresrueckblick-Unsere-liebsten-Filme-2026-11567370.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -109,7 +123,7 @@
     {
       "title": "Die Jungstars, Comebacker und Durchstarter der Bundesliga",
       "uri": "https://www.sportschau.de/fussball/bundesliga/die-jungstars-comebacker-und-durchstarter-der-bundesliga,besondere-spieler-saison-100.html",
-      "text": "Der erste Teil der Saison 2026/27 ist vorbei - und er hat außergewöhnliche Spieler-Geschichten hervorgebracht. Die vielleicht besondersten haben wir in unserer Bildergalerie zusammengetragen.",
+      "text": "Der erste Teil der Saison 2026/27 ist vorbei, und er hat außergewöhnliche Spieler-Geschichten hervorgebracht. Die vielleicht bemerkenswertesten haben wir in unserer Bildergalerie zusammengetragen.",
       "date": "Mon, 21 Dec 2026 20:21:17 +0100",
       "category": "Sport"
     },
@@ -422,27 +436,6 @@
       "category": "Technik"
     },
     {
-      "title": "Single-Sign-on-System Keycloak: Lücke ermöglicht Kontoübernahme",
-      "uri": "https://www.heise.de/news/Single-Sign-on-System-Keycloak-Luecke-ermoeglicht-Kontouebernahme-11568152.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "In Keycloak klafft eine kritische Lücke, die Angreifern aus dem Netz die Übernahme von Konten ermöglicht. Ein Update ist verfügbar.",
-      "date": "2026-12-21T13:57:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "macOS 27.3: Wie Nutzer das neue Privacy-Icon loswerden",
-      "uri": "https://www.heise.de/news/macOS-27-3-Neues-Datenschutzsymbol-in-der-Menueleiste-nervt-Nutzer-11568180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nach dem Update auf macOS 27.3 taucht ein neues Symbol in der Menüleiste auf. Komplett abschalten lässt es sich nicht mit Bordmitteln, doch ein Tool hilft.",
-      "date": "2026-12-21T13:49:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Halo wird Kinofilm, Warcraft Serie: Erweiterte Skydance-Partnerschaft mit Xbox",
-      "uri": "https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Xbox und Skydance planen Neuauflagen von Warcraft und Halo – mit vertauschten Rollen: Halo wird ein Film, Warcraft eine Serie.",
-      "date": "2026-12-21T13:47:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Neuer Anspruch: Bayer 04 wartet nicht mehr auf schwache Bayern",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-bayer-wartet-nicht-mehr-auf-schwache-bayern-100.html",
       "text": "Eine Fußballweisheit besagt, man müsse da sein, wenn die Bayern mal schwächeln, falls man etwas gewinnen wolle. Bei Bayer 04 wird aber ohnehin längst am nächsten Titelgewinn gearbeitet. Dabei geht der Klub auch unpopuläre Wege.",
@@ -450,18 +443,18 @@
       "category": "Sport"
     },
     {
+      "title": "heise+ | Seestar S30 Plus: Günstiges und kompaktes Smart-Teleskop im Test",
+      "uri": "https://www.heise.de/tests/Seestar-S30-Plus-Guenstiges-und-kompaktes-Smart-Teleskop-im-Test-11542260.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Das Seestar S30 Plus findet und fotografiert Himmelsobjekte selbstständig. Im Test gelang das mit Nebeln und dem Mond. Das kleine Teleskop hat aber Grenzen.",
+      "date": "2026-12-21T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
       "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
       "uri": "https://www.tagesschau.de/ausland/europa/krim-bruecke-angriff-zugverkehr-100.html",
       "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
       "date": "Mon, 21 Dec 2026 13:26:40 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Endspurt des Weihnachtsgeschäfts in Remscheid und Solingen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUpSTmdmLWYtNHZJbHc3QmQzN2VrR0RudHV2NWhDWmJ2NGNkSlRJVVFQOVRNdHZMeGYtVVd2dDhINzloMjlXdnJUMU1jSks4dmltM28xRnJqQjJiSE80NlQ0TklWSG51aXhEWlNJX2xZOGR6dVotZEV2Zm5naHk1SzRnZkJzMnp1ak9iTW1lNk9CWXZySlFwYXJyUjFpeDJw?oc=5",
-      "text": "Endspurt des Weihnachtsgeschäfts in Remscheid und Solingen  Radio RSG",
-      "date": "Mon, 21 Dec 2026 12:19:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "WM-Vergabe an Katar - Kommt es zum ersten Prozess in Frankreich?",
@@ -800,13 +793,6 @@
       "category": "Welt"
     },
     {
-      "title": "Mutmaßlicher Missbrauch eines Zehnjährigen in Remscheid: Was das KURS-Programm vorsieht - Merkur.de",
-      "uri": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmZRRjhFaHcyc0NxczhNQUQtYmViYnRJdE8yTDdsUXEydnhNc1FXdmFiV0ZGZkZNQ3RIWjlOSkRQZkpvay15ZmFGaHVLV21NczJ6UTR3U2hlMmozZWtUc0N4M0xhZGJ5aEYxMWZ0MmF2ZHo4SG0yRXI5bldLamkxX2FmektpX3kxajhudmItZTlpUkRJLXY1ZVdHTUFvRVY4VlVKWjBVa2lzc0xaTVU3V3hraU1CS2dELUJncjhRTl92NERKb0E?oc=5",
-      "text": "Mutmaßlicher Missbrauch eines Zehnjährigen in Remscheid: Was das KURS-Programm vorsieht  Merkur.de",
-      "date": "Sat, 19 Dec 2026 07:31:11 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
       "uri": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
       "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer darauf zurück? Von E. Neumeier und K. Moeck.",
@@ -853,13 +839,6 @@
       "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRfNnhUeUFaa0JyWFVVY0VXTHk4c3hZTVVvWW1FbWJQRldXbmRudVpOMXE2N0dsR21fUG1TOUNMTUNtY0xMb3ZqaEd3Y3ZMSWNvM1REX2g3TUE3bTRvdUdNUExZY2VuV2NqQjlMSWE0cTd1cWJKM3lhMW1QaWFRaVFNSlZlZndYV2JReXlIcVQwS0ZzOEh1dGY3MnJaRWxfVzVYN0p30gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
       "text": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde  WDR",
       "date": "Fri, 18 Dec 2026 18:49:06 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Outlet-Pläne: So erteilt Wuppertal Remscheid eine Absage - Westdeutsche Zeitung",
-      "uri": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRXM1U1psNVhaMnV3NHo4YmtJcGpfaE5PQkphYnNhSzl5SVQ3ZnRaelNUZmNUVU5kTEptT2UzMmd1Z1JiY00zaF9sSWdJM2tHYlMzNlV2eVVKcXBjYTJqdXlFdHJSNHM0TjdFRXZWeHoteXo5ajdsZWhqUExxY0x0NEJNZEVBbFVReWR4UThxa0N1OE1xTUJZdk5QeEM0R2ZCUUhMVA?oc=5",
-      "text": "Outlet-Pläne: So erteilt Wuppertal Remscheid eine Absage  Westdeutsche Zeitung",
-      "date": "Fri, 18 Dec 2026 18:30:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -940,6 +919,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
+      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
+      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
+      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - tagesschau.de",
       "uri": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLVhrVVV0NTF5Um1wNWd1b2RhRW1ZZ3RINDM0RG1TUU9BdEprNWJ0eGZMY2NqOXBmQklEbHNtSWM1Vi1xSXRFRFhwZnB5c2RKU3l2MXJickczMC01clBHZ0hnRDctbWtzM1h1RmFabkJpNkxaX093NGhUamdtN2pRTy1Vb2Y5cldCU0JmcmhlS1dJYU55N1lhX0pydUR3a0otTnp3NUFEa1RmcHg3WVFTUGc5UkJHVHY4emF3cDY4LWduSWtmSEZsTklhbm9JSnFaaGQxQmxJanhIeWtvblktcWltNA?oc=5",
       "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  tagesschau.de",
@@ -987,6 +973,13 @@
       "text": "Seit Jahren streitet die Politik über die sogenannte Vorratsdatenspeicherung, also die Möglichkeit der Datensicherung zur Verfolgung von Straftaten im Netz. Nun hat der Bundestag eine neue Regelung beschlossen.",
       "date": "Fri, 18 Dec 2026 13:21:59 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
+      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
+      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
@@ -1049,6 +1042,13 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWF4WEZMUTg0TGFHU2lxd1A3RkJqVTZ4NGREZEFMMFkxWU9RWmhZY2hXZ0hqeVRmdkh6aG9JZDJPT3Q0UEpsWGJIa3pfb1NYTTF5U1k3bE9STlZYUnE0QXltVW9kckpndmx3UXpIQ3o2cTNHQU1kV0h3dDlUdmpqd3RRbEY1SG9lOEdPRjZTNNIBjgFBVV95cUxQRVVDWTFYZkdWNDB5UDFibWRVZWVsS21aNGZ0TkQ3NzdKeDBiMmFVc3RUTWdZck1hZHotQ2lEMDhIaGczRlNBVEhnZVB6dW9nU1JzNFZ6dWRUeGFiRC1xUFdpQnEwTTk1alZ4d1QyNDhGcmtqVDdaZ0JydTNIRFNXekVtNEhyQXFITTJFTkZR?oc=5",
       "text": "Junge in Remscheid missbraucht  WDR",
       "date": "Thu, 17 Dec 2026 20:00:12 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3F0Q0Nyd3kwS2dMQ09MTEUyS0pSSFYzLVlvTDk2Y2RwXzJOeFVhYzJCNzEwMHZlTEJ4djlzV2RSOVBabk9lQktxRTRiSnJfX0lpSUphRjN6NDBWUUlSQWlsOWdpMExEMGw3dHREaUhrMUlwVWg1dVZ2QVlEcFZHZ1NFeHhaX2ZiaXdtYmFuXzhtODQ?oc=5",
+      "text": "Aufatmen! Vermisster Junge (10) wieder da  RTL.de",
+      "date": "Thu, 17 Dec 2026 18:03:11 GMT",
       "category": "Remscheid"
     },
     {
