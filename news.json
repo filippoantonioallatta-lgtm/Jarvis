@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-22T06:03:59.904850+00:00",
+  "updated": "2026-12-22T07:31:26.644884+00:00",
   "articles": [
+    {
+      "title": "Dank Manzambi: Villa gewinnt gegen Chelsea",
+      "uri": "https://www.sportschau.de/fussball/premier-league/villa-stoppt-chelseas-aufschwung,aston-villa-chelsea-104.html",
+      "text": "Ohne Leon Goretzka, dafür dank eines anderen ehemaligen Bundesligaprofis hat Aston Villa seinen beeindruckenden Lauf in der Premier League fortgesetzt.",
+      "date": "Tue, 22 Dec 2026 08:15:39 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+      "text": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
+      "date": "Tue, 22 Dec 2026 08:04:29 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Sicheres Active Directory – Adminrechte mit Tiering schützen",
+      "uri": "https://www.heise.de/news/iX-Workshop-Sicheres-Active-Directory-Adminrechte-mit-Tiering-schuetzen-11550281.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Erfahren Sie, wie Sie mit dem Enterprise Access Model eine Rechteausweitung verhindern und so die Active-Directory-Domäne Ihres Unternehmens schützen.",
+      "date": "2026-12-22T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+      "text": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
+      "date": "Tue, 22 Dec 2026 07:59:31 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+      "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+      "date": "Tue, 22 Dec 2026 07:42:13 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Wirtschaft vor acht vom 21.12.2026",
+      "uri": "https://www.tagesschau.de/video/video-1705268.html",
+      "text": "Wirtschaft vor acht vom 21.12.2026",
+      "date": "Tue, 22 Dec 2026 07:38:43 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "heise+ | Angriffe durch KI-Agenten: Wie Sie sich schützen",
+      "uri": "https://www.heise.de/ratgeber/Angriffe-durch-KI-Agenten-Wie-Sie-sich-schuetzen-11537962.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Agentenschwärme hacken schneller und auf breiter Front, aber über altbekannte Wege. Wer die Grundlagen absichert, macht es auch KI-Agenten schwer.",
+      "date": "2026-12-22T07:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
+      "uri": "https://www.heise.de/news/Schutz-vor-Cyberangriffen-Unnoetige-Systeme-aus-Signal-Iduna-machts-vor-11568962.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.",
+      "date": "2026-12-22T07:24:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Vier Jahre nach Katar: Kaum Entschädigung für WM-Arbeiter",
+      "uri": "https://www.ardsounds.de/episode/urn:ard:episode:d57a16d702cf2d6a/",
+      "text": "Schon während der Fußball-WM der Männer in Katar 2022 gab es vollmundige Versprechen. Entschädigungen sollten gezahlt werden. Vier Jahre später ist die Bilanz ernüchternd.",
+      "date": "Tue, 22 Dec 2026 07:12:56 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
+      "uri": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
+      "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
+      "date": "Tue, 22 Dec 2026 07:11:22 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Starship: Fangversuch bei 16. Testflug gelungen",
       "uri": "https://www.heise.de/news/Starship-Fangversuch-bei-16-Testflug-gelungen-11568956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -44,13 +114,6 @@
       "category": "Technik"
     },
     {
-      "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
-      "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
-      "date": "Tue, 22 Dec 2026 02:36:04 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
       "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
@@ -87,16 +150,9 @@
     },
     {
       "title": "Souveräner Schindler zieht in die dritte Runde ein",
-      "uri": "https://www.sportschau.de/regional/hr/hr-darts-wm-souveraener-schindler-zieht-in-die-dritte-runde-ein-100.html",
+      "uri": "https://www.sportschau.de/regional/hr/hr-darts-wm-2027-martin-schindler-zieht-souveraen-in-dritte-runde-ein-100.html",
       "text": "Wieder eine Runde weiter: Martin Schindler hat sein Zweitrunden-Match bei der Darts-WM schadlos überstanden. Nach der Weihnachtspause wartet nun der Pole Krzysztof Ratajski auf den Rodgauer.",
-      "date": "Mon, 21 Dec 2026 21:37:42 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Darts-WM: Schindler glänzt – Pietreczko fehlt der Durchblick",
-      "uri": "https://www.sportschau.de/regional/rbb/rbb-darts-wm-schindler-glaenzt--pietreczko-fehlt-der-durchblick-100.html",
-      "text": "Darts-WM: Schindler glänzt – Pietreczko fehlt der Durchblick",
-      "date": "Mon, 21 Dec 2026 21:30:54 +0100",
+      "date": "Mon, 21 Dec 2026 21:31:30 +0100",
       "category": "Sport"
     },
     {
@@ -226,7 +282,7 @@
       "category": "Technik"
     },
     {
-      "title": "Frauen-Trainer Cardoso muss nach Talfahrt beim HSV gehen",
+      "title": "Frauen-Bundesliga: Cardoso muss nach Talfahrt beim HSV gehen",
       "uri": "https://www.sportschau.de/regional/ndr/Bundesliga-Frauen-HSV,hsv-frauen-438.html",
       "text": "Die Hamburgerinnen belegen nach nur zwei Siegen in der Vorrunde den vorletzten Tabellenplatz. Das kostete dem Argentinier nun den Job.",
       "date": "Mon, 21 Dec 2026 18:02:58 +0100",
@@ -415,13 +471,6 @@
       "category": "Sport"
     },
     {
-      "title": "Deal mit Micron: Apple kauft Modemspeicher für Milliarden – made in USA",
-      "uri": "https://www.heise.de/news/Deal-mit-Micron-Apple-kauft-Modemspeicher-fuer-Milliarden-made-in-USA-11568223.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Apple hat mit dem Speicherproduzenten Micron einen neuen Deal abgeschlossen. Dieser soll in Virginia LPDDR5X-RAM bauen – für Apples Modems.",
-      "date": "2026-12-21T14:40:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
       "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
@@ -429,25 +478,11 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Schutz für M365 und Entra ID – Rechteausweitung gezielt verhindern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Schutz-fuer-M365-und-Entra-ID-Rechteausweitung-gezielt-verhindern-11550277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie praxisnah, wie Sie Entra ID, Microsoft 365 und hybride Infrastrukturen mit dem Tiering-Modell effektiv schützen.",
-      "date": "2026-12-21T14:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Neuer Anspruch: Bayer 04 wartet nicht mehr auf schwache Bayern",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-bayer-wartet-nicht-mehr-auf-schwache-bayern-100.html",
       "text": "Eine Fußballweisheit besagt, man müsse da sein, wenn die Bayern mal schwächeln, falls man etwas gewinnen wolle. Bei Bayer 04 wird aber ohnehin längst am nächsten Titelgewinn gearbeitet. Dabei geht der Klub auch unpopuläre Wege.",
       "date": "Mon, 21 Dec 2026 13:42:00 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "heise+ | Seestar S30 Plus: Günstiges und kompaktes Smart-Teleskop im Test",
-      "uri": "https://www.heise.de/tests/Seestar-S30-Plus-Guenstiges-und-kompaktes-Smart-Teleskop-im-Test-11542260.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Das Seestar S30 Plus findet und fotografiert Himmelsobjekte selbstständig. Im Test gelang das mit Nebeln und dem Mond. Das kleine Teleskop hat aber Grenzen.",
-      "date": "2026-12-21T13:30:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
@@ -576,38 +611,17 @@
       "category": "Allgemein"
     },
     {
-      "title": "Die Suche nach Antworten - Israels Aufarbeitung des 7. Oktober",
-      "uri": "https://www.tagesschau.de/ausland/asien/israel-terrorangriff-hamas-aufarbeitung-100.html",
-      "text": "Wurden Warnzeichen übersehen? Warum kam die Armee so spät? Unter Israels neuer Regierung soll eine Kommission die Hintergründe des Hamas-Terrorangriffs untersuchen. Angehörige der Opfer hoffen, endlich mehr Klarheit zu bekommen. Von B. Meier.",
-      "date": "Mon, 21 Dec 2026 02:15:00 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Brisante Wende im griechischen Abhörskandal",
       "uri": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
       "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Moritz Pompl.",
       "date": "Mon, 21 Dec 2026 01:58:49 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Handball-EM: Deutschland verliert EM-Finale gegen Frankreich",
       "uri": "https://www.sportschau.de/handball/frauen-em/deutschland-,spielbericht-frankreich-deutschland-106.html",
       "text": "Deutschlands Handballerinnen haben es verpasst, zum ersten Mal in der 32-jährigen EM-Geschichte den Titel zu gewinnen. Eine ganz schwache erste Halbzeit gegen Frankreich kostete die Goldmedaille.",
       "date": "Sun, 20 Dec 2026 22:14:40 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-      "uri": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-      "text": "Seit Anfang Dezember ruft die Hisbollah-Miliz immer wieder zu Protesten gegen die libanesische Regierung auf - so auch heute. Dabei wurde mindestens ein Mensch getötet. Worum es der pro-iranischen Hisbollah geht.",
-      "date": "Sun, 20 Dec 2026 21:43:17 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "16-jähriger Berliner jüngster WBA-Weltmeister der Geschichte",
-      "uri": "https://www.sportschau.de/regional/rbb/rbb-boxen-16-jaehriger-berliner-juengster-wba-weltmeister-der-geschichte-100.html",
-      "text": "Der erst 16 Jahre alte Nachwuchsboxer Arminius Rolle hat den WM-Juniorentitel des Weltverbands WBA gewonnen.",
-      "date": "Sun, 20 Dec 2026 20:54:09 +0100",
       "category": "Sport"
     },
     {
@@ -828,13 +842,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Wirtschaft vor acht vom 18.12.2026",
-      "uri": "https://www.tagesschau.de/video/video-1703840.html",
-      "text": "Wirtschaft vor acht vom 18.12.2026",
-      "date": "Fri, 18 Dec 2026 19:52:25 +0100",
-      "category": "Wirtschaft"
-    },
-    {
       "title": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde - WDR",
       "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRfNnhUeUFaa0JyWFVVY0VXTHk4c3hZTVVvWW1FbWJQRldXbmRudVpOMXE2N0dsR21fUG1TOUNMTUNtY0xMb3ZqaEd3Y3ZMSWNvM1REX2g3TUE3bTRvdUdNUExZY2VuV2NqQjlMSWE0cTd1cWJKM3lhMW1QaWFRaVFNSlZlZndYV2JReXlIcVQwS0ZzOEh1dGY3MnJaRWxfVzVYN0p30gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
       "text": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde  WDR",
@@ -958,13 +965,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
       "text": "Der Bundesrat hat für die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt. Zwölf der 16 Bundesländer stimmten für einen entsprechenden Entschließungsantrag.",
       "date": "Fri, 18 Dec 2026 13:25:41 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Bund-Länder-Arbeitsgruppe prüft: Hätte ein AfD-Verbotsantrag eine Chance?",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html",
-      "text": "Eine Bund-Länder-Arbeitsgruppe soll über den rechtlichen Umgang mit der AfD beraten. Eine Option: ein Verbotsverfahren. Wie würde es ablaufen und was wären die rechtlichen Voraussetzungen? Von F. Bräutigam, K. Schwartz und C. Kehlbach.",
-      "date": "Fri, 18 Dec 2026 13:25:31 +0100",
       "category": "Deutschland"
     },
     {
