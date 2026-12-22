@@ -1,19 +1,124 @@
 {
-  "updated": "2026-12-22T07:31:26.644884+00:00",
+  "updated": "2026-12-22T08:38:17.498317+00:00",
   "articles": [
+    {
+      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
+      "text": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
+      "date": "Tue, 22 Dec 2026 09:30:37 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
+      "uri": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
+      "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
+      "date": "Tue, 22 Dec 2026 09:29:09 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Apple gibt iOS 27.3.1 und weitere Updates raus – Patch für ausgenutzte Lücke",
+      "uri": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Apple hat in der Nacht zum Dienstag alle Betriebssysteme aktualisiert – inklusive älteren Versionen. Es gibt mindestens einen Bericht zu Angriffen.",
+      "date": "2026-12-22T09:26:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Sicherheitsupdates: Angreifer können 2FA bei Nextcloud Server umgehen",
+      "uri": "https://www.heise.de/news/Sicherheitsupdates-Angreifer-koennen-2FA-bei-Nextcloud-Server-umgehen-11569054.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Stimmen die Voraussetzungen, können Angreifer unbefugt auf mit Nextcloud Server gehostete Daten zugreifen.",
+      "date": "2026-12-22T09:23:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
+      "date": "Tue, 22 Dec 2026 09:18:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
+      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
+      "text": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
+      "date": "Tue, 22 Dec 2026 09:17:52 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Claude Opus 5.6 schlägt Fable 5.2 in Benchmarks zum halben Tokenpreis",
+      "uri": "https://www.heise.de/news/Claude-Opus-5-6-schlaegt-Fable-5-2-in-Benchmarks-zum-halben-Tokenpreis-11569014.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Laut Anthropic liefern Opus 5.6 und Sonnet 5.6 mehr Leistung zu unveränderten API-Preisen. Unabhängige Tests bestätigen Fortschritte.",
+      "date": "2026-12-22T09:17:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+      "uri": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html",
+      "text": "Die Angriffe im Nahen Osten gehen weiter: Der Iran hat einen erneuten Angriff auf einen US-Stützpunkt in Kuwait gemeldet. Nach dem Tod von drei Iranern im Irak droht Teheran zudem mit Rache.",
+      "date": "Tue, 22 Dec 2026 09:09:53 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Mit Roboterhunden gegen den Stress für Kinder im Krankenhaus",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/roboter-hunde-fuer-kranke-kinder-100.html",
+      "text": "Krankenhausaufenthalte sind für Kinder oft beängstigend. Sie bekommen schmerzhafte Behandlungen, sind in ihrer Bewegung eingeschränkt und müssen oft lange warten. Um ihnen beizustehen, erprobt eine Klinik den Einsatz von Roboterhunden. Von Anke Hahn.",
+      "date": "Tue, 22 Dec 2026 09:06:00 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Badminton-Roboter muss sich Ex-Weltmeister nur knapp geschlagen geben",
+      "uri": "https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Noch ist der Mensch im Badminton einem Roboter überlegen. Doch der Yulong No. 1 hat einen Schaukampf nur knapp verloren.",
+      "date": "2026-12-22T09:06:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Samba: Passworthashes durch kritische Lücke abgreifbar",
+      "uri": "https://www.heise.de/news/Samba-Passworthashes-durch-kritische-Luecke-abgreifbar-11569004.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Samba-Updates schließen unter anderem eine kritische Lücke in dem Netzwerkserver, durch die Passworthashes entfleuchen können.",
+      "date": "2026-12-22T09:05:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Günstige Mini-PCs im Test: Asus NUC 16 gegen lüfterlose Zotac ZBox CI451 nano",
+      "uri": "https://www.heise.de/tests/Guenstige-Mini-PCs-im-Test-Asus-NUC-16-gegen-luefterlose-Zotac-ZBox-CI451-nano-11515439.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Mini-PCs mit Wildcat-Lake-CPUs bieten Wi-Fi 7 und Thunderbolt 4 zum moderaten Preis. Wir prüfen zwei davon auf Leistung, Lautstärke und Linux-Tauglichkeit.",
+      "date": "2026-12-22T09:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Vier Jahre nach Katar: Keine Entschädigung für WM-Arbeiter",
+      "uri": "https://www.ardsounds.de/episode/urn:ard:episode:d57a16d702cf2d6a/",
+      "text": "Schon während der Fußball-WM der Männer in Katar 2022 gab es vollmundige Versprechen. Entschädigungen sollten gezahlt werden. Vier Jahre später ist die Bilanz ernüchternd.",
+      "date": "Tue, 22 Dec 2026 08:59:38 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall",
+      "uri": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Um die Folgen eines Cyberangriffs einzudämmen, hat Ivanti die IT-Service-Management-Cloud offline genommen. Admins müssen ran.",
+      "date": "2026-12-22T08:47:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
+      "text": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
+      "date": "Tue, 22 Dec 2026 08:45:21 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Alte Muster, große Leidenschaft: DSV bleibt bei Aicher gelassen",
+      "uri": "https://www.sportschau.de/regional/br/br-alte-muster-grosse-leidenschaft-dsv-bleibt-bei-aicher-gelassen-102.html",
+      "text": "Emma Aicher startete mit zwei Riesenerfolgen in die Saison. Doch seit ihrem Triumph in Levi stockt es bei der Allrounderin. Im Speed fehlt die Konstanz, alte Schwächen werden sichtbar. Warum der DSV trotzdem gelassen bleibt.",
+      "date": "Tue, 22 Dec 2026 08:38:05 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Dank Manzambi: Villa gewinnt gegen Chelsea",
       "uri": "https://www.sportschau.de/fussball/premier-league/villa-stoppt-chelseas-aufschwung,aston-villa-chelsea-104.html",
       "text": "Ohne Leon Goretzka, dafür dank eines anderen ehemaligen Bundesligaprofis hat Aston Villa seinen beeindruckenden Lauf in der Premier League fortgesetzt.",
       "date": "Tue, 22 Dec 2026 08:15:39 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
-      "text": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
-      "date": "Tue, 22 Dec 2026 08:04:29 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "heise-Angebot: iX-Workshop: Sicheres Active Directory – Adminrechte mit Tiering schützen",
@@ -56,13 +161,6 @@
       "text": "Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.",
       "date": "2026-12-22T07:24:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Vier Jahre nach Katar: Kaum Entschädigung für WM-Arbeiter",
-      "uri": "https://www.ardsounds.de/episode/urn:ard:episode:d57a16d702cf2d6a/",
-      "text": "Schon während der Fußball-WM der Männer in Katar 2022 gab es vollmundige Versprechen. Entschädigungen sollten gezahlt werden. Vier Jahre später ist die Bilanz ernüchternd.",
-      "date": "Tue, 22 Dec 2026 07:12:56 +0100",
-      "category": "Sport"
     },
     {
       "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
@@ -144,14 +242,14 @@
     {
       "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-      "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung, verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
+      "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
       "date": "Mon, 21 Dec 2026 21:51:23 +0100",
       "category": "Allgemein"
     },
     {
       "title": "Souveräner Schindler zieht in die dritte Runde ein",
       "uri": "https://www.sportschau.de/regional/hr/hr-darts-wm-2027-martin-schindler-zieht-souveraen-in-dritte-runde-ein-100.html",
-      "text": "Wieder eine Runde weiter: Martin Schindler hat sein Zweitrunden-Match bei der Darts-WM schadlos überstanden. Nach der Weihnachtspause wartet nun der Pole Krzysztof Ratajski auf den Rodgauer.",
+      "text": "Wieder eine Runde weiter: Martin Schindler hat sein Zweitrunden-Match bei der Darts-WM schadlos überstanden. Nach der Weihnachtspause wartet nun der Pole Krzysztof Ratajski.",
       "date": "Mon, 21 Dec 2026 21:31:30 +0100",
       "category": "Sport"
     },
@@ -189,6 +287,13 @@
       "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
       "date": "Mon, 21 Dec 2026 20:20:02 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Tournee-Premiere: Reisch zwischen Dankbarkeit und Podesthoffnung",
+      "uri": "https://www.sportschau.de/laessigkeit-dankbarkeit-und-die-hoffnung-aufs-podest,vierschanzentournee-frauen-vorbericht-dsv-team-100.html",
+      "text": "Es ist eine historische Premiere: Zum ersten Mal tragen auch die Skispringerinnen eine Vierschanzentournee aus. Vor allen Dingen DSV-Springerin Agnes Reisch will vorne angreifen.",
+      "date": "Mon, 21 Dec 2026 20:07:41 +0100",
+      "category": "Sport"
     },
     {
       "title": "Die beste Massagepistole ab 35 Euro im Test – Beurer ist Testsieger",
@@ -352,32 +457,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "VW-Tarifrunde eskaliert: IG Metall droht mit Warnstreiks nach Jahreswechsel",
-      "uri": "https://www.heise.de/news/Tarifkonflikt-bei-Volkswagen-Gewerkschaft-stimmt-fuer-Arbeitsniederlegungen-11568514.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "In den Tarifverhandlungen mit Volkswagen erhöht die IG Metall den Druck und stimmt für Warnstreiks. Wann legen die Beschäftigten los?",
-      "date": "2026-12-21T16:35:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Im Visier des Geheimdienstes: Alice Weidels dubioser Kontakt nach China",
-      "uri": "https://www.tagesschau.de/investigativ/br-recherche/weidel-china-100.html",
-      "text": "2016 und 2017 will Alice Weidel auf Einladung zu politischen Gesprächen nach China reisen. BR-Recherchen zeigen, dass es sich um eine langfristig angelegte Geheimdienstaktion Chinas handeln könnte.",
-      "date": "Mon, 21 Dec 2026 16:33:07 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
       "uri": "https://www.tagesschau.de/wirtschaft/ig-metall-macht-weg-fuer-warnstreiks-frei-100.html",
       "text": "Die Fronten im Tarifkonflikt bei Volkswagen sind verhärtet. Der Konzern plant deutliche Einschnitte. Die IG Metall fordert dagegen mehr Gehalt für die Beschäftigten. Nun will die Gewerkschaft den Druck mit Warnstreiks erhöhen.",
       "date": "Mon, 21 Dec 2026 16:29:36 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Ultrahuman Ring Pro im Test: Smart Ring mit zwei Wochen Akkulaufzeit",
-      "uri": "https://www.heise.de/bestenlisten/testbericht/ultrahuman-ring-pro-im-test-smart-ring-mit-zwei-wochen-akkulaufzeit/r9hb1yg?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Schlafanalyse auf Oura-Niveau, kein Pflicht-Abo und nachts kaum störendes Licht: Der Ultrahuman Ring Pro überzeugt, hat aber auch Schwächen.",
-      "date": "2026-12-21T16:15:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Demo für Kinderschutz in Remscheid und Solingen - Radio RSG",
@@ -401,6 +485,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Mann in Remscheid vermisst! - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52clBHenNOWEVVQ1pRMlIwQW5zczlRVUo1VGRabUxyczhMTlN1cFo2NGNlYkJ1aVVVUGNYZGZHbFRZZmZTc2cyYXNUVlVuRXM3UFpQbXR2Yk9VdjlvTk0xb3VWTFBQcS1CQjFvak03bkVYa2N1?oc=5",
+      "text": "Mann in Remscheid vermisst!  Radio RSG",
+      "date": "Mon, 21 Dec 2026 14:55:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
       "text": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
@@ -408,39 +499,11 @@
       "category": "Allgemein"
     },
     {
-      "title": "Jolla kündigt Google-freies Sailfish-OS-Tablet mit optionalem E-Ink-Cover an",
-      "uri": "https://www.heise.de/news/Jolla-kuendigt-Google-freies-Sailfish-OS-Tablet-mit-optionalem-E-Ink-Cover-an-11568388.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das finnische Unternehmen Jolla hat ein Google-freies Tablet auf Basis von Sailfish OS angekündigt. Optional kommt das Smartpad mit rückseitigem E-Ink-Display.",
-      "date": "2026-12-21T15:48:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung",
-      "uri": "https://www.heise.de/news/OpenAI-unter-Druck-Kreditgeber-fordern-schnellere-Rueckzahlung-11568398.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ausgerechnet beim Ausbau seiner KI-Infrastruktur drohen OpenAI strengere Kreditbedingungen. Zuletzt blieb das Umsatzwachstum hinter den Erwartungen zurück.",
-      "date": "2026-12-21T15:43:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "CarPlay Ultra: Immer noch nicht angekommen",
-      "uri": "https://www.heise.de/news/CarPlay-Ultra-Immer-noch-nicht-angekommen-11568194.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Eigentlich hatte Apple bereits 2025 angekündigt, dass diverse weitere Automarken das verbesserte CarPlay nutzen wollen. Doch auch 2026 wurde das nichts.",
-      "date": "2026-12-21T15:40:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | Vergleichstest Wasserkühler: Noctua-Purist gegen Asus-Showman",
-      "uri": "https://www.heise.de/tests/Vergleichstest-Wasserkuehler-Noctua-Purist-gegen-Asus-Showman-11408700.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Bislang war Noctua mit Luft in seinem Element. Nun muss der erste Wasserkühler der Österreicher zeigen, ob auch er bei 250 Watt Dauerlast flüsterleise bleibt.",
-      "date": "2026-12-21T15:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "KI-Update kompakt: Mistral, Datenschutz, Claude Conjectures, PIN-Diebstahl",
-      "uri": "https://www.heise.de/news/KI-Update-kompakt-Mistral-Datenschutz-Claude-Conjectures-PIN-Diebstahl-11566133.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Das „KI-Update“ liefert dreimal pro Woche eine Zusammenfassung der wichtigsten KI-Entwicklungen.",
-      "date": "2026-12-21T15:00:00+01:00",
-      "category": "Technik"
+      "title": "Zwillinge als Gegenspielerinnen: Die Acikgöz-Schwestern im Bundesliga-Duell",
+      "uri": "https://www.sportschau.de/regional/swr/swr-zwillinge-als-gegenspielerinnen-die-acikgoez-schwestern-im-bundesliga-duell-100.html",
+      "text": "Gemeinsam machten Ilayda und Dilara Acikgöz ihren Kindheitstraum vom Profifußball wahr. Nun trafen sie erstmals in unterschiedlichen Trikots aufeinander.",
+      "date": "Mon, 21 Dec 2026 14:50:10 +0100",
+      "category": "Sport"
     },
     {
       "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
@@ -464,17 +527,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Die neue Konstellation im Keller",
+      "title": "Ein Tor, das alles verändert hat - die neue Konstellation im Keller",
       "uri": "https://www.sportschau.de/fussball/bundesliga/die-neue-konstellation-im-keller,abstiegskampf-mit-zwei-klaren-verlierern-vor-dem-jahreswechsel-100.html",
       "text": "Der Last-Minute-Sieg des FC Schalke hat die Lage im Abstiegskampf verändert. Borussia Mönchengladbach und Union Berlin sind doppelte Verlierer vor dem Jahreswechsel.",
       "date": "Mon, 21 Dec 2026 14:44:18 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
-      "date": "Mon, 21 Dec 2026 14:04:31 +0100",
       "category": "Sport"
     },
     {
@@ -587,28 +643,28 @@
       "uri": "https://www.tagesschau.de/wirtschaft/boerse/jahresendrally-100.html",
       "text": "Jahr für Jahr beginnt an den Finanzmärkten die Diskussion, ob die Kurse zum Jahresende eine Rally starten oder nicht. 2026 ist diese bislang ausgefallen. Viel Zeit bleibt nicht mehr. Von Stefan Wolff.",
       "date": "Mon, 21 Dec 2026 05:40:55 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Röwekamp fordert gemeinsames Lagezentrum der Sicherheitsbehörden",
       "uri": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html",
       "text": "US-Geheimdienste vermuten offenbar Russland hinter der Explosion in Serbien. Das verstärkt auch in Deutschland die Sorge vor Sabotage: Der Chef des Verteidigungsausschusses fordert ein gemeinsames Lagezentrum aller Sicherheitsbehörden.",
       "date": "Mon, 21 Dec 2026 05:09:14 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Schwarz-rote Koalition: Warum die Steuerreform nicht vor Weihnachten kommt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/steuerreform-bundesregierung-100.html",
       "text": "Viele Beobachter haben ein Déjà-vu: Wie bei der Rente hält die schwarz-rote Koalition auch bei der Einkommensteuerreform ihren Zeitplan nicht ein. Sie schafft es nicht, ein Paket zu schnüren, das für Union und SPD etwas enthält. Von J. Mayr.",
       "date": "Mon, 21 Dec 2026 04:21:00 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Nach Explosionen in Serbien: Polens TNT-Fabrik im Fokus",
       "uri": "https://www.tagesschau.de/ausland/europa/tnt-polen-nato-100.html",
       "text": "Die Nitro-Chem im polnischen Bydgoszcz ist einer der wenigen TNT-Hersteller der NATO. Der Sprengstoff wird für Artilleriegeschosse gebraucht. Nach der Explosion in Serbien hat Polen den Schutz der Fabrik verstärkt. Von Palina Milling.",
       "date": "Mon, 21 Dec 2026 03:27:05 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Brisante Wende im griechischen Abhörskandal",
@@ -975,13 +1031,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
-      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
-      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
       "text": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zugeständnisse gemacht und damit einen Vermittlungsausschuss verhindert. Auch das Aus der 12-Uhr-Regel ist beschlossen.",
@@ -1003,13 +1052,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-      "uri": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
-      "text": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsidenten, das zu verhindern. Was Trumps Niederlage bedeutet - und was nun mit den Akten geschieht.",
-      "date": "Fri, 18 Dec 2026 10:39:20 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
@@ -1028,13 +1070,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
       "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
       "date": "Fri, 18 Dec 2026 07:32:50 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "NSU-Opfer-Anwältin Başay-Yıldız kandidiert  für Steinmeier-Nachfolge",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-nachfolge-nsu-anwaeltin-linkspartei-100.html",
-      "text": "Seda Başay-Yıldız wurde als Anwältin der NSU-Opfer bekannt. Nun nominiert Die Linke die Hessin als Kandidatin für das Amt der Bundespräsidentin. In der ARD spricht sie über ihre Kandidatur. Von Alexander Budweg.",
-      "date": "Fri, 18 Dec 2026 07:19:15 +0100",
       "category": "Deutschland"
     },
     {
@@ -1106,13 +1141,6 @@
       "text": "Remscheid: Ermittler gehen von sexuellem Missbrauch aus im Fall des vermissten Zehnjährigen  Spiegel",
       "date": "Thu, 17 Dec 2026 15:02:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Premier Burnham will britisches Parlament reformieren",
-      "uri": "https://www.tagesschau.de/ausland/europa/grossbritannien-parlament-burnham-100.html",
-      "text": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
-      "date": "Thu, 17 Dec 2026 15:42:50 +0100",
-      "category": "Welt"
     },
     {
       "title": "Vermisster Zehnjähriger soll über Nacht bei Sexualstraftäter gewesen sein - STERN.de",
@@ -1269,20 +1297,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Fechterin Britta Heidemann: Goldmedaillen und Neuanfänge",
-      "uri": "https://www.sportschau.de/fechten/fechterin-britta-heidemann-zwischen-goldmedaillen-und-neuanfaengen,-britta-heidemann-sportschauf-100.html",
-      "text": "Britta Heidemanns Leben lässt sich nicht auf eine Rolle reduzieren. Im Podcast \"Sportschau F – Inspirierende Frauen aus dem Sport\" erzählt sie von ihrer Karriere, Krisen und der Herausforderung, immer neue Wege zu gehen.",
-      "date": "Wed, 09 Dec 2026 16:29:34 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Der Kick von Streamern und Fußballern kämpft ums Überleben",
-      "uri": "https://www.sportschau.de/fussball/der-kick-von-streamern-und-fussballern-kaempft-ums-ueberleben,hallenfussball-ligen-100.html",
-      "text": "Der Hype um Hallen-Fußballligen ist vorbei. Von ursprünglich drei solcher Ligen ist hierzulande mittlerweile nur noch die Icon League von Toni Kroos und Elias Nerlich übrig. Und auch dort gibt es Probleme.",
-      "date": "Fri, 04 Dec 2026 10:37:30 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Facharzt-Termine & IGel-Leistungen",
       "uri": "https://www.tagesschau.de/video/video-1694796.html",
       "text": "Wer besonders dringend einen Facharzt-Termin braucht, soll in Zukunft höchstens 7 Tage warten. Der Medizinische Dienst des Bundes übt Kritik an sogenannten IGel-Leistungen: individuelle Gesundheitsleistungen, für die Patienten selber zahlen müssen.",
@@ -1302,13 +1316,6 @@
       "text": "Die Zahl der Menschen in Deutschland, die sich mit HIV angesteckt haben, ist 2025 leicht gestiegen. Auffällig ist der Anstieg bei Menschen mit heterosexuellen Kontakten, vor allem außerhalb großer Städte.",
       "date": "Tue, 01 Dec 2026 13:39:43 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Ist Recht im Sport eine Frage des Geldes?",
-      "uri": "https://www.sportschau.de/investigativ/ist-recht-im-sport-eine-frage-des-geldes,fall-anna-bader-100.html",
-      "text": "Der Fall Anna Bader zeigt, wie schwer es Anti-Doping-Organisationen fällt, bei Athleten positive Dopingproben von Kontaminationen zu unterscheiden.",
-      "date": "Thu, 26 Nov 2026 16:38:57 +0100",
-      "category": "Sport"
     },
     {
       "title": "Erwerbstätige Frauen in der Lebensmitte laut TK-Gesundheitsreport stärker belastet als Männer",
