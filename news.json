@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T11:25:48.139639+00:00",
+  "updated": "2026-12-22T12:28:02.636646+00:00",
   "articles": [
+    {
+      "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
+      "uri": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
+      "text": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
+      "date": "Tue, 22 Dec 2026 12:47:00 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "OpenAI: GPT-6.2 Cyber findet und schließt Lücken auch ohne Quellcode",
+      "uri": "https://www.heise.de/news/OpenAI-GPT-6-2-Cyber-findet-und-schliesst-Luecken-auch-ohne-Quellcode-11569329.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "GPT-6.2 Cyber soll weitgehend selbstständig Sicherheitslücken aufspüren und schließen können, auch ohne Zugriff auf den Quellcode.",
+      "date": "2026-12-22T12:45:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Nachwuchsförderung: Bundesliga wertet Talent Series als Erfolg",
       "uri": "https://www.sportschau.de/fussball/bundesliga/talent-series-85800-zusaetzliche-spielminuten-fuer-790-spieler,talent-series-fuer-bundesliga-ein-erfolg-100.html",
@@ -163,6 +177,13 @@
       "category": "Technik"
     },
     {
+      "title": "Klopp stärkt Musiala und kritisiert öffentliche Debatte",
+      "uri": "https://www.sportschau.de/regional/br/br-klopp-staerkt-musiala-und-kritisiert-oeffentliche-debatte-102.html",
+      "text": "Zum Jahresabschluss nahm Jürgen Klopp Jamal Musiala ein weiteres Mal in Schutz. Im Sportschau-Interview kritisierte der Bundestrainer die öffentliche Debatte über die Krankheit des Profis vom FC Bayern und blickte positiv in die Zukunft.",
+      "date": "Tue, 22 Dec 2026 09:21:49 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
       "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
@@ -210,6 +231,13 @@
       "text": "Samba-Updates schließen unter anderem eine kritische Lücke in dem Netzwerkserver, durch die Passworthashes entfleuchen können.",
       "date": "2026-12-22T09:05:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "\"Kein Zuckerschlecken gegen uns\" - Klopp macht Deutschland Hoffnung",
+      "uri": "https://www.sportschau.de/fussball/nationalmannschaft/kein-zuckerschlecken-gegen-uns-klopp-macht-hoffnung-auf-mehr,interview-klopp-nationalhymne-100.html",
+      "text": "Das Jahr, in dem Jürgen Klopp Deutschlands Bundestrainer wurde, neigt sich dem Ende zu. Im Sportschau-Interview hat \"Kloppo\" die Zeit Revue passieren lassen.",
+      "date": "Tue, 22 Dec 2026 09:00:00 +0100",
+      "category": "Sport"
     },
     {
       "title": "heise+ | Günstige Mini-PCs im Test: Asus NUC 16 gegen lüfterlose Zotac ZBox CI451 nano",
@@ -408,13 +436,6 @@
       "category": "Technik"
     },
     {
-      "title": "\"Kein Zuckerschlecken gegen uns\" - Klopp macht Hoffnung auf mehr",
-      "uri": "https://www.sportschau.de/fussball/nationalmannschaft/sind-noch-am-anfang-klopp-macht-hoffnung-auf-mehr,interview-klopp-nationalhymne-100.html",
-      "text": "Das Jahr, in dem Jürgen Klopp Bundestrainer wurde, neigt sich dem Ende zu. Im Sportschau-Interview hat \"Kloppo\" seine bisherige Zeit Revue passieren lassen und auf besondere Momente geblickt.",
-      "date": "Mon, 21 Dec 2026 19:52:32 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Benchmark-Verbote: Firmen untersagen Tests ihrer Produkte",
       "uri": "https://www.heise.de/news/Benchmark-Verbote-Firmen-untersagen-Tests-ihrer-Produkte-11568552.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Laut einer Stanford-Studie verbieten immer mehr Tech-Konzerne unabhängige Tests und drohen Forschern bei Benchmarks mit rechtlichen Schritten.",
@@ -433,13 +454,6 @@
       "uri": "https://www.heise.de/news/Urteil-Keine-Ende-zu-Ende-Pflicht-bei-Rechnungen-11568622.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Nach einem gehackten Postfach scheitert ein VW-Käufer vor Gericht mit einer Schadenersatzforderung. Anders als in einem ähnlichen Fall greift die DSGVO nicht.",
       "date": "2026-12-21T19:11:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "EU und Großbritannien wenden Zölle auf E-Autos vorerst ab",
-      "uri": "https://www.heise.de/news/EU-und-Grossbritannien-wenden-Zoelle-auf-E-Autos-vorerst-ab-11568714.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Großbritannien ist für europäische Elektroautos der größte Exportmarkt. Ab Januar drohten zehn Prozent Zoll. Kurz vor Jahresende kommt eine Erleichterung.",
-      "date": "2026-12-21T19:07:00+01:00",
       "category": "Technik"
     },
     {
@@ -608,7 +622,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-stellenabbau-unternehmen-autobranche-elektroindustrie-100.html",
       "text": "Obwohl sich die Aussichten für die deutsche Wirtschaft zuletzt verbessert haben, sinkt die Einstellungsbereitschaft der Firmen. Vor allem die Autoindustrie will Personal abbauen. Die Elektrobranche sucht dagegen weiter Fachkräfte.",
       "date": "Mon, 21 Dec 2026 10:42:05 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
@@ -1190,13 +1204,6 @@
       "text": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
       "date": "Tue, 15 Dec 2026 15:19:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
-      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
-      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei ARD Sounds.",
-      "date": "Tue, 15 Dec 2026 12:06:12 +0100",
-      "category": "Sport"
     },
     {
       "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
