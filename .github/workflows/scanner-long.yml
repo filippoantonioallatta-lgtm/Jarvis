@@ -1,0 +1,36 @@
+name: Scanner-Test Langzeit Depot B (temporaer)
+
+# Laedt Spot-Tageskerzen BTCUSDT/ETHUSDT (data.binance.vision, 08/2017-11/2026) und prueft Depot B auf ungesehenen Jahren,
+# dazu Limit-Auftraege und eine Mischregel. Nur Ergebnisse, nichts in D1, am Bot wird nichts geaendert.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/long_test.py', '.github/workflows/scanner-long.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas requests
+      - run: python tools/scanner/long_test.py res | tee res_log.txt
+      - name: Ergebnis ablegen
+        run: |
+          mkdir -p tools/scanner/ergebnisse/trend
+          cp res/long.json tools/scanner/ergebnisse/trend/
+          cp res_log.txt tools/scanner/ergebnisse/trend/long_log.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/ergebnisse/trend
+          git commit -q -m "Scanner-Test: Langzeit Depot B (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test
