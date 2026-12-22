@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:49:30.534419+00:00",
+  "updated": "2026-12-22T03:08:32.462348+00:00",
   "articles": [
     {
       "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
@@ -48,6 +48,13 @@
       "uri": "https://www.sportschau.de/regional/hr/hr-darts-wm-souveraener-schindler-zieht-in-die-dritte-runde-ein-100.html",
       "text": "Wieder eine Runde weiter: Martin Schindler hat sein Zweitrunden-Match bei der Darts-WM schadlos überstanden. Nach der Weihnachtspause wartet nun der Pole Krzysztof Ratajski auf den Rodgauer.",
       "date": "Mon, 21 Dec 2026 21:37:42 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Darts-WM: Schindler glänzt – Pietreczko fehlt der Durchblick",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-darts-wm-schindler-glaenzt--pietreczko-fehlt-der-durchblick-100.html",
+      "text": "Darts-WM: Schindler glänzt – Pietreczko fehlt der Durchblick",
+      "date": "Mon, 21 Dec 2026 21:30:54 +0100",
       "category": "Sport"
     },
     {
@@ -1421,13 +1428,6 @@
       "text": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
       "date": "Wed, 19 Nov 2025 08:40:19 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Sport-Themen aus der Region",
-      "uri": "https://www.sportschau.de/regional",
-      "text": "Die Landesrundfunkanstalten der ARD sind nah an den Sportvereinen. Sie blicken auf aktuelle Ereignisse und beleuchten Hintergründe vor Ort.",
-      "date": "Fri, 17 Jun 2022 15:58:56 +0200",
-      "category": "Sport"
     }
   ]
 }
