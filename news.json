@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-22T00:20:30.524134+00:00",
+  "updated": "2026-12-22T01:49:30.534419+00:00",
   "articles": [
+    {
+      "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
+      "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
+      "date": "Tue, 22 Dec 2026 02:36:04 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
+      "uri": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
+      "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
+      "date": "Tue, 22 Dec 2026 02:22:36 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
       "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
@@ -499,13 +513,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Baustelle Borner Straße in Remscheid verzögert sich - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPM1JaQlhkdXRPMXdxTndaM2lncndDb29tc05LelI1WERrUU9FSmxKb3dGSktiZjQ2c0IxUkJmVjRPYXcyR0NpRnVNWTh6NkhoVlIyWEtOa09pZ0dvX1FPSkFGSnFPWTVPZWsxN29Ya1lhSV9rRTlzMEhrbmE3SHk5QmpWNldKRmE0aWEwbzB1Ml9CLXVHbnc5Xw?oc=5",
-      "text": "Baustelle Borner Straße in Remscheid verzögert sich  Radio RSG",
-      "date": "Mon, 21 Dec 2026 09:18:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Innerparteiliche Gräben: Trump attackiert 17 Republikaner heftig",
       "uri": "https://www.tagesschau.de/ausland/amerika/trump-kritik-republikaner-100.html",
       "text": "Ein ganzer \"Friedhof\": US-Präsident Trump postet Bilder mit Grabsteinen. Damit kritisiert er auch Republikaner, die 2021 für seine Amtsenthebung stimmten. Der Zeitpunkt gibt aber Rätsel auf.",
@@ -615,7 +622,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
       "text": "War die Explosion der Sprengstofffabrik in Baric ein Anschlag des russischen Geheimdienstes? Ein Bericht der New York Times legt das unter Berufung auf US-Geheimdienste nahe. In Serbien sind die Reaktionen verhalten. Von O. Soos.",
       "date": "Sun, 20 Dec 2026 18:01:32 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
@@ -629,7 +636,14 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
       "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
       "date": "Sun, 20 Dec 2026 15:15:49 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
+    },
+    {
+      "title": "„Tiere sind keine Geschenke“ - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFlMblBYSHNHMUlZdEFQTVhPa0lXUks2Ui1QdG1ES1BtRG1sc2t1TTdjODlSV0Nhb2Ntd0VJMDJhMTFhcDQzY01OeWozbkZGc0FUQlNoVXNxSU1XQ3ZLY0VqdmNPYnlJNmZEOTJvMnUwVmMxTGR5djNwdEV6Ym5rZGJveWVvd1A2ZUZhem15QS05MDFsZzFRekN3T2htSmg5S0wySW5JOXlmS2JmYWFxTzVXMVdvZ2hFRW45dHh3?oc=5",
+      "text": "„Tiere sind keine Geschenke“  RP Online",
+      "date": "Sun, 20 Dec 2026 14:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Filter und Njinkeu im All-Star-Team",
@@ -919,20 +933,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
-      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
-      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
-      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter - WAZ",
-      "uri": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHBJOXBPdXE4Z24tLWNXNkVTYVNlcHVNLUI4LTJFZUNjSVR2a2U0YXVvTmVmcWgzZ3p0MEladV9Bb3VoOVdINDY4TkhHeDNQdmFQQmRhc3BzVUZSel9ELTF6a1NFWjlhZVQzSXZ6LXlxSlN2dk9VTFY3TmVsQ1R2RldwU1FGcXhUcjFrNzJha2h4SmFJaTFpUFZmZXAwMHROcW44emJVR1dUWUNrTDFENFZQOE5RcmxNRmNNcTZ4ZG9WXzJ0ZU9IN3FkcnZ6aHd5Snc?oc=5",
-      "text": "Kind in Remscheid über Nacht festgehalten: U-Haft für verdächtigen Sexualstraftäter  WAZ",
-      "date": "Fri, 18 Dec 2026 13:45:26 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - tagesschau.de",
       "uri": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOLVhrVVV0NTF5Um1wNWd1b2RhRW1ZZ3RINDM0RG1TUU9BdEprNWJ0eGZMY2NqOXBmQklEbHNtSWM1Vi1xSXRFRFhwZnB5c2RKU3l2MXJickczMC01clBHZ0hnRDctbWtzM1h1RmFabkJpNkxaX093NGhUamdtN2pRTy1Vb2Y5cldCU0JmcmhlS1dJYU55N1lhX0pydUR3a0otTnp3NUFEa1RmcHg3WVFTUGc5UkJHVHY4emF3cDY4LWduSWtmSEZsTklhbm9JSnFaaGQxQmxJanhIeWtvblktcWltNA?oc=5",
       "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  tagesschau.de",
@@ -944,6 +944,13 @@
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0t3MXpzdGxiWVZ2Z1BqanY4dGVrcHhsdkJwUE5QT0tDU2ZmMXp0VG9penZUdnl5cjJWVlJNMEJVeElTRmU0aXJPZEtkZlhwaTNZRTZzTV9WYVJwMGF3ZjdjSmp2MEZ2Zk54TFdONmd5N1lDNmZSYlFpZXpQcFc5aVA2NTRkZzdoZGZPMjdTTHpwaTBkQURqbXFTSnFKSm8?oc=5",
       "text": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft  Frankfurter Rundschau",
       "date": "Fri, 18 Dec 2026 13:17:33 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Zehnjähriger aus Remscheid wieder da: U-Haft für verdächtigen Sexualstraftäter angeordnet - Ruhr Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZFRDR3pxeWJCUGFSeUdzWWExb0o5R00yMkFwdHg0amVEZXAwNjFESk1nbVN2dWN2QzBBUmVvQzVTcGdYUHphMWlRSVBLZFFpcjgwM0FCYmI3eHVlamJGZHlVZmstaTVYLTJuLURYQmc3QWsxX2hEb0RtekxSZlF2c2s3TTRsU2w1OUpGZFM2UXNzWmt5cm85UHRVY1NrZUpwdERYbVU1T01CM2JQdlJEWUFtdFFDODVDWHQtY2RpVll6bFRaYnFRNGtqbG5HUGE2X3dOeHQwM1dSSGtlLUxieDEwWXNNV3c?oc=5",
+      "text": "Zehnjähriger aus Remscheid wieder da: U-Haft für verdächtigen Sexualstraftäter angeordnet  Ruhr Nachrichten",
+      "date": "Fri, 18 Dec 2026 13:11:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1017,13 +1024,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVm1pN3ZKTm05MTJSMkpxamNhNm82a3RXRHc4Sy1WS2pfSWs3QnhVRWxyTEhkU2U5ZjFfNS0xQXpJdnl6dFNNaGNFOFZiUlNXeldhN2FIaGlvcXVKOWhaalhxNTZZcjFfTnpwT2FRM3BSbXlsc3l3NkRqei1BNDc2U2hoVjlNN2prZlJhcTZCM2tMcEY4YnJ4VHNUc1F5cVpNb0RzUE5FVElaZXFp?oc=5",
-      "text": "Polizeieinsatz in Remscheid: Sexualstraftäter bestätigt – Vermisster Junge war über Nacht bei ihm  RP Online",
-      "date": "Fri, 18 Dec 2026 07:17:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "11KM: Warum die Sanierung bei der Bahn kaum vorankommt",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/podcast-11km-bahn-generalsanierung-100.html",
       "text": "Die Deutsche Bahn steckt Milliarden ins marode Schienennetz. Die Generalsanierung kommt nur schleppend voran. 11KM über das Grundsatzproblem hinter Zugausfällen und Verspätungen.",
@@ -1066,6 +1066,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaElseTJ6MUNQdi1Mc1d3dXhPVUJaQUtzc3pJSW1XcGF6RUlraUxuQlpVVHBzd2UtYWhXanpHUUFKbWI2NFBHYVYxTW1MUUdDSmFodERaSnBxTHJTRnByckp6NkpNUzBUN0ZFZDhKQnczV1Q4MlFLRHFMMzRFRzV5WDk3UTV4dzlyUHJaeXZwREtEY2RjV0Roc2gzanZkRUM3bDljSFNtdGhpeWxBYkJCRkZDZy1jVnJ6aGdfSnptTVB1MlRBd3FHRmtZTnMzbEQyLTQ3NHZyLWQybFRXWjVJVU11bTlhM0FDTkF4X282dV9NbmZtanptb0JVS0sxenZyNk9zUURkZXlDTmVCU1M2OVJsU3BXZGZ4Zkl2YWVpanlpZE9tUHdJ?oc=5",
+      "text": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters  WELT",
+      "date": "Thu, 17 Dec 2026 15:51:11 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Keine Entschädigung für Gastarbeiterfamilien: DFB räumt Lücken ein",
       "uri": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
       "text": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist.",
@@ -1099,6 +1106,13 @@
       "text": "Das britische Oberhaus besteht überwiegend aus ernannten Lords auf Lebenszeit. Premier Burnham will diese Kammer nun durch einen gewählten Senat ersetzen. Das ist nur ein Teil seines Zehnjahresplans.",
       "date": "Thu, 17 Dec 2026 15:42:50 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Vermisster Zehnjähriger soll über Nacht bei Sexualstraftäter gewesen sein - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdGJGaTVuUlFveGVJV3lmeXgtTXZiM0hMUTlFZzA5U2RtQlFDR2RocTZRcFhwSG52allYX0hPZm5ITnI4MXVxa3BnVjVsSW1PY1plM3BOeDlndXdrZnVXTi1ROF85QkZLWUNRR2Jfa2dsOXlWQWdRRGFqSGJXN1NnRkJIVUNucW1qcVJITVdpejk1ZUlvVW5faDJ4eFVnLTZnYkhKbUVPakp0bm9RUzYwYQ?oc=5",
+      "text": "Vermisster Zehnjähriger soll über Nacht bei Sexualstraftäter gewesen sein  STERN.de",
+      "date": "Thu, 17 Dec 2026 14:40:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "So schlagen Tages- und Festgeld die Inflation",
