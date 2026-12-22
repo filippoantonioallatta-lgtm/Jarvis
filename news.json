@@ -1,25 +1,60 @@
 {
-  "updated": "2026-12-22T20:28:19.375838+00:00",
+  "updated": "2026-12-22T21:20:25.129240+00:00",
   "articles": [
     {
-      "title": "Jetzt im Ticker: Aicher setzt sich an die Spitze",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co1805/courchevel/ma12539493/liveticker-list",
-      "text": "Slalom in Courchevel. Emma Aicher war im 1. Lauf Elfte, hat im 2. Durchgang einen Fabellauf hingelegt. Lena Dürr hat Podestchancen. Schafft sie es in die Top 3?",
-      "date": "Tue, 22 Dec 2026 21:18:45 +0100",
+      "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
+      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
+      "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
+      "date": "Tue, 22 Dec 2026 22:12:57 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Bei Colturi-Sieg: Aicher verpasst Podest in Courchevel knapp",
+      "uri": "https://www.sportschau.de/regional/br/br-bei-colturi-sieg-aicher-verpasst-podest-in-courchevel-knapp-102.html",
+      "text": "Emma Aicher hat beim Nachtslalom in Courchevel einen großen Rückstand nach Lauf eins aufgeholt. Beim Sieg von Lara Colturi verpasste Aicher das Podest um drei Hundertstel. Lena Dürr landete auf Rang acht.",
+      "date": "Tue, 22 Dec 2026 22:09:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Gummersbach gewinnt Handball-Spektakel gegen Berlin",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-gummersbach-gewinnt-handball-spektakel-gegen-berlin-100.html",
+      "text": "Der VfL Gummersbach hat vor knapp 20.000 Zuschauern in Köln ein hochklassiges Handball-Bundesligaspiel für sich entschieden.",
+      "date": "Tue, 22 Dec 2026 22:06:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
+      "uri": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
+      "text": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
+      "date": "Tue, 22 Dec 2026 21:55:45 +0100",
+      "category": "Wissenschaft"
+    },
+    {
+      "title": "THW Kiel zerlegt Frisch Auf Göppingen",
+      "uri": "https://www.sportschau.de/regional/ndr/Handball-THW-Kiel-Frisch-Auf-Goeppingen,thw-kiel-624.html",
+      "text": "Die \"Zebras\" festigten damit den zweiten Tabellenplatz und können auf ein sehr gutes erstes Bundesliga-Halbjahr zurückblicken.",
+      "date": "Tue, 22 Dec 2026 21:54:39 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "ThSV Eisenach baut starke Siegesserie aus – Erfolg gegen Wetzlar",
+      "uri": "https://www.sportschau.de/regional/mdr/handball-bundesliga-thsv-eisenach-hsg-wetzlar,spielbericht-eis-wet-100.html",
+      "text": "Erst den Gegner förmlich überrannt, dann noch bis in die Schlussphase hinein gezittert. Der ThSV Eisenach rettete am Ende den Heimsieg mit letzter Kraft ins Ziel und brachte die Assmann-Halle zum Kochen.",
+      "date": "Tue, 22 Dec 2026 21:46:40 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "SC Magdeburg mühelos in Erlangen",
+      "uri": "https://www.sportschau.de/regional/mdr/hbl-hc-erlangen-sc-magdeburg,spielbericht-hce-scm-100.html",
+      "text": "Die Serie des SC Magdeburg geht weiter, auch Erlangen kann das Wiegert-Team nicht stoppen. Mit einem weiteren klaren Erfolg verabschiedet sich der SCM in die WM-Pause.",
+      "date": "Tue, 22 Dec 2026 21:31:48 +0100",
       "category": "Sport"
     },
     {
       "title": "Handball-Bundesliga: HC Hamburg mit Remis gegen TSV Hannover-Burgdorf",
       "uri": "https://www.sportschau.de/regional/ndr/handball-bundesliga-hc-hamburg-tsv-hannover-burgdorf-recken-spielbericht,nordduell-380.html",
-      "text": "Die beiden Nordclubs können in der Handball-Bundesliga einfach nicht mehr gewinnen. Beide hatten die Chance zum Sieg, beiden gelang es nicht.",
+      "text": "Die beiden Nordclubs können in der Handball-Bundesliga einfach nicht mehr gewinnen. Beide verpassen die Chance zum Sieg und treten weiter auf der Stelle.",
       "date": "Tue, 22 Dec 2026 20:56:43 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live: Slalom der Frauen, 2. Lauf",
-      "uri": "https://www.ardmediathek.de/video/br24sport/ski-alpin-weltcup-slalom-frauen-in-courchevel-1-lauf/br/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC8zZTk3MTU0YS0zYWQyLTQyOTgtYjVkZS1hOTIyN2MzY2QyNzk",
-      "text": "Slalom der Frauen in Courchevel live beim BR. Es kommentiert Tobias Barnerssoi.",
-      "date": "Tue, 22 Dec 2026 20:42:15 +0100",
       "category": "Sport"
     },
     {
@@ -93,13 +128,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Ski alpin: Dürr darf in Courchevel auf Podest hoffen",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Tue, 22 Dec 2026 19:28:46 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wenig scheidet bei Darts-WM aus",
       "uri": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html",
       "text": "Der deutsche Darts-Profi Lukas Wenig hat bei der Weltmeisterschaft eine Überraschung gegen den Weltranglistenzehnten Stephen Bunting aus England klar verpasst.",
@@ -112,6 +140,13 @@
       "text": "Ein kurzer Abschnitt im Protein Asx verbindet PR-DUB mit dem DNA-bindenden Protein Pho. Forschende zeigen, warum das für die Genregulation wichtig ist.",
       "date": "2026-12-22T19:01:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Demo für Kinderrechte in Remscheid - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdjF0N2lFYVRiZlhTd1BaN09DbUd0V2F0RUU3c281ZkxtUHpNWEd1RUtpaEJFZkZodFdPUVZ1dk0zM3NGTUhNN0cyN0xDYXVNY0lLWTJyVURsQzBfQ3loT0FkbUs1a202dWhkM0kwaHFVSUphSHJ2Sk56TURwbmJWQlc5MGpjeUJkSHpuX1NLNGc3aERWTXRBSnlOSTBGNVY1eVFBRDkxdHVRWkVucWc?oc=5",
+      "text": "Demo für Kinderrechte in Remscheid  tagesschau.de",
+      "date": "Tue, 22 Dec 2026 17:59:51 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
@@ -219,13 +254,6 @@
       "category": "Technik"
     },
     {
-      "title": "3-Familienhaus in Remscheid - Ihre Investition in die Zukunft - Wohnglück",
-      "uri": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzck9FX2dvUjVYZVVBZmFIOEdialVqdVVTRXYzT3VSRXZwQjVOT1BreV9lSzBPUkVnUU1vTFQ0QnkwRUJoeHhMQndnbGM3Rms?oc=5",
-      "text": "3-Familienhaus in Remscheid - Ihre Investition in die Zukunft  Wohnglück",
-      "date": "Tue, 22 Dec 2026 16:28:42 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Demo für Kinderschutz in Remscheid und Solingen - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEJaMGItYzRlS0EwdzN4WUFUeTNycWl4UjdnS3VGME5pVGdPdExlZVdWc0xOWlcxUFpmY3NRd1RYWV9BOTJRS240YnFtcUQybGwyakItaHRyMk1PX1d5WVBTN2FPS19MVTVOd2x0ZXNYbjdlU0pNRHBsbTdvSk5Zb3Y1MWg2c2MtRmJLU29LMEFpZw?oc=5",
       "text": "Demo für Kinderschutz in Remscheid und Solingen  Radio RSG",
@@ -261,13 +289,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - WELT",
-      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEsyTFpIaHZLOVY4ODBlV20tLWlZRGgtRHk5ZGR0c2E2V0pvWnpxaWJpS1Y2ZVdUSWVhQkYzWFMyX3BSWnpxNDhveEFRTHRxMTIzcGE4bFY5Vmc0U252UWExb3c1cHQ1UjI4cm1FUUFieThNcXdsQVN6VFJRd3dIQjVra3A1QzRtcFgwbGpVSDZiQ002WE80ZlZiSklwTTNDTldRTUd2YlhwV0lXUzFoeXFfU3NBVTdYQ25Qd1NMTGhuUFB0R3RXbTByNA?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  WELT",
-      "date": "Tue, 22 Dec 2026 15:19:12 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kommentar: Merz sagt das Falsche zur falschen Zeit am falschen Ort",
       "uri": "https://www.tagesschau.de/kommentar/merz-bund-laender-gruppe-100.html",
       "text": "Statt mit anderen Demokraten hinter verschlossenen Türen über den richtigen Weg zu streiten, erteilt Merz per Podcast eine Absage an die Bund-Länder-Gruppe. Es ist das Falsche zur falschen Zeit am falschen Ort, meint Georg Schwarte.",
@@ -296,13 +317,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Spitzenreiter Magdeburg siegt in Erlangen",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12190903/hc-erlangen_sc-magdeburg/liveticker",
-      "text": "In der Handball-Bundesliga hat der SC Magdeburg in Erlangen gewonnen und die Tabellenführung gefestigt.",
-      "date": "Tue, 22 Dec 2026 16:04:25 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wintervögel zählen in Remscheid - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZlZDSmkzdVB0MFBQMmFIUjVvNmFVa3NEdFJ0akNmUEdPdTNydEJGVHE1YWxod2dyaUVpSDAxUmtkMkw4bElUWHNpYjNuWFEwNXViNlpCa2VBZUVJaXpTXzh6LU56b1BOeDZjMUpkSTUzbzFmUTFUWjIycE9VQQ?oc=5",
       "text": "Wintervögel zählen in Remscheid  Radio RSG",
@@ -315,13 +329,6 @@
       "text": "Der Creality Sparkx i7 ist einer der günstigsten 3D-Drucker mit Vierfach-Materialwechselsystem und Standard-Bauraumgröße – und macht verdammt viel richtig.",
       "date": "2026-12-22T16:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Viele Demo Teilnehmer in Remscheid - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NSN0Q1Y1dJU2RtaENCeWZTLTQ4ZXItNExUWllCaWxTVHRNWVpLdzVyWHRudW8zaWN4Q2tETUhmUy1sREQwZ1J1WEF5RFQ2dG50a1A3VmhUX1BtMFV5bTYxaU15bXhuZkRCNGxucVBxc0g2TW1NREd3OWFrMjZDOTMwN21tcHdiU3pqREhYRnROd2lKTUtiaEVWc2RndkJlbkFqLUJFanQ2UGZ0?oc=5",
-      "text": "Viele Demo Teilnehmer in Remscheid  tagesschau.de",
-      "date": "Tue, 22 Dec 2026 14:53:36 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "heise meets … „Angreifer warten nicht, bis die Hausaufgaben gemacht sind“",
@@ -548,6 +555,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Alte Muster, große Leidenschaft: DSV bleibt bei Aicher gelassen",
+      "uri": "https://www.sportschau.de/regional/br/br-alte-muster-grosse-leidenschaft-dsv-bleibt-bei-aicher-gelassen-102.html",
+      "text": "Emma Aicher startete mit zwei Riesenerfolgen in die Saison. Doch seit ihrem Triumph in Levi stockt es bei der Allrounderin. Im Speed fehlt die Konstanz, alte Schwächen werden sichtbar. Warum der DSV trotzdem gelassen bleibt.",
+      "date": "Tue, 22 Dec 2026 11:11:07 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "\"Abartig\" und \"krank\": Darts-Star Schindler kritisiert Hass",
       "uri": "https://www.sportschau.de/regional/hr/hr-absolut-krank-darts-star-martin-schindler-kritisiert-hasskommentare-100.html",
       "text": "Sportlich hat Darts-Profi Martin Schindler derzeit keinen Grund zum Klagen. Die Hassnachrichten, die Landsmann Gabriel Clemens nach seinem WM-Aus bekommen hat, bringen ihn hingegen zur Weißglut.",
@@ -632,13 +646,6 @@
       "category": "Sport"
     },
     {
-      "title": "Dank Manzambi: Villa gewinnt gegen Chelsea",
-      "uri": "https://www.sportschau.de/fussball/premier-league/villa-stoppt-chelseas-aufschwung,aston-villa-chelsea-104.html",
-      "text": "Ohne Leon Goretzka, dafür dank eines anderen ehemaligen Bundesligaprofis hat Aston Villa seinen beeindruckenden Lauf in der Premier League fortgesetzt.",
-      "date": "Tue, 22 Dec 2026 08:15:39 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "EU und China protestieren: US-Kongress verschärft Chip-Exportkontrollen",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
       "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
@@ -714,13 +721,6 @@
       "text": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Pepping.",
       "date": "Mon, 21 Dec 2026 17:53:50 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "SC DHfK Leipzig holt Aufstiegstrainer Prokop im Sommer 2027 zurück",
-      "uri": "https://www.sportschau.de/regional/mdr/sc-dhfk-leipzig-466.html",
-      "text": "Drei Tage vor Weihnachten lässt der SC DHfK Leipzig mit einem Paukenschlag aufhorchen. Christian Prokop kehrt im Sommer 2027 auf die Trainerbank zurück.",
-      "date": "Mon, 21 Dec 2026 16:18:52 +0100",
-      "category": "Sport"
     },
     {
       "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
@@ -861,13 +861,6 @@
       "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
       "date": "Sun, 20 Dec 2026 15:15:49 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "„Tiere sind keine Geschenke“ - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFlMblBYSHNHMUlZdEFQTVhPa0lXUks2Ui1QdG1ES1BtRG1sc2t1TTdjODlSV0Nhb2Ntd0VJMDJhMTFhcDQzY01OeWozbkZGc0FUQlNoVXNxSU1XQ3ZLY0VqdmNPYnlJNmZEOTJvMnUwVmMxTGR5djNwdEV6Ym5rZGJveWVvd1A2ZUZhem15QS05MDFsZzFRekN3T2htSmg5S0wySW5JOXlmS2JmYWFxTzVXMVdvZ2hFRW45dHh3?oc=5",
-      "text": "„Tiere sind keine Geschenke“  RP Online",
-      "date": "Sun, 20 Dec 2026 14:00:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "USA: Schule der Weihnachtsmänner",
@@ -1087,6 +1080,13 @@
       "category": "Deutschland"
     },
     {
+      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
+      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
+      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
+      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft - Frankfurter Rundschau",
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0t3MXpzdGxiWVZ2Z1BqanY4dGVrcHhsdkJwUE5QT0tDU2ZmMXp0VG9penZUdnl5cjJWVlJNMEJVeElTRmU0aXJPZEtkZlhwaTNZRTZzTV9WYVJwMGF3ZjdjSmp2MEZ2Zk54TFdONmd5N1lDNmZSYlFpZXpQcFc5aVA2NTRkZzdoZGZPMjdTTHpwaTBkQURqbXFTSnFKSm8?oc=5",
       "text": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft  Frankfurter Rundschau",
@@ -1140,6 +1140,13 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUUwZEtlMVNLUzFFZ2JJNmFET3ZUNWlrdGk2Ynkyall2TmdzZXlSdTR2MjhNMGtxdkZfcnppdF94OXMyUkpPaVUzQ3V2eUxNb0dBSlcycFR5MzE0LUo0QmlfS3EwYk44MXd6MnV2YVN1SGlld3BhQzhnb253UXFRUjU5UTZMbE1EQ25yMXlXWdIBjgFBVV95cUxNT2tNbFhsd1V4S2xfTl9GaWRtdFVyMnNuX01PRndtaU1uUlNLRFFFMERqUmVJSS02ZDFZMWN6NkNjc2tSU1hzYzZCTHFuZ2lOQzhIMUQ4VzVvLW9HcXg3MlhDa09Kd0Vwc2hzaVFKTEFteURtbzlhTmZxTnZUSDVLMHUzTHEwUVZkWFJzaUFR?oc=5",
       "text": "Junge in Remscheid missbraucht  WDR",
       "date": "Thu, 17 Dec 2026 15:56:09 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaElseTJ6MUNQdi1Mc1d3dXhPVUJaQUtzc3pJSW1XcGF6RUlraUxuQlpVVHBzd2UtYWhXanpHUUFKbWI2NFBHYVYxTW1MUUdDSmFodERaSnBxTHJTRnByckp6NkpNUzBUN0ZFZDhKQnczV1Q4MlFLRHFMMzRFRzV5WDk3UTV4dzlyUHJaeXZwREtEY2RjV0Roc2gzanZkRUM3bDljSFNtdGhpeWxBYkJCRkZDZy1jVnJ6aGdfSnptTVB1MlRBd3FHRmtZTnMzbEQyLTQ3NHZyLWQybFRXWjVJVU11bTlhM0FDTkF4X282dV9NbmZtanptb0JVS0sxenZyNk9zUURkZXlDTmVCU1M2OVJsU3BXZGZ4Zkl2YWVpanlpZE9tUHdJ?oc=5",
+      "text": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters  WELT",
+      "date": "Thu, 17 Dec 2026 15:51:11 GMT",
       "category": "Remscheid"
     },
     {
@@ -1255,13 +1262,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Livestream - Handball Bundesliga: VfL Gummersbach gegen Füchse Berlin",
-      "uri": "https://www.sportschau.de/handball/vfl-gummersbach-gegen-fuechse-berlin,livestream-hbl-gummersbach-berlin-100.html",
-      "text": "Am 18. Spieltag der Handball Bundesliga empfängt der VfL Gummersbach die Füchse Berlin. Das Spiel im Livestream des WDR.",
-      "date": "Fri, 11 Dec 2026 11:32:43 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Nobelpreise in Stockholm und Oslo verliehen - auch Deutsche geehrt",
       "uri": "https://www.tagesschau.de/wissen/forschung/nobelpreise-in-stockholm-und-oslo-verliehen-100.html",
       "text": "In Stockholm und Oslo sind die diesjährigen Nobelpreise verliehen worden. Zu den Geehrten zählten auch zwei deutsche Forscher. Die Friedensnobelpreisträgerin Pillay äußerte bei der Verleihung Kritik an Israel und den USA.",
@@ -1274,6 +1274,13 @@
       "text": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
       "date": "Thu, 10 Dec 2026 17:36:33 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQXZZZFdLQXdEem50Q1lrZVJOc0xJajA2eU5lMEpzZUZYanpmMEJRbFJqTDBnbkVUb2hKUXlUTEU5YVhJNTBtamdyZU5UZVN0cUFQdWpqdmw2eDBWbXBEdjctdG9YaFpRT2dOYWRTdk5qNUU2eDBycWx2U1gybWlqN00td2JQQkM2N1VUNk5BQkVDbmdJazllRmNvYThHbWdaYndjWkJ1Vm5lLUlGRTloQXZmcURfQkdSeGFua3c4WWNKaW1JRXZ6aWVZSHI5a1ZBYTJfaWhCcVBRZ9IB9gFBVV95cUxPTDFOa3dGcVBHUE5Jamd5WGpkaEhuemJza1RWYlB2RUxfdmgzcVdYNU9xaFNUaWxnTkRYMUxzYXdlUXR4bzhyRkFXWi1LejNuYllweURlUE5BSnBDcmdScDVYcFVteHFiZ3lJeXFUOUF1RjZqUlVkM2dFTlF2T3llR0RybWRqOWozWWV2S0hfZXdlSFRDZWd0eTdaVWF4bnZTaHQtX182YUlJS2ZtSV8yeW5SR1BYWlFPX2JDSTdoRXZxTnYxb0tscFNheEsxRi1XTWdCUk9OUk45aW8xdGREdnVwTXo4TkhVb3JyMFRpMW8ybEtLcVE?oc=5",
+      "text": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung  RGA",
+      "date": "Fri, 04 Dec 2026 09:14:58 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Facharzt-Termine & IGel-Leistungen",
@@ -1385,13 +1392,6 @@
       "uri": "https://www.tagesschau.de/wissen/forschung/chemie-nobelpreis-fuer-kagan-und-soai-100.html",
       "text": "Der Nobelpreis für Chemie geht an den 1930 geborenen Franzosen Henri B. Kagan und den Japaner Kenso Soai. Sie werden für Entdeckungen ausgezeichnet, die etwa bei der Herstellung von Arzneimitteln entscheidend seien.",
       "date": "Wed, 07 Oct 2026 13:52:14 +0200",
-      "category": "Wissenschaft"
-    },
-    {
-      "title": "Nobelpreisträger Hegemann in den tagesthemen: \"Ich bin natürlich überwältigt\"",
-      "uri": "https://www.tagesschau.de/wissen/forschung/tagesthemen-interview-hegemann-100.html",
-      "text": "Der Algenforscher Peter Hegemann hat Grund zum Feiern: Gemeinsam mit zwei weiteren Forschern erhält er den Medizin-Nobelpreis. In den tagesthemen berichtet er vom Nutzen der Optogenetik - und fordert mehr Mut von der Politik.",
-      "date": "Mon, 05 Oct 2026 21:37:30 +0200",
       "category": "Wissenschaft"
     },
     {
