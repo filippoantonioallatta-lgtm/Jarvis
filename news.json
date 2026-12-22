@@ -1,25 +1,46 @@
 {
-  "updated": "2026-12-22T21:20:25.129240+00:00",
+  "updated": "2026-12-22T22:25:03.089518+00:00",
   "articles": [
+    {
+      "title": "Doxxing fast aller Journalisten Frankreichs, zurück bis 1945",
+      "uri": "https://www.heise.de/news/Doxxing-fast-aller-Journalisten-Frankreichs-zurueck-bis-1945-11570119.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "„Ich mag Journalisten nicht”, begründet der Täter das umfassende Doxxing französischer Journalisten, samt Pseudonymen, Adressen und Ausweisfotos.",
+      "date": "2026-12-22T23:18:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Gummersbach gewinnt Handball-Spektakel gegen Berlin",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-gummersbach-gewinnt-handball-spektakel-gegen-berlin-100.html",
+      "text": "Der VfL Gummersbach hat vor knapp 20.000 Zuschauern in Köln ein hochklassiges Handball-Bundesligaspiel für sich entschieden.",
+      "date": "Tue, 22 Dec 2026 22:58:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "THW Kiel zerlegt Frisch Auf Göppingen",
+      "uri": "https://www.sportschau.de/regional/ndr/Handball-THW-Kiel-Frisch-Auf-Goeppingen,thw-kiel-624.html",
+      "text": "Die \"Zebras\" festigten damit den zweiten Tabellenplatz und können auf ein sehr gutes erstes Bundesliga-Halbjahr zurückblicken.",
+      "date": "Tue, 22 Dec 2026 22:54:45 +0100",
+      "category": "Sport"
+    },
     {
       "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
       "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
-      "date": "Tue, 22 Dec 2026 22:12:57 +0100",
+      "date": "Tue, 22 Dec 2026 22:53:14 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
+      "date": "Tue, 22 Dec 2026 22:46:34 +0100",
       "category": "Sport"
     },
     {
       "title": "Bei Colturi-Sieg: Aicher verpasst Podest in Courchevel knapp",
       "uri": "https://www.sportschau.de/regional/br/br-bei-colturi-sieg-aicher-verpasst-podest-in-courchevel-knapp-102.html",
       "text": "Emma Aicher hat beim Nachtslalom in Courchevel einen großen Rückstand nach Lauf eins aufgeholt. Beim Sieg von Lara Colturi verpasste Aicher das Podest um drei Hundertstel. Lena Dürr landete auf Rang acht.",
-      "date": "Tue, 22 Dec 2026 22:09:06 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Gummersbach gewinnt Handball-Spektakel gegen Berlin",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-gummersbach-gewinnt-handball-spektakel-gegen-berlin-100.html",
-      "text": "Der VfL Gummersbach hat vor knapp 20.000 Zuschauern in Köln ein hochklassiges Handball-Bundesligaspiel für sich entschieden.",
-      "date": "Tue, 22 Dec 2026 22:06:00 +0100",
+      "date": "Tue, 22 Dec 2026 22:40:58 +0100",
       "category": "Sport"
     },
     {
@@ -30,17 +51,17 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "THW Kiel zerlegt Frisch Auf Göppingen",
-      "uri": "https://www.sportschau.de/regional/ndr/Handball-THW-Kiel-Frisch-Auf-Goeppingen,thw-kiel-624.html",
-      "text": "Die \"Zebras\" festigten damit den zweiten Tabellenplatz und können auf ein sehr gutes erstes Bundesliga-Halbjahr zurückblicken.",
-      "date": "Tue, 22 Dec 2026 21:54:39 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "ThSV Eisenach baut starke Siegesserie aus – Erfolg gegen Wetzlar",
       "uri": "https://www.sportschau.de/regional/mdr/handball-bundesliga-thsv-eisenach-hsg-wetzlar,spielbericht-eis-wet-100.html",
       "text": "Erst den Gegner förmlich überrannt, dann noch bis in die Schlussphase hinein gezittert. Der ThSV Eisenach rettete am Ende den Heimsieg mit letzter Kraft ins Ziel und brachte die Assmann-Halle zum Kochen.",
       "date": "Tue, 22 Dec 2026 21:46:40 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Skispringen: Stefan Kraft fehlt bei Vierschanzentournee",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Tue, 22 Dec 2026 21:44:51 +0100",
       "category": "Sport"
     },
     {
@@ -184,13 +205,6 @@
       "category": "Technik"
     },
     {
-      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
-      "date": "Tue, 22 Dec 2026 18:30:32 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Facebook-Fanpage: Vergleich statt Rechtsklarheit",
       "uri": "https://www.heise.de/news/Facebook-Fanpage-Vergleich-statt-Rechtsklarheit-11569969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Der jahrelange Streit zwischen Bundesdatenschutzbeauftragtem und Bundesregierung um eine Facebook-Fanpage endet mit einem Vergleich.",
@@ -254,6 +268,13 @@
       "category": "Technik"
     },
     {
+      "title": "3-Familienhaus in Remscheid - Ihre Investition in die Zukunft - Wohnglück",
+      "uri": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzck9FX2dvUjVYZVVBZmFIOEdialVqdVVTRXYzT3VSRXZwQjVOT1BreV9lSzBPUkVnUU1vTFQ0QnkwRUJoeHhMQndnbGM3Rms?oc=5",
+      "text": "3-Familienhaus in Remscheid - Ihre Investition in die Zukunft  Wohnglück",
+      "date": "Tue, 22 Dec 2026 16:28:42 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Demo für Kinderschutz in Remscheid und Solingen - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVEJaMGItYzRlS0EwdzN4WUFUeTNycWl4UjdnS3VGME5pVGdPdExlZVdWc0xOWlcxUFpmY3NRd1RYWV9BOTJRS240YnFtcUQybGwyakItaHRyMk1PX1d5WVBTN2FPS19MVTVOd2x0ZXNYbjdlU0pNRHBsbTdvSk5Zb3Y1MWg2c2MtRmJLU29LMEFpZw?oc=5",
       "text": "Demo für Kinderschutz in Remscheid und Solingen  Radio RSG",
@@ -286,6 +307,13 @@
       "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTlJS3Y2UEkyTV8wUlJOQ3Vycm9OeEVuNFZjaThpWFNoYmFSdzRWSDdVZWo4ZUZhQ3BKSnNNa3NGTTZha09JWmZrN1p0cUVod3dsbHhQaVVJbF92aWQyby0zVWtlM3R6dTlzd3YzczhDYVBwY0xpc01BakJHVDdkUWwtYzlNdTc2RDJwZXRGVFd6QdIBkAFBVV95cUxQdWlPOTk4cmxqeFZSbExmWHpsY2p1cXM2OGk2OVpDUk50T2pQS0wxSjBUekVnNmQ0WGZoZHYybHRfVHZraFJDVEhiUm5mMkhxUE5fZXVzYzR3WHBhYnJQajFhcnJ3Qi1EVDMzZnJLY2xxY20tWGdsb0tqLUpXODJDTGgyei1UWkJZX2xhNEtYZnE?oc=5",
       "text": "Demo für Kinderrechte in Remscheid  WDR",
       "date": "Tue, 22 Dec 2026 15:33:03 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEsyTFpIaHZLOVY4ODBlV20tLWlZRGgtRHk5ZGR0c2E2V0pvWnpxaWJpS1Y2ZVdUSWVhQkYzWFMyX3BSWnpxNDhveEFRTHRxMTIzcGE4bFY5Vmc0U252UWExb3c1cHQ1UjI4cm1FUUFieThNcXdsQVN6VFJRd3dIQjVra3A1QzRtcFgwbGpVSDZiQ002WE80ZlZiSklwTTNDTldRTUd2YlhwV0lXUzFoeXFfU3NBVTdYQ25Qd1NMTGhuUFB0R3RXbTByNA?oc=5",
+      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  WELT",
+      "date": "Tue, 22 Dec 2026 15:19:12 GMT",
       "category": "Remscheid"
     },
     {
@@ -329,6 +357,13 @@
       "text": "Der Creality Sparkx i7 ist einer der günstigsten 3D-Drucker mit Vierfach-Materialwechselsystem und Standard-Bauraumgröße – und macht verdammt viel richtig.",
       "date": "2026-12-22T16:00:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Demo für Kinderrechte in Remscheid - tagesschau.de",
+      "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3Jza09hbXJTWjY5SnJFWjNvNVlwSG41SVF4eDA4c2stak1QYU5kelJfcWFneVQ5aDhyYUk4Mk14em9HV2xYczFjZ0ZJMjNsbklrb2ZZb2VjZjdkOHVTYXI0YUtyWHMwYjBrTFNUX2RkZ0t1Zkc2bzlwWHVkY1NwWVQ3Q2h5S0hfNk9BYUFLTmtuZV9jSGUzVGNzV2xjSWtLTVZfdURDNjRzajBEaFE?oc=5",
+      "text": "Demo für Kinderrechte in Remscheid  tagesschau.de",
+      "date": "Tue, 22 Dec 2026 14:55:39 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "heise meets … „Angreifer warten nicht, bis die Hausaufgaben gemacht sind“",
@@ -520,13 +555,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Govee: Schwachstellen erlaubten Übernahme von 14,8 Millionen Nutzerkonten",
-      "uri": "https://www.heise.de/news/Govee-Schwachstellen-erlaubten-Uebernahme-von-14-8-Millionen-Nutzerkonten-11569273.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Smart-Home-Geräte von Govee erfreuen sich großer Beliebtheit. Wegen eines hartkodierten Schlüssels waren alle Nutzerkonten gefährdet.",
-      "date": "2026-12-22T12:07:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Überleben als Ziel - Kobusch im Alleingang auf dem Mount Everest",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-bielefelder-jost-kobusch-auf-seiner-mission-impossible-100.html",
       "text": "Nur 14 Menschen haben den Mount Everest im Winter bestiegen, niemandem ist dies über den berüchtigten Westgrat gelungen - der deutsche Alpinist Jost Kobusch will nun der Erste sein.",
@@ -553,13 +581,6 @@
       "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
       "date": "Tue, 22 Dec 2026 11:20:33 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Alte Muster, große Leidenschaft: DSV bleibt bei Aicher gelassen",
-      "uri": "https://www.sportschau.de/regional/br/br-alte-muster-grosse-leidenschaft-dsv-bleibt-bei-aicher-gelassen-102.html",
-      "text": "Emma Aicher startete mit zwei Riesenerfolgen in die Saison. Doch seit ihrem Triumph in Levi stockt es bei der Allrounderin. Im Speed fehlt die Konstanz, alte Schwächen werden sichtbar. Warum der DSV trotzdem gelassen bleibt.",
-      "date": "Tue, 22 Dec 2026 11:11:07 +0100",
-      "category": "Sport"
     },
     {
       "title": "\"Abartig\" und \"krank\": Darts-Star Schindler kritisiert Hass",
@@ -681,13 +702,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Sieg gegen Union Berlin: VfL Wolfsburg zementiert zweiten Platz",
-      "uri": "https://www.sportschau.de/regional/ndr/VfL-Wolfsburg-Frauen,wolfsburg-1894.html",
-      "text": "Die Niedersächsinnen werden ihrer Favoritenrolle im letzten Hinrundenspiel der Fußball-Bundesliga gerecht und bleiben Bayern München auf den Fersen.",
-      "date": "Mon, 21 Dec 2026 21:03:40 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
       "uri": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
       "text": "Trotz Verlust, Zerstörung und Vertreibung feiern Christen in Gaza Weihnachten. Der Besuch des höchsten Vertreters der katholischen Kirche im Heiligen Land macht vielen Hoffnung - auch wenn der Krieg allgegenwärtig ist. Von Julio Segador.",
@@ -709,13 +723,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Frauen-Bundesliga: Cardoso muss nach Talfahrt beim HSV gehen",
-      "uri": "https://www.sportschau.de/regional/ndr/Bundesliga-Frauen-HSV,hsv-frauen-438.html",
-      "text": "Die Hamburgerinnen belegen nach nur zwei Siegen in der Vorrunde den vorletzten Tabellenplatz. Das kostete den Argentinier nun den Job.",
-      "date": "Mon, 21 Dec 2026 18:02:58 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Prüfung von AfD-Verbot: Dobrindt bremst Länderinitiative aus - und jetzt?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-bundesregierung-arbeitsgruppe-verbotsverfahren-100.html",
       "text": "Der Bundesrat fordert eine Arbeitsgruppe, um die Erfolgschancen eines AfD-Verbotsverfahrens auszuloten. Bundesinnenminister Dobrindt hält das für wenig sinnvoll. Mehrere Länder drängen dennoch auf ein abgestimmtes Vorgehen. Von Dagmar Pepping.",
@@ -728,13 +735,6 @@
       "text": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
       "date": "Mon, 21 Dec 2026 15:53:47 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Zwillinge als Gegenspielerinnen: Die Acikgöz-Schwestern im Bundesliga-Duell",
-      "uri": "https://www.sportschau.de/regional/swr/swr-zwillinge-als-gegenspielerinnen-die-acikgoez-schwestern-im-bundesliga-duell-100.html",
-      "text": "Gemeinsam machten Ilayda und Dilara Acikgöz ihren Kindheitstraum vom Profifußball wahr. Nun trafen sie erstmals in unterschiedlichen Trikots aufeinander.",
-      "date": "Mon, 21 Dec 2026 14:50:10 +0100",
-      "category": "Sport"
     },
     {
       "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
@@ -777,6 +777,13 @@
       "text": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
       "date": "Mon, 21 Dec 2026 12:40:50 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Handball-EM: Ein Triumph in Silber und ein Fest für die Fans",
+      "uri": "https://www.sportschau.de/handball/frauen-em/ein-triumph-in-silber-und-ein-geschenk-fuer-die-fans,analyse-handball-em-deutschland-100.html",
+      "text": "Die DHB-Frauen sind zwar nicht zum ersten Mal in der Verbandsgeschichte Europameisterinnen geworden, Silber und die Herzen der Handballfans haben sie dennoch gewonnen.",
+      "date": "Mon, 21 Dec 2026 11:22:18 +0100",
+      "category": "Sport"
     },
     {
       "title": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
@@ -861,6 +868,13 @@
       "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
       "date": "Sun, 20 Dec 2026 15:15:49 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "„Tiere sind keine Geschenke“ - RP Online",
+      "uri": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdFlMblBYSHNHMUlZdEFQTVhPa0lXUks2Ui1QdG1ES1BtRG1sc2t1TTdjODlSV0Nhb2Ntd0VJMDJhMTFhcDQzY01OeWozbkZGc0FUQlNoVXNxSU1XQ3ZLY0VqdmNPYnlJNmZEOTJvMnUwVmMxTGR5djNwdEV6Ym5rZGJveWVvd1A2ZUZhem15QS05MDFsZzFRekN3T2htSmg5S0wySW5JOXlmS2JmYWFxTzVXMVdvZ2hFRW45dHh3?oc=5",
+      "text": "„Tiere sind keine Geschenke“  RP Online",
+      "date": "Sun, 20 Dec 2026 14:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "USA: Schule der Weihnachtsmänner",
@@ -1080,24 +1094,10 @@
       "category": "Deutschland"
     },
     {
-      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
-      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
-      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
-      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft - Frankfurter Rundschau",
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0t3MXpzdGxiWVZ2Z1BqanY4dGVrcHhsdkJwUE5QT0tDU2ZmMXp0VG9penZUdnl5cjJWVlJNMEJVeElTRmU0aXJPZEtkZlhwaTNZRTZzTV9WYVJwMGF3ZjdjSmp2MEZ2Zk54TFdONmd5N1lDNmZSYlFpZXpQcFc5aVA2NTRkZzdoZGZPMjdTTHpwaTBkQURqbXFTSnFKSm8?oc=5",
       "text": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft  Frankfurter Rundschau",
       "date": "Fri, 18 Dec 2026 13:17:33 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Zehnjähriger aus Remscheid wieder da: U-Haft für verdächtigen Sexualstraftäter angeordnet - Ruhr Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZFRDR3pxeWJCUGFSeUdzWWExb0o5R00yMkFwdHg0amVEZXAwNjFESk1nbVN2dWN2QzBBUmVvQzVTcGdYUHphMWlRSVBLZFFpcjgwM0FCYmI3eHVlamJGZHlVZmstaTVYLTJuLURYQmc3QWsxX2hEb0RtekxSZlF2c2s3TTRsU2w1OUpGZFM2UXNzWmt5cm85UHRVY1NrZUpwdERYbVU1T01CM2JQdlJEWUFtdFFDODVDWHQtY2RpVll6bFRaYnFRNGtqbG5HUGE2X3dOeHQwM1dSSGtlLUxieDEwWXNNV3c?oc=5",
-      "text": "Zehnjähriger aus Remscheid wieder da: U-Haft für verdächtigen Sexualstraftäter angeordnet  Ruhr Nachrichten",
-      "date": "Fri, 18 Dec 2026 13:11:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1106,6 +1106,13 @@
       "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
       "date": "Fri, 18 Dec 2026 13:06:13 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Regionalligareform: DFB-Bundestag beschließt Kompassmodell",
+      "uri": "https://www.sportschau.de/fussball/regionalliga-dfb-bundestag-beschliesst-kompassmodell,regionalliga-reform-kompassmodell-zugestimmt-100.html",
+      "text": "Das Kompassmodell für die Regionalliga kommt, der DFB-Bundestag hat der Reform für die vierte deutsche Spielklasse zugestimmt. Künftig gilt: Meister steigen auf.",
+      "date": "Fri, 18 Dec 2026 11:08:30 +0100",
+      "category": "Sport"
     },
     {
       "title": "Update Wirtschaft vom 18.12.2026",
@@ -1119,13 +1126,6 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWF4WEZMUTg0TGFHU2lxd1A3RkJqVTZ4NGREZEFMMFkxWU9RWmhZY2hXZ0hqeVRmdkh6aG9JZDJPT3Q0UEpsWGJIa3pfb1NYTTF5U1k3bE9STlZYUnE0QXltVW9kckpndmx3UXpIQ3o2cTNHQU1kV0h3dDlUdmpqd3RRbEY1SG9lOEdPRjZTNNIBjgFBVV95cUxQRVVDWTFYZkdWNDB5UDFibWRVZWVsS21aNGZ0TkQ3NzdKeDBiMmFVc3RUTWdZck1hZHotQ2lEMDhIaGczRlNBVEhnZVB6dW9nU1JzNFZ6dWRUeGFiRC1xUFdpQnEwTTk1alZ4d1QyNDhGcmtqVDdaZ0JydTNIRFNXekVtNEhyQXFITTJFTkZR?oc=5",
       "text": "Junge in Remscheid missbraucht  WDR",
       "date": "Thu, 17 Dec 2026 20:00:12 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
-      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
-      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
       "category": "Remscheid"
     },
     {
@@ -1143,11 +1143,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters - WELT",
-      "uri": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaElseTJ6MUNQdi1Mc1d3dXhPVUJaQUtzc3pJSW1XcGF6RUlraUxuQlpVVHBzd2UtYWhXanpHUUFKbWI2NFBHYVYxTW1MUUdDSmFodERaSnBxTHJTRnByckp6NkpNUzBUN0ZFZDhKQnczV1Q4MlFLRHFMMzRFRzV5WDk3UTV4dzlyUHJaeXZwREtEY2RjV0Roc2gzanZkRUM3bDljSFNtdGhpeWxBYkJCRkZDZy1jVnJ6aGdfSnptTVB1MlRBd3FHRmtZTnMzbEQyLTQ3NHZyLWQybFRXWjVJVU11bTlhM0FDTkF4X282dV9NbmZtanptb0JVS0sxenZyNk9zUURkZXlDTmVCU1M2OVJsU3BXZGZ4Zkl2YWVpanlpZE9tUHdJ?oc=5",
-      "text": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters  WELT",
-      "date": "Thu, 17 Dec 2026 15:51:11 GMT",
-      "category": "Remscheid"
+      "title": "Keine Entschädigung für Gastarbeiterfamilien: DFB räumt Lücken ein",
+      "uri": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
+      "text": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist.",
+      "date": "Thu, 17 Dec 2026 16:26:16 +0100",
+      "category": "Sport"
     },
     {
       "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
