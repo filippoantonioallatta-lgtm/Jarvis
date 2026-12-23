@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-23T09:34:45.690911+00:00",
+  "updated": "2026-12-23T10:32:45.677139+00:00",
   "articles": [
+    {
+      "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
+      "uri": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
+      "date": "2026-12-23T11:22:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
+      "uri": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
+      "text": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
+      "date": "Wed, 23 Dec 2026 11:19:38 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Apple macht auch deutsches Supportforum dicht",
+      "uri": "https://www.heise.de/news/Apple-macht-auch-deutsches-Supportforum-dicht-11568732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bereits im November hatte Apple mit der Einstellung seiner „Support Community“ begonnen. Nun ist auch das deutsche Forum gelöscht worden.",
+      "date": "2026-12-23T11:19:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "KSC stellt Cheftrainer Maximilian Senft frei  - kommt Thorsten Fink?",
+      "uri": "https://www.sportschau.de/regional/swr/swr-ksc-stellt-cheftrainer-maximilian-senft-frei-kommt-thorsten-fink-100.html",
+      "text": "Der Karlsruher SC hat sich von Cheftrainer Maximilian Senft getrennt. Das gab der Verein am Mittwochvormittag bekannt. Auch Co-Trainer Eduard Buxmann muss gehen.",
+      "date": "Wed, 23 Dec 2026 11:18:47 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html",
+      "text": "Beste Lage, Preis unter Marktwert und keine anderen Bieter: Trumps Regierung hat ein Grundstück nahe dem Weißen Haus verkauft. Käuferin ist eine Stiftung des Präsidenten. Die Demokraten sind empört. Von Carsten Kühntopp.",
+      "date": "Wed, 23 Dec 2026 11:16:23 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Linux-Distribution Mint 27 „Adrien“ im Test",
+      "uri": "https://www.heise.de/tests/Linux-Distribution-Mint-27-Adrien-im-Test-11563174.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Linux Mint 27 bringt Cinnamon 6.8, neue Apps und einen neuen Installer. Am Desktop gibt es wenig zu meckern, an anderen Entscheidungen des Mint-Teams schon.",
+      "date": "2026-12-23T11:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "\"Barber Angels\" arbeiten kostenlos: Ein Haarschnitt für mehr Selbstvertrauen",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/friseure-kostenlose-haarschnitte-barber-angels-100.html",
+      "text": "Die \"Barber Angels\" schneiden Bedürftigen kostenlos die Haare und schenken damit Würde und Selbstwert. Ihr Markenzeichen ist der Rocker-Look. Von Juri Sonnenholzner.",
+      "date": "Wed, 23 Dec 2026 11:07:04 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
+      "uri": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
+      "date": "2026-12-23T11:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Grenzkontrollsystem EES: Luftfahrtbranche warnt vor Weihnachtsstau an Flughäfen",
+      "uri": "https://www.heise.de/news/Grenzkontrollsystem-EES-Luftfahrtbranche-warnt-vor-Weihnachtsstau-an-Flughaefen-11570431.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Drei Mitgliedstaaten trödeln bei der Einführung der digitalen Grenzkontrolle. Die EU-Kommission macht Druck, die Luftfahrtbranche warnt vor Weihnachtsstau.",
+      "date": "2026-12-23T10:46:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Radprofi Schachmann setzt Karriere bei Ineos fort",
+      "uri": "https://www.sportschau.de/radsport/schachmann-setzt-karriere-bei-ineos-fort,schachmann-ineos-100.html",
+      "text": "Der deutsche Radprofi Maximilian Schachmann fährt 2027 für das Team Netcompany Ineos. Der britische Rennstall verpflichtete dazu einen weiteren deutschen Fahrer.",
+      "date": "Wed, 23 Dec 2026 10:43:03 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Hannover 96 und das Jahr 2026 - Lauter Neuanfänge und ein Traum",
+      "uri": "https://www.sportschau.de/regional/ndr/hannover-96-und-jahr-2026-lauter-neuanfaenge,hannover-1484.html",
+      "text": "Statt eines geradlinigen Aufstiegsjahres erlebten die \"Roten\" eine Reise mit zahlreichen Brüchen und Umwegen. Mittlerweile gibt es berechtigten Grund zur Hoffnung.",
+      "date": "Wed, 23 Dec 2026 10:40:46 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "\"Richtig hart gerade\" - Straßer verzweifelt an sich selbst",
+      "uri": "https://www.sportschau.de/regional/br/br-strasser-verzweifelt-an-sich-selbst-richtig-hart-gerade-104.html",
+      "text": "Linus Straßer steckt in der Krise. Seit seinem 13. Platz zum Saisonstart ging es nur noch bergab. Nach Platz 27 in Alta Badia zeigt er offen, wie sehr die Situation an ihm nagt.",
+      "date": "Wed, 23 Dec 2026 10:36:44 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Marktbericht: DAX klettert weiter",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
+      "text": "Die Weihnachtsrally läuft: Der Leitindex DAX steuert auf den fünften Gewinntag in Folge zu. Bis zum Handelsende sind aber noch einige Hürden zu nehmen - vor allem wichtige Inflationsdaten aus den USA.",
+      "date": "Wed, 23 Dec 2026 10:35:55 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Zeitplan, Favoriten, Preisgelder - alles zur Vierschanzentournee",
       "uri": "https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html",
@@ -20,13 +111,6 @@
       "uri": "https://www.sportschau.de/regional/ndr/sehr-turbulent-owen-ansah-und-sein-alb-traumjahr-2026,ansah-192.html",
       "text": "Deutscher Rekord, EM-Gold, aber auch eine möglicherweise verhängnisvolle Dopingkontrolle: Das Jahr des HSV-Sprinters war eine emotionale Achterbahnfahrt, die noch lange nicht vorbei ist.",
       "date": "Wed, 23 Dec 2026 10:23:06 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Der KSC und die Frage: Bleibt Senft oder kommt Fink?",
-      "uri": "https://www.sportschau.de/regional/swr/swr-der-ksc-und-die-frage-bleibt-senft-oder-kommt-fink-100.html",
-      "text": "Der Karlsruher SC überwintert auf dem letzten Platz der 2. Bundesliga. Nun soll ein neuer Trainer den Verein übernehmen. Offiziell ist das noch nicht. Ein Überblick über die Trainerfrage.",
-      "date": "Wed, 23 Dec 2026 10:17:00 +0100",
       "category": "Sport"
     },
     {
@@ -52,10 +136,10 @@
     },
     {
       "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "uri": "https://www.tagesschau.de/wirtschaft/anthropic-ki-metr-100.html",
+      "uri": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
       "text": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
       "date": "Wed, 23 Dec 2026 09:53:41 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "openHAB 5.3 erweitert die Sprachsteuerung und schließt 27 Sicherheitslücken",
@@ -184,18 +268,11 @@
       "category": "Technik"
     },
     {
-      "title": "Der Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/der-spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
       "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
       "date": "Wed, 23 Dec 2026 07:52:42 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Gute Chance auf weitere Kursgewinne",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-weihnachtsrally-100.html",
-      "text": "Am letzten Handelstag der Woche bleibt dem DAX die Chance auf eine Fortsetzung der Weihnachtsrally. Die Sorge um striktere Exportkontrollen der USA bleibt im Hintergrund.",
-      "date": "Wed, 23 Dec 2026 07:41:45 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "heise+ | Android ohne Google: So installieren Sie CalyxOS auf Fairphone, Pixel & Co.",
@@ -245,13 +322,6 @@
       "text": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
       "date": "2026-12-23T06:15:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Mutmaßlicher Missbrauch: Unbekannte wollen \"Gedenkstätte\" - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDBrTWJ5NVhGdTVQZ0pFTXdNTEluN1c2QlA5T3NLckhoQmZfa2Z5QzhkRktHbmJGR1lIOGFpbkNPeGxCUDNRdE01eGdFVFJDRnZnMURHUl9waFdzYmNQZlpBNm9wRzBxcHk2V2FvLVdrS2JzcVlVbVhyaFR3OERYMEVRRkxJN1FVc3ljNFdPbXEwakJub0VUejdxUEg?oc=5",
-      "text": "Mutmaßlicher Missbrauch: Unbekannte wollen \"Gedenkstätte\"  Radio RSG",
-      "date": "Wed, 23 Dec 2026 05:08:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
@@ -345,13 +415,6 @@
       "category": "Sport"
     },
     {
-      "title": "Hoffen auf den \"Ketchup-Effekt\": Wie Kristoffersen gegen seine Krise kämpft",
-      "uri": "https://www.sportschau.de/wintersport/ski-alpin/hoffen-auf-ketchup-effekt-kristoffersen-in-der-krise,ski-alpin-henrik-kristoffersen-krise-ketchup-effekt-100.html",
-      "text": "Skistar Henrik Kristoffersen steckt in einer der größten Krisen seiner Karriere. Ein Materialwechsel macht dem Norweger zu schaffen, die Ergebnisse bleiben aus – und doch träumt er von einem großen Rekord.",
-      "date": "Tue, 22 Dec 2026 20:27:58 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Österreich reguliert KI – mit vielen Behörden",
       "uri": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Bürger sollen KI Vertrauen schenken, Österreich möchte wettbewerbsfähig sein. Die „effiziente Behördenstruktur” zur KI-Regulierung überrascht.",
@@ -385,6 +448,13 @@
       "text": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen. Aus NRW klagten sieben von ihnen vor dem Bundesverfassungsgericht - ohne Erfolg. Von Nikolai Vack.",
       "date": "Tue, 22 Dec 2026 19:54:11 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "1.000 Menschen demonstrieren für Kinderschutz in Remscheid - Hasepost",
+      "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzY0MDVYcWNYM0VEYUlIMWI0VWVDaWR5ekNILVl5NlF0ekJBQWFSaWZFUGRFMFNXdlU5VjcwVHF2Vzd1M2I1ZGx0ZlltUDY1RTBNd29MT3N2SEFVSUVxVzlaWXh0NlhPT1plM0xpOXhabUR2azQ2aHNqWDJfZS1LQ3FHcHhtWUpmSzF0SHJ4QmU?oc=5",
+      "text": "1.000 Menschen demonstrieren für Kinderschutz in Remscheid  Hasepost",
+      "date": "Tue, 22 Dec 2026 18:54:04 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Demo für Kinderrechte in Remscheid - WDR",
@@ -485,46 +555,11 @@
       "category": "Technik"
     },
     {
-      "title": "SK Hynix demonstriert ferroelektrischen NAND-Speicherchip mit 176 Lagen",
-      "uri": "https://www.heise.de/news/SK-Hynix-demonstriert-ferroelektrischen-NAND-Speicherchip-mit-176-Lagen-11569921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "4D FeNAND soll schneller und sparsamer arbeiten als konventioneller NAND-Flash-Speicher mit Ladungsfallen und soll sich besser für Compute-in-Memory eignen.",
-      "date": "2026-12-22T18:05:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Megakamera des ELT empfängt erstes Licht",
-      "uri": "https://www.heise.de/news/Max-Planck-Institut-testet-Kamera-fuer-Riesenteleskop-11569883.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die 20-Tonnen-Kamera des Extremely Large Telescope hat ihre erste Aufnahme geliefert. Das Bild zeigt allerdings keine Sterne.",
-      "date": "2026-12-22T17:43:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Betatest: WhatsApp will Nutzer per E-Mail zurücklocken",
-      "uri": "https://www.heise.de/news/WhatsApp-testet-E-Mail-Benachrichtigungen-fuer-verpasste-Nachrichten-11569827.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "WhatsApp testet eine Funktion, die Nutzer per E-Mail informiert, wenn sie Nachrichten, Anrufe oder Gruppenaktivitäten verpasst haben.",
-      "date": "2026-12-22T17:41:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
       "text": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
       "date": "Tue, 22 Dec 2026 17:39:52 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Digitale Brieftasche: BSI gibt grünes Licht für d-you – allerdings mit Auflagen",
-      "uri": "https://www.heise.de/news/Digitale-Brieftasche-BSI-gibt-gruenes-Licht-fuer-d-you-allerdings-mit-Auflagen-11569793.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Deutschlands IT-Sicherheitsbehörde hat keine Einwände gegen den Start von d-you am 2. Januar. Das gilt aber unter Bedingungen und nicht für alle Szenarien.",
-      "date": "2026-12-22T17:31:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | Lean: Wie der Beweisassistent KI-Mathematik verifiziert",
-      "uri": "https://www.heise.de/hintergrund/Lean-Wie-der-Beweisassistent-KI-Mathematik-verifiziert-11502089.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "KI-Unternehmen formalisieren ihre Mathebeweise meist mit Lean. Um zu sehen, wie es funktioniert, haben wir ein paar einfache Beweise durchgekaut.",
-      "date": "2026-12-22T17:30:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "3-Familienhaus in Remscheid - Ihre Investition in die Zukunft - Wohnglück",
@@ -625,13 +660,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Diese fünf Erkenntnisse gibt es für den 1. FC Heidenheim",
-      "uri": "https://www.sportschau.de/regional/swr/swr-zurueck-in-der-2-bundesliga-diese-fuenf-erkenntnisse-gibt-es-fuer-den-1-fc-heidenheim-100.html",
-      "text": "Sechs Siege, sechs Niederlagen und vier Remis: Nach dem Bundesliga-Abstieg beschließt der 1. FC Heidenheim das Jahr auf dem 8. Platz der 2. Bundesliga. Welche Erkenntnisse gibt es?",
-      "date": "Tue, 22 Dec 2026 14:21:05 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "US-Exportkontrollen sollen auch Europäer treffen",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
       "text": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen Zulieferer. Von Detlev Landmesser.",
@@ -688,13 +716,6 @@
       "category": "Sport"
     },
     {
-      "title": "Energiekrise: Iran schließt Schulen und Behörden für einen Tag",
-      "uri": "https://www.tagesschau.de/ausland/asien/iran-energiekrise-100.html",
-      "text": "Um Brennstoff zu sparen, bleiben in Iran heute alle Schulen und Behörden geschlossen. Das Land fördert selbst viel Gas, leidet aber seit Langem unter Engpässen. Der Krieg hat die Lage noch verschärft.",
-      "date": "Tue, 22 Dec 2026 11:20:33 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
       "text": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
@@ -713,7 +734,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/russland-krieg-stimmung-104.html",
       "text": "Moskaus Zentrum strahlt im weihnachtlichen Lichterglanz. Doch hinter der vermeintlich heilen Welt sorgen sich die Menschen: Laut Umfragen wünschen mehr als zwei Drittel ein Ende der Feindseligkeiten - mehr als je zuvor. Von Silke Diettrich.",
       "date": "Tue, 22 Dec 2026 10:05:03 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "US-Kongress verbietet Wetten auf Todesfälle und Kriege",
@@ -1017,6 +1038,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Remscheid: Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter - Video - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMThkSnFMQk4yZUExWkJWWDI5SEZhWEdmdE1sSmNxXzlvc2FHSF94X0NsdWs5VWJXQXRRR29KbS1GTWV1TkZHWmcxTmN5NTBUbFRqYi1vSGpDWWltTTRZRmVGa0piTzB4ck1BZ0VMaDNkOTB0REJjNU1UZkJUS3g3ZEJnLTZNTjNTenVpVzREU0VEQjR5Y21lRHRuZEs2RG1OV24yNjlNNnFyajNNY2w2YV9CMGdXUHp4SkJLUVdTQkZ0eXdESnlPbjhEeEQzeVlCbEpFcGZVc2VkWVE?oc=5",
+      "text": "Remscheid: Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter - Video  WELT",
+      "date": "Sat, 19 Dec 2026 09:18:27 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Zwischen Trauer und Wut",
       "uri": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
       "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer darauf zurück? Von E. Neumeier und K. Moeck.",
@@ -1059,13 +1087,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZhVUlhSFFNWU1iZ2FsM2JvRTR3WjJGNkVYeS1mVTloaXRIUDIweVRmMC02SzNuUzE4U3dZQlVoU3NYR2kwOXE3SXBOZ0hWdTlrVV9qb3RRb09Nb05hLXFmekxvaTktV0Z0RE5veS1nUG9iNXhNdXBCRl9JMDBsYlRUM19aTk9xWlFkcWRUMFF3SGRXaFFVYXlUZ0FKTnBveEpTVlJFLWxqZElFV25BdHVQM0dCM1ExaXdPOHlNUzN2RVNYWTVpaTM0ek1SY3ZQd2JBTGJaV3JySTVoVFhDc3FGUnVKTk02?oc=5",
-      "text": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht  RTL.de",
-      "date": "Fri, 18 Dec 2026 17:43:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - WDR",
       "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGlqbGFDeENyV2todTlNTUZQcDZKdnZnT3MtLWFlY1E1cnZTRGVlMEsxWGdwRFk1Mjk5UXpiNGR1QWdMNHQxMmIteUxieEtNWXRUdy1mTUFqQzViQlltLXlRVFBJTTNtdlU3UHo4UnpEeGZweGhBSjVtU21McnVYSdIBf0FVX3lxTFBweWJJa25BNmJxTUhqOXpOX3A3R2lFV3ZUck15SFM4b2E3bHNPNEVmRXpSTm02elQ0NzFQbHdJVjJILXpYM2x1QUFPUXNOVF96d1FiNVB6LUVGYTdydDdiNUxiakUzY3cwOVI4THRqUXlxZGRXU2JqRVMzNkhHam8?oc=5",
       "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  WDR",
@@ -1094,24 +1115,17 @@
       "category": "Deutschland"
     },
     {
-      "title": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXJqclptMnQ3aFotNmxscHRubWRMdUplTHRWTW92cnBhNWxKRV9rWHhQaFA2WGdpQXhfcUFIRHFsSFVLRktlWFFNWlB6ZW56QU96R1ZXVTBmT0dmYTZNemtQaEg2SVprMG1uemtOZGo4YW9pT19IaEdHZXNkekFFaGlZeW1LQ2xveHNmRE91RUpERW9WYTNGbFZhNFY2UW1PYVl1NjNtVzBPTUFIdVRhTTF2aG5WLTRHX3dLSTVVSU5mZnRUdG5ZZFloVERLTmZNaXNfa2paWUN1cFRqcGc?oc=5",
-      "text": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
-      "date": "Fri, 18 Dec 2026 14:47:12 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Ex-Kanzler Schröder lässt Position bei russischer Supermarktkette Hyperglobus ruhen",
-      "uri": "https://www.tagesschau.de/inland/gerhard-schroeder-hyperglobus-100.html",
-      "text": "Erst vor zwei Monaten hatte er die Position im Aufsichtsrat der russischen Supermarktkette Hyperglobus angetreten - jetzt zieht Altkanzler Schröder sich wieder zurück. Grund sind neue EU-Sanktionen gegen Russland.",
-      "date": "Fri, 18 Dec 2026 15:30:40 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Remscheid: Vorbestrafter Sexualstraftäter nach mutmaßlichem Missbrauch eines Zehnjährigen in U-Haft - WELT",
       "uri": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNZWNvSmszN3J4Uk5qWHUwRWRwQnVhQnp3QWFiRzBuWlM4TVN1c29paUozZVIzQ1B0RElReUNlZE01S0QtMU1nMVVIZTBRMXhUcThvekFCblEzbDJVaUdGTUxzMlpheG9Ub1NGMDFncnM3VVdzbXhjWnV0cjI1UTBSc05JeTRNNDlYN1VON1hEeGF3WkhPNE0tbjVxLUFTTWxkQ0ViRWlrYkRldEFuWGNIVFVzcEo4VlhXX2s2YlRCNVRfU09OMHV6OUk2clhvdGZveEdROXk0a09vVXRBbk1FMzNoVmxmaTAtel9tSzVJeVhCY3FOTW92ZmpPVTQ5UXFxc2dtLTU2elMwX1FOOWhSQzVR?oc=5",
       "text": "Remscheid: Vorbestrafter Sexualstraftäter nach mutmaßlichem Missbrauch eines Zehnjährigen in U-Haft  WELT",
       "date": "Fri, 18 Dec 2026 14:17:11 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
+      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
+      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
+      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
       "category": "Remscheid"
     },
     {
@@ -1129,13 +1143,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG1vZ2k0TW9DOG40akt2QzZSanJMZmw4bEczZGZ3UmM0V3lyM0ZqS293eVdjdWQwS1pxS081dk90Z3F5VnNXTnRDYW9EWjI1WVRPMEVXUmFmSi05Y3Y5akpEaURVTkg1NU9EMjFvRVktR2ttaGdLdWMtYUVNYlZOVUo1R2FJbDZQeUg0eGpKYmt6QWxPZW5Yanl0eS0yem8yZFIzM3NrTDlISkxnZHpkZUFucWhlcVgybkxjT0dqaXl4cUMwRUt4MDI5VXRCQQ?oc=5",
-      "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
-      "date": "Fri, 18 Dec 2026 13:06:13 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Regionalligareform: DFB-Bundestag beschließt Kompassmodell",
       "uri": "https://www.sportschau.de/fussball/regionalliga-dfb-bundestag-beschliesst-kompassmodell,regionalliga-reform-kompassmodell-zugestimmt-100.html",
       "text": "Das Kompassmodell für die Regionalliga kommt, der DFB-Bundestag hat der Reform für die vierte deutsche Spielklasse zugestimmt. Künftig gilt: Meister steigen auf.",
@@ -1150,13 +1157,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
-      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
-      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
       "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1lOQklfMUxWQklHUzVKRE5icWFxR0NNWWdQb3RfSmpWeWhxN3lGZjBvXzNmX05SSUFHR1ZweDdZX2JjMmpRSFR4Wk8wclhuUDV2dXZsUWE0UnpIXy0tYVRCSDgzWlJvRGZYb0ZQZ1c0SjdZa29femFzeWtYTWhMUWxGdkZFM3NQSkJzcWRTVHJualJjMm1QcjBJM3F5TDdjTEE5Y01td1YyZ2ZXR1ktX2I4dkJRRWdQazFvcnJBX3JpQ0phcXJYanFTQ0J1OVRIdHA5U0VPZTZIUlctc21Gd2RzWHV0TUhzYmFNdEllS0xvYVZvNFJBV3hlZFR2UQ?oc=5",
       "text": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus  Spiegel",
@@ -1168,6 +1168,13 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUUwZEtlMVNLUzFFZ2JJNmFET3ZUNWlrdGk2Ynkyall2TmdzZXlSdTR2MjhNMGtxdkZfcnppdF94OXMyUkpPaVUzQ3V2eUxNb0dBSlcycFR5MzE0LUo0QmlfS3EwYk44MXd6MnV2YVN1SGlld3BhQzhnb253UXFRUjU5UTZMbE1EQ25yMXlXWdIBjgFBVV95cUxNT2tNbFhsd1V4S2xfTl9GaWRtdFVyMnNuX01PRndtaU1uUlNLRFFFMERqUmVJSS02ZDFZMWN6NkNjc2tSU1hzYzZCTHFuZ2lOQzhIMUQ4VzVvLW9HcXg3MlhDa09Kd0Vwc2hzaVFKTEFteURtbzlhTmZxTnZUSDVLMHUzTHEwUVZkWFJzaUFR?oc=5",
       "text": "Junge in Remscheid missbraucht  WDR",
       "date": "Thu, 17 Dec 2026 15:56:09 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQaElseTJ6MUNQdi1Mc1d3dXhPVUJaQUtzc3pJSW1XcGF6RUlraUxuQlpVVHBzd2UtYWhXanpHUUFKbWI2NFBHYVYxTW1MUUdDSmFodERaSnBxTHJTRnByckp6NkpNUzBUN0ZFZDhKQnczV1Q4MlFLRHFMMzRFRzV5WDk3UTV4dzlyUHJaeXZwREtEY2RjV0Roc2gzanZkRUM3bDljSFNtdGhpeWxBYkJCRkZDZy1jVnJ6aGdfSnptTVB1MlRBd3FHRmtZTnMzbEQyLTQ3NHZyLWQybFRXWjVJVU11bTlhM0FDTkF4X282dV9NbmZtanptb0JVS0sxenZyNk9zUURkZXlDTmVCU1M2OVJsU3BXZGZ4Zkl2YWVpanlpZE9tUHdJ?oc=5",
+      "text": "Vermisster Junge in Remscheid – Zehnjähriger war eine Nacht in der Gewalt eines Sexualstraftäters  WELT",
+      "date": "Thu, 17 Dec 2026 15:51:11 GMT",
       "category": "Remscheid"
     },
     {
@@ -1199,6 +1206,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0g5QWR6THBQRTA1SHZEak9qdDdxeG5VYWVhb0hvV1dpQjQ5QmRBMWN4Y2NSOWdyZ1M4Y3lLZUhNQjRTWVUwQjFjWkNyWEZURGpfcHVyU0xkaVpNRWxtTmVYTTg5dGJaaFJXN0diM0wwT3NOOWhFaDlZQm9pLUc1UWtDQzFpTnZRdEpDTUNGRlFGaDlrdExzemhnbmZkeGQ1eWdTWjRDVTJhVTdSbkxER1hQZk5XQnVhU0RHcDh6TXFaaFJ0ZHZ2dVVUY2VkUWFKNEhETGxET0ZEd1FzM0E?oc=5",
+      "text": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW  Spiegel",
+      "date": "Thu, 17 Dec 2026 08:26:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/ford-saarlouis-120.html",
       "text": "Was in Köln angekündigt wurde, ist in Saarlouis Realität: Dort hat Ford vor einem Jahr die Autoproduktion eingestellt. Welche Folgen hat das für den Arbeitsmarkt und für die Stadt? Von Jimmy Both und Lars Ohlinger.",
@@ -1225,13 +1239,6 @@
       "text": "Die Forderung nach Neuwahlen in der Ukraine gehört zu den Dauerbrennern bei Russlands Präsident Putin. Ebenso oft hat Ukraines Präsident Selenskyj diese angeboten - aber unter Bedingungen, die nicht nur Putin übergeht. Von Eckart Aretz.",
       "date": "Wed, 16 Dec 2026 19:37:22 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Nicos schwieriger Kampf um eine Sportprothese",
-      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
-      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
-      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
-      "category": "Sport"
     },
     {
       "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
