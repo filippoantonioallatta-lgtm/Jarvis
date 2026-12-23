@@ -1,6 +1,55 @@
 {
-  "updated": "2026-12-23T05:09:42.387789+00:00",
+  "updated": "2026-12-23T06:03:13.466063+00:00",
   "articles": [
+    {
+      "title": "60 Jahre \"Zwei glorreiche Halunken\": Ein Italowestern schreibt Filmgeschichte",
+      "uri": "https://www.tagesschau.de/kultur/60-jahre-glorreiche-halunken-western-100.html",
+      "text": "Vor 60 Jahren kam \"The Good, the Bad and the Ugly\" (\"Zwei glorreiche Halunken\") ins Kino. Der Western machte Clint Eastwood endgültig zum Weltstar. Und ist ein Klassiker, der bis heute die Popkultur prägt. Von Lilofee Fettich.",
+      "date": "Wed, 23 Dec 2026 06:54:17 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "ISS: Astronauten sollen an Weihnachten Kühlsystem reparieren",
+      "uri": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.",
+      "date": "2026-12-23T06:52:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Wenn Unternehmen für einen guten Zweck spenden",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
+      "text": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
+      "date": "Wed, 23 Dec 2026 06:45:09 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
+      "uri": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
+      "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
+      "date": "Wed, 23 Dec 2026 06:43:58 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Studie: Große Unterschiede beim Glasfaserausbau in Baden-Württemberg",
+      "uri": "https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Nur etwas mehr als jeder Dritte Haushalt in Baden-Württemberg kann Glasfaser bis ins Gebäude nutzen. Auch die Topografie des Südwestens bremst den Ausbau.",
+      "date": "2026-12-23T06:29:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship",
+      "uri": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
+      "date": "2026-12-23T06:15:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Mutmaßlicher Missbrauch: Unbekannte wollen \"Gedenkstätte\" - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDBrTWJ5NVhGdTVQZ0pFTXdNTEluN1c2QlA5T3NLckhoQmZfa2Z5QzhkRktHbmJGR1lIOGFpbkNPeGxCUDNRdE01eGdFVFJDRnZnMURHUl9waFdzYmNQZlpBNm9wRzBxcHk2V2FvLVdrS2JzcVlVbVhyaFR3OERYMEVRRkxJN1FVc3ljNFdPbXEwakJub0VUejdxUEg?oc=5",
+      "text": "Mutmaßlicher Missbrauch: Unbekannte wollen \"Gedenkstätte\"  Radio RSG",
+      "date": "Wed, 23 Dec 2026 05:08:00 GMT",
+      "category": "Remscheid"
+    },
     {
       "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/spendenbereitschaft-deutschland-100.html",
@@ -534,27 +583,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Lokales Active Directory gegen Angriffe absichern",
-      "uri": "https://www.heise.de/news/iX-Workshop-Lokales-Active-Directory-gegen-Angriffe-absichern-11550287.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie, wie Angreifer Active Directory kompromittieren und wie Sie Ihre AD-Umgebung effektiv vor Ransomware und anderen Cyberangriffen schützen.",
-      "date": "2026-12-22T14:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Apple plant wohl neue KI-Funktionen bei Music und App Store – samt Datensammlung",
-      "uri": "https://www.heise.de/news/Apple-plant-wohl-neue-KI-Funktionen-bei-Music-und-App-Store-samt-Datensammlung-11568762.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Apple will offenbar künftig Chatbot-artige Suchen in zwei wichtigen Apps ermöglichen. Wie verträgt sich das mit dem Thema Datenschutz?",
-      "date": "2026-12-22T13:35:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "heise+ | High-End-Duell: Vivo X500 Pro Max und Xiaomi 18 Pro Max im Vergleichstest",
-      "uri": "https://www.heise.de/tests/High-End-Duell-Vivo-X500-Pro-Max-und-Xiaomi-18-Pro-Max-im-Vergleichstest-11534023.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-      "text": "Die zwei Luxus-Smartphones aus China kommen mit feinster Technik, die teils aus Deutschland stammt – nämlich von Leica und Zeiss.",
-      "date": "2026-12-22T13:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Dortmunds Waldemar Anton für drei Spiele gesperrt",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-dortmunds-waldemar-anton-fuer-drei-spiele-gesperrt-100.html",
       "text": "Borussia Dortmund muss im Titelkampf der Fußball-Bundesliga bis zum Ende der Hinrunde auf Abwehr-Stütze Waldemar Anton verzichten.",
@@ -622,7 +650,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html",
       "text": "Der Bundesrat will bei der Prüfung eines möglichen AfD-Verbotsverfahrens auf eine Arbeitsgruppe setzen. Von Kanzler Merz kommt dazu nun ein deutliches Nein. Auch andere Stimmen aus der Union sehen darin den falschen Weg im Umgang mit der AfD.",
       "date": "Tue, 22 Dec 2026 10:14:24 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Stimmung in Russland: \"Vollständiger Sieg\" oder Verhandlungen?",
@@ -699,14 +727,14 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html",
       "text": "Insbesondere China soll der Zugang zu den fortschrittlichsten Computerchips amerikanischer Unternehmen erschwert werden. Der US-Kongress stimmte über entsprechende Gesetze im Zuge des Nvidia-Skandals ab.",
       "date": "Tue, 22 Dec 2026 07:42:13 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
       "uri": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
       "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
       "date": "Tue, 22 Dec 2026 07:11:22 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
@@ -1176,13 +1204,6 @@
       "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
       "date": "Thu, 17 Dec 2026 14:36:49 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW - Spiegel",
-      "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0g5QWR6THBQRTA1SHZEak9qdDdxeG5VYWVhb0hvV1dpQjQ5QmRBMWN4Y2NSOWdyZ1M4Y3lLZUhNQjRTWVUwQjFjWkNyWEZURGpfcHVyU0xkaVpNRWxtTmVYTTg5dGJaaFJXN0diM0wwT3NOOWhFaDlZQm9pLUc1UWtDQzFpTnZRdEpDTUNGRlFGaDlrdExzemhnbmZkeGQ1eWdTWjRDVTJhVTdSbkxER1hQZk5XQnVhU0RHcDh6TXFaaFJ0ZHZ2dVVUY2VkUWFKNEhETGxET0ZEd1FzM0E?oc=5",
-      "text": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW  Spiegel",
-      "date": "Thu, 17 Dec 2026 08:26:00 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
