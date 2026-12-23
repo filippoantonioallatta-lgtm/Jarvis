@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-23T19:33:27.981340+00:00",
+  "updated": "2026-12-23T20:22:25.998604+00:00",
   "articles": [
+    {
+      "title": "TBV Lemgo Lippe feiert Pflichtsieg gegen Bietigheim",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-tbv-lemgo-lippe-feiert-pflichtsieg-gegen-bietigheim-100.html",
+      "text": "In der Handball-Bundesliga ist der TBV Lemgo Lippe gegen die SG BBM Bietigheim in die Erfolgsspur zurückgekehrt.",
+      "date": "Wed, 23 Dec 2026 21:12:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Gladiators Trier verpassen perfekte Bilanz im Europe Cup",
+      "uri": "https://www.sportschau.de/regional/swr/swr-gladiators-trier-verpassen-perfekte-bilanz-im-europe-cup-100.html",
+      "text": "Zum Abschluss der Vorrunde kassieren die Trierer Basketballer ihre erste Niederlage im Europe Cup. Auswärts beim KB Trepca gaben die Gladiators die Führung im letzten Viertel noch aus der Hand.",
+      "date": "Wed, 23 Dec 2026 20:58:54 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Glanzlos zum Pflichtsieg: SG Flensburg-Handewitt bezwingt Bergischen HC",
+      "uri": "https://www.sportschau.de/regional/ndr/glanzlos-zum-pflichtsieg-sg-flensburg-handewitt-bezwingt-bergischen-hc,flensburg-handewitt-452.html",
+      "text": "Einen Tag vor Heiligabend taten sich die SG-Handballer im Bundesliga-Heimspiel gegen den Abstiegskandidaten lange Zeit schwer.",
+      "date": "Wed, 23 Dec 2026 20:49:42 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jetzt im Ticker - Nachtslalom der Männer, 2. Lauf",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co2286/madonna-di-campiglio/ma12539496/liveticker-list",
+      "text": "Highlight vor dem Fest! Beim Nachtslalom in Madonna di Campiglio geht es um die letzten Weltcup-Punkte vor Weihnachten. Bester Deutscher ist nach dem ersten Lauf Nickco Palamaras.",
+      "date": "Wed, 23 Dec 2026 20:48:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wirtschaft vor acht vom 23.12.2026",
+      "uri": "https://www.tagesschau.de/video/video-1706374.html",
+      "text": "Wirtschaft vor acht vom 23.12.2026",
+      "date": "Wed, 23 Dec 2026 20:39:24 +0100",
+      "category": "Wirtschaft"
+    },
     {
       "title": "Jetzt im Stream - 2. Lauf, Nachtslalom der Männner",
       "uri": "https://www.ardmediathek.de/video/br24sport/ski-alpin-weltcup-slalom-der-maenner-in-madonna-di-campiglio-1-lauf/br/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC9jODQ0ZGU3Zi01MTgzLTRlMGMtYTdlNy04ZjFiMjkwNzgyOGM",
@@ -20,13 +55,6 @@
       "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
       "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
       "date": "Wed, 23 Dec 2026 19:27:16 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "20.45 Uhr im Ticker - Nachtslalom der Männer, 2. Lauf",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co2286/madonna-di-campiglio/ma12539496/liveticker-list",
-      "text": "Highlight vor dem Fest! Beim Nachtslalom in Madonna di Campiglio geht es um die letzten Weltcup-Punkte vor Weihnachten. Bester Deutscher ist nach dem ersten Lauf Nickco Palamaras.",
-      "date": "Wed, 23 Dec 2026 19:25:02 +0100",
       "category": "Sport"
     },
     {
@@ -394,13 +422,6 @@
       "category": "Technik"
     },
     {
-      "title": "Live ab 19 Uhr - Flensburg empfängt den Bergischen HC",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12190894/sg-flensburg-handewitt_bergischer-hc/liveticker",
-      "text": "Im Abstiegskampf ist der Bergische HC auf jeden Punkt angewiesen, Flensburg will den Anschluss an die Tabellenspitze halten.",
-      "date": "Wed, 23 Dec 2026 11:44:46 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Live ab 19:30 - Adler Mannheim empfangen Straubing",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189949/adler-mannheim_straubing-tigers/liveticker",
       "text": "Im letzten Spiel vor Weihnachten wollen die Adler Mannheim im Heimspiel die direkte Konkurrenz aus Straubing auf Abstand halten.",
@@ -611,24 +632,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Aachener Zeitung",
-      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWWIzTkxCLUVSRlFUaXlScEttbjJVWE1pWDhMVzI3b3hUY19IZjVrVUZqQXM0bm5WaVpRYmRhaWhFWXBKaUNia1BWU3pfTUxsN0hFYXRlMzJIYkJiYVo1RUpIcDh2WUh6LUhtQklLcmRLazk1N2xVcl9FWTFBRjFHM3dudUhmZ3plQm5fQUIyZzFtTC1ackFlTmlxQlo1YkNrdVM4YzRGdzNrQTJwcEVBbmlIdlBrVnBV?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  Aachener Zeitung",
-      "date": "Wed, 23 Dec 2026 00:14:12 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Gummersbach gewinnt Handball-Spektakel gegen Berlin",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-gummersbach-gewinnt-handball-spektakel-gegen-berlin-100.html",
       "text": "Der VfL Gummersbach hat vor knapp 20.000 Zuschauern in Köln ein hochklassiges Handball-Bundesligaspiel für sich entschieden.",
       "date": "Tue, 22 Dec 2026 22:58:33 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "THW Kiel zerlegt Frisch Auf Göppingen",
-      "uri": "https://www.sportschau.de/regional/ndr/Handball-THW-Kiel-Frisch-Auf-Goeppingen,thw-kiel-624.html",
-      "text": "Die \"Zebras\" festigten damit den zweiten Tabellenplatz und können auf ein sehr gutes erstes Bundesliga-Halbjahr zurückblicken.",
-      "date": "Tue, 22 Dec 2026 22:54:45 +0100",
       "category": "Sport"
     },
     {
@@ -637,20 +644,6 @@
       "text": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
       "date": "Tue, 22 Dec 2026 21:55:45 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Hit Radio FFH",
-      "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSG1OX3hYakU4S2d6MEUzOHJpeEJTZDNLYVdjcERKZEtCdW5iZXRiNkZ0Tk9FaTdiNE9mTWExcW1FSWlyWUdzU0lQX0VfUDhaaUR5d1hKTTFoV2hWREtTeXFfTzZrdWRlRU91UmlMb2trT0RHTi1oLUVrS0JRZG1XdzRiNzhOaEdWVkZNcmxEdW9YWWZkRy1reW1ranNZYm0yaG9LT0hOQXAyQQ?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  Hit Radio FFH",
-      "date": "Tue, 22 Dec 2026 19:08:01 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Wirtschaft vor acht vom 22.12.2026",
-      "uri": "https://www.tagesschau.de/video/video-1705728.html",
-      "text": "Wirtschaft vor acht vom 22.12.2026",
-      "date": "Tue, 22 Dec 2026 19:56:54 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Panorama - SZ.de - SZ.de",
@@ -765,17 +758,17 @@
       "category": "Remscheid"
     },
     {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Mindener Tageblatt",
-      "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQM0piejBscGZNZGFZN1pueGZ0NmlNVHN4eF9TSUJWNEVBd0dqalFYOWF3ZFhEcmd6UVV6OU81bHpQdXp3amxPS01NVVoydEhtOU9HTm00WkI5dGRsTWxjWmVXd3phV0ZkVm5iMEtrU1RSZ3FYQVV6ZVlhdlh6RzlDQkNxWnRtY21QNV9RbkViQ3lKVUlmcnBDaEUzR2JIOHlYZWdxV2VJb0duUQ?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  Mindener Tageblatt",
-      "date": "Tue, 22 Dec 2026 15:14:12 GMT",
+      "title": "Judenhass bleibt Thema in Remscheid und Solingen - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTBlQjVFc3A2LUM4dC1QRkNNVVpaa1EyUGdBb3poaW5lTVA3aXR6TEh5ZWNtMWpsWGQxR0oxZUxJVlozNlVMdjNCdjBMZVU2S0xlYzNXaUFxX3l3UXJWaDV5ZC1nam1FTE5vZTRLZDBURWFlSWp1dEZfck1CbUx6Z0JTWFFlWU5iN1VRX244RmNjZw?oc=5",
+      "text": "Judenhass bleibt Thema in Remscheid und Solingen  Radio RSG",
+      "date": "Tue, 22 Dec 2026 15:12:00 GMT",
       "category": "Remscheid"
     },
     {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Westdeutsche Zeitung",
-      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTW1ISWp3Z0Y2ODlqS0dxdDIyY2RJOHVFTWNJQnI0T1Y4ajgyX04yYmhYWkZiek5QajVVSVgxU25jWVFpeEdZWjlYSEFMZmplelhPMHljS3Nrd3cwZFRYeXpNVmM4em51QlVUbXU3dUwyR29HaEVRLTl6emlIX01USHlPVi1BOGprQXFLeU43b3dwSndXRHpRYWs1Zw?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  Westdeutsche Zeitung",
-      "date": "Tue, 22 Dec 2026 15:14:00 GMT",
+      "title": "Wintervögel zählen in Remscheid - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZlZDSmkzdVB0MFBQMmFIUjVvNmFVa3NEdFJ0akNmUEdPdTNydEJGVHE1YWxod2dyaUVpSDAxUmtkMkw4bElUWHNpYjNuWFEwNXViNlpCa2VBZUVJaXpTXzh6LU56b1BOeDZjMUpkSTUzbzFmUTFUWjIycE9VQQ?oc=5",
+      "text": "Wintervögel zählen in Remscheid  Radio RSG",
+      "date": "Tue, 22 Dec 2026 15:02:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1129,6 +1122,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
+      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
+      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
+      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft - FOCUS online",
       "uri": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS3hHLThETEp1amZLbXpycXR3RDI1emVLak9JSlEyNEgtR2RXU0Y3aURuekRSamI0OElwZFE0RThyTzZ0MDVwTjRkUE44UEJrem1sWURYa0dXUmV6cFZkYV80M2ZrN1FHLUd5UzdKVjYycU5jWWNPX1JEbWtxeW9QdGd3NnBsb0FZbWwzeHU3LWFCblNWZGZRS0xPblp6b3N6cXRXWkxta2ZNR0pwTVJ2Rm5GWHpQek00RTRhZUNOWkRRQkczWjNlNTBSSkY1Qjln?oc=5",
       "text": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft  FOCUS online",
@@ -1164,6 +1164,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
+      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
+      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
@@ -1185,17 +1192,10 @@
       "category": "Remscheid"
     },
     {
-      "title": "Keine Entschädigung für Gastarbeiterfamilien: DFB räumt Lücken ein",
-      "uri": "https://www.sportschau.de/fussball/keine-entschaedigung-fuer-gastarbeiterfamilien-dfb-raeumt-luecken-ein,vier-jahre-wm-katar-100.html",
-      "text": "Vier Jahre nach der WM in Katar warten Hinterbliebene verstorbener Gastarbeiter noch immer auf Entschädigung. Der DFB räumt nun ein, dass die FIFA der Wiedergutmachung nicht ausreichend nachgekommen ist.",
-      "date": "Thu, 17 Dec 2026 16:26:16 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Nordrhein-Westfalen: Junge in Remscheid missbraucht - tagesschau.de",
-      "uri": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRVhTWEQ4TmF4dDFWaG5qb3pUY1ZIbVV6RWVLZlMteWRBSExTV05PcUdLQlM1WEQtdmhaZW81Sll6aGpwelpGN0c1U1NPM0ZjdXlDTERkOV9ycWRzb1BJS1BnN2cwdk9TcklmcGFnNTl0Vnh6WG12cE9HejV1cHRxZnRycXhBMnFiSm1nU1p6WmtBSVpJMFZZNTdObnNtUGEwTFdfRUZEZlpOX0lvVDZ4R1NqVlJtcXVXazd6ZHFtWkNaXzFId1lLSG85TzBHaVc4LVpZMkVDT2lQdw?oc=5",
-      "text": "Nordrhein-Westfalen: Junge in Remscheid missbraucht  tagesschau.de",
-      "date": "Thu, 17 Dec 2026 15:17:00 GMT",
+      "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1lOQklfMUxWQklHUzVKRE5icWFxR0NNWWdQb3RfSmpWeWhxN3lGZjBvXzNmX05SSUFHR1ZweDdZX2JjMmpRSFR4Wk8wclhuUDV2dXZsUWE0UnpIXy0tYVRCSDgzWlJvRGZYb0ZQZ1c0SjdZa29femFzeWtYTWhMUWxGdkZFM3NQSkJzcWRTVHJualJjMm1QcjBJM3F5TDdjTEE5Y01td1YyZ2ZXR1ktX2I4dkJRRWdQazFvcnJBX3JpQ0phcXJYanFTQ0J1OVRIdHA5U0VPZTZIUlctc21Gd2RzWHV0TUhzYmFNdEllS0xvYVZvNFJBV3hlZFR2UQ?oc=5",
+      "text": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus  Spiegel",
+      "date": "Thu, 17 Dec 2026 17:23:00 GMT",
       "category": "Remscheid"
     },
     {
