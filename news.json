@@ -1,8 +1,78 @@
 {
-  "updated": "2026-12-23T20:22:25.998604+00:00",
+  "updated": "2026-12-23T21:21:54.580075+00:00",
   "articles": [
     {
-      "title": "TBV Lemgo Lippe feiert Pflichtsieg gegen Bietigheim",
+      "title": "TVB Stuttgart besiegt HBW Balingen im Schwabenderby",
+      "uri": "https://www.sportschau.de/regional/swr/swr-tvb-stuttgart-besiegt-hbw-balingen-im-schwabenderby-100.html",
+      "text": "Zum Jahresende konnten die Stuttgarter Handballer ihre Bilanz noch einmal aufpolieren. Gegen den HBW Balingen-Weilstetten kontrollierte der TVB über weite Strecken die Partie.",
+      "date": "Wed, 23 Dec 2026 22:10:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DEL: Löwen Frankfurt kassieren Klatsche in Nürnberg",
+      "uri": "https://www.sportschau.de/regional/hr/hr-del-loewen-frankfurt-kassieren-klatsche-in-nuernberg-100.html",
+      "text": "Die Löwen Frankfurt sind erstmals unter dem neuen Trainer Rob Collins punktlos geblieben: In Nürnberg gab es für die Hessen nichts zu holen.",
+      "date": "Wed, 23 Dec 2026 22:09:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "DEL: Kölner Haie lassen sich von effektiven Augsburgern auskontern",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-del-koelner-haie-lassen-sich-von-effektiven-augsburgern-auskontern-100.html",
+      "text": "Die Kölner Haie haben eine klare Niederlage gegen die Augsburger Panther kassiert. Entscheidend war das erste Drittel.",
+      "date": "Wed, 23 Dec 2026 22:03:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Madonna: Rassat gewinnt bei Supermond, Lichtblick bei Straßer",
+      "uri": "https://www.sportschau.de/regional/br/br-madonna-rassat-gewinnt-bei-supermond-lichtblick-bei-strasser-102.html",
+      "text": "Der Franzose Paco Rassat ist mit zwei wuchtigen Läufen zum Sieg beim prestigeträchtigen Nachtslalom in Madonna di Campiglio gerast. Erfreulich verlief der Abend aber auch für Linus Straßer.",
+      "date": "Wed, 23 Dec 2026 21:56:11 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Melsungen ringt Rhein-Neckar Löwen nieder",
+      "uri": "https://www.sportschau.de/regional/hr/hr-handball-bundesliga-mt-melsungen-verabschiedet-sich-mit-sieg-in-die-wm-pause-100.html",
+      "text": "Die MT Melsungen hat sich kurz vor Heiligabend selbst mit zwei Punkten beschenkt. Schön anzusehen war der Sieg gegen die Rhein-Neckar Löwen nicht gerade, dafür aber eine ganz schöne Zitterpartie.",
+      "date": "Wed, 23 Dec 2026 21:53:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
+      "uri": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
+      "text": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
+      "date": "Wed, 23 Dec 2026 21:53:25 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Glanzlos zum Pflichtsieg: SG Flensburg-Handewitt bezwingt Bergischen HC",
+      "uri": "https://www.sportschau.de/regional/ndr/glanzlos-zum-pflichtsieg-sg-flensburg-handewitt-bezwingt-bergischen-hc,flensburg-handewitt-452.html",
+      "text": "Einen Tag vor Heiligabend taten sich die SG-Handballer im Bundesliga-Heimspiel gegen den Abstiegskandidaten lange Zeit schwer.",
+      "date": "Wed, 23 Dec 2026 21:51:33 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Eurocup: Ulmer Basketballer verlieren Topspiel gegen PAOK Thessaloniki",
+      "uri": "https://www.sportschau.de/regional/swr/swr-eurocup-ulmer-basketballer-verlieren-topspiel-gegen-paok-thessaloniki-100.html",
+      "text": "Ratiopharm Ulm hat das Topspiel im Eurocup gegen PAOK Thessaloniki verloren. Tausende griechische Fans machten die Partie für Ulm in eigener Halle zum Auswärtsspiel.",
+      "date": "Wed, 23 Dec 2026 21:40:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Klarer Sieg gegen Nijman: Max Hopp stürmt in Runde drei der Darts-WM",
+      "uri": "https://www.tagesschau.de/inland/regional/hessen/hr-klarer-sieg-gegen-nijman-max-hopp-stuermt-in-runde-drei-der-darts-wm-102.html",
+      "text": "Max Hopp ist bei der Darts-WM in London eine Überraschung gelungen: Der Idsteiner schlug den Niederländer Wessel Nijman furios.",
+      "date": "Wed, 23 Dec 2026 21:37:31 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Tödlicher Unfall: Klage gegen Tesla",
+      "uri": "https://www.heise.de/news/Toedlicher-Unfall-Klage-gegen-Tesla-11571199.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Eine Klage im Zusammenhang mit einem Unfall macht die Fahrassistenztechnologie des Autoherstellers Tesla für den Tod des Fahrers verantwortlich.",
+      "date": "2026-12-23T21:14:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "TBV Lemgo Lippe besiegt Bietigheim",
       "uri": "https://www.sportschau.de/regional/wdr/wdr-tbv-lemgo-lippe-feiert-pflichtsieg-gegen-bietigheim-100.html",
       "text": "In der Handball-Bundesliga ist der TBV Lemgo Lippe gegen die SG BBM Bietigheim in die Erfolgsspur zurückgekehrt.",
       "date": "Wed, 23 Dec 2026 21:12:00 +0100",
@@ -16,20 +86,6 @@
       "category": "Sport"
     },
     {
-      "title": "Glanzlos zum Pflichtsieg: SG Flensburg-Handewitt bezwingt Bergischen HC",
-      "uri": "https://www.sportschau.de/regional/ndr/glanzlos-zum-pflichtsieg-sg-flensburg-handewitt-bezwingt-bergischen-hc,flensburg-handewitt-452.html",
-      "text": "Einen Tag vor Heiligabend taten sich die SG-Handballer im Bundesliga-Heimspiel gegen den Abstiegskandidaten lange Zeit schwer.",
-      "date": "Wed, 23 Dec 2026 20:49:42 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt im Ticker - Nachtslalom der Männer, 2. Lauf",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co2286/madonna-di-campiglio/ma12539496/liveticker-list",
-      "text": "Highlight vor dem Fest! Beim Nachtslalom in Madonna di Campiglio geht es um die letzten Weltcup-Punkte vor Weihnachten. Bester Deutscher ist nach dem ersten Lauf Nickco Palamaras.",
-      "date": "Wed, 23 Dec 2026 20:48:27 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Wirtschaft vor acht vom 23.12.2026",
       "uri": "https://www.tagesschau.de/video/video-1706374.html",
       "text": "Wirtschaft vor acht vom 23.12.2026",
@@ -37,25 +93,11 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Jetzt im Stream - 2. Lauf, Nachtslalom der Männner",
-      "uri": "https://www.ardmediathek.de/video/br24sport/ski-alpin-weltcup-slalom-der-maenner-in-madonna-di-campiglio-1-lauf/br/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNjaGVkdWxlU2xvdC9jODQ0ZGU3Zi01MTgzLTRlMGMtYTdlNy04ZjFiMjkwNzgyOGM",
-      "text": "Slalom der Männer in Madonna di Campiglio live beim BR. Es kommentiert Bernd Schmelzer zusammen mit Felix Neureuther.",
-      "date": "Wed, 23 Dec 2026 20:18:04 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Hell, günstig & mit Netflix: 36 Full-HD-Beamer im Test – das sind die 10 besten",
       "uri": "https://www.heise.de/bestenlisten/testsieger/hell-guenstig-und-mit-netflix-36-full-hd-beamer-im-test-das-sind-die-10-besten/qpx0dvs?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Ein Full-HD-Beamer bringt Filme, Sport und Spiele groß an die Wand. Wir haben 36 Modelle getestet und zeigen, welcher hell, scharf und leise genug ist.",
       "date": "2026-12-23T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Slalom: Franzose führt - zwei Deutsche in den Top 30",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Wed, 23 Dec 2026 19:27:16 +0100",
-      "category": "Sport"
     },
     {
       "title": "Marktbericht: Dem DAX gelingt eine kleine Weihnachtsrally",
@@ -170,13 +212,6 @@
       "category": "Sport"
     },
     {
-      "title": "Zahlreiche Raketeneinschläge in Kiew gemeldet - Tote in Saporischschja",
-      "uri": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html",
-      "text": "Kurz vor der geplanten Weihnachtswaffenruhe hat Russland die Ukraine massiv angegriffen. In Saporischschja starben mindestens neun Menschen, in Kiew fünf. In beiden Städten fiel teils der Strom aus.",
-      "date": "Wed, 23 Dec 2026 16:06:59 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Für 33 € richtig gut: Mini-Bluetooth-Lautsprecher Tronsmart Mirtune H1 im Test",
       "uri": "https://www.heise.de/bestenlisten/testbericht/fuer-33-euro-richtig-gut-mini-bluetooth-lautsprecher-tronsmart-mirtune-h1-im-test/b19hkdb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Tronsmart nimmt mit dem Mirtune H1 den JBL Clip 5 ins Visier und verlangt deutlich weniger. Unser Test zeigt, was der Mini-Bluetooth-Lautsprecher taugt.",
@@ -289,13 +324,6 @@
       "category": "Technik"
     },
     {
-      "title": "Live ab 19:30 - Kampf um Play-off-Plätze: Haie gegen Augsburg",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189940/koelner-haie_augsburger-panther/liveticker",
-      "text": "Im Rennen um die direkten Playoff-Plätze wollen die Kölner Haie den Abstand auf Konkurrent Aufgsburg auf einen Punkt verkürzen.",
-      "date": "Wed, 23 Dec 2026 13:48:40 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Developer-Häppchen: Flink 2.4, TypeScript 7.1, Git 2.98 und mehr",
       "uri": "https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Apache Flink, TypeScript, Eclipse Theia, Groovy und Git.",
@@ -373,6 +401,20 @@
       "category": "Sport"
     },
     {
+      "title": "Lara Markthalers fordernder Weg in den Ski-Weltcup",
+      "uri": "https://www.sportschau.de/wintersport/ski-alpin/lara-markthalers-fordernder-weg-in-ski-weltcup,lara-markthaler-team-suedafrika-100.html",
+      "text": "Als erste Skirennläuferin vertrat Lara Markthaler Südafrika bei Olympia. Mit ihrem Vater und ohne großen Verband im Rücken sucht die 19-Jährige den Weg in den Ski-Weltcup.",
+      "date": "Wed, 23 Dec 2026 12:19:56 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zeitplan, Favoriten, Preisgelder - alles zur Vierschanzentournee",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html",
+      "text": "Nach Weihnachten startet die 75. Vierschanzentournee, und sie wird historisch: Erstmals wird es auch einen Frauen-Wettbewerb geben. Alle Fragen und Antworten im Überblick.",
+      "date": "Wed, 23 Dec 2026 12:17:45 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Tennis: Marvin Möller bei den Australian Open - Grand-Slam-Debüt mit 27",
       "uri": "https://www.sportschau.de/regional/ndr/tennis-profi-marvin-moeller-grand-slam-debuet-mit-27-jahren-australian-open,tennis-marvin-moeller-102.html",
       "text": "Der Hamburger hat sich für die Australian Open qualifiziert. Am zweiten Weihnachtstag fliegt der \"Spätstarter\" in sein größtes Abenteuer.",
@@ -420,13 +462,6 @@
       "text": "iFixIt hat sich das Innenleben von Apples erstem OLED-Kompakttablet angesehen. Dabei gab es einige Überraschungen.",
       "date": "2026-12-23T11:46:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Live ab 19:30 - Adler Mannheim empfangen Straubing",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189949/adler-mannheim_straubing-tigers/liveticker",
-      "text": "Im letzten Spiel vor Weihnachten wollen die Adler Mannheim im Heimspiel die direkte Konkurrenz aus Straubing auf Abstand halten.",
-      "date": "Wed, 23 Dec 2026 11:42:07 +0100",
-      "category": "Sport"
     },
     {
       "title": "Verkor im Verzug: Renault muss weiter Akkus von LG aus Polen kaufen",
@@ -485,24 +520,10 @@
       "category": "Technik"
     },
     {
-      "title": "Radprofi Schachmann setzt Karriere bei Ineos fort",
-      "uri": "https://www.sportschau.de/radsport/schachmann-setzt-karriere-bei-ineos-fort,schachmann-ineos-100.html",
-      "text": "Der deutsche Radprofi Maximilian Schachmann fährt 2027 für das Team Netcompany Ineos. Der britische Rennstall verpflichtete dazu einen weiteren deutschen Fahrer.",
-      "date": "Wed, 23 Dec 2026 10:43:03 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Hannover 96 und das Jahr 2026 - Lauter Neuanfänge und ein Traum",
       "uri": "https://www.sportschau.de/regional/ndr/hannover-96-und-jahr-2026-lauter-neuanfaenge,hannover-1484.html",
       "text": "Statt eines geradlinigen Aufstiegsjahres erlebten die \"Roten\" eine Reise mit zahlreichen Brüchen und Umwegen. Mittlerweile gibt es berechtigten Grund zur Hoffnung.",
       "date": "Wed, 23 Dec 2026 10:40:46 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Sprint-Europameister Owen Ansah und sein (Alb-)Traumjahr",
-      "uri": "https://www.sportschau.de/regional/ndr/sehr-turbulent-owen-ansah-und-sein-alb-traumjahr-2026,ansah-192.html",
-      "text": "Deutscher Rekord, EM-Gold, aber auch eine möglicherweise verhängnisvolle Dopingkontrolle: Das Jahr des HSV-Sprinters war eine emotionale Achterbahnfahrt, die noch lange nicht vorbei ist.",
-      "date": "Wed, 23 Dec 2026 10:23:06 +0100",
       "category": "Sport"
     },
     {
@@ -538,13 +559,6 @@
       "uri": "https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die quelloffene Smart-Home-Plattform openHAB erweitert in Version 5.3 die KI-Funktionen mit Sprachsteuerung im Browser und dem Anbinden lokaler LLMs.",
       "date": "2026-12-23T09:43:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Humanoider Riesenroboter: 2,9 Meter groß und 2 Tonnen schwer, hebt bis zu 600 kg",
-      "uri": "https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein knapp drei Meter großer Arbeitsroboter soll im wahrsten Sinne des Wortes schwere Aufgaben übernehmen und Menschen entlasten.",
-      "date": "2026-12-23T09:28:00+01:00",
       "category": "Technik"
     },
     {
@@ -632,13 +646,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Gummersbach gewinnt Handball-Spektakel gegen Berlin",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-gummersbach-gewinnt-handball-spektakel-gegen-berlin-100.html",
-      "text": "Der VfL Gummersbach hat vor knapp 20.000 Zuschauern in Köln ein hochklassiges Handball-Bundesligaspiel für sich entschieden.",
-      "date": "Tue, 22 Dec 2026 22:58:33 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
       "uri": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
       "text": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
@@ -686,13 +693,6 @@
       "text": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren. Von Philipp Eckstein.",
       "date": "Tue, 22 Dec 2026 19:40:44 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Wenig scheidet bei Darts-WM aus",
-      "uri": "https://www.sportschau.de/darts/wenig-scheidet-bei-darts-wm-aus,lukas-wenig-darts-wm-aus-100.html",
-      "text": "Der deutsche Darts-Profi Lukas Wenig hat bei der Weltmeisterschaft eine Überraschung gegen den Weltranglistenzehnten Stephen Bunting aus England klar verpasst.",
-      "date": "Tue, 22 Dec 2026 19:11:12 +0100",
-      "category": "Sport"
     },
     {
       "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
@@ -755,13 +755,6 @@
       "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEsyTFpIaHZLOVY4ODBlV20tLWlZRGgtRHk5ZGR0c2E2V0pvWnpxaWJpS1Y2ZVdUSWVhQkYzWFMyX3BSWnpxNDhveEFRTHRxMTIzcGE4bFY5Vmc0U252UWExb3c1cHQ1UjI4cm1FUUFieThNcXdsQVN6VFJRd3dIQjVra3A1QzRtcFgwbGpVSDZiQ002WE80ZlZiSklwTTNDTldRTUd2YlhwV0lXUzFoeXFfU3NBVTdYQ25Qd1NMTGhuUFB0R3RXbTByNA?oc=5",
       "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  WELT",
       "date": "Tue, 22 Dec 2026 15:19:12 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Judenhass bleibt Thema in Remscheid und Solingen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTBlQjVFc3A2LUM4dC1QRkNNVVpaa1EyUGdBb3poaW5lTVA3aXR6TEh5ZWNtMWpsWGQxR0oxZUxJVlozNlVMdjNCdjBMZVU2S0xlYzNXaUFxX3l3UXJWaDV5ZC1nam1FTE5vZTRLZDBURWFlSWp1dEZfck1CbUx6Z0JTWFFlWU5iN1VRX244RmNjZw?oc=5",
-      "text": "Judenhass bleibt Thema in Remscheid und Solingen  Radio RSG",
-      "date": "Tue, 22 Dec 2026 15:12:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -996,13 +989,6 @@
       "category": "Welt"
     },
     {
-      "title": "Brisante Wende im griechischen Abhörskandal",
-      "uri": "https://www.tagesschau.de/ausland/europa/abhoerskandal-griechenland-100.html",
-      "text": "Politiker, Journalisten und Militärs sind in Griechenland Opfer von Abhör-Aktionen mit der Spähsoftware Predator geworden. Die Regierung hat eine staatliche Beteiligung stets bestritten. Nun gibt es eine brisante Wende. Von Moritz Pompl.",
-      "date": "Mon, 21 Dec 2026 01:58:49 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
       "text": "Die AfD wirbt damit, jüdisches Leben in Deutschland zu schützen. Kann eine Partei, der Rechtsextremismus und antisemitische Rhetorik vorgeworfen werden, \"Schutzmacht\" für Juden in Deutschland sein? Von Gabor Halasz.",
@@ -1099,6 +1085,13 @@
       "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
       "date": "Fri, 18 Dec 2026 20:25:47 +0100",
       "category": "Deutschland"
+    },
+    {
+      "title": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRfNnhUeUFaa0JyWFVVY0VXTHk4c3hZTVVvWW1FbWJQRldXbmRudVpOMXE2N0dsR21fUG1TOUNMTUNtY0xMb3ZqaEd3Y3ZMSWNvM1REX2g3TUE3bTRvdUdNUExZY2VuV2NqQjlMSWE0cTd1cWJKM3lhMW1QaWFRaVFNSlZlZndYV2JReXlIcVQwS0ZzOEh1dGY3MnJaRWxfVzVYN0p30gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
+      "text": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde  WDR",
+      "date": "Fri, 18 Dec 2026 18:49:06 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht - RTL.de",
