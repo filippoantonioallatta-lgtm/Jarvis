@@ -1,6 +1,90 @@
 {
-  "updated": "2026-12-23T12:27:20.033597+00:00",
+  "updated": "2026-12-23T13:44:50.856784+00:00",
   "articles": [
+    {
+      "title": "Skispringen: Hoffmann nicht im Tournee-Aufgebot",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Wed, 23 Dec 2026 14:34:23 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
+      "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
+      "date": "Wed, 23 Dec 2026 14:11:48 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Wetter an Weihnachten wird windig und grau",
+      "uri": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
+      "text": "Die Wetteraussichten für die kommenden Weihnachtsfeiertage laden dazu ein, es sich zuhause gemütlich zu machen: Laut Deutschem Wetterdienst wird es wechselhaft und windig. Nur in den Höhenlagen kann es schneien.",
+      "date": "Wed, 23 Dec 2026 14:06:54 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "120 Hertz: Probleme mit M5-Macs und Apples Studio Display XDR",
+      "uri": "https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Offenbar schalten M5-Rechner von Apple bei Nutzung von 120-Hertz-Displays in eine Art GPU-Throttle-Modus, berichten Nutzer. Der Fehler besteht seit Längerem.",
+      "date": "2026-12-23T14:03:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Marktbericht: Niedrigere Ölpreise - mit Folgen an der Tankstelle",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
+      "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
+      "date": "Wed, 23 Dec 2026 14:00:29 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: Agentic AI mit Spring: Online-Konferenz betterCode() Spring 2027 am 22. April",
+      "uri": "https://www.heise.de/news/Agentic-AI-mit-Spring-Online-Konferenz-betterCode-Spring-2027-am-22-April-11568980.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis.",
+      "date": "2026-12-23T14:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Live ab 19:30 - Kampf um Play-off-Plätze: Haie gegen Augsburg",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189940/koelner-haie_augsburger-panther/liveticker",
+      "text": "Im Rennen um die direkten Playoff-Plätze wollen die Kölner Haie den Abstand auf Konkurrent Aufgsburg auf einen Punkt verkürzen.",
+      "date": "Wed, 23 Dec 2026 13:48:40 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Developer-Häppchen: Flink 2.4, TypeScript 7.1, Git 2.98 und mehr",
+      "uri": "https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Apache Flink, TypeScript, Eclipse Theia, Groovy und Git.",
+      "date": "2026-12-23T13:38:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Festplattenspieler INT 13h: Rattern und Modempfeifen gegen den Feiertagsstress",
+      "uri": "https://www.heise.de/hintergrund/Festplattenspieler-INT-13h-Nerd-Nostalgie-fuer-stille-Minuten-im-Feiertagstrubel-11567110.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zu viel Trubel an den Feiertagen? Klackernde Festplatten, pfeifende Modems: Unser Browser-Tool simuliert Retro-Sounds – inklusive MIDI-Musik und Headcrash.",
+      "date": "2026-12-23T13:37:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
+      "text": "Mit dem nassen Wetter und den kälteren Temperaturen nehmen in Deutschland auch die Infektionen mit Grippeviren und die Corona-Fälle zu. Laut Robert Koch-Institut ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
+      "date": "Wed, 23 Dec 2026 13:31:54 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Raus aus Öl und Gas? Die Energiewende 2026 im Realitätscheck",
+      "uri": "https://www.heise.de/hintergrund/Raus-aus-Oel-und-Gas-Die-Energiewende-2026-im-Realitaetscheck-11543726.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Erneuerbare liefern 2026 so viel Strom wie nie. Doch das Rekordjahr zeigte auch alte und neue Schwächen beim Umbau des deutschen Energiesystems auf.",
+      "date": "2026-12-23T13:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "„Die elektronische Patientenakte muss für Patienten nutzbar sein“",
+      "uri": "https://www.heise.de/hintergrund/ePA4Y-Rentner-Start-up-will-bei-elektronischer-Patientenakte-unterstuetzen-11564416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Informationen sammeln sich in der ePA an, doch oft fehlt der Überblick. Die ePA4Y-Gründer erklären, wie sie helfen wollen.",
+      "date": "2026-12-23T13:24:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Gegenentwurf zu Senft: Warum der KSC auf Globetrotter Fink setzt",
       "uri": "https://www.sportschau.de/regional/swr/swr-gegenentwurf-zu-senft-warum-der-ksc-jetzt-auf-globetrotter-thorsten-fink-setzt-100.html",
@@ -125,6 +209,13 @@
       "uri": "https://www.sportschau.de/live-und-ergebnisse/handball/deutschland-hbl/ma12190894/sg-flensburg-handewitt_bergischer-hc/liveticker",
       "text": "Im Abstiegskampf ist der Bergische HC auf jeden Punkt angewiesen, Flensburg will den Anschluss an die Tabellenspitze halten.",
       "date": "Wed, 23 Dec 2026 11:44:46 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Live ab 19:30 - Adler Mannheim empfangen Straubing",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189949/adler-mannheim_straubing-tigers/liveticker",
+      "text": "Im letzten Spiel vor Weihnachten wollen die Adler Mannheim im Heimspiel die direkte Konkurrenz aus Straubing auf Abstand halten.",
+      "date": "Wed, 23 Dec 2026 11:42:07 +0100",
       "category": "Sport"
     },
     {
@@ -275,16 +366,16 @@
       "category": "Technik"
     },
     {
-      "title": "Humanoider Riesenroboter: 2,9 Meter groß und 2 Tonnen schwer, hebt bis zu 600 kg",
-      "uri": "https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein knapp drei Meter großer Arbeitsroboter soll im wahrsten Sinne des Wortes schwere Aufgaben übernehmen und Menschen entlasten.",
+      "title": "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
+      "uri": "https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten.",
       "date": "2026-12-23T09:28:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Datenlecks bei Kalorienzähler-App Yazio und Nestlé",
-      "uri": "https://www.heise.de/news/Datenlecks-bei-Kalorienzaehler-App-Yazio-und-Nestle-11570235.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bereits Mitte November kam es zum Datenabfluss bei der Diät-App Yazio. Auch beim Lebensmittelkonzern Nestlé kopierten Angreifer Daten.",
+      "title": "Humanoider Riesenroboter: 2,9 Meter groß und 2 Tonnen schwer, hebt bis zu 600 kg",
+      "uri": "https://www.heise.de/news/Humanoider-Riesenroboter-2-9-Meter-gross-und-2-Tonnen-schwer-hebt-bis-zu-600-kg-11570253.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein knapp drei Meter großer Arbeitsroboter soll im wahrsten Sinne des Wortes schwere Aufgaben übernehmen und Menschen entlasten.",
       "date": "2026-12-23T09:28:00+01:00",
       "category": "Technik"
     },
@@ -303,13 +394,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Emma Aichers furiose Aufholjagd endet fast auf dem Treppchen",
-      "uri": "https://www.sportschau.de/regional/br/br-bei-colturi-sieg-aicher-verpasst-podest-in-courchevel-knapp-102.html",
-      "text": "Emma Aicher hat beim Nachtslalom in Courchevel einen großen Rückstand nach Lauf eins aufgeholt. Lena Dürr verlor hingegen einige Plätze.",
-      "date": "Wed, 23 Dec 2026 09:03:59 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "„Passwort“ Folge 73: NemesIIS, Dangerzone, Widerrufe und Wiedergeburten",
       "uri": "https://www.heise.de/news/Passwort-Folge-73-NemesIIS-Dangerzone-Widerrufe-und-Wiedergeburten-11484083.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Was hat vier Themen, drei Lücken und ein Zertifikatsproblem? Die aktuelle Folge von „Passwort“ natürlich! Die Hosts begrüßen zur letzten Studiofolge 2026.",
@@ -322,6 +406,13 @@
       "text": "Passkeys, die Lisp-Alternative Rhombus und KI-Coding-Tools führen die Rangliste an. Ein Überblick über die bislang meistgelesenen Developer-Artikel 2026.",
       "date": "2026-12-23T09:00:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Ab 17.45 Uhr im Ticker - Nachtslalom der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co2286/madonna-di-campiglio/ma12539496/liveticker-list",
+      "text": "Highlight vor dem Fest! Beim Nachtslalom in Madonna di Campiglio geht es um die letzten Weltcup-Punkte vor Weihnachten.",
+      "date": "Wed, 23 Dec 2026 08:52:51 +0100",
+      "category": "Sport"
     },
     {
       "title": "Lazio Rom holt Supercup gegen Inter Mailand",
@@ -366,27 +457,6 @@
       "category": "Sport"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: ISO 27001 als Admin im Unternehmen praktisch umsetzen",
-      "uri": "https://www.heise.de/news/iX-Workshop-ISO-27001-als-Admin-im-Unternehmen-praktisch-umsetzen-11550311.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Administratoren und IT-Verantwortliche lernen ihre Rolle im ISMS kennen und trainieren, wie sie Maßnahmen der ISO 27001 technisch und organisatorisch umsetzen.",
-      "date": "2026-12-23T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Vodafone: eSIM-Transfer zwischen Android und iOS jetzt möglich",
-      "uri": "https://www.heise.de/news/Vodafone-eSIM-Transfer-zwischen-Android-und-iOS-jetzt-moeglich-11567698.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Vodafone-Kunden können eine eSIM nun auch zwischen iOS- und Android-Geräten übertragen, ohne QR-Code oder Registrierungsunterlagen.",
-      "date": "2026-12-23T08:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Was die überarbeitete Suzuki SV-7S jetzt kann",
-      "uri": "https://www.heise.de/news/Suzuki-SV-7S-Alter-Wein-in-neuen-Schlaeuchen-11564853.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Suzuki erinnert sich gern an bewährte Konzepte. Bei der SV650 war nicht viel neu zu entwickeln, der erprobten Suzuki genügte eine umfassende Modernisierung.",
-      "date": "2026-12-23T07:59:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
       "uri": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
       "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
@@ -401,13 +471,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Kühlkreislauf an ISS fällt aus: Reparatur über Weihnachten nötig",
-      "uri": "https://www.heise.de/news/ISS-Astronauten-sollen-an-Weihnachten-Kuehlsystem-reparieren-11570177.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "So wirklich gemütlich ist Weihnachten an Bord der Internationalen Raumstation ohnehin schon nicht. Jetzt kommen auch noch Probleme mit einem Kühlkreislauf dazu.",
-      "date": "2026-12-23T06:52:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Wenn Unternehmen für einen guten Zweck spenden",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
       "text": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
@@ -420,20 +483,6 @@
       "text": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
       "date": "Wed, 23 Dec 2026 06:43:58 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Studie: Große Unterschiede beim Glasfaserausbau in Baden-Württemberg",
-      "uri": "https://www.heise.de/news/Glasfaserausbau-Der-Suedwesten-hinkt-hinterher-11570169.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Nur etwas mehr als jeder Dritte Haushalt in Baden-Württemberg kann Glasfaser bis ins Gebäude nutzen. Auch die Topografie des Südwestens bremst den Ausbau.",
-      "date": "2026-12-23T06:29:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Mittwoch: Datenraub gefährdet Journalisten, historischer Erfolg für Starship",
-      "uri": "https://www.heise.de/news/Mittwoch-Datenraub-gefaehrdet-Journalisten-historischer-Erfolg-fuer-Starship-11570165.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Doxxing französischer Journalisten + SpaceX fängt beide Raketenstufen + KI-Regulierung Österreichs + Präventivmaßnahmen gegen KI-Angriffe + Datenleck bei Govee",
-      "date": "2026-12-23T06:15:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Hilfsorganisationen sehen anhaltend hohe Spendenbereitschaft",
@@ -469,27 +518,6 @@
       "text": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
       "date": "Tue, 22 Dec 2026 21:55:45 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "ThSV Eisenach baut starke Siegesserie aus – Erfolg gegen Wetzlar",
-      "uri": "https://www.sportschau.de/regional/mdr/handball-bundesliga-thsv-eisenach-hsg-wetzlar,spielbericht-eis-wet-100.html",
-      "text": "Erst den Gegner förmlich überrannt, dann noch bis in die Schlussphase hinein gezittert. Der ThSV Eisenach rettete am Ende den Heimsieg mit letzter Kraft ins Ziel und brachte die Assmann-Halle zum Kochen.",
-      "date": "Tue, 22 Dec 2026 21:46:40 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Skispringen: Stefan Kraft fehlt bei Vierschanzentournee",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Tue, 22 Dec 2026 21:44:51 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "SC Magdeburg mühelos in Erlangen",
-      "uri": "https://www.sportschau.de/regional/mdr/hbl-hc-erlangen-sc-magdeburg,spielbericht-hce-scm-100.html",
-      "text": "Die Serie des SC Magdeburg geht weiter, auch Erlangen kann das Wiegert-Team nicht stoppen. Mit einem weiteren klaren Erfolg verabschiedet sich der SCM in die WM-Pause.",
-      "date": "Tue, 22 Dec 2026 21:31:48 +0100",
-      "category": "Sport"
     },
     {
       "title": "Wirtschaft vor acht vom 22.12.2026",
@@ -583,7 +611,7 @@
       "category": "Remscheid"
     },
     {
-      "title": "Klopp freuts - Die Bundesliga strotz vor deutschen Talenten",
+      "title": "Neue für Klopp? Die Bundesliga strotzt vor deutschen Talenten",
       "uri": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
       "text": "Erst Younes Ebnoutalib und Wael Mohya, bald vielleicht Mick Schmetgens und Francis Onyeka: Jürgen Klopp schöpft in der Bundesliga aus einem größeren Talentpool als gedacht.",
       "date": "Tue, 22 Dec 2026 17:22:24 +0100",
@@ -632,13 +660,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: 1000 Demonstranten für den Kinderschutz - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmlPYjdJQkl5OGZ3MUNSMXdPTjVIeWdlYnZLUTBYNGdILXhjSVNEd2ctakd1bl8wcnp6cmZ2VnBtSjdVOGFWaTNWR3FhdG1EeGh4RUdEZ2JmN292UjhpWFhFMVJ5VEt1eW04MWlNUTctOUdUbktTR2g1Skx6VWQzdUN3aVZzcG1LMkJham1CU01WT0Qw?oc=5",
-      "text": "Remscheid: 1000 Demonstranten für den Kinderschutz  Radio RSG",
-      "date": "Tue, 22 Dec 2026 15:08:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Wintervögel zählen in Remscheid - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fZlZDSmkzdVB0MFBQMmFIUjVvNmFVa3NEdFJ0akNmUEdPdTNydEJGVHE1YWxod2dyaUVpSDAxUmtkMkw4bElUWHNpYjNuWFEwNXViNlpCa2VBZUVJaXpTXzh6LU56b1BOeDZjMUpkSTUzbzFmUTFUWjIycE9VQQ?oc=5",
       "text": "Wintervögel zählen in Remscheid  Radio RSG",
@@ -664,28 +685,14 @@
       "uri": "https://www.tagesschau.de/ausland/europa/spanien-lotterie-elgordo-100.html",
       "text": "\"Der Dicke\" hat einer Provinzstadt in Spanien schon vor Weihnachten einen wahren Freudentaumel beschert. Mehr als 800 Millionen Euro aus der Mega-Lotterie gehen dorthin. So viele Gewinner auf einem Fleck sind jedoch nicht ungewöhnlich.",
       "date": "Tue, 22 Dec 2026 14:29:00 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "US-Exportkontrollen sollen auch Europäer treffen",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
-      "text": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen Zulieferer. Von Detlev Landmesser.",
-      "date": "Tue, 22 Dec 2026 14:19:58 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
       "text": "Mieten und Kaufpreise werden Wirtschaftsforschern zufolge in den kommenden Jahren weiter steigen - allerdings eher moderat. Doch knapper Wohnraum und fehlende bezahlbare Angebote bleiben ein großes Problem.",
       "date": "Tue, 22 Dec 2026 14:16:39 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Türkei: Hunderte Jahre Haft für Ekrem İmamoğlu gefordert",
-      "uri": "https://www.tagesschau.de/ausland/europa/tuerkei-prozess-imamoglu-plaedoyer-staatsanwaltschaft-100.html",
-      "text": "Seit März 2025 sitzt der frühere Oberbürgermeister Istanbuls, İmamoğlu, in Haft. Im Prozess gegen ihn hat die Staatsanwaltschaft nun ihr Schlussplädoyer gehalten - und im Höchstfall mehr als 377 Jahre Haft für den Erdoğan-Kritiker gefordert.",
-      "date": "Tue, 22 Dec 2026 13:28:56 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
@@ -700,13 +707,6 @@
       "text": "Nach langer Debatte hatte sich Schwarz-Rot auf das Ende der Krankschreibung per Telefon geeinigt - eigentlich. Doch kurz vor dem Jahreswechsel ist unklar, ob sie zum 1. Januar wie geplant wegfällt. Kassenärzte kritisieren das.",
       "date": "Tue, 22 Dec 2026 12:14:52 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Überleben als Ziel - Kobusch im Alleingang auf dem Mount Everest",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-bielefelder-jost-kobusch-auf-seiner-mission-impossible-100.html",
-      "text": "Nur 14 Menschen haben den Mount Everest im Winter bestiegen, niemandem ist dies über den Westgrat gelungen. Jost Kobusch wagt es.",
-      "date": "Tue, 22 Dec 2026 11:59:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "Merz klar gegen Bund-Länder-Arbeitsgruppe zur AfD-Verbotsprüfung",
@@ -1080,27 +1080,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Von Pflegereform bis Zuckersteuer: Was der Bundesrat noch gebilligt hat",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pflege-organspende-zuckersteuer-100.html",
-      "text": "Von Pflegereform über Zuckersteuer bis Spritpreisdeckel: Der Bundesrat hat über zahlreiche Gesetze abgestimmt - einige greifen bereits ab Januar. Ein Überblick über alle beschlossenen Regelungen.",
-      "date": "Fri, 18 Dec 2026 17:33:43 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Außenministertreffen: \"Wir brauchen eine diplomatische Lösung\"",
-      "uri": "https://www.tagesschau.de/inland/aussenministertreffen-berlin-100.html",
-      "text": "Die Angriffe auf Handelsschiffe in der Golf-Region halten an, Vermittlungsbemühungen der USA treten auf der Stelle. Europäer und Regionalmächte beraten nun in Berlin - und rufen zu Deeskalation und Dialog auf.",
-      "date": "Fri, 18 Dec 2026 17:10:53 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "SPD-Kandidatenduo bekennt sich zur Koalition mit der Union",
-      "uri": "https://www.tagesschau.de/inland/heil-schwesig-koalition-100.html",
-      "text": "Nach Schwesig hat sich auch ihr Wunschpartner an der SPD-Spitze, Hubertus Heil, klar zur Koalition mit der Union bekannt. Spekulationen über einen Koalitionsbruch nannte Schwesig \"absurd\".",
-      "date": "Fri, 18 Dec 2026 16:58:41 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXJqclptMnQ3aFotNmxscHRubWRMdUplTHRWTW92cnBhNWxKRV9rWHhQaFA2WGdpQXhfcUFIRHFsSFVLRktlWFFNWlB6ZW56QU96R1ZXVTBmT0dmYTZNemtQaEg2SVprMG1uemtOZGo4YW9pT19IaEdHZXNkekFFaGlZeW1LQ2xveHNmRE91RUpERW9WYTNGbFZhNFY2UW1PYVl1NjNtVzBPTUFIdVRhTTF2aG5WLTRHX3dLSTVVSU5mZnRUdG5ZZFloVERLTmZNaXNfa2paWUN1cFRqcGc?oc=5",
       "text": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
@@ -1148,6 +1127,20 @@
       "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
       "date": "Fri, 18 Dec 2026 13:06:13 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
+      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
+      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Regionalligareform: DFB-Bundestag beschließt Kompassmodell",
+      "uri": "https://www.sportschau.de/fussball/regionalliga-dfb-bundestag-beschliesst-kompassmodell,regionalliga-reform-kompassmodell-zugestimmt-100.html",
+      "text": "Das Kompassmodell für die Regionalliga kommt, der DFB-Bundestag hat der Reform für die vierte deutsche Spielklasse zugestimmt. Künftig gilt: Meister steigen auf.",
+      "date": "Fri, 18 Dec 2026 11:08:30 +0100",
+      "category": "Sport"
     },
     {
       "title": "Update Wirtschaft vom 18.12.2026",
