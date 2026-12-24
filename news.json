@@ -1,8 +1,43 @@
 {
-  "updated": "2026-12-24T13:43:57.519688+00:00",
+  "updated": "2026-12-24T14:33:25.598710+00:00",
   "articles": [
     {
-      "title": "SpaceX: Starlink-Tempolimit in Ukraine teilweise aufgehoben",
+      "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
+      "uri": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Wegen schwerer DSGVO-Verstöße und Risiken für die Privatsphäre stoppt ein Gericht in Amsterdam den Verkauf von Metas smarten Brillen.",
+      "date": "2026-12-24T15:19:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Heiligabend bei der Feuerwehr: OB Sven Wolf dankt den Einsatzkräften - LokalKlick",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzJKZW5TdlZxTzhxVlhWWHc5LTd5X0dmcFhXVnlyZnR5QlhKQlJWOFNRb1JUSEtTTWFRdFo2Wk12UVk4UFR3UmxNb3ZJNEVKMkxsZXV4VjJzRGRfR0Z2aUdwcUREa0JZSllZTnVBb3dXVDNCWnBoZ1R0UmdacGkzTkJqREZBbTA0YzVub2k0UFcyRFdwRm9Z?oc=5",
+      "text": "Heiligabend bei der Feuerwehr: OB Sven Wolf dankt den Einsatzkräften  LokalKlick",
+      "date": "Thu, 24 Dec 2026 14:17:39 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
+      "uri": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html",
+      "text": "Ein Gericht in Amsterdam hat dem US-Konzern Meta den Verkauf sogenannter Smart Glasses in den Niederlanden verboten. Die mit Kamera und Mikrofon ausgestatteten Brillen seien eine Gefahr für die Privatsphäre von Menschen.",
+      "date": "Thu, 24 Dec 2026 15:16:26 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Younes Ebnoutalibs Eintracht-Jahr: Die Heldenreise",
+      "uri": "https://www.sportschau.de/regional/hr/hr-younes-ebnoutalibs-eintracht-jahr-die-heldenreise-100.html",
+      "text": "Anfang 2026 kam Younes Ebnoutalib aus der zweiten Liga. Ende 2026 ist er Topstürmer und Nationalspieler. Rückblick auf ein außergewöhnliches Jahr.",
+      "date": "Thu, 24 Dec 2026 15:04:11 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Weihnachten in Bethlehem: Die Pfadfinder trommeln wieder",
+      "uri": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html",
+      "text": "Nach mehreren Jahren Krieg in der Region wird in Bethlehem wieder Weihnachten gefeiert. Einige Palästinenser fassen neue Zuversicht. Doch die christlichen Gemeinden in der Gegend schrumpfen. Von Bettina Meier.",
+      "date": "Thu, 24 Dec 2026 15:01:08 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Streit um Drohnen-Nutzung: SpaceX ändert Starlink-Regeln für Ukraine",
       "uri": "https://www.heise.de/news/SpaceX-Starlink-Tempolimit-in-Ukraine-teilweise-aufgehoben-11571553.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Ein Starlink-Tempolimit sorgte für Aufruhr in der Ukraine. Betreiber SpaceX nimmt nun Stellung dazu und hebt Beschränkungen teilweise auf.",
       "date": "2026-12-24T14:18:00+01:00",
@@ -373,13 +408,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Auch in Remscheid endet der Weihnachtstreff - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqMFRrTDFSWk90YWRIYkxOZENxbF9uLXhqbkd2SVd2dG1KM1k0Uk40YndweExSY1VIWU96MEhJWkhIUVdScGR6RzhRY1dZamExRDdKRjRYYkpMTF9BcmZkNWlodG9JV0ZRdGN0RGFB?oc=5",
-      "text": "Auch in Remscheid endet der Weihnachtstreff  Radio RSG",
-      "date": "Wed, 23 Dec 2026 15:29:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels",
       "uri": "https://www.heise.de/news/DSA-Datenbank-Marktplaetze-verschleiern-illegale-Ware-mit-AGB-Labels-11570959.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Eine Auswertung von Verbraucherschützern nach dem DSA offenbart kaputte Zeitstempel bei Amazon, lange Laufzeiten bei Temu und kaum Treffer auf illegale Inhalte.",
@@ -468,14 +496,14 @@
       "uri": "https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html",
       "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
       "date": "Wed, 23 Dec 2026 14:49:48 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
       "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
       "date": "Wed, 23 Dec 2026 14:11:48 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Wetter an Weihnachten wird windig und grau",
@@ -667,31 +695,10 @@
       "category": "Deutschland"
     },
     {
-      "title": "Grenzkontrollsystem EES: Luftfahrtbranche warnt vor Weihnachtsstau an Flughäfen",
-      "uri": "https://www.heise.de/news/Grenzkontrollsystem-EES-Luftfahrtbranche-warnt-vor-Weihnachtsstau-an-Flughaefen-11570431.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Drei Mitgliedstaaten trödeln bei der Einführung der digitalen Grenzkontrolle. Die EU-Kommission macht Druck, die Luftfahrtbranche warnt vor Weihnachtsstau.",
-      "date": "2026-12-23T10:46:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Radprofi Schachmann setzt Karriere bei Ineos fort",
-      "uri": "https://www.sportschau.de/radsport/schachmann-setzt-karriere-bei-ineos-fort,schachmann-ineos-100.html",
-      "text": "Der deutsche Radprofi Maximilian Schachmann fährt 2027 für das Team Netcompany Ineos. Der britische Rennstall verpflichtete dazu einen weiteren deutschen Fahrer.",
-      "date": "Wed, 23 Dec 2026 10:43:03 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Hannover 96 und das Jahr 2026 - Lauter Neuanfänge und ein Traum",
       "uri": "https://www.sportschau.de/regional/ndr/hannover-96-und-jahr-2026-lauter-neuanfaenge,hannover-1484.html",
       "text": "Statt eines geradlinigen Aufstiegsjahres erlebten die \"Roten\" eine Reise mit zahlreichen Brüchen und Umwegen. Mittlerweile gibt es berechtigten Grund zur Hoffnung.",
       "date": "Wed, 23 Dec 2026 10:40:46 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Sprint-Europameister Owen Ansah und sein (Alb-)Traumjahr",
-      "uri": "https://www.sportschau.de/regional/ndr/sehr-turbulent-owen-ansah-und-sein-alb-traumjahr-2026,ansah-192.html",
-      "text": "Deutscher Rekord, EM-Gold, aber auch eine möglicherweise verhängnisvolle Dopingkontrolle: Das Jahr des Owen Ansah war eine emotionale Achterbahnfahrt, die noch lange nicht vorbei ist.",
-      "date": "Wed, 23 Dec 2026 10:23:06 +0100",
       "category": "Sport"
     },
     {
@@ -786,6 +793,13 @@
       "category": "Wissenschaft"
     },
     {
+      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Panorama - SZ.de - SZ.de",
+      "uri": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGpXVVdIUTdPaThzU09UYnlIVktiWTVVTFBrUXRsd0l1NFYyV1V6dmRqUmV1cldFQmRkYzMxalA0YXZETlh1R2FsUVlNQmhSZWpfRVRWcjlPcXpaa2dLeFZrZFZpYm40UVVMZ2ZTM1YyQ0k1R1BxeWUzNjBhSE1ydlhsWHJxckdSVUFwOUVXY1JaYXI3TmU2bFdKV3cyekZoMjM5T0dHNmV3aU0?oc=5",
+      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Panorama - SZ.de  SZ.de",
+      "date": "Tue, 22 Dec 2026 18:55:29 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
       "text": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen. Aus NRW klagten sieben von ihnen vor dem Bundesverfassungsgericht - ohne Erfolg. Von Nikolai Vack.",
@@ -870,10 +884,10 @@
       "category": "Remscheid"
     },
     {
-      "title": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - DIE ZEIT",
-      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONnBRcjctXzRJN3M0djZfbk9TQ1Ribm9sS0hUcGZPRml2SUtEdUdyYUR6eUN4eC1Lc2dsZEI5ZU5NeWVyVGNJeC1naEpORkVObXZFRGpIcFJOWDJ4RV9uM3lIWVJHaDlDcDdpUmMya2tZMlJHMUhLTWhuNlAxYmNWVUxEaUpkYnhPVk1VaHIwTGdoNTFYR0ZmMm4xSQ?oc=5",
-      "text": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  DIE ZEIT",
-      "date": "Tue, 22 Dec 2026 15:14:12 GMT",
+      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEsyTFpIaHZLOVY4ODBlV20tLWlZRGgtRHk5ZGR0c2E2V0pvWnpxaWJpS1Y2ZVdUSWVhQkYzWFMyX3BSWnpxNDhveEFRTHRxMTIzcGE4bFY5Vmc0U252UWExb3c1cHQ1UjI4cm1FUUFieThNcXdsQVN6VFJRd3dIQjVra3A1QzRtcFgwbGpVSDZiQ002WE80ZlZiSklwTTNDTldRTUd2YlhwV0lXUzFoeXFfU3NBVTdYQ25Qd1NMTGhuUFB0R3RXbTByNA?oc=5",
+      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  WELT",
+      "date": "Tue, 22 Dec 2026 15:19:12 GMT",
       "category": "Remscheid"
     },
     {
@@ -968,6 +982,13 @@
       "category": "Sport"
     },
     {
+      "title": "Bundesliga Talent Series: Was zählt, ist Zeit aufm Platz",
+      "uri": "https://www.sportschau.de/regional/hr/hr-talent-series-der-bundesliga-das-koennte-eine-gute-idee-gewesen-sein-100.html",
+      "text": "Mit der Talent Series hat die Bundesliga im Sommer einen neuen Wettbewerb geschaffen, um Talenten mehr Spielpraxis zu ermöglichen. Das könnte eine gute Idee gewesen sein.",
+      "date": "Tue, 22 Dec 2026 07:25:05 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
       "uri": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
       "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
@@ -1015,13 +1036,6 @@
       "text": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
       "date": "Mon, 21 Dec 2026 15:53:47 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Verhinderter Brandanschlag: Mehrere mutmaßliche russische Agenten in Polen gefasst",
-      "uri": "https://www.tagesschau.de/ausland/europa/polen-russische-agenten-100.html",
-      "text": "In Polen sind laut Innenminister Siemoniak vier mutmaßliche Agenten festgenommen worden. Die polnischen Staatsbürger sollen Brandanschläge für das russische Militär geplant haben. Auch ein Italiener war demnach beteiligt.",
-      "date": "Mon, 21 Dec 2026 14:45:29 +0100",
-      "category": "Welt"
     },
     {
       "title": "Nach Angriff der Ukraine auf Krim-Brücke: Erste Züge fahren wieder",
@@ -1199,13 +1213,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
-      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
-      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
@@ -1245,13 +1252,6 @@
       "uri": "https://www.tagesschau.de/ausland/eu-gipfel-ukraine-136.html",
       "text": "Statt sich tage- und nächtelang über den EU-Haushalt zu streiten, war es ein ungewöhnlicher Kurz-Gipfel in Brüssel: Themen waren die Beitrittsverhandlungen mit der Ukraine und das neue Handelsabkommen mit Indien. Von J.-M. Magro.",
       "date": "Thu, 17 Dec 2026 06:35:21 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "EU-Gipfel: Beitrittsverhandlungen mit Ukraine sollen weiter vorangehen",
-      "uri": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html",
-      "text": "Die Staats- und Regierungschefs der Europäischen Union haben sich darauf geeinigt, den Beitrittsprozess der Ukraine weiter voranzubringen. Doch ein Beitritt vor Kriegsende gilt als politisch kaum vorstellbar.",
-      "date": "Thu, 17 Dec 2026 05:41:32 +0100",
       "category": "Welt"
     },
     {
