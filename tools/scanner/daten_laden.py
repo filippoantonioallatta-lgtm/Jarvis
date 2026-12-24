@@ -5,8 +5,8 @@ CSV-Dateien ab. Kein Zugriff auf D1, keine Schluessel, nichts am Bot.
 Inhalt (Binance, USDT-Paare; ab 2025 liefert Binance Spot-Zeiten in Mikrosekunden, sie werden auf Millisekunden gebracht):
   spot_1d_<SYM>.csv.gz              Tageskerzen BTCUSDT, ETHUSDT ab 08/2017                (t,o,h,l,c,v,qv,n)
   spot_5m_BTCUSDT_<Jahr>.csv.gz     5-Minuten-Kerzen BTCUSDT ab 08/2017, eine Datei je Jahr  (t,o,h,l,c,v)
-  futures_funding_<SYM>.csv.gz      Finanzierungsraten der USDT-M-Perpetuals ab 09/2019      (t,rate)
-  futures_metrics_1h_<SYM>.csv.gz   offene Positionen und Long/Short-Verhaeltnisse: je volle Stunde der Wert mit dieser create_time
+  futures_funding_<SYM>.csv.gz      Finanzierungsraten der USDT-M-Perpetuals, Monatsdateien (Binance hat sie ab 01/2020)  (t,rate)
+  futures_metrics_1h_<SYM>.csv.gz   offene Positionen und Long/Short-Verhaeltnisse: je volle Stunde die Zeile mit create_time = hh:00:00
                                     (t,oi,oiv,tt_cnt,tt_sum,ls_cnt,taker), soweit Binance sie anbietet
 Alle Zeiten t: Millisekunden seit 1970 (UTC). gzip mit mtime=0: gleiche Daten ergeben dieselbe Datei.
 
@@ -210,6 +210,14 @@ def write_gz(path, header, rows):
             g.write(buf.getvalue().encode())
 
 
+def raster(ts, step):
+    """(Luecken, fehlende Takte, groesste Luecke in fehlenden Takten, Zeilen mehr als 1 s neben dem Raster).
+    Eine Luecke ist ein Abstand ab 1,5 Takten; der Raster beginnt bei 1970 (Funding liegt bis zu 47 ms daneben und zaehlt nicht)."""
+    fehl = [round((b - a) / step) - 1 for a, b in zip(ts, ts[1:]) if b - a > 1.5 * step]
+    abseits = sum(1 for t in ts if abs((t + step // 2) % step - step // 2) > 1000)
+    return len(fehl), sum(fehl), (max(fehl) if fehl else 0), abseits
+
+
 def pruefen(name, rows, step=None):
     """Kurzbericht: Zeilen, Zeitraum, Luecken gegenueber dem erwarteten Abstand."""
     if not rows:
@@ -217,8 +225,8 @@ def pruefen(name, rows, step=None):
     ts = [r[0] for r in rows]
     s = f'{name}: {len(rows)} Zeilen, {dt.datetime.fromtimestamp(ts[0] / 1000, dt.timezone.utc):%Y-%m-%d %H:%M} bis {dt.datetime.fromtimestamp(ts[-1] / 1000, dt.timezone.utc):%Y-%m-%d %H:%M}'
     if step:
-        gaps = [(b - a) for a, b in zip(ts, ts[1:]) if b - a != step]
-        s += f', Luecken {len(gaps)}, groesste {max(gaps) // step if gaps else 0} Schritte'
+        n, fehl, gross, abseits = raster(ts, step)
+        s += f', Luecken {n} (fehlende Kerzen/Werte {fehl}, groesste Luecke {gross})' + (f', {abseits} Zeilen neben dem Raster' if abseits else '')
     return s
 
 
@@ -249,7 +257,7 @@ def main(out, teile):
         for sym in SYMS:
             r = funding(sym)
             write_gz(f'{out}/futures_funding_{sym}.csv.gz', 't,rate', r)
-            berichte.append(pruefen(f'futures_funding_{sym}', r))
+            berichte.append(pruefen(f'futures_funding_{sym}', r, 28_800_000))
             print(berichte[-1], f'({time.time() - t0:.0f}s)', flush=True)
     if 'metrics' in teile:
         for sym in SYMS:

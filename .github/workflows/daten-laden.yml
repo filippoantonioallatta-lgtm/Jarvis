@@ -7,7 +7,6 @@ on:
   push:
     branches: [scanner-test]
     paths: ['tools/scanner/daten_laden.py', 'tools/scanner/daten_manifest.py', '.github/workflows/daten-laden.yml']
-  workflow_dispatch:
 
 permissions:
   contents: write
