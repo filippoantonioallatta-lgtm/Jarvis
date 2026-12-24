@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-24T08:40:09.165032+00:00",
+  "updated": "2026-12-24T09:34:47.105784+00:00",
   "articles": [
+    {
+      "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
+      "text": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
+      "date": "Thu, 24 Dec 2026 10:24:41 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "DEL: Kölner Haie stellen Trainer Berglund frei",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-koelner-haie-stellen-trainer-berglund-frei-100.html",
+      "text": "Die Kölner Haie haben sich nach nur sechs Monaten von Trainer Thomas Berglund getrennt. Auch Co-Trainer Henrik Stridh muss gehen.",
+      "date": "Thu, 24 Dec 2026 09:48:14 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Mehr Angriffe auf Mitarbeiter der Deutschen Bahn",
+      "uri": "https://www.tagesschau.de/inland/angriffe-bahn-mitarbeiter-zahlen-100.html",
+      "text": "Der gewaltsame Tod eines Zugbegleiters im Februar hatte bundesweit Entsetzen ausgelöst. Nun zeigen neue Zahlen der deutschen Bahn: Bis Oktober dieses Jahres hat es mehr Angriffe auf Bahn-Beschäftigte gegeben als im Vorjahreszeitraum.",
+      "date": "Thu, 24 Dec 2026 09:48:06 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Mindestens 25 Bergleute aus überfluteter Goldmine in Bolivien gerettet",
       "uri": "https://www.tagesschau.de/ausland/amerika/bolivien-rettung-bergleute-goldmine-ueberschwemmungen-elnino-100.html",
@@ -97,13 +118,6 @@
       "uri": "https://www.sportschau.de/regional/rbb/rbb-del-eisbaeren-gewinnen-nach-penaltyschiessen-in-iserlohn-100.html",
       "text": "Nach Rückstand kommen die Eisbären in der DEL gegen Iserlohn zurück und dürfen ganz am Ende sogar noch über einen Sieg jubeln.",
       "date": "Wed, 23 Dec 2026 23:29:49 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Kölner Haie lassen sich von effektiven Augsburgern auskontern",
-      "uri": "https://www.sportschau.de/regional/wdr/wdr-koelner-haie-lassen-sich-von-effektiven-augsburgern-auskontern-104.html",
-      "text": "Die Kölner Haie haben eine klare Niederlage gegen die Augsburger Panther kassiert. Entscheidend war das erste Drittel.",
-      "date": "Wed, 23 Dec 2026 23:29:04 +0100",
       "category": "Sport"
     },
     {
@@ -615,7 +629,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
       "text": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
       "date": "Wed, 23 Dec 2026 10:12:13 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Das russische Eishockey feiert und wehrt sich",
@@ -664,7 +678,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
       "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
       "date": "Wed, 23 Dec 2026 08:39:06 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
@@ -1091,20 +1105,6 @@
       "uri": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html",
       "text": "Der islamistische Terroranschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben damals, es gab Dutzende Verletzte. Wie blicken Hinterbliebene und Ersthelfer darauf zurück? Von E. Neumeier und K. Moeck.",
       "date": "Sat, 19 Dec 2026 05:00:25 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Tschentscher: \"Ein starkes Signal an Dobrindt und die Regierung\"",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/tschentscher-afd-tagesthemen-100.html",
-      "text": "Hamburgs Erster Bürgermeister sieht in dem Bundesrats-Votum zur AfD einen Auftrag an die Bundesregierung. Falls es zu einem Verbotsverfahren kommen sollte, müsse dies gut vorbereitet sein, sagte der SPD-Politiker in den tagesthemen.",
-      "date": "Sat, 19 Dec 2026 00:02:23 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-      "text": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-      "date": "Fri, 18 Dec 2026 20:25:47 +0100",
       "category": "Deutschland"
     },
     {
