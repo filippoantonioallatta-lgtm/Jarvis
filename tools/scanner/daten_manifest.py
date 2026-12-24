@@ -9,7 +9,7 @@ import os, sys, gzip, json, hashlib, datetime as dt
 
 QUELLEN = {
     'binance': 'data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml',
-    'kraken': 'Kraken BTC/EUR aus der Datenbank (kraken_btc_eur_5m, daraus 1h), Export vom 18.12.2026 (Pruefsummen damals gegen das Manifest geprueft)',
+    'kraken': 'Kraken EUR-Paare aus der Jarvis-Datenbank (BTC/EUR: kraken_btc_eur_5m, daraus 1h; Coins: trading_candles, 5-Minuten-Kerzen zu Stunden zusammengesetzt), Export vom 18.12.2026 (Pruefsummen damals gegen das Manifest geprueft)',
     'jarvis_live': "Jarvis' eigene Aufzeichnung (Tabelle trading_market, BTC/EUR 5 Minuten, Kraken-Kurse), Export vom 24.12.2026; zusammengesetzt aus dem Export vom 18.12. und neuen Zeilen, 101 ueberlappende Zeilen identisch",
 }
 

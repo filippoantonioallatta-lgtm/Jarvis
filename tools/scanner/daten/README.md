@@ -16,10 +16,12 @@ Zeilenzahl, Zeitraum, Lücken, leere Felder, Größe und SHA-256 jeder Datei ste
 | `binance/futures_metrics_1h_<SYM>` | Kennzahlen je volle Stunde: t,oi,oiv,tt_cnt,tt_sum,ls_cnt,taker | BTC 01.09.2020 – 22.12.2026, ETH 01.12.2021 – 22.12.2026 | 55.250 / 44.339 |
 | `kraken/btceur_1h_2013_2021` | Kraken BTC/EUR, Stundenkerzen: t,o,h,l,c,v,n | 10.09.2013 – 22.11.2021 | 70.629, 265 Lücken |
 | `kraken/btceur_5m_2026` | Kraken BTC/EUR, 5-Minuten-Kerzen: t,o,h,l,c,v | 01.01. – 30.09.2026 | 78.614, 7 Lücken (10 Kerzen) |
+| `kraken/<coin>eur_1h_2026` | Kraken-EUR-Paare ADA, DOGE, DOT, ETH, LINK, LTC, SOL, XRP, Stundenkerzen aus 5-Minuten-Kerzen: t,o,h,l,c,v,n | 01.01. – 31.03.2026 | je 2.160, lückenlos |
 | `jarvis_live/btceur_5m_live` | Jarvis' eigene Aufzeichnung (Kraken-Kurse): t,o,c,v | 27.11.2026 22:00 – 24.12.2026 03:25 | 7.554, lückenlos, 4 ohne Volumen |
 
 Quellen: Binance-Dateien von data.binance.vision (öffentlich, nur lesen); Kraken-Dateien und Live-Datei aus der Jarvis-Datenbank
-(Export 18.12. bzw. 24.12.2026, Live-Datei aus altem Export plus neuen Zeilen, 101 überlappende Zeilen identisch).
+(Export 18.12. bzw. 24.12.2026, Live-Datei aus altem Export plus neuen Zeilen, 101 überlappende Zeilen identisch). Die Kraken-Dateien
+und die erste Fassung der Live-Datei lagen bis dahin auf dem Branch `analysis-export`, der nicht mehr gebraucht wird.
 
 Kennzahlen: `oi` offene Positionen (in BTC bzw. ETH), `oiv` deren Wert in USDT, `tt_cnt` und `tt_sum` Top-Trader-Long/Short-Verhältnis
 (nach Konten bzw. Positionen), `ls_cnt` Long/Short-Verhältnis aller Konten, `taker` Taker-Kauf/Verkauf-Verhältnis.
@@ -38,6 +40,8 @@ Kennzahlen: `oi` offene Positionen (in BTC bzw. ETH), `oiv` deren Wert in USDT, 
 - **Kraken 2013–2017:** bei 1.569 Stundenkerzen (fast alle 2013–2016, dünner Handel) liegen Open oder Close knapp außerhalb von High/Low
   (Median 1e-7 relativ, bei 379 Kerzen über 0,1 %, höchstens 3,7 %). Ab 2018 kommt das nicht mehr vor (2017 einmal). Wer diese Jahre
   braucht, setzt `h = max(o,h,c)` und `l = min(o,l,c)`.
+- **Kraken-Coins 2026:** bei ADA, DOGE, LINK und XRP liegt in 8–19 % der Kerzen Open oder Close minimal außerhalb von High/Low (höchstens 0,063 %),
+  vermutlich weil Open und Close auf die Preisstufe gerundet sind. Bei BTC, ETH, DOT, LTC und SOL kommt das nicht vor.
 - **Kraken-Lücke:** vom 01.10. bis 27.11.2026 gibt es keine Aufzeichnung (zwischen `kraken/btceur_5m_2026` und `jarvis_live`).
   Binance deckt diese Zeit ab.
 - **Nicht kopiert:** `kraken_btc_eur_5m` in der Datenbank hat 878.614 Zeilen (09/2013 – 09/2026). Ein Vollexport kostet rund 0,9 Mio.
@@ -47,7 +51,7 @@ Kennzahlen: `oi` offene Positionen (in BTC bzw. ETH), `oiv` deren Wert in USDT, 
 
 ## Prüfungen beim Anlegen (24.12.2026)
 
-- Alle 19 Dateien: sortiert, eindeutig, keine NaN außer den 4 Live-Zeilen ohne Volumen, Prüfsummen gleich dem Manifest.
+- Alle 27 Dateien: sortiert, eindeutig, keine NaN außer den 4 Live-Zeilen ohne Volumen, Prüfsummen gleich dem Manifest.
 - Binance: kein Verstoß gegen High ≥ Open/Close ≥ Low, keine Preise ≤ 0, kein negatives Volumen.
 - 5-Minuten-Kerzen zu Tagen zusammengesetzt gegen die Tageskerzen (3.382 vollständige Tage): High, Low und Close zu 100 % gleich,
   Open an 3 Tagen anders (alle 2017), Volumen an 12 Tagen leicht anders (höchstens 2,4 %).
