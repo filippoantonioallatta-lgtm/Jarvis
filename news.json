@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-24T16:29:35.203974+00:00",
+  "updated": "2026-12-24T17:25:48.383738+00:00",
   "articles": [
+    {
+      "title": "Gummersbachs Häseler fällt für die WM aus",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-gummersbachs-haeseler-faellt-fuer-die-wm-aus-100.html",
+      "text": "Die deutsche Handball-Nationalmannschaft muss bei der Heim-WM im Januar auf Mathis Häseler vom VfL Gummersbach verzichten.",
+      "date": "Thu, 24 Dec 2026 18:12:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+      "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+      "date": "Thu, 24 Dec 2026 17:31:03 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Windwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXZ4NnREZ3dkNzZMWVVVWUhFV056bTNabXE4eTMtNTRVbkI5WVYyRlpYbmlISC0xMDFmcDVVeEEwSExPb0FKaFRUNHdWVDJQeUlXNXhMdk1vOTlCTndVaDdHbldJellNMVBMLTVBcUtOUjYyZ3h0a3Vjd2dfaHdPVU9uM1pBV1A3bVcxV05XcGRKemRyeFJxTkNYTDZLZHM3Znl2ZExfdXVDY2dUMEE?oc=5",
+      "text": "Windwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
+      "date": "Thu, 24 Dec 2026 16:21:32 GMT",
+      "category": "Remscheid"
+    },
     {
       "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
       "uri": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
@@ -28,13 +49,6 @@
       "text": "Meta will die Umstellung seiner Dienste auf postquantensichere Verschlüsselung bis Ende 2027 vollzogen haben. Den Anfang machen Einzelchats in WhatsApp.",
       "date": "2026-12-24T16:21:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-      "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
-      "date": "Thu, 24 Dec 2026 16:05:39 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Withings U-Scan im Test: Smarte Urinanalyse für zu Hause",
@@ -147,13 +161,6 @@
       "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
       "date": "Thu, 24 Dec 2026 12:35:39 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Windwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOXZ4NnREZ3dkNzZMWVVVWUhFV056bTNabXE4eTMtNTRVbkI5WVYyRlpYbmlISC0xMDFmcDVVeEEwSExPb0FKaFRUNHdWVDJQeUlXNXhMdk1vOTlCTndVaDdHbldJellNMVBMLTVBcUtOUjYyZ3h0a3Vjd2dfaHdPVU9uM1pBV1A3bVcxV05XcGRKemRyeFJxTkNYTDZLZHM3Znl2ZExfdXVDY2dUMEE?oc=5",
-      "text": "Windwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
-      "date": "Thu, 24 Dec 2026 11:08:39 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
@@ -667,13 +674,6 @@
       "category": "Sport"
     },
     {
-      "title": "Tennis: Marvin Möller bei den Australian Open - Grand-Slam-Debüt mit 27",
-      "uri": "https://www.sportschau.de/regional/ndr/tennis-profi-marvin-moeller-grand-slam-debuet-mit-27-jahren-australian-open,tennis-marvin-moeller-102.html",
-      "text": "Der Hamburger Marvin Möller hat sich für die Australian Open qualifiziert. Am 2. Weihnachtstag fliegt der \"Spätstarter\" in sein größtes Abenteuer.",
-      "date": "Wed, 23 Dec 2026 12:11:04 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "heise-Angebot: iX-Workshop: Netzwerkarchitekturen in Proxmox aufbauen, verwalten und schützen",
       "uri": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11550325.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Lernen Sie, Proxmox-VE-Netzwerke professionell zu planen, abzusichern und zu optimieren – inklusive Multi-Tenant-Architekturen und Performance-Tuning.",
@@ -909,6 +909,13 @@
       "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcTBlQjVFc3A2LUM4dC1QRkNNVVpaa1EyUGdBb3poaW5lTVA3aXR6TEh5ZWNtMWpsWGQxR0oxZUxJVlozNlVMdjNCdjBMZVU2S0xlYzNXaUFxX3l3UXJWaDV5ZC1nam1FTE5vZTRLZDBURWFlSWp1dEZfck1CbUx6Z0JTWFFlWU5iN1VRX244RmNjZw?oc=5",
       "text": "Judenhass bleibt Thema in Remscheid und Solingen  Radio RSG",
       "date": "Tue, 22 Dec 2026 15:12:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: 1000 Demonstranten für den Kinderschutz - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSmlPYjdJQkl5OGZ3MUNSMXdPTjVIeWdlYnZLUTBYNGdILXhjSVNEd2ctakd1bl8wcnp6cmZ2VnBtSjdVOGFWaTNWR3FhdG1EeGh4RUdEZ2JmN292UjhpWFhFMVJ5VEt1eW04MWlNUTctOUdUbktTR2g1Skx6VWQzdUN3aVZzcG1LMkJham1CU01WT0Qw?oc=5",
+      "text": "Remscheid: 1000 Demonstranten für den Kinderschutz  Radio RSG",
+      "date": "Tue, 22 Dec 2026 15:08:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1168,13 +1175,6 @@
       "uri": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZhVUlhSFFNWU1iZ2FsM2JvRTR3WjJGNkVYeS1mVTloaXRIUDIweVRmMC02SzNuUzE4U3dZQlVoU3NYR2kwOXE3SXBOZ0hWdTlrVV9qb3RRb09Nb05hLXFmekxvaTktV0Z0RE5veS1nUG9iNXhNdXBCRl9JMDBsYlRUM19aTk9xWlFkcWRUMFF3SGRXaFFVYXlUZ0FKTnBveEpTVlJFLWxqZElFV25BdHVQM0dCM1ExaXdPOHlNUzN2RVNYWTVpaTM0ek1SY3ZQd2JBTGJaV3JySTVoVFhDc3FGUnVKTk02?oc=5",
       "text": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht  RTL.de",
       "date": "Fri, 18 Dec 2026 17:43:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können? - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGlqbGFDeENyV2todTlNTUZQcDZKdnZnT3MtLWFlY1E1cnZTRGVlMEsxWGdwRFk1Mjk5UXpiNGR1QWdMNHQxMmIteUxieEtNWXRUdy1mTUFqQzViQlltLXlRVFBJTTNtdlU3UHo4UnpEeGZweGhBSjVtU21McnVYSdIBf0FVX3lxTFBweWJJa25BNmJxTUhqOXpOX3A3R2lFV3ZUck15SFM4b2E3bHNPNEVmRXpSTm02elQ0NzFQbHdJVjJILXpYM2x1QUFPUXNOVF96d1FiNVB6LUVGYTdydDdiNUxiakUzY3cwOVI4THRqUXlxZGRXU2JqRVMzNkhHam8?oc=5",
-      "text": "Junge in Remscheid missbraucht: Warum hat niemand den Täter stoppen können?  WDR",
-      "date": "Fri, 18 Dec 2026 16:46:08 GMT",
       "category": "Remscheid"
     },
     {
