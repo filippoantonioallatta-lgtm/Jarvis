@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-24T14:33:25.598710+00:00",
+  "updated": "2026-12-24T15:30:39.929422+00:00",
   "articles": [
+    {
+      "title": "WhatsApp: Private Chats werden postquantensicher",
+      "uri": "https://www.heise.de/news/WhatsApp-Private-Chats-werden-postquantensicher-11571579.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Meta will die Umstellung seiner Dienste auf postquantensichere Verschlüsselung bis Ende 2027 vollzogen haben. Den Anfang machen Einzelchats in WhatsApp.",
+      "date": "2026-12-24T16:21:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+      "text": "Die Waffenruhe zwischen Russland und der Ukraine wird offenbar weitgehend eingehalten, auch wenn beide Seiten Verstöße melden. Zwei Tage lang sollen die Kämpfe ruhen. Mehrere EU-Regierungschef fordern eine Verlängerung.",
+      "date": "Thu, 24 Dec 2026 16:05:39 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Withings U-Scan im Test: Smarte Urinanalyse für zu Hause",
+      "uri": "https://www.heise.de/bestenlisten/testbericht/withings-u-scan-im-test-smarte-urinanalyse-fuer-zu-hause/rg21l0m?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Urinanalyse zu Hause statt beim Arzt? Der Withings U-Scan ist ein ungewöhnliches Gesundheits-Gadget. Wir wagen den Test.",
+      "date": "2026-12-24T16:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Klimaresistenter Hopfen  - schmeckt das Bier bald anders?",
+      "uri": "https://www.tagesschau.de/wissen/klima/klimaresistenter-hopfen-100.html",
+      "text": "Hopfen reagiert empfindlich auf die Erderwärmung. Die Branche setzt deshalb stärker auf hitzeresistente Neuzüchtungen. Für die Brauereien bedeutet das eine Umstellung. Hat das auch Auswirkungen auf den Geschmack? Von Simon Plentinger.",
+      "date": "Thu, 24 Dec 2026 15:46:07 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kommentar zur KI-Kryptoanalyse: Nichts Genaues weiß man immer noch nicht",
+      "uri": "https://www.heise.de/meinung/Kommentar-zur-KI-Kryptoanalyse-Nichts-Genaues-weiss-man-immer-noch-nicht-11570649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zwei KI-generierte Paper heizen die Gerüchteküche um möglicherweise gebrochene ECC weiter an. Kathrin Stoll fragt sich: Ist das die Zukunft der Forschung?",
+      "date": "2026-12-24T15:36:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Niederlande: Verkaufsverbot für Meta-Brillen, Verarbeitungsverbot für Bilddaten",
       "uri": "https://www.heise.de/news/Niederlande-Verkaufsverbot-fuer-Meta-Brillen-Verarbeitungsverbot-fuer-Bilddaten-11571571.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -35,6 +70,13 @@
       "text": "Nach mehreren Jahren Krieg in der Region wird in Bethlehem wieder Weihnachten gefeiert. Einige Palästinenser fassen neue Zuversicht. Doch die christlichen Gemeinden in der Gegend schrumpfen. Von Bettina Meier.",
       "date": "Thu, 24 Dec 2026 15:01:08 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "El Mala geht voran - Acht-Millionen-Mann außen vor",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-el-mala-geht-voran-acht-millionen-mann-aussen-vor-100.html",
+      "text": "Der 1. FC Köln hat wechselhafte Monate hinter sich. Zur Winterpause lassen sich dennoch klare Gewinner und Verlierer ausmachen.",
+      "date": "Thu, 24 Dec 2026 14:43:00 +0100",
+      "category": "Sport"
     },
     {
       "title": "Streit um Drohnen-Nutzung: SpaceX ändert Starlink-Regeln für Ukraine",
@@ -405,7 +447,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html",
       "text": "Immer wieder kommt es in den baltischen Staaten, aber auch in Finnland zu Luftraumverletzungen. Nun hat die finnische Luftwaffe ein unbekanntes Flugobjekt verfolgt und abgewehrt. Offenbar kam es aus Richtung Russland.",
       "date": "Wed, 23 Dec 2026 17:13:14 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "DSA-Datenbank: Marktplätze verschleiern illegale Ware mit AGB-Labels",
@@ -476,13 +518,6 @@
       "text": "Niko Springer hat die Hürde in der zweiten Runde der Darts-WM genommen. Der Deutsche besiegte den Japaner Ryuta Arihara souverän.",
       "date": "Wed, 23 Dec 2026 15:10:07 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Zum Tod von Clint Eastwood - So unverwüstlich wie kein anderer",
-      "uri": "https://www.tagesschau.de/kultur/clint-eastwood-nachruf-100.html",
-      "text": "Viel Text brauchte er nie: Clint Eastwoods Markenzeichen waren wortkarge Außenseiter, die ihre Sache allein erledigten. Ein Ethos, das auch den Mann hinter der Kamera auszeichnete. Ein Nachruf von Peter Jungblut.",
-      "date": "Wed, 23 Dec 2026 15:06:08 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
@@ -653,32 +688,11 @@
       "category": "Technik"
     },
     {
-      "title": "Verkor im Verzug: Renault muss weiter Akkus von LG aus Polen kaufen",
-      "uri": "https://www.heise.de/news/Verkor-im-Verzug-Renault-erhaelt-nur-Testakkus-statt-vereinbarter-Grossserie-11570417.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Eines der Vorzeigeprojekte der europäischen Batteriestrategie, Verkor, ist im Verzug: Renault bekam lediglich Testakkus und muss vorerst weiter bei LG kaufen.",
-      "date": "2026-12-23T11:40:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Apple im Jahresrückblick: Von Top-Hardware bis zum KI-Dilemma | Mac & i-Podcast",
-      "uri": "https://www.heise.de/news/Apple-im-Jahresrueckblick-Von-Top-Hardware-bis-zum-KI-Dilemma-Mac-i-Podcast-11569895.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Von Neo über Duo bis zum Touch-Mac: Spannende neue Hardware kollidiert mit einer hinterherhechelnden Siri AI. Wir blicken zurück auf das Apple-Jahr.",
-      "date": "2026-12-23T11:22:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
       "uri": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
       "text": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
       "date": "Wed, 23 Dec 2026 11:19:38 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Apple macht auch deutsches Supportforum dicht",
-      "uri": "https://www.heise.de/news/Apple-macht-auch-deutsches-Supportforum-dicht-11568732.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bereits im November hatte Apple mit der Einstellung seiner „Support Community“ begonnen. Nun ist auch das deutsche Forum gelöscht worden.",
-      "date": "2026-12-23T11:19:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Trump-Stiftung kauft Rotkreuz-Grundstück nahe dem Weißen Haus",
@@ -777,13 +791,6 @@
       "text": "Deutsche Hilfsorganisationen haben 2026 eine anhaltend hohe Spendenbereitschaft verzeichnet. Sowohl die Diakonie Katastrophenhilfe, als auch Caritas international und Welthungerhilfe betonten, die Solidarität sei bemerkenswert.",
       "date": "Wed, 23 Dec 2026 05:30:46 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Israels neuer Regierungschef Eisenkot von Trump in Florida empfangen",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html",
-      "text": "US-Präsident Trump hat Israels neuen Premier Eisenkot auf seinem Anwesen in Florida empfangen. Nach dem Gespräch sagte er, dass es keine unmittelbaren Pläne für einen weiteren Angriff gegen Iran gebe.",
-      "date": "Wed, 23 Dec 2026 02:22:53 +0100",
-      "category": "Welt"
     },
     {
       "title": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
@@ -979,13 +986,6 @@
       "uri": "https://www.ardsounds.de/episode/urn:ard:episode:d57a16d702cf2d6a/",
       "text": "Schon während der Fußball-WM der Männer in Katar 2022 gab es vollmundige Versprechen. Entschädigungen sollten gezahlt werden. Vier Jahre später ist die Bilanz ernüchternd.",
       "date": "Tue, 22 Dec 2026 08:59:38 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Bundesliga Talent Series: Was zählt, ist Zeit aufm Platz",
-      "uri": "https://www.sportschau.de/regional/hr/hr-talent-series-der-bundesliga-das-koennte-eine-gute-idee-gewesen-sein-100.html",
-      "text": "Mit der Talent Series hat die Bundesliga im Sommer einen neuen Wettbewerb geschaffen, um Talenten mehr Spielpraxis zu ermöglichen. Das könnte eine gute Idee gewesen sein.",
-      "date": "Tue, 22 Dec 2026 07:25:05 +0100",
       "category": "Sport"
     },
     {
@@ -1280,13 +1280,6 @@
       "uri": "https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html",
       "text": "Millionen Menschen haben KI-Figuren von Character.AI ihre Sorgen anvertraut. Nun ist der Anbieter insolvent und ein US-Gericht entscheidet über den Verkauf der Chatverläufe. Der Fall zeigt, wie wertvoll diese Daten sind. Von Pascal Kiss.",
       "date": "Mon, 14 Dec 2026 11:23:02 +0100",
-      "category": "Wissenschaft"
-    },
-    {
-      "title": "Geminiden-Sternschnuppen erreichen ihren Höhepunkt",
-      "uri": "https://www.tagesschau.de/wissen/weltraum/sternschnuppen-geminiden-norddeutschland-100.html",
-      "text": "Ihre Entstehung war lange ein Rätsel: Der Sternschnuppenstrom der Geminiden steht kurz vor seinem Höhepunkt. Ihr Erscheinen am Nachthimmel verspricht ein Spektakel zu werden - doch das Wetter spielt wohl nicht mit. Von Uwe Gradwohl.",
-      "date": "Sun, 13 Dec 2026 09:05:31 +0100",
       "category": "Wissenschaft"
     },
     {
