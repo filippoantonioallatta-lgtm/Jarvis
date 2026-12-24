@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-24T10:38:02.027528+00:00",
+  "updated": "2026-12-24T11:30:02.334155+00:00",
   "articles": [
+    {
+      "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
+      "uri": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
+      "date": "2026-12-24T12:01:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
       "text": "Die Waffenruhe in der Ukraine scheint bislang zu halten. Doch die zweitägige Feuerpause ist mehreren EU-Staatschefs zu kurz, darunter Kanzler Merz. Sie fordern, die Kämpfe für mindestens zwei Wochen auszusetzen.",
-      "date": "Thu, 24 Dec 2026 11:31:09 +0100",
+      "date": "Thu, 24 Dec 2026 11:55:27 +0100",
       "category": "Allgemein"
     },
     {
@@ -91,13 +98,6 @@
       "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
       "date": "Thu, 24 Dec 2026 08:20:35 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUk5zZzZLdlMydmNCZXFjQVlJNFhpdEtSUXJhYUp6YXhVdFJyUUttcml3UDlyazJ6UDhPSnFXT2FfbUVUR0pJNXZjaGxSVS1JaXgwWE12dlBZektvbVV0dXhpLXhPdkZLNGE3bnlncVVIVDBFWkpVMVNnYXpNRDBJNTZObVJ6QTRLNEM1LU91emExenRtQ3hxS25OLXNxR2U3Q19odXN4MnBGXzFOOXVDZHZVZFZ6dnFMOG9N?oc=5",
-      "text": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen  tixio - Nachrichten",
-      "date": "Thu, 24 Dec 2026 07:15:40 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "heise-Angebot: iX-Workshop: Sichere Softwareentwicklung – Schwachstellen erkennen und vermeiden",
@@ -618,13 +618,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
-      "uri": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
-      "date": "2026-12-23T11:00:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Grenzkontrollsystem EES: Luftfahrtbranche warnt vor Weihnachtsstau an Flughäfen",
       "uri": "https://www.heise.de/news/Grenzkontrollsystem-EES-Luftfahrtbranche-warnt-vor-Weihnachtsstau-an-Flughaefen-11570431.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Drei Mitgliedstaaten trödeln bei der Einführung der digitalen Grenzkontrolle. Die EU-Kommission macht Druck, die Luftfahrtbranche warnt vor Weihnachtsstau.",
@@ -758,13 +751,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Hit Radio FFH",
-      "uri": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSG1OX3hYakU4S2d6MEUzOHJpeEJTZDNLYVdjcERKZEtCdW5iZXRiNkZ0Tk9FaTdiNE9mTWExcW1FSWlyWUdzU0lQX0VfUDhaaUR5d1hKTTFoV2hWREtTeXFfTzZrdWRlRU91UmlMb2trT0RHTi1oLUVrS0JRZG1XdzRiNzhOaEdWVkZNcmxEdW9YWWZkRy1reW1ranNZYm0yaG9LT0hOQXAyQQ?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  Hit Radio FFH",
-      "date": "Tue, 22 Dec 2026 19:08:01 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
       "text": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen. Aus NRW klagten sieben von ihnen vor dem Bundesverfassungsgericht - ohne Erfolg. Von Nikolai Vack.",
@@ -849,13 +835,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - DIE ZEIT",
-      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONnBRcjctXzRJN3M0djZfbk9TQ1Ribm9sS0hUcGZPRml2SUtEdUdyYUR6eUN4eC1Lc2dsZEI5ZU5NeWVyVGNJeC1naEpORkVObXZFRGpIcFJOWDJ4RV9uM3lIWVJHaDlDcDdpUmMya2tZMlJHMUhLTWhuNlAxYmNWVUxEaUpkYnhPVk1VaHIwTGdoNTFYR0ZmMm4xSQ?oc=5",
-      "text": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  DIE ZEIT",
-      "date": "Tue, 22 Dec 2026 15:14:12 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - STERN.de",
       "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0lRSzhRWjVvWkRRZG9WcXVIVjgxSHpfcS1yZ0pweDN3TVJ2M1VNdWh1c0ZRcktGOXhfb3Z6b3BudjFoQ09SRndPOFhaRll2NDM3TVcyTUtmcFFiNDV5U0dUeHY3eWRTRlpiZndBWFFYUEh2alBiT1I0bXo0bWpmek9mcXlyd2g5cGs1dTFhazl1eGQ2bVRBYW1pX1dPZWdZVUFjR0RZbnltdC1renpZdHViWnlSR3BQMTV2YTRLbTl6U1pHRDNYRUZUS1FhMTM4MHloTTJJd3N6T0dHdWR5YWpsS1dsRms?oc=5",
       "text": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  STERN.de",
@@ -903,6 +882,13 @@
       "text": "Mieten und Kaufpreise werden Wirtschaftsforschern zufolge in den kommenden Jahren weiter steigen - allerdings eher moderat. Doch knapper Wohnraum und fehlende bezahlbare Angebote bleiben ein großes Problem.",
       "date": "Tue, 22 Dec 2026 14:16:39 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Remscheid und Solingen sind Taser-Vorbild für die Polizei - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjZfQ1FQU3U4VzdBMjZweHRYdXdNSUF0SGY0cGRTTnNoTHJYbDNRcEhxNTdtc3FPZV9jVUlzbVE0QXZuazZHRDFkZndxb3o3ZHBpbXI5TjYySEwwdUsyeG9rMV9aeUhYOV81R2dHVzJIdDIzZmlUeHp4ZGtzR1ZXNjhGQVBjZ1M5c0pWZHRSVXMtdlhieklNRDBpZjBRQ0U?oc=5",
+      "text": "Remscheid und Solingen sind Taser-Vorbild für die Polizei  Radio RSG",
+      "date": "Tue, 22 Dec 2026 13:08:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
@@ -980,6 +966,13 @@
       "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
       "date": "Mon, 21 Dec 2026 21:51:23 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "31-Jähriger in Remscheid vermisst – Polizei bittet um Mithilfe (Foto-Link) - LokalKlick",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTmJiUXlhNUJCdlFuVDFtZjcxOHBuemE0bnRGTXZPRjlITF9PZ2FSVlpSbEppNEhacW1mazRBRDJqZ2hKa3VhNWhoRWdwQk5WZUVHbDJSTkV2bmlPQmVFcnBmZXMxYmRhTk5WOHdUTlJtQjdpS05sTl9sZzJ1ZGM3NTJ2RWZJX3VpSWJZeG4wRm02Ty15Qmtn?oc=5",
+      "text": "31-Jähriger in Remscheid vermisst – Polizei bittet um Mithilfe (Foto-Link)  LokalKlick",
+      "date": "Mon, 21 Dec 2026 17:43:17 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Kosten für Pflegeheime deutlich gestiegen",
@@ -1122,6 +1115,13 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Remscheid: Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter - Video - WELT",
+      "uri": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMThkSnFMQk4yZUExWkJWWDI5SEZhWEdmdE1sSmNxXzlvc2FHSF94X0NsdWs5VWJXQXRRR29KbS1GTWV1TkZHWmcxTmN5NTBUbFRqYi1vSGpDWWltTTRZRmVGa0piTzB4ck1BZ0VMaDNkOTB0REJjNU1UZkJUS3g3ZEJnLTZNTjNTenVpVzREU0VEQjR5Y21lRHRuZEs2RG1OV24yNjlNNnFyajNNY2w2YV9CMGdXUHp4SkJLUVdTQkZ0eXdESnlPbjhEeEQzeVlCbEpFcGZVc2VkWVE?oc=5",
+      "text": "Remscheid: Mann lockt Jungen in Wohnung – U-Haft für verurteilten Sexualstraftäter - Video  WELT",
+      "date": "Sat, 19 Dec 2026 09:18:27 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde - WDR",
       "uri": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHRfNnhUeUFaa0JyWFVVY0VXTHk4c3hZTVVvWW1FbWJQRldXbmRudVpOMXE2N0dsR21fUG1TOUNMTUNtY0xMb3ZqaEd3Y3ZMSWNvM1REX2g3TUE3bTRvdUdNUExZY2VuV2NqQjlMSWE0cTd1cWJKM3lhMW1QaWFRaVFNSlZlZndYV2JReXlIcVQwS0ZzOEh1dGY3MnJaRWxfVzVYN0p30gGkAUFVX3lxTE1QSGhUblBZRW56NE9mcTkwTVA3eGIzSWdpWF9MaFJ0ellzTW9sMk5lVjB6Y1pERTRvY3FPMHE0eEgzWTF6TjhpX2VyWjFLOENMdy1Za0ZxT0lFX0dWOEVrTEEzNHg2Q2pkX0tVRkRDZnlSVHdpMDlDVlhueVVuRXZNRm9haXRkUFAtNWVnbWlNZGxJNFFwM1VTbDlPRlF5cWMwZF9n?oc=5",
       "text": "Was macht der Fall Remscheid mit Familien? | Aktuelle Stunde  WDR",
@@ -1171,17 +1171,17 @@
       "category": "Remscheid"
     },
     {
-      "title": "Zehnjähriger aus Remscheid wieder da: U-Haft für verdächtigen Sexualstraftäter angeordnet - Ruhr Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZFRDR3pxeWJCUGFSeUdzWWExb0o5R00yMkFwdHg0amVEZXAwNjFESk1nbVN2dWN2QzBBUmVvQzVTcGdYUHphMWlRSVBLZFFpcjgwM0FCYmI3eHVlamJGZHlVZmstaTVYLTJuLURYQmc3QWsxX2hEb0RtekxSZlF2c2s3TTRsU2w1OUpGZFM2UXNzWmt5cm85UHRVY1NrZUpwdERYbVU1T01CM2JQdlJEWUFtdFFDODVDWHQtY2RpVll6bFRaYnFRNGtqbG5HUGE2X3dOeHQwM1dSSGtlLUxieDEwWXNNV3c?oc=5",
-      "text": "Zehnjähriger aus Remscheid wieder da: U-Haft für verdächtigen Sexualstraftäter angeordnet  Ruhr Nachrichten",
-      "date": "Fri, 18 Dec 2026 13:11:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG1vZ2k0TW9DOG40akt2QzZSanJMZmw4bEczZGZ3UmM0V3lyM0ZqS293eVdjdWQwS1pxS081dk90Z3F5VnNXTnRDYW9EWjI1WVRPMEVXUmFmSi05Y3Y5akpEaURVTkg1NU9EMjFvRVktR2ttaGdLdWMtYUVNYlZOVUo1R2FJbDZQeUg0eGpKYmt6QWxPZW5Yanl0eS0yem8yZFIzM3NrTDlISkxnZHpkZUFucWhlcVgybkxjT0dqaXl4cUMwRUt4MDI5VXRCQQ?oc=5",
       "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
       "date": "Fri, 18 Dec 2026 13:06:13 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
+      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
+      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
       "category": "Remscheid"
     },
     {
