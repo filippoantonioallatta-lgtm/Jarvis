@@ -1,0 +1,40 @@
+name: Datenlager laden (oeffentliche Kursdaten)
+
+# Laedt BTCUSDT/ETHUSDT-Kursdaten von data.binance.vision (nur lesen) nach tools/scanner/daten/binance und
+# erneuert tools/scanner/daten/MANIFEST.json. Kein Zugriff auf D1, keine Schluessel, am Bot wird nichts geaendert.
+# Neu laden (z. B. fuer neue Tage): eine Zeile in dieser Datei oder in daten_laden.py aendern und pushen.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/daten_laden.py', 'tools/scanner/daten_manifest.py', '.github/workflows/daten-laden.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daten-laden
+  cancel-in-progress: false
+
+jobs:
+  laden:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet requests
+      - run: python tools/scanner/daten_laden.py --selftest
+      - run: python tools/scanner/daten_laden.py tools/scanner/daten/binance
+      - run: python tools/scanner/daten_manifest.py tools/scanner/daten
+      - name: Ergebnis ablegen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/daten
+          git commit -q -m "Datenlager: Kursdaten geladen (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test

@@ -1,0 +1,64 @@
+{
+ "dateien": {
+  "jarvis_live/btceur_5m_live.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2026-12-24 03:25",
+   "bytes": 113608,
+   "groesste_luecke_schritte": 0,
+   "luecken": 0,
+   "quelle": "Jarvis' eigene Aufzeichnung (Tabelle trading_market, BTC/EUR 5 Minuten, Kraken-Kurse), Export vom 24.12.2026; zusammengesetzt aus dem Export vom 18.12. und neuen Zeilen, 101 ueberlappende Zeilen identisch",
+   "sha256": "20fa8c7698e676d11c368491226546ed37dc7510451dd45f7ee7d1f0546825cc",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "c",
+    "v"
+   ],
+   "von": "2026-11-27 22:00",
+   "zeilen": 7554
+  },
+  "kraken/btceur_1h_2013_2021.csv.gz": {
+   "abstand_ms": 3600000,
+   "bis": "2021-11-22 03:00",
+   "bytes": 1444584,
+   "groesste_luecke_schritte": 74,
+   "luecken": 265,
+   "quelle": "Kraken BTC/EUR aus der Datenbank (kraken_btc_eur_5m, daraus 1h), Export vom 18.12.2026 (Pruefsummen damals gegen das Manifest geprueft)",
+   "sha256": "e7269038c7c435d191769d5924967956000ab836c6ae3cddc11bf928dfb3a7c2",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v",
+    "n"
+   ],
+   "von": "2013-09-10 23:00",
+   "zeilen": 70629
+  },
+  "kraken/btceur_5m_2026.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2026-09-30 23:55",
+   "bytes": 1566753,
+   "groesste_luecke_schritte": 4,
+   "luecken": 7,
+   "quelle": "Kraken BTC/EUR aus der Datenbank (kraken_btc_eur_5m, daraus 1h), Export vom 18.12.2026 (Pruefsummen damals gegen das Manifest geprueft)",
+   "sha256": "6c29a0ac1e5c69ce3c4d0e667c01325f82d5392a4cdf790bbe1b1926e07e1696",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2026-01-01 00:00",
+   "zeilen": 78614
+  }
+ },
+ "hinweis": "t = Millisekunden seit 1970 (UTC). Kerzen: t = Beginn der Kerze. Abstand und Luecken beziehen sich auf den haeufigsten Abstand."
+}
