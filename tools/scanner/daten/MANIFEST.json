@@ -1,5 +1,323 @@
 {
  "dateien": {
+  "binance/futures_funding_BTCUSDT.csv.gz": {
+   "abstand_ms": 28800000,
+   "bis": "2026-11-30 16:00",
+   "bytes": 47163,
+   "groesste_luecke_schritte": 1,
+   "luecken": 4664,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "fa17fe71ea12825058f7e7d45d56344fe25c7dfdd385932f277d0a948104e9af",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "rate"
+   ],
+   "von": "2020-01-01 00:00",
+   "zeilen": 7578
+  },
+  "binance/futures_funding_ETHUSDT.csv.gz": {
+   "abstand_ms": 28800000,
+   "bis": "2026-11-30 16:00",
+   "bytes": 47134,
+   "groesste_luecke_schritte": 1,
+   "luecken": 4664,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "c2a3e44d0dc7956da649cae7ca5c7a02f4ea2e26f63389c88a297e4b2d391003",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "rate"
+   ],
+   "von": "2020-01-01 00:00",
+   "zeilen": 7578
+  },
+  "binance/futures_metrics_1h_BTCUSDT.csv.gz": {
+   "abstand_ms": 3600000,
+   "bis": "2026-12-22 23:00",
+   "bytes": 2007046,
+   "groesste_luecke_schritte": 11,
+   "luecken": 22,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "53da6d488492585ebbb77cb3d22383688f01008cc95f108715d70653d7991a25",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "oi",
+    "oiv",
+    "tt_cnt",
+    "tt_sum",
+    "ls_cnt",
+    "taker"
+   ],
+   "von": "2020-09-01 00:00",
+   "zeilen": 55250
+  },
+  "binance/futures_metrics_1h_ETHUSDT.csv.gz": {
+   "abstand_ms": 3600000,
+   "bis": "2026-12-22 23:00",
+   "bytes": 1648178,
+   "groesste_luecke_schritte": 11,
+   "luecken": 4,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "2b7b623f192ecba66776eadd2b9ae7efdcab53e4ac2f3697fe3e7a27db737c48",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "oi",
+    "oiv",
+    "tt_cnt",
+    "tt_sum",
+    "ls_cnt",
+    "taker"
+   ],
+   "von": "2021-12-01 00:00",
+   "zeilen": 44339
+  },
+  "binance/spot_1d_BTCUSDT.csv.gz": {
+   "abstand_ms": 86400000,
+   "bis": "2026-12-23 00:00",
+   "bytes": 132664,
+   "groesste_luecke_schritte": 0,
+   "luecken": 0,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "7f17ed7f9d10760e8e5e29fc081992319d07b500c27e959199f14e560fdc40c2",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v",
+    "qv",
+    "n"
+   ],
+   "von": "2017-08-17 00:00",
+   "zeilen": 3416
+  },
+  "binance/spot_1d_ETHUSDT.csv.gz": {
+   "abstand_ms": 86400000,
+   "bis": "2026-12-23 00:00",
+   "bytes": 123701,
+   "groesste_luecke_schritte": 0,
+   "luecken": 0,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "c9a93619f2a7bace40a6ba2bd4ba05411186d7e053e472205e6d5dd757f5743f",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v",
+    "qv",
+    "n"
+   ],
+   "von": "2017-08-17 00:00",
+   "zeilen": 3416
+  },
+  "binance/spot_5m_BTCUSDT_2017.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2017-12-31 23:55",
+   "bytes": 684313,
+   "groesste_luecke_schritte": 85,
+   "luecken": 3,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "6313f2ace415acc528247955679a531c8cd5ba48fe9dc13517353714f4bbf4cc",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2017-08-17 04:00",
+   "zeilen": 39311
+  },
+  "binance/spot_5m_BTCUSDT_2018.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2018-12-31 23:55",
+   "bytes": 2023334,
+   "groesste_luecke_schritte": 402,
+   "luecken": 9,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "8457e0ec43f49608ea6f5f0190032e8a05fd6bdd08429d0d253b28e73f268914",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2018-01-01 00:00",
+   "zeilen": 104328
+  },
+  "binance/spot_5m_BTCUSDT_2019.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2019-12-31 23:55",
+   "bytes": 2079304,
+   "groesste_luecke_schritte": 121,
+   "luecken": 6,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "854daedc3c096f15b98284d11c53f6e3d7b542c7c8c901eda4795c902dac2f71",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2019-01-01 00:00",
+   "zeilen": 104768
+  },
+  "binance/spot_5m_BTCUSDT_2020.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2020-12-31 23:55",
+   "bytes": 2155181,
+   "groesste_luecke_schritte": 71,
+   "luecken": 8,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "ec5fcfb5783f24b320b2e1b1dbd099601caa2f8dba80fab6199289fe941545d0",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2020-01-01 00:00",
+   "zeilen": 105159
+  },
+  "binance/spot_5m_BTCUSDT_2021.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2021-12-31 23:55",
+   "bytes": 2311850,
+   "groesste_luecke_schritte": 57,
+   "luecken": 6,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "0aa9f6de0d4c6b9f998f1d52c15d8d5ad59a5432aa6d6badbe3721da9ff94646",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2021-01-01 00:00",
+   "zeilen": 104923
+  },
+  "binance/spot_5m_BTCUSDT_2022.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2022-12-31 23:55",
+   "bytes": 2222132,
+   "groesste_luecke_schritte": 0,
+   "luecken": 0,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "babfbd40149072ab6e1453657675b46f9824f552f577fba95187d76bdf1c839c",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2022-01-01 00:00",
+   "zeilen": 105120
+  },
+  "binance/spot_5m_BTCUSDT_2023.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2023-12-31 23:55",
+   "bytes": 2101190,
+   "groesste_luecke_schritte": 17,
+   "luecken": 1,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "926624ca4574c2ed0d6c9f29891495461025f76eef6a72b4a57ede3a3caf7f23",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2023-01-01 00:00",
+   "zeilen": 105104
+  },
+  "binance/spot_5m_BTCUSDT_2024.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2024-12-31 23:55",
+   "bytes": 2122714,
+   "groesste_luecke_schritte": 0,
+   "luecken": 0,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "5dc1295272bc1b46d5107620961b955e6c5000d8926d7c17b80a14f8bc37f8ce",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2024-01-01 00:00",
+   "zeilen": 105408
+  },
+  "binance/spot_5m_BTCUSDT_2025.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2025-12-31 23:55",
+   "bytes": 2170437,
+   "groesste_luecke_schritte": 0,
+   "luecken": 0,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "44f7b8a44f55e8ebfcde06b8e1c8535831ab5b8a09b6d439154582a4e5d7e743",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2025-01-01 00:00",
+   "zeilen": 105120
+  },
+  "binance/spot_5m_BTCUSDT_2026.csv.gz": {
+   "abstand_ms": 300000,
+   "bis": "2026-12-23 23:55",
+   "bytes": 2071018,
+   "groesste_luecke_schritte": 0,
+   "luecken": 0,
+   "quelle": "data.binance.vision (oeffentlich, nur lesen), geladen von .github/workflows/daten-laden.yml",
+   "sha256": "80fd923b7edf525992c0d97ddf5c1fabc22011762861a5ce61e541ce35dbacda",
+   "sortiert_eindeutig": true,
+   "spalten": [
+    "t",
+    "o",
+    "h",
+    "l",
+    "c",
+    "v"
+   ],
+   "von": "2026-01-01 00:00",
+   "zeilen": 102816
+  },
   "jarvis_live/btceur_5m_live.csv.gz": {
    "abstand_ms": 300000,
    "bis": "2026-12-24 03:25",
