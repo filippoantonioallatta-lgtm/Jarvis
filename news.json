@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-24T22:24:14.176997+00:00",
+  "updated": "2026-12-24T23:25:29.032213+00:00",
   "articles": [
+    {
+      "title": "„Zenith VR“: Was aus der 45-Millionen-Dollar-Wette auf das Metaverse wurde",
+      "uri": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ramen VR sammelte für ein VR-MMO Millionen ein und versprach eine Super-App. Während für die Spieler eine Welt zusammenbricht, setzt das Studio längst auf KI.",
+      "date": "2026-12-25T00:00:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
       "uri": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
@@ -485,13 +492,6 @@
       "category": "Technik"
     },
     {
-      "title": "Empfang des Deutschen Mannschaftsmeisters RTV Judoteam - Stadt Remscheid",
-      "uri": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xRWZnbHpfNFpLZHdIRmlyazh5d05La3RKV1BEZGxRejVhRDJtQ1ZEd2J5UnBHcWlZYmlUR21odTJ3anNleVJPSWpWaC1pMmN3d2xzaEFkbW1NcV9OUkdBWW8xZEJ5djZjMk9pRHFFZHlubTA?oc=5",
-      "text": "Empfang des Deutschen Mannschaftsmeisters RTV Judoteam  Stadt Remscheid",
-      "date": "Wed, 23 Dec 2026 15:18:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Kinderschutz in Remscheid - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByaEwxOWZpeWdHdXdXdDV3VWlPYTFLbHlsaHlDTW5GTUxLS0Z5WlR0TV9IcFoxdXNUMDkyQjRGQ0ZsNzg5T3ZRRUpLOW9saVR6UjFOamZxUWdzb1NEYTFzYlJ1dGVlanR3U0ZfZWxwTDdnVHc?oc=5",
       "text": "Kinderschutz in Remscheid  Radio RSG",
@@ -678,13 +678,6 @@
       "uri": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11550325.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Lernen Sie, Proxmox-VE-Netzwerke professionell zu planen, abzusichern und zu optimieren – inklusive Multi-Tenant-Architekturen und Performance-Tuning.",
       "date": "2026-12-23T12:00:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Fragen und Antworten zur elektronischen Patientenakte",
-      "uri": "https://www.heise.de/hintergrund/Fragen-und-Antworten-zur-elektronischen-Patientenakte-10216222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Was Versicherte mit ihrer elektronischen Patientenakte machen können und welche Herausforderungen es gibt.",
-      "date": "2026-12-23T11:59:00+01:00",
       "category": "Technik"
     },
     {
@@ -1231,6 +1224,13 @@
       "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWF4WEZMUTg0TGFHU2lxd1A3RkJqVTZ4NGREZEFMMFkxWU9RWmhZY2hXZ0hqeVRmdkh6aG9JZDJPT3Q0UEpsWGJIa3pfb1NYTTF5U1k3bE9STlZYUnE0QXltVW9kckpndmx3UXpIQ3o2cTNHQU1kV0h3dDlUdmpqd3RRbEY1SG9lOEdPRjZTNNIBjgFBVV95cUxQRVVDWTFYZkdWNDB5UDFibWRVZWVsS21aNGZ0TkQ3NzdKeDBiMmFVc3RUTWdZck1hZHotQ2lEMDhIaGczRlNBVEhnZVB6dW9nU1JzNFZ6dWRUeGFiRC1xUFdpQnEwTTk1alZ4d1QyNDhGcmtqVDdaZ0JydTNIRFNXekVtNEhyQXFITTJFTkZR?oc=5",
       "text": "Junge in Remscheid missbraucht  WDR",
       "date": "Thu, 17 Dec 2026 20:00:12 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Junge in Remscheid missbraucht - WDR",
+      "uri": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQUUwZEtlMVNLUzFFZ2JJNmFET3ZUNWlrdGk2Ynkyall2TmdzZXlSdTR2MjhNMGtxdkZfcnppdF94OXMyUkpPaVUzQ3V2eUxNb0dBSlcycFR5MzE0LUo0QmlfS3EwYk44MXd6MnV2YVN1SGlld3BhQzhnb253UXFRUjU5UTZMbE1EQ25yMXlXWdIBjgFBVV95cUxNT2tNbFhsd1V4S2xfTl9GaWRtdFVyMnNuX01PRndtaU1uUlNLRFFFMERqUmVJSS02ZDFZMWN6NkNjc2tSU1hzYzZCTHFuZ2lOQzhIMUQ4VzVvLW9HcXg3MlhDa09Kd0Vwc2hzaVFKTEFteURtbzlhTmZxTnZUSDVLMHUzTHEwUVZkWFJzaUFR?oc=5",
+      "text": "Junge in Remscheid missbraucht  WDR",
+      "date": "Thu, 17 Dec 2026 15:56:09 GMT",
       "category": "Remscheid"
     },
     {
