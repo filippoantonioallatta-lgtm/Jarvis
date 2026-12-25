@@ -1,6 +1,34 @@
 {
-  "updated": "2026-12-25T13:39:29.665191+00:00",
+  "updated": "2026-12-25T14:32:06.602240+00:00",
   "articles": [
+    {
+      "title": "Hannawald über Burnout: \"Das hat mich am Ende kaputt gemacht\"",
+      "uri": "https://www.sportschau.de/regional/br/br-hannawald-ueber-burnout-das-hat-mich-am-ende-kaputt-gemacht-102.html",
+      "text": "Nach einem Burnout beendete Sven Hannawald 2005 seine Skisprung-Karriere. Im BR24Sport-Podcast \"Pizza & Pommes\" spricht der 52-Jährige über seinen Weg aus der Krankheit.",
+      "date": "Fri, 25 Dec 2026 15:22:02 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+      "text": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
+      "date": "Fri, 25 Dec 2026 15:11:00 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
+      "uri": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
+      "text": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
+      "date": "Fri, 25 Dec 2026 15:09:48 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+      "uri": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.",
+      "date": "2026-12-25T14:38:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Leichtathletik: Gesa Krause will sich \"mehr Ruhepausen\" gönnen",
       "uri": "https://www.sportschau.de/regional/swr/swr-europameisterin-gesa-krause-will-sich-mehr-ruhepausen-goennen-100.html",
@@ -9,24 +37,10 @@
       "category": "Sport"
     },
     {
-      "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-      "uri": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html",
-      "text": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. NATO-Chef Rutte reagierte.",
-      "date": "Fri, 25 Dec 2026 13:32:47 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Ukraine meldet Tote und Verletzte trotz Waffenruhe",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html",
       "text": "Noch gilt die Waffenruhe zwischen Russland und der Ukraine für einige Stunden. Doch beide Kriegsparteien berichteten seit Beginn von Hunderten Verstößen gegen die Feuerpause. Aus der Ukraine werden auch Tote und Verletzte gemeldet.",
       "date": "Fri, 25 Dec 2026 13:16:07 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "text": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
-      "date": "Fri, 25 Dec 2026 13:15:00 +0100",
       "category": "Allgemein"
     },
     {
@@ -44,7 +58,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "Eintracht Frankfurts turbulentes 2026 - Vom Volldesaster zur Wiedergeburt",
+      "title": "Eintracht Frankfurts turbulentes 2026 - vom Volldesaster zur Wiedergeburt",
       "uri": "https://www.sportschau.de/regional/hr/hr-jahresrueckblick-eintracht-frankfurt-vom-volldesaster-zur-wiedergeburt-100.html",
       "text": "Vier Trainer, ein alter Bekannter und angeblich auch Haie: Eintracht Frankfurt hat ein Jahr voller Irrungen und Wirrungen hinter sich. Auf die Turbulenzen um Albert Riera folgte ein versöhnlicher Ausklang.",
       "date": "Fri, 25 Dec 2026 12:11:04 +0100",
@@ -67,7 +81,7 @@
     {
       "title": "Zeitplan mit TV-Sendern: Sport zwischen den Jahren",
       "uri": "https://www.sportschau.de/von-darts-bis-skispringen-dieser-sport-laeuft-zwischen-jahren,sportplan-zwischen-den-jahren-100.html",
-      "text": "Die Bundesliga macht Pause, für Sportfans gibt es bis Silvester trotzdem reichlich Programm. Von der Darts-WM über die historische Vierschanzentournee bis zum Biathlon auf Schalke.",
+      "text": "Die Bundesliga macht Pause. Für Sportfans gibt es bis Silvester trotzdem reichlich Programm, von der Darts-WM über die historische Vierschanzentournee bis zum Biathlon auf Schalke.",
       "date": "Fri, 25 Dec 2026 11:49:59 +0100",
       "category": "Sport"
     },
@@ -128,16 +142,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
-      "uri": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
+      "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
+      "uri": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
       "date": "2026-12-25T09:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
-      "uri": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
+      "title": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
+      "uri": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
       "date": "2026-12-25T09:00:00+01:00",
       "category": "Technik"
     },
@@ -674,13 +688,6 @@
       "category": "Technik"
     },
     {
-      "title": "Hannawald über Burnout: \"Das hat mich am Ende kaputt gemacht\"",
-      "uri": "https://www.sportschau.de/regional/br/br-hannawald-ueber-burnout-das-hat-mich-am-ende-kaputt-gemacht-102.html",
-      "text": "Nach einem Burnout beendete Sven Hannawald 2005 seine Skisprung-Karriere. Im BR24Sport-Podcast \"Pizza & Pommes\" spricht der 52-Jährige über seinen Weg aus der Krankheit.",
-      "date": "Wed, 23 Dec 2026 13:44:10 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Developer-Häppchen: Flink 2.4, TypeScript 7.1, Git 2.98 und mehr",
       "uri": "https://www.heise.de/news/Developer-Haeppchen-TypeScript-Code-besser-bearbeiten-mit-neuer-API-11570477.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Apache Flink, TypeScript, Eclipse Theia, Groovy und Git.",
@@ -721,13 +728,6 @@
       "text": "Serbien bekommt einen neuen Regierungschef. Vertreter der Studentenbewegung einigten sich auf den früheren Notenbankchef Soskic als künftigen Premier. Doch der 59-Jährige ist unter den Studenten nicht unumstritten. Von Oliver Soos.",
       "date": "Wed, 23 Dec 2026 12:58:32 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Software Testing: Driver, Navigator, Observer – 45 Minuten exploratives Testen",
-      "uri": "https://www.heise.de/blog/Software-Testing-Driver-Navigator-Observer-45-Minuten-exploratives-Testen-11570371.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Wie Entwicklerteams explorative Test-Sessions selbst organisieren und strukturieren, erklärt Felix Tensing im Podcast mit Richard Seidl.",
-      "date": "2026-12-23T12:56:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Alles Wichtige zur Vierschanzentournee",
