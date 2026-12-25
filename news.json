@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-25T10:28:59.152411+00:00",
+  "updated": "2026-12-25T11:25:15.380253+00:00",
   "articles": [
+    {
+      "title": "Eintracht Frankfurts turbulentes 2026 - Vom Volldesaster zur Wiedergeburt",
+      "uri": "https://www.sportschau.de/regional/hr/hr-jahresrueckblick-eintracht-frankfurt-vom-volldesaster-zur-wiedergeburt-100.html",
+      "text": "Vier Trainer, ein alter Bekannter und angeblich auch Haie: Eintracht Frankfurt hat ein Jahr voller Irrungen und Wirrungen hinter sich. Auf die Turbulenzen um Albert Riera folgte ein versöhnlicher Ausklang.",
+      "date": "Fri, 25 Dec 2026 12:11:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "\"Il gigante di Brema\" - Italiener feiern Woltemade mit eigenem Song",
+      "uri": "https://www.sportschau.de/regional/rb/rb-il-gigante-di-brema-italiener-feiern-woltemade-mit-eigenem-song-102.html",
+      "text": "Schnurrbart, Locken und 1,98 Meter Körpergröße: Der Bremer Nick Woltemade avanciert in Italien immer mehr zum Kultkicker. Auch sportlich läuft es für ihn bei Juventus Turin.",
+      "date": "Fri, 25 Dec 2026 12:07:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+      "uri": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+      "text": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
+      "date": "Fri, 25 Dec 2026 11:55:26 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Borussia Dortmund in der Einzelkritik: Kobel glänzt, Ryerson enttäuscht",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-kobel-glaenzt-ryerson-enttaeuscht-100.html",
+      "text": "Ein schlechtes letztes Spiel, aber ein gutes Jahr für Borussia Dortmund. Hier sind die Gewinner und Verlierer.",
+      "date": "Fri, 25 Dec 2026 11:52:26 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zeitplan mit TV-Sendern: Sport zwischen den Jahren",
+      "uri": "https://www.sportschau.de/von-darts-bis-skispringen-dieser-sport-laeuft-zwischen-jahren,sportplan-zwischen-den-jahren-100.html",
+      "text": "Die Bundesliga macht Pause, für Sportfans gibt es bis Silvester trotzdem reichlich Programm. Von der Darts-WM über die historische Vierschanzentournee bis zum Biathlon auf Schalke.",
+      "date": "Fri, 25 Dec 2026 11:49:59 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
@@ -65,16 +100,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
-      "uri": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
+      "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
+      "uri": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
       "date": "2026-12-25T09:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
-      "uri": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
+      "title": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
+      "uri": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
       "date": "2026-12-25T09:00:00+01:00",
       "category": "Technik"
     },
@@ -91,6 +126,13 @@
       "text": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
       "date": "Fri, 25 Dec 2026 08:17:33 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUk5zZzZLdlMydmNCZXFjQVlJNFhpdEtSUXJhYUp6YXhVdFJyUUttcml3UDlyazJ6UDhPSnFXT2FfbUVUR0pJNXZjaGxSVS1JaXgwWE12dlBZektvbVV0dXhpLXhPdkZLNGE3bnlncVVIVDBFWkpVMVNnYXpNRDBJNTZObVJ6QTRLNEM1LU91emExenRtQ3hxS25OLXNxR2U3Q19odXN4MnBGXzFOOXVDZHZVZFZ6dnFMOG9N?oc=5",
+      "text": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen  tixio - Nachrichten",
+      "date": "Fri, 25 Dec 2026 06:55:01 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
@@ -147,13 +189,6 @@
       "text": "Sachsen-Anhalts neuer Justizminister Brämer von der AfD hat nach MDR-Informationen einen verurteilten Straftäter als Büroleiter eingestellt. Für den Richterbund ist das ein Alarmsignal, das notfalls auch Schritte der Bundesregierung erfordere.",
       "date": "Thu, 24 Dec 2026 20:26:32 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUk5zZzZLdlMydmNCZXFjQVlJNFhpdEtSUXJhYUp6YXhVdFJyUUttcml3UDlyazJ6UDhPSnFXT2FfbUVUR0pJNXZjaGxSVS1JaXgwWE12dlBZektvbVV0dXhpLXhPdkZLNGE3bnlncVVIVDBFWkpVMVNnYXpNRDBJNTZObVJ6QTRLNEM1LU91emExenRtQ3hxS25OLXNxR2U3Q19odXN4MnBGXzFOOXVDZHZVZFZ6dnFMOG9N?oc=5",
-      "text": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen  tixio - Nachrichten",
-      "date": "Thu, 24 Dec 2026 19:15:44 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
@@ -377,7 +412,7 @@
       "uri": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
       "text": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
       "date": "Thu, 24 Dec 2026 08:31:18 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Weihnachten in der Ukraine: Feuerpause ohne Bedeutung?",
@@ -450,25 +485,11 @@
       "category": "Sport"
     },
     {
-      "title": "TVB Stuttgart besiegt HBW Balingen im Schwabenderby",
-      "uri": "https://www.sportschau.de/regional/swr/swr-tvb-stuttgart-besiegt-hbw-balingen-im-schwabenderby-100.html",
-      "text": "Zum Jahresende konnten die Stuttgarter Handballer ihre Bilanz noch einmal aufpolieren. Gegen den HBW Balingen-Weilstetten kontrollierte der TVB über weite Strecken die Partie.",
-      "date": "Wed, 23 Dec 2026 22:10:33 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Starkregen und Überflutungen: Südamerika kämpft mit Auswirkungen von El Niño",
       "uri": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html",
       "text": "In diesem Jahr ist das Klimaphänomen El Niño außergewöhnlich stark. Mehrere Länder Südamerikas berichten von Starkregen und Überschwemmungen. In Peru kamen zahlreiche Menschen ums Leben. Zehntausende in Paraguay mussten ihre Häuser verlassen.",
       "date": "Wed, 23 Dec 2026 21:53:25 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "SG Flensburg-Handewitt bezwingt Bergischen HC",
-      "uri": "https://www.sportschau.de/regional/ndr/glanzlos-zum-pflichtsieg-sg-flensburg-handewitt-bezwingt-bergischen-hc,flensburg-handewitt-452.html",
-      "text": "Einen Tag vor Heiligabend taten sich die SG-Handballer im Bundesliga-Heimspiel gegen den Abstiegskandidaten lange Zeit schwer.",
-      "date": "Wed, 23 Dec 2026 21:51:33 +0100",
-      "category": "Sport"
     },
     {
       "title": "Tödlicher Unfall: Klage gegen Tesla",
@@ -490,13 +511,6 @@
       "text": "Ein Full-HD-Beamer bringt Filme, Sport und Spiele groß an die Wand. Wir haben 36 Modelle getestet und zeigen, welcher hell, scharf und leise genug ist.",
       "date": "2026-12-23T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "\"Il gigante di Brema\": Italiener feiern Woltemade mit eigenem Song",
-      "uri": "https://www.sportschau.de/regional/rb/rb-il-gigante-di-brema-italiener-feiern-woltemade-mit-eigenem-song-102.html",
-      "text": "Schnurrbart, Locken und 1,98 Meter Körpergröße: Der Bremer Nick Woltemade avanciert in Italien immer mehr zum Kultkicker. Auch sportlich läuft es für ihn bei Juventus Turin.",
-      "date": "Wed, 23 Dec 2026 19:04:00 +0100",
-      "category": "Sport"
     },
     {
       "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
@@ -688,7 +702,7 @@
       "category": "Technik"
     },
     {
-      "title": "Gegenentwurf zu Senft: Warum der KSC auf Globetrotter Fink setzt",
+      "title": "Warum der KSC auf Globetrotter Fink setzt",
       "uri": "https://www.sportschau.de/regional/swr/swr-gegenentwurf-zu-senft-warum-der-ksc-jetzt-auf-globetrotter-thorsten-fink-setzt-100.html",
       "text": "Der Karlsruher SC setzt im Abstiegskampf auf einen alten Bekannten. Mit Thorsten Fink kommt ein Weltenbummler in den Wildpark, der vor untypischen Methoden nicht zurückschreckt.",
       "date": "Wed, 23 Dec 2026 13:12:13 +0100",
@@ -863,13 +877,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Diego Maradonas Tod: Harte Urteile wegen Tötungsdelikt",
-      "uri": "https://www.sportschau.de/fussball/harte-urteile-im-prozess-um-maradonas-tod,diego-armando-maradona-urteile-anklage-100.html",
-      "text": "Tötungsdelikt mit \"eventuellem Vorsatz\": Ein Arzt, eine Psychiaterin und eine Koordinatorin müssen im Fall Maradona für mehrere Jahre in Haft.",
-      "date": "Tue, 22 Dec 2026 18:46:10 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
       "text": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
@@ -898,9 +905,9 @@
       "category": "Remscheid"
     },
     {
-      "title": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - STERN.de",
-      "uri": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0lRSzhRWjVvWkRRZG9WcXVIVjgxSHpfcS1yZ0pweDN3TVJ2M1VNdWh1c0ZRcktGOXhfb3Z6b3BudjFoQ09SRndPOFhaRll2NDM3TVcyTUtmcFFiNDV5U0dUeHY3eWRTRlpiZndBWFFYUEh2alBiT1I0bXo0bWpmek9mcXlyd2g5cGs1dTFhazl1eGQ2bVRBYW1pX1dPZWdZVUFjR0RZbnltdC1renpZdHViWnlSR3BQMTV2YTRLbTl6U1pHRDNYRUZUS1FhMTM4MHloTTJJd3N6T0dHdWR5YWpsS1dsRms?oc=5",
-      "text": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  STERN.de",
+      "title": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - DIE ZEIT",
+      "uri": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONnBRcjctXzRJN3M0djZfbk9TQ1Ribm9sS0hUcGZPRml2SUtEdUdyYUR6eUN4eC1Lc2dsZEI5ZU5NeWVyVGNJeC1naEpORkVObXZFRGpIcFJOWDJ4RV9uM3lIWVJHaDlDcDdpUmMya2tZMlJHMUhLTWhuNlAxYmNWVUxEaUpkYnhPVk1VaHIwTGdoNTFYR0ZmMm4xSQ?oc=5",
+      "text": "Kriminalität: Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  DIE ZEIT",
       "date": "Tue, 22 Dec 2026 15:14:12 GMT",
       "category": "Remscheid"
     },
@@ -951,13 +958,6 @@
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMjZfQ1FQU3U4VzdBMjZweHRYdXdNSUF0SGY0cGRTTnNoTHJYbDNRcEhxNTdtc3FPZV9jVUlzbVE0QXZuazZHRDFkZndxb3o3ZHBpbXI5TjYySEwwdUsyeG9rMV9aeUhYOV81R2dHVzJIdDIzZmlUeHp4ZGtzR1ZXNjhGQVBjZ1M5c0pWZHRSVXMtdlhieklNRDBpZjBRQ0U?oc=5",
       "text": "Remscheid und Solingen sind Taser-Vorbild für die Polizei  Radio RSG",
       "date": "Tue, 22 Dec 2026 13:08:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Geoportal der Stadt Remscheid ist offline - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQOHpSX2RSa0ZZZW5qaF9PRDdjbVBnMjF0eExSaDUtUGNqVi1IM3dWM1l2SUY0RTZmd3RPWXRpZmFjVElzUGJKajdIOEpHUjBWVS1aTXNSMmhMNjF0SHdtYll0bjVZUWlUY1ZNU3F3RzJZaEZjRF96NnZJOE8zRXpXT3diSUktRFVN?oc=5",
-      "text": "Geoportal der Stadt Remscheid ist offline  Radio RSG",
-      "date": "Tue, 22 Dec 2026 13:03:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1244,6 +1244,13 @@
       "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3F0Q0Nyd3kwS2dMQ09MTEUyS0pSSFYzLVlvTDk2Y2RwXzJOeFVhYzJCNzEwMHZlTEJ4djlzV2RSOVBabk9lQktxRTRiSnJfX0lpSUphRjN6NDBWUUlSQWlsOWdpMExEMGw3dHREaUhrMUlwVWg1dVZ2QVlEcFZHZ1NFeHhaX2ZiaXdtYmFuXzhtODQ?oc=5",
       "text": "Aufatmen! Vermisster Junge (10) wieder da  RTL.de",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen - ZDFheute",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZFNPd2JkZzVMbmt5cEdDRE9ORm5SWHI4SDlGVTBCa011TXNYaU8yTWYtSENoQUtqdC1EQTU5NnNBOXlCYUswWE00ekUtYURsVkx3TTFIRWItQVdvbERWU0hfaUFOdmpJYk11aW1zOVZUZ1J2QlkyYktNYVphYjczOWlONXJuSkllZS1JbjhzRnVQYmc?oc=5",
+      "text": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen  ZDFheute",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
