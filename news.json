@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T00:21:47.458440+00:00",
+  "updated": "2026-12-25T01:47:56.177028+00:00",
   "articles": [
+    {
+      "title": "Papst Leo XIV. ruft bei Christmette zu Frieden in der Welt auf",
+      "uri": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html",
+      "text": "Am späten Abend hat Papst Leo XIV im Petersdom die Christmette gefeiert. In seiner Predigt formulierte er keine direkten politischen Apelle, zog aber Parallelen zur Gegenwart. Von A. Giordano.",
+      "date": "Fri, 25 Dec 2026 02:00:15 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "uri": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+      "text": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
+      "date": "Fri, 25 Dec 2026 01:40:22 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Nach knapp fünf Jahren geht eine millionenschwere VR-Welt offline",
       "uri": "https://www.heise.de/hintergrund/Zenith-VR-Was-aus-der-45-Millionen-Dollar-Wette-auf-das-Metaverse-wurde-11565062.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -56,13 +70,6 @@
       "text": "Windwarnung für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete  tixio - Nachrichten",
       "date": "Thu, 24 Dec 2026 16:21:32 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "uri": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-      "text": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-      "date": "Thu, 24 Dec 2026 17:17:52 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Frohe Weihnachten: Wir wünschen von Herzen erholsame und besinnliche Feiertage!",
@@ -296,13 +303,6 @@
       "category": "Technik"
     },
     {
-      "title": "Remscheid: Dauerbaustelle auf Stollen in Lüttringhausen bis Montag, 11.01.2027 - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPTXMzLXF0d1NieEphLWZHcXpiZ21NckdSZ19pSlMtczlLQ1haVjRmbHYxNVctSWktWmFlSXFHbTFNOVA1VC1yUDZJX2M2cjJyVWgzUmJNQTRqOFUtZG4zUk8tY09CeG5vaFlWZGtMdkd3RnpVNHM5VTA2LVhNVG9yblNwM0Vpa25lQU1rbDdLV1NJWlVpdlFCdjlUU1ZCdkJJVXppeHV0SUNBalFSa0hqREtsT1Z3dEhtTC1yNmc5Y2RrOW9PVVBVM1YzaDdvbEhUVU1MMFE2NXVpbGhIT2lFOTlMZ21QMzdENk01QU5mNmhSR2dud2d5dmNkT25ZWlZ6Y1pobU5zeWhLaWFIU3lYZW5SSVVJR2k2TEdqemh0djZKS1N2LWhRa0NxUzZ0QVhjTm9FdmRfeXQ2dw?oc=5",
-      "text": "Remscheid: Dauerbaustelle auf Stollen in Lüttringhausen bis Montag, 11.01.2027  News.de",
-      "date": "Thu, 24 Dec 2026 05:36:02 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Außenhandel: USA und China verlängern Pause im Zollstreit",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html",
       "text": "Die USA und China verlängern die Pause im Zoll- und Handelsstreit. Nachdem US-Präsident Trump dies ankündigt hatte, bestätigte China später, dass der sogenannte Handelsfrieden bis zum 10. Juli kommenden Jahres dauern soll.",
@@ -468,7 +468,7 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
       "text": "Weihnachten ist das Fest der Familie - für viele, aber längst nicht alle. Einsamkeit rund um die Feiertage ist weit verbreitet. Bei älteren, aber immer häufiger auch jungen Menschen. Von Katharina Spreier.",
       "date": "Wed, 23 Dec 2026 17:42:35 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Remscheid und Solingen: geänderte Öffnungszeiten - Radio RSG",
@@ -814,13 +814,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Demo für Kinderrechte in Remscheid - WDR",
-      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYS1TMUEtTVEzdVZfZUgwUnB4b2tfLV9BUDgxR0l3NmlCazhvMFhTaW05TXpHVzFRdi16M2V0blE1Y2ZGYlk1em1RVmdZV2F5eTYyMjJYTF95Wmt2MGZUakV2c3pEQTFidVBaS2hmZ1EyUF9FcE96dmQ2QlJFeWV6bHQ5QmFLLVlQVWF4VU9HeThWaHk3U1dR0gGWAUFVX3lxTE9xUTBvMThOQnk0Y2N4RnpCQlpsc0F3Wjl2X1F5SzJDa3JLSzlSWmt4WHozR2JDYlgyQU9VZ0dKOXYxVHhSOWpiaGU3M1pBQmNsRHBjZS1DTWx2YWNVUWFUQlZ5NkhhS3B1SjdiNGVwVy1Tak9fam9PWEFZMkYwVEtnUTRMT2FpTU5SU0VXY3o3WHJLY3RjUQ?oc=5",
-      "text": "Demo für Kinderrechte in Remscheid  WDR",
-      "date": "Tue, 22 Dec 2026 18:50:14 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Nordrhein-Westfalen: Nach mutmaßlichem Sexualverbrechen: Demo für Kinderrechte in Remscheid - tagesschau.de",
       "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdGpXUXAwVVA4dmJ5d3hGSHQ4cmlXelpOcmVSeC03NVYxMkFJSHJxWlJPSm5GWm40amx0NnpiQ1VsZ0g5Mk95c0syMGE0eGJpd1VBYlFHTVpQMk42cmpFSjVXXzRERHdmdXRYOC1wZnY0MkFNRlY3VFpLalJjWGloNzdVaF9JdEhVS3BtSGgyZUowV291NWVPSENmMTNIN3lzMF9iVjVpRmRtNmxDNkx6b3UxM04yNTllNmF4bEdzQXFKQWt0NlRFamRLQWt4VFAteWhPczF4NTEzR1hFcXc?oc=5",
       "text": "Nordrhein-Westfalen: Nach mutmaßlichem Sexualverbrechen: Demo für Kinderrechte in Remscheid  tagesschau.de",
@@ -881,13 +874,6 @@
       "uri": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMTlJS3Y2UEkyTV8wUlJOQ3Vycm9OeEVuNFZjaThpWFNoYmFSdzRWSDdVZWo4ZUZhQ3BKSnNNa3NGTTZha09JWmZrN1p0cUVod3dsbHhQaVVJbF92aWQyby0zVWtlM3R6dTlzd3YzczhDYVBwY0xpc01BakJHVDdkUWwtYzlNdTc2RDJwZXRGVFd6QdIBkAFBVV95cUxQdWlPOTk4cmxqeFZSbExmWHpsY2p1cXM2OGk2OVpDUk50T2pQS0wxSjBUekVnNmQ0WGZoZHYybHRfVHZraFJDVEhiUm5mMkhxUE5fZXVzYzR3WHBhYnJQajFhcnJ3Qi1EVDMzZnJLY2xxY20tWGdsb0tqLUpXODJDTGgyei1UWkJZX2xhNEtYZnE?oc=5",
       "text": "Demo für Kinderrechte in Remscheid  WDR",
       "date": "Tue, 22 Dec 2026 15:33:03 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - WELT",
-      "uri": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOEsyTFpIaHZLOVY4ODBlV20tLWlZRGgtRHk5ZGR0c2E2V0pvWnpxaWJpS1Y2ZVdUSWVhQkYzWFMyX3BSWnpxNDhveEFRTHRxMTIzcGE4bFY5Vmc0U252UWExb3c1cHQ1UjI4cm1FUUFieThNcXdsQVN6VFJRd3dIQjVra3A1QzRtcFgwbGpVSDZiQ002WE80ZlZiSklwTTNDTldRTUd2YlhwV0lXUzFoeXFfU3NBVTdYQ25Qd1NMTGhuUFB0R3RXbTByNA?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid  WELT",
-      "date": "Tue, 22 Dec 2026 15:19:12 GMT",
       "category": "Remscheid"
     },
     {
@@ -996,17 +982,17 @@
       "category": "Welt"
     },
     {
+      "title": "WDR Retro ∙ Hier und heute - Schlittschuhfabrik Remscheid - hier anschauen - ARD Mediathek",
+      "uri": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNT2VYNGVwX3BuT3BaWGotM2FZMFEtRHBSbnIzNTJ3SUtPRng1cDlzdlFPamgtQ20wZnJSU3Frb3d0U1FqMWNPMzZwcGpVTXdvckFRdWFrSzF2Nk5oSDV0VnNlYnNXeWtFMmJjUWxlR1NqQXhWc096TUpKMXlWbGZ6X3pFUEhQSjBZdTRqT1d2X0ZIazNremJ4NEQtd3E5WERxMUh4bTh5Z0Q3b204bllPX2VSdVVFNzJBWV9nbmdlai1MM0lUVHFjMHluS2NGTXRtQmRsU2dvUHA3SUFJNTRuOFpDdkEwdWhsdEdUYXU2RFJ4d2YxWU5HNFpUZlFPQk1sQUtXTGJLSnd4eDFR?oc=5",
+      "text": "WDR Retro ∙ Hier und heute - Schlittschuhfabrik Remscheid - hier anschauen  ARD Mediathek",
+      "date": "Tue, 22 Dec 2026 05:14:02 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Nach Explosion: Russland bietet Serbien Katastrophenhilfe an",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html",
       "text": "Nach der Explosion in Serbiens Sprengstofffabrik ist überraschend der russische Wirtschaftsminister in Serbien aufgetaucht, um Katastrophenhilfe anzubieten. Ist das ernst gemeint oder Heuchelei? Von O. Soos.",
       "date": "Tue, 22 Dec 2026 02:22:36 +0100",
-      "category": "Welt"
-    },
-    {
-      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
-      "uri": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
-      "text": "Nach der verheerenden Explosion in einer serbischen Sprengstofffabrik und Hinweisen auf eine mögliche russische Beteiligung verhält sich die serbische Regierung auffallend ruhig. Das hat nicht nur wirtschaftliche Gründe. Von O. Soos.",
-      "date": "Mon, 21 Dec 2026 21:51:23 +0100",
       "category": "Welt"
     },
     {
@@ -1050,6 +1036,13 @@
       "text": "Nach dem ukrainischen Angriff auf die Brücke zur russisch besetzten Halbinsel Krim fahren dort vereinzelt wieder Züge. Zum Ausmaß der Schäden schweigt Russland. Doch klar ist: Die Versorgung der Krim wird schwieriger. Von S. Laack.",
       "date": "Mon, 21 Dec 2026 13:26:40 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Endspurt des Weihnachtsgeschäfts in Remscheid und Solingen - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUpSTmdmLWYtNHZJbHc3QmQzN2VrR0RudHV2NWhDWmJ2NGNkSlRJVVFQOVRNdHZMeGYtVVd2dDhINzloMjlXdnJUMU1jSks4dmltM28xRnJqQjJiSE80NlQ0TklWSG51aXhEWlNJX2xZOGR6dVotZEV2Zm5naHk1SzRnZkJzMnp1ak9iTW1lNk9CWXZySlFwYXJyUjFpeDJw?oc=5",
+      "text": "Endspurt des Weihnachtsgeschäfts in Remscheid und Solingen  Radio RSG",
+      "date": "Mon, 21 Dec 2026 12:19:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "WM-Vergabe an Katar - Kommt es zum ersten Prozess in Frankreich?",
@@ -1210,6 +1203,13 @@
       "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG1vZ2k0TW9DOG40akt2QzZSanJMZmw4bEczZGZ3UmM0V3lyM0ZqS293eVdjdWQwS1pxS081dk90Z3F5VnNXTnRDYW9EWjI1WVRPMEVXUmFmSi05Y3Y5akpEaURVTkg1NU9EMjFvRVktR2ttaGdLdWMtYUVNYlZOVUo1R2FJbDZQeUg0eGpKYmt6QWxPZW5Yanl0eS0yem8yZFIzM3NrTDlISkxnZHpkZUFucWhlcVgybkxjT0dqaXl4cUMwRUt4MDI5VXRCQQ?oc=5",
       "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
       "date": "Fri, 18 Dec 2026 13:06:13 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
+      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
+      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
       "category": "Remscheid"
     },
     {
