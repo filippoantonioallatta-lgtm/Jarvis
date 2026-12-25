@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T08:37:32.583130+00:00",
+  "updated": "2026-12-25T09:31:46.315600+00:00",
   "articles": [
+    {
+      "title": "Foodsharing Remscheid lädt zur Weihnachtsverteilung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFViYTBHdm56Yk1NUTdlWWQxNHFwTjRfNFRKaW82NVlyVDNKdnI4UG0xSDRLZ3I5REU5ZXJuWUpITFhzM2V4WWNJMUxLdlc0M1ptWkpmaktUb3hpU0lEaFIzNG5PaWtwT0hzN091UGFvWmxINzZ3STFKQkNaTUZnMUczX2dIczRGR240VTRIQU9qWUx4X0s0?oc=5",
+      "text": "Foodsharing Remscheid lädt zur Weihnachtsverteilung  Radio RSG",
+      "date": "Fri, 25 Dec 2026 09:15:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: Keycloak – der fundierte Einstieg in IAM und SSO",
+      "uri": "https://www.heise.de/news/iX-Workshop-Keycloak-der-fundierte-Einstieg-in-IAM-und-SSO-11550399.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "SSO und Multifaktor-Authentifizierung – mehr Sicherheit und einfache Zugangsverwaltung mit dem OpenID-Connect-Provider Keycloak.",
+      "date": "2026-12-25T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "\"Boxing Day\" - Premier League wieder mit vollem Programm",
+      "uri": "https://www.sportschau.de/fussball/premier-league/premier-league-2026-wieder-mit-vollem-weihnachtsprogramm,premier-league-boxing-day-100.html",
+      "text": "2025 gab es nur ein Spiel am zweiten Weihnachtstag in der Premier League - 2026 finden sieben Partien am \"Boxing Day\" statt. Die TV-Verträge sorgen für die Unterschiede.",
+      "date": "Fri, 25 Dec 2026 09:52:44 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
       "uri": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
@@ -394,41 +415,6 @@
       "category": "Welt"
     },
     {
-      "title": "Überraschung bei der Darts-WM: Klarer Sieg gegen Nijman - Max Hopp stürmt in Runde drei",
-      "uri": "https://www.sportschau.de/regional/hr/hr-klarer-sieg-gegen-nijman-max-hopp-stuermt-in-runde-drei-der-darts-wm-100.html",
-      "text": "Max Hopp ist bei der Darts-WM in London eine Überraschung gelungen: Er schlug den auf Rang elf gesetzten Niederländer Wessel Nijman furios.",
-      "date": "Wed, 23 Dec 2026 23:30:13 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Eisbären gewinnen nach Penaltyschießen in Iserlohn",
-      "uri": "https://www.sportschau.de/regional/rbb/rbb-del-eisbaeren-gewinnen-nach-penaltyschiessen-in-iserlohn-100.html",
-      "text": "Nach Rückstand kommen die Eisbären in der DEL gegen Iserlohn zurück und dürfen ganz am Ende sogar noch über einen Sieg jubeln.",
-      "date": "Wed, 23 Dec 2026 23:29:49 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Löwen Frankfurt kassieren Klatsche in Nürnberg",
-      "uri": "https://www.sportschau.de/regional/hr/hr-del-loewen-frankfurt-kassieren-klatsche-in-nuernberg-100.html",
-      "text": "Die Löwen Frankfurt sind erstmals unter dem neuen Trainer Rob Collins punktlos geblieben: In Nürnberg gab es für die Hessen nichts zu holen.",
-      "date": "Wed, 23 Dec 2026 23:28:46 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Eurocup: Ulmer Basketballer verlieren Topspiel gegen PAOK Thessaloniki",
-      "uri": "https://www.sportschau.de/regional/swr/swr-eurocup-ulmer-basketballer-verlieren-topspiel-gegen-paok-thessaloniki-100.html",
-      "text": "Ratiopharm Ulm hat das Topspiel im Eurocup gegen PAOK Thessaloniki verloren. Tausende griechische Fans machten die Partie für Ulm in eigener Halle zum Auswärtsspiel.",
-      "date": "Wed, 23 Dec 2026 23:28:26 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Skyliners Frankfurt gehen auch auf Teneriffa leer aus",
-      "uri": "https://www.sportschau.de/regional/hr/hr-basketball-eurocup-skyliners-frankfurt-gehen-auch-auf-teneriffa-leer-aus-100.html",
-      "text": "Die Skyliners Frankfurt haben im Europapokal die nächste Niederlage kassiert. Beim Tabellenführer auf Teneriffa war das Kräfteverhältnis deutlich sichtbar.",
-      "date": "Wed, 23 Dec 2026 23:27:58 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Rassat gewinnt bei Supermond in Madonna, Lichtblick bei Straßer",
       "uri": "https://www.sportschau.de/regional/br/br-madonna-rassat-gewinnt-bei-supermond-lichtblick-bei-strasser-102.html",
       "text": "Der Franzose Paco Rassat ist mit zwei wuchtigen Läufen zum Sieg beim prestigeträchtigen Nachtslalom in Madonna di Campiglio gerast. Erfreulich verlief der Abend aber auch für Linus Straßer.",
@@ -443,17 +429,17 @@
       "category": "Sport"
     },
     {
+      "title": "Triathlon-WM wird 2027 in Hamburg entschieden",
+      "uri": "https://www.sportschau.de/regional/ndr/triathlon-wm-wird-2027-in-hamburg-entschieden,triathlon-406.html",
+      "text": "Die Triathlon-Weltmeistertitel über die Kurzdistanz werden 2027 nicht mehr in einer Serie, sondern wie bis 2008 üblich in einem einzelnen Wettkampf vergeben.",
+      "date": "Wed, 23 Dec 2026 22:18:45 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "TVB Stuttgart besiegt HBW Balingen im Schwabenderby",
       "uri": "https://www.sportschau.de/regional/swr/swr-tvb-stuttgart-besiegt-hbw-balingen-im-schwabenderby-100.html",
       "text": "Zum Jahresende konnten die Stuttgarter Handballer ihre Bilanz noch einmal aufpolieren. Gegen den HBW Balingen-Weilstetten kontrollierte der TVB über weite Strecken die Partie.",
       "date": "Wed, 23 Dec 2026 22:10:33 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Melsungen ringt Rhein-Neckar Löwen nieder",
-      "uri": "https://www.sportschau.de/regional/hr/hr-handball-bundesliga-mt-melsungen-verabschiedet-sich-mit-sieg-in-die-wm-pause-100.html",
-      "text": "Die MT Melsungen hat sich kurz vor Heiligabend selbst mit zwei Punkten beschenkt. Schön anzusehen war der Sieg gegen die Rhein-Neckar Löwen nicht gerade, dafür aber eine ganz schöne Zitterpartie.",
-      "date": "Wed, 23 Dec 2026 21:53:33 +0100",
       "category": "Sport"
     },
     {
@@ -490,6 +476,13 @@
       "text": "Ein Full-HD-Beamer bringt Filme, Sport und Spiele groß an die Wand. Wir haben 36 Modelle getestet und zeigen, welcher hell, scharf und leise genug ist.",
       "date": "2026-12-23T20:00:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "\"Il gigante di Brema\": Italiener feiern Woltemade mit eigenem Song",
+      "uri": "https://www.sportschau.de/regional/rb/rb-il-gigante-di-brema-italiener-feiern-woltemade-mit-eigenem-song-102.html",
+      "text": "Schnurrbart, Locken und 1,98 Meter Körpergröße: Der Bremer Nick Woltemade avanciert in Italien immer mehr zum Kultkicker. Auch sportlich läuft es für ihn bei Juventus Turin.",
+      "date": "Wed, 23 Dec 2026 19:04:00 +0100",
+      "category": "Sport"
     },
     {
       "title": "Weniger Kontrollen an deutschen Grenzen ab 1. Januar",
@@ -562,13 +555,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Skilangläuferin Carl blendet kritische Stimmen aus und peilt \"Tour de Ski\"-Podest an",
-      "uri": "https://www.sportschau.de/regional/mdr/olympiasiegerin-interview-vor-tour-de-ski-,victoria-carl-skilanglauf-104.html",
-      "text": "Nach ihrer Dopingsperre hat sich Victoria Carl eindrucksvoll in der Weltspitze zurückgemeldet. Im MDR-Interview spricht die Thüringerin über ihr Comeback, kritische Stimmen und ihre großen Ziele.",
-      "date": "Wed, 23 Dec 2026 16:08:46 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Für 33 € richtig gut: Mini-Bluetooth-Lautsprecher Tronsmart Mirtune H1 im Test",
       "uri": "https://www.heise.de/bestenlisten/testbericht/fuer-33-euro-richtig-gut-mini-bluetooth-lautsprecher-tronsmart-mirtune-h1-im-test/b19hkdb?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Tronsmart nimmt mit dem Mirtune H1 den JBL Clip 5 ins Visier und verlangt deutlich weniger. Unser Test zeigt, was der Mini-Bluetooth-Lautsprecher taugt.",
@@ -604,13 +590,6 @@
       "category": "Sport"
     },
     {
-      "title": "Niko Springer landet souveränen Sieg",
-      "uri": "https://www.sportschau.de/darts/niko-springer-landet-spektakulaeren-sieg,spielbericht-darts-wm-niko-springer-ryuta-arihara-100.html",
-      "text": "Niko Springer hat die Hürde in der zweiten Runde der Darts-WM genommen. Der Deutsche besiegte den Japaner Ryuta Arihara souverän.",
-      "date": "Wed, 23 Dec 2026 15:10:07 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "KI-Update Deep-Dive: Macht KI uns besser oder dümmer?– Beides!",
       "uri": "https://www.heise.de/news/KI-Update-Deep-Dive-Macht-KI-uns-besser-oder-duemmer-Beides-11555850.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "KI hilft unseren Redaktionen, noch gründlicher zu arbeiten. Gleichzeitig kritisiert heise-Chefredakteur Volker Zota, dass KI-Anbieter die Inhalte abgreifen.",
@@ -623,6 +602,13 @@
       "text": "Unter Orban waren EU-Gelder eingefroren worden, nach dem Regierungswechsel fließen sie wieder: Ungarn hat rund neun Milliarden Euro aus Brüssel erhalten. Einen Teil hält die Kommission aber weiterhin zurück.",
       "date": "Wed, 23 Dec 2026 14:49:48 +0100",
       "category": "Welt"
+    },
+    {
+      "title": "Jan-Phillip Hammes - wenn Fußball zum Problem wird",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-jan-phillip-hammes-wenn-fussball-zum-problem-wird-100.html",
+      "text": "Jan-Phillip Hammes stand vor einer tollen Karriere als Profifußballer. Dann kam der Bruch. An dem er beinahe verzweifelt wäre.",
+      "date": "Wed, 23 Dec 2026 14:21:00 +0100",
+      "category": "Sport"
     },
     {
       "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
@@ -658,6 +644,13 @@
       "text": "Bei der betterCode() Spring steht 2027 die KI-gestützte Softwareentwicklung im Fokus. Bis zum 31. März gibt es Tickets zum Frühbucherpreis.",
       "date": "2026-12-23T14:00:00+01:00",
       "category": "Technik"
+    },
+    {
+      "title": "Hannawald über Burnout: \"Das hat mich am Ende kaputt gemacht\"",
+      "uri": "https://www.sportschau.de/regional/br/br-hannawald-ueber-burnout-das-hat-mich-am-ende-kaputt-gemacht-102.html",
+      "text": "Nach einem Burnout beendete Sven Hannawald 2005 seine Skisprung-Karriere. Im BR24Sport-Podcast \"Pizza & Pommes\" spricht der 52-Jährige über seinen Weg aus der Krankheit.",
+      "date": "Wed, 23 Dec 2026 13:44:10 +0100",
+      "category": "Sport"
     },
     {
       "title": "Developer-Häppchen: Flink 2.4, TypeScript 7.1, Git 2.98 und mehr",
@@ -709,17 +702,17 @@
       "category": "Technik"
     },
     {
-      "title": "Helmholtz-Forscher entwickeln Salzbatterie ohne kritische Rohstoffe",
-      "uri": "https://www.heise.de/news/Forschungsteam-entwickelt-Salzbatterie-ohne-Nickel-11570735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein deutsch-schweizerisches Team will die bewährten Salzbatterien verbessern, indem es einen kritischen Rohstoff ersetzt.",
-      "date": "2026-12-23T12:53:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Zeitplan, Favoriten, Preisgelder - alles zur Vierschanzentournee",
+      "title": "Alles Wichtige zur Vierschanzentournee",
       "uri": "https://www.sportschau.de/wintersport/skispringen/zeitplan-favoriten-preisgelder-alles-zur-vierschanzentournee,vierschanzentournee-2026-27-faq-favoriten-preisgeld-zeitplan-100.html",
       "text": "Nach Weihnachten startet die 75. Vierschanzentournee, und sie wird historisch: Erstmals wird es auch einen Frauen-Wettbewerb geben. Alle Fragen und Antworten im Überblick.",
       "date": "Wed, 23 Dec 2026 12:17:45 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Tennis: Marvin Möller bei den Australian Open - Grand-Slam-Debüt mit 27",
+      "uri": "https://www.sportschau.de/regional/ndr/tennis-profi-marvin-moeller-grand-slam-debuet-mit-27-jahren-australian-open,tennis-marvin-moeller-102.html",
+      "text": "Der Hamburger Marvin Möller hat sich für die Australian Open qualifiziert. Am 2. Weihnachtstag fliegt der \"Spätstarter\" in sein größtes Abenteuer.",
+      "date": "Wed, 23 Dec 2026 12:11:04 +0100",
       "category": "Sport"
     },
     {
@@ -758,6 +751,13 @@
       "category": "Sport"
     },
     {
+      "title": "Sprint-Europameister Owen Ansah und sein (Alb-)Traumjahr",
+      "uri": "https://www.sportschau.de/regional/ndr/sehr-turbulent-owen-ansah-und-sein-alb-traumjahr-2026,ansah-192.html",
+      "text": "Deutscher Rekord, EM-Gold, aber auch eine möglicherweise verhängnisvolle Dopingkontrolle: Das Jahr des Owen Ansah war eine emotionale Achterbahnfahrt, die noch lange nicht vorbei ist.",
+      "date": "Wed, 23 Dec 2026 10:23:06 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Serbien: Studentische Liste nominiert Dejan Soskic als Regierungschef",
       "uri": "https://www.tagesschau.de/ausland/europa/serbien-ministerpraesident-100.html",
       "text": "Die serbische Studentenbewegung hat den früheren Notenbankchef Soskic als Ministerpräsidenten nominiert. Der Wirtschaftsprofessor soll sich für einen funktionierenden Rechtsstaat und gegen Korruption einsetzen.",
@@ -786,13 +786,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Lazio Rom holt Supercup gegen Inter Mailand",
-      "uri": "https://www.sportschau.de/fussball/serie-a/lazio-rom-holt-supercup-gegen-inter-mailand,lazio-rom-gewinnt-supercup-gegen-inter-mailand-100.html",
-      "text": "Lazio Rom bestätigt seine starke Form und hat den italienischen Supercup gewonnen. Im Finale gegen Inter Mailand erzielte der Däne Gustav Isaksen beide Tore.",
-      "date": "Wed, 23 Dec 2026 08:39:47 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Auf Eisenkot warten nach Besuch bei Trump weitere Herausforderungen",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html",
       "text": "Der US-Präsident hat Israels neuen Premier freundlich empfangen, will die Militärhilfe aber einstellen. Eisenkot nennt Trump den besten Freund seines Landes. Aber auch die Demokraten will er nicht verprellen. Von Anne Schneider.",
@@ -805,13 +798,6 @@
       "text": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
       "date": "Wed, 23 Dec 2026 08:36:12 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Für 10,5 Milliarden US-Dollar: Las Vegas bekommt NBA-Team",
-      "uri": "https://www.sportschau.de/basketball/nba/las-vegas-bekommt-nba-team,las-vegas-bekommt-nba-team-100.html",
-      "text": "Die Eigentümer der NBA-Franchises haben entschieden, dass in Las Vegas eine neue Mannschaft entsteht. Das neue Team soll ab der Saison 2029/30 in der NBA auflaufen.",
-      "date": "Wed, 23 Dec 2026 08:02:35 +0100",
-      "category": "Sport"
     },
     {
       "title": "Wenn Unternehmen für einen guten Zweck spenden",
@@ -1017,13 +1003,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Vier Jahre nach Katar: Keine Entschädigung für WM-Arbeiter",
-      "uri": "https://www.ardsounds.de/episode/urn:ard:episode:d57a16d702cf2d6a/",
-      "text": "Schon während der Fußball-WM der Männer in Katar 2022 gab es vollmundige Versprechen. Entschädigungen sollten gezahlt werden. Vier Jahre später ist die Bilanz ernüchternd.",
-      "date": "Tue, 22 Dec 2026 08:59:38 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
       "uri": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
       "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
@@ -1078,13 +1057,6 @@
       "text": "Endspurt des Weihnachtsgeschäfts in Remscheid und Solingen  Radio RSG",
       "date": "Mon, 21 Dec 2026 12:19:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "WM-Vergabe an Katar - Kommt es zum ersten Prozess in Frankreich?",
-      "uri": "https://www.sportschau.de/fussball/erster-prozess-in-frankreich-beantragt,wm-katar-ermittlungen-frankreich-100.html",
-      "text": "Die französische Finanzstaatsanwaltschaft (PNF) hat im Zuge der Ermittlungen zur Vergabe der WM 2022 an Katar einen Prozess gegen vier Beschuldigte beantragt. Auch in einem anderen Strang gibt es neue Entwicklungen.",
-      "date": "Mon, 21 Dec 2026 12:45:04 +0100",
-      "category": "Sport"
     },
     {
       "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
@@ -1206,13 +1178,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Triebtäter vom Supermarkt: U-Haft! - BILD",
-      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXNUN3ExTm5GY1NGTHYyZlNlaFozWmk1a3MyRmY3WW5GRzAwOGxuYnZfNUc2VS1LY1JVR2JOMXhtN2lSRzF3RHZYaS1SLWJmWGJXVS1mRGRjUXBzQUVxOUpZekFBQlZrQ2JWY3UxT2xUMkZZMkZOeG8tb0pzbDhQaXZYTDVBejJ2cTVOSHh1dW1OUV9aVzRSeVczckRLcW1BRmRTTzRoZk9HcXJINXhZSUF6a0FzWk9G?oc=5",
-      "text": "Remscheid: Triebtäter vom Supermarkt: U-Haft!  BILD",
-      "date": "Fri, 18 Dec 2026 13:53:38 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft - FOCUS online",
       "uri": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS3hHLThETEp1amZLbXpycXR3RDI1emVLak9JSlEyNEgtR2RXU0Y3aURuekRSamI0OElwZFE0RThyTzZ0MDVwTjRkUE44UEJrem1sWURYa0dXUmV6cFZkYV80M2ZrN1FHLUd5UzdKVjYycU5jWWNPX1JEbWtxeW9QdGd3NnBsb0FZbWwzeHU3LWFCblNWZGZRS0xPblp6b3N6cXRXWkxta2ZNR0pwTVJ2Rm5GWHpQek00RTRhZUNOWkRRQkczWjNlNTBSSkY1Qjln?oc=5",
       "text": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft  FOCUS online",
@@ -1290,11 +1255,25 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Nicos schwieriger Kampf um eine Sportprothese",
+      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
+      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
+      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
       "uri": "https://www.tagesschau.de/video/video-1701584.html",
       "text": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
       "date": "Tue, 15 Dec 2026 15:19:33 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
+      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
+      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei ARD Sounds.",
+      "date": "Tue, 15 Dec 2026 12:06:12 +0100",
+      "category": "Sport"
     },
     {
       "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
@@ -1309,6 +1288,13 @@
       "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Das Radsportjahr 2026: Die größten Höhepunkte und schönsten Emotionen",
+      "uri": "https://www.sportschau.de/podcasts/tourfunk/das-radsportjahr-2026-die-groessten-hoehepunkte-und-schoensten-emotionen,audio-tourfunk-rueckblick-100.html",
+      "text": "Pechvogel Lipowitz. Königin Koch. Dominatorin Vollering. Dominator Pogacar! Das Radsportjahr 2026 hatte wieder so unglaublich viel zu bieten. Wir nehmen euch nochmal mit zu den größten Momenten. Und wir sprechen exklusiv mit Florian Lipowitz: warum fährt er im kommenden Jahr den Giro und nicht die Tour? Seid dabei: am 18. März sind wir mit dem Tourfunk beim \"ARD Sounds Festival\" in Mannheim auf der Bühne. Tickets bekommt ihr hier: https://www.swrticketservice.de/veranstaltungen/ard-sounds-festival",
+      "date": "Mon, 14 Dec 2026 20:01:50 +0100",
+      "category": "Sport"
     },
     {
       "title": "Insolvenz von Character.AI: Wenn KI-Chatverläufe verkauft werden",
@@ -1337,6 +1323,13 @@
       "text": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
       "date": "Thu, 10 Dec 2026 17:36:33 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Fechterin Britta Heidemann: Goldmedaillen und Neuanfänge",
+      "uri": "https://www.sportschau.de/fechten/fechterin-britta-heidemann-zwischen-goldmedaillen-und-neuanfaengen,-britta-heidemann-sportschauf-100.html",
+      "text": "Britta Heidemanns Leben lässt sich nicht auf eine Rolle reduzieren. Im Podcast \"Sportschau F – Inspirierende Frauen aus dem Sport\" erzählt sie von ihrer Karriere, Krisen und der Herausforderung, immer neue Wege zu gehen.",
+      "date": "Wed, 09 Dec 2026 16:29:34 +0100",
+      "category": "Sport"
     },
     {
       "title": "Nachgefragt in Unternehmen: So bunt ist Remscheids arbeitende Bevölkerung - RGA",
@@ -1477,6 +1470,13 @@
       "text": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
       "date": "Wed, 19 Nov 2025 08:40:19 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Sport-Themen aus der Region",
+      "uri": "https://www.sportschau.de/regional",
+      "text": "Die Landesrundfunkanstalten der ARD sind nah an den Sportvereinen. Sie blicken auf aktuelle Ereignisse und beleuchten Hintergründe vor Ort.",
+      "date": "Fri, 17 Jun 2022 15:58:56 +0200",
+      "category": "Sport"
     }
   ]
 }
