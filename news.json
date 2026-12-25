@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-25T05:15:05.277862+00:00",
+  "updated": "2026-12-25T06:11:11.415847+00:00",
   "articles": [
+    {
+      "title": "Pop-Ikone der 1980er-Jahre: Was heute von George Michael bleibt",
+      "uri": "https://www.tagesschau.de/kultur/george-michael-214.html",
+      "text": "Mit \"Last Christmas\" landete George Michael 1984 einen der größten Weihnachtshits aller Zeiten. Der vor zehn Jahren verstorbene Brite war aber weit mehr als nur ein Popstar. Von Ida Hermes.",
+      "date": "Fri, 25 Dec 2026 06:49:01 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise+ | Tatis „Mein Onkel“ im 4K-Heimkinotest: Das Smart Home als Gefängnis",
+      "uri": "https://www.heise.de/tests/Tatis-Mein-Onkel-im-4K-Heimkinotest-Das-Smart-Home-als-Gefaengnis-11536844.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Bereits vor knapp 70 Jahren nahm Jacques Tati das Smart Home aufs Korn. Doch beim Kauf der neuen UHD-Box für 130 Euro ist Vorsicht geboten.",
+      "date": "2026-12-25T06:02:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
       "uri": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
@@ -433,7 +447,7 @@
       "uri": "https://www.tagesschau.de/inland/aenderungen-grenzkontrollen-100.html",
       "text": "Ab Januar soll es an deutschen Grenzen weniger feste Kontrollen und dafür mehr mobile Fahndungen geben. Der deutsche Kurswechsel kommt beim Nachbarn Polen gut an. Die eigenen Kontrollen hatte Warschau zuletzt verlängert.",
       "date": "Wed, 23 Dec 2026 18:38:26 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Präsidentschaftswahl in Frankreich vorverlegt",
@@ -672,13 +686,6 @@
       "text": "Nach Weihnachten startet die 75. Vierschanzentournee, und sie wird historisch: Erstmals wird es auch einen Frauen-Wettbewerb geben. Alle Fragen und Antworten im Überblick.",
       "date": "Wed, 23 Dec 2026 12:17:45 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "heise-Angebot: iX-Workshop: Netzwerkarchitekturen in Proxmox aufbauen, verwalten und schützen",
-      "uri": "https://www.heise.de/news/iX-Workshop-Netzwerkarchitekturen-in-Proxmox-aufbauen-verwalten-und-schuetzen-11550325.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Lernen Sie, Proxmox-VE-Netzwerke professionell zu planen, abzusichern und zu optimieren – inklusive Multi-Tenant-Architekturen und Performance-Tuning.",
-      "date": "2026-12-23T12:00:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
@@ -1213,13 +1220,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
-      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
-      "date": "Fri, 18 Dec 2026 11:27:29 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
@@ -1253,6 +1253,13 @@
       "text": "Banken geben die höheren Leitzinsen zunehmend an Verbraucher weiter. Tages- und Festgeldzinsen sind so hoch wie lange nicht. Es gilt aber einiges zu beachten. Von Christian Sachsinger.",
       "date": "Thu, 17 Dec 2026 14:36:49 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW - Spiegel",
+      "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ0g5QWR6THBQRTA1SHZEak9qdDdxeG5VYWVhb0hvV1dpQjQ5QmRBMWN4Y2NSOWdyZ1M4Y3lLZUhNQjRTWVUwQjFjWkNyWEZURGpfcHVyU0xkaVpNRWxtTmVYTTg5dGJaaFJXN0diM0wwT3NOOWhFaDlZQm9pLUc1UWtDQzFpTnZRdEpDTUNGRlFGaDlrdExzemhnbmZkeGQ1eWdTWjRDVTJhVTdSbkxER1hQZk5XQnVhU0RHcDh6TXFaaFJ0ZHZ2dVVUY2VkUWFKNEhETGxET0ZEd1FzM0E?oc=5",
+      "text": "Polizei sucht mit Hubschrauber nach verschwundenem Zehnjährigen in NRW  Spiegel",
+      "date": "Thu, 17 Dec 2026 08:26:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Wie Saarlouis ein Jahr nach dem Ende von Ford dasteht",
