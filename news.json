@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T16:26:28.428151+00:00",
+  "updated": "2026-12-25T17:25:00.619586+00:00",
   "articles": [
+    {
+      "title": "Being Uli Hoeneß: Seine komplizierte Beziehung zu Paul Breitner",
+      "uri": "https://www.sportschau.de/regional/br/br-innige-freundschaft-und-grosser-bruch-uli-hoeness--paul-breitner-102.html",
+      "text": "In der Doku-Serie \"Being Uli Hoeneß\" macht Paul Breitner deutlich, was der Uli Hoeneß ihm bedeutet – und rührt ihn zu Tränen.",
+      "date": "Fri, 25 Dec 2026 18:18:21 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Eishockey-Bundestrainer André Rankel im Interview: \"Geheimnis war sehr gut gehütet\"",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-eishockey-bundestrainer-rankel-geheimnis-war-sehr-gut-gehuetet-100.html",
+      "text": "Ende August hat der Deutsche Eishockey-Bund überraschend André Rankel als neuen Bundestrainer vorgestellt. Der langjährige Eisbären-Spieler spricht über Spielstil und Ziele, etwa für die Heim-WM 2027.",
+      "date": "Fri, 25 Dec 2026 18:13:34 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
+      "uri": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Zwei Projekte finden in Hunderten Studien Daten, die sich mit Zufallszahlengeneratoren reproduzieren lassen. Verlage prüfen die Fälle.",
+      "date": "2026-12-25T18:05:00+01:00",
+      "category": "Technik"
+    },
     {
       "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
       "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
@@ -23,7 +44,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "Datendeal mit den USA: Dobrindt bereitet Verhandlungen über Polizeidaten vor",
+      "title": "Rasterfahndung über den Atlantik: Kritik am EU-US-Datenpakt wächst",
       "uri": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die EU hat das umstrittene Biometrie-Abkommen mit den USA unterzeichnet. Datenschützer warnen vor Rasterfahndung und politisch motivierten Datenabfragen.",
       "date": "2026-12-25T16:56:00+01:00",
@@ -42,13 +63,6 @@
       "text": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
       "date": "2026-12-25T16:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Innige Freundschaft und großer Bruch: Uli Hoeneß & Paul Breitner",
-      "uri": "https://www.sportschau.de/regional/br/br-innige-freundschaft-und-grosser-bruch-uli-hoeness--paul-breitner-102.html",
-      "text": "Die Beziehung von Uli Hoeneß und Paul Breitner ist geprägt von tiefer Freundschaft, aber auch heftigem Streits. In der Doku-Serie \"Being Uli Hoeneß\" macht Breitner deutlich, was der Ehrenpräsident des FC Bayern ihm bedeutet – und rührt ihn zu Tränen.",
-      "date": "Fri, 25 Dec 2026 15:58:48 +0100",
-      "category": "Sport"
     },
     {
       "title": "Weihnachten: Papst Leo XIV. mahnt zu Menschlichkeit und Frieden",
@@ -716,13 +730,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "120 Hertz: Probleme mit M5-Macs und Apples Studio Display XDR",
-      "uri": "https://www.heise.de/news/120-Hertz-Probleme-mit-M5-Macs-und-Apples-Studio-Display-XDR-11568914.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Offenbar schalten M5-Rechner von Apple bei Nutzung von 120-Hertz-Displays in eine Art GPU-Throttle-Modus, berichten Nutzer. Der Fehler besteht seit Längerem.",
-      "date": "2026-12-23T14:03:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
       "text": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
@@ -910,13 +917,6 @@
       "text": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
       "date": "Tue, 22 Dec 2026 17:39:52 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Neue für Klopp? Die Bundesliga strotzt vor deutschen Talenten",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten,welche-deutschen-talente-sich-zur-freude-von-juergen-klopp-entfalten-100.html",
-      "text": "Erst Younes Ebnoutalib und Wael Mohya, bald vielleicht Mick Schmetgens und Francis Onyeka: Jürgen Klopp schöpft in der Bundesliga aus einem größeren Talentpool als gedacht.",
-      "date": "Tue, 22 Dec 2026 17:22:24 +0100",
-      "category": "Sport"
     },
     {
       "title": "Wirtschaftsministerin Reiche: Mit Energie anecken",
@@ -1178,13 +1178,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaEZhVUlhSFFNWU1iZ2FsM2JvRTR3WjJGNkVYeS1mVTloaXRIUDIweVRmMC02SzNuUzE4U3dZQlVoU3NYR2kwOXE3SXBOZ0hWdTlrVV9qb3RRb09Nb05hLXFmekxvaTktV0Z0RE5veS1nUG9iNXhNdXBCRl9JMDBsYlRUM19aTk9xWlFkcWRUMFF3SGRXaFFVYXlUZ0FKTnBveEpTVlJFLWxqZElFV25BdHVQM0dCM1ExaXdPOHlNUzN2RVNYWTVpaTM0ek1SY3ZQd2JBTGJaV3JySTVoVFhDc3FGUnVKTk02?oc=5",
-      "text": "Verdächtiger in Untersuchungshaft: Vermisster Zehnjähriger aus Remscheid wieder aufgetaucht  RTL.de",
-      "date": "Fri, 18 Dec 2026 17:43:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXJqclptMnQ3aFotNmxscHRubWRMdUplTHRWTW92cnBhNWxKRV9rWHhQaFA2WGdpQXhfcUFIRHFsSFVLRktlWFFNWlB6ZW56QU96R1ZXVTBmT0dmYTZNemtQaEg2SVprMG1uemtOZGo4YW9pT19IaEdHZXNkekFFaGlZeW1LQ2xveHNmRE91RUpERW9WYTNGbFZhNFY2UW1PYVl1NjNtVzBPTUFIdVRhTTF2aG5WLTRHX3dLSTVVSU5mZnRUdG5ZZFloVERLTmZNaXNfa2paWUN1cFRqcGc?oc=5",
       "text": "Nach Vermisstenfall in Remscheid: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
@@ -1203,6 +1196,13 @@
       "uri": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0t3MXpzdGxiWVZ2Z1BqanY4dGVrcHhsdkJwUE5QT0tDU2ZmMXp0VG9penZUdnl5cjJWVlJNMEJVeElTRmU0aXJPZEtkZlhwaTNZRTZzTV9WYVJwMGF3ZjdjSmp2MEZ2Zk54TFdONmd5N1lDNmZSYlFpZXpQcFc5aVA2NTRkZzdoZGZPMjdTTHpwaTBkQURqbXFTSnFKSm8?oc=5",
       "text": "Vorbestrafter Sexualverbrecher lockte Jungen (10) in Wohnung: Richter verordnet U-Haft  Frankfurter Rundschau",
       "date": "Fri, 18 Dec 2026 13:17:33 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUG1vZ2k0TW9DOG40akt2QzZSanJMZmw4bEczZGZ3UmM0V3lyM0ZqS293eVdjdWQwS1pxS081dk90Z3F5VnNXTnRDYW9EWjI1WVRPMEVXUmFmSi05Y3Y5akpEaURVTkg1NU9EMjFvRVktR2ttaGdLdWMtYUVNYlZOVUo1R2FJbDZQeUg0eGpKYmt6QWxPZW5Yanl0eS0yem8yZFIzM3NrTDlISkxnZHpkZUFucWhlcVgybkxjT0dqaXl4cUMwRUt4MDI5VXRCQQ?oc=5",
+      "text": "Junge (10) aus Remscheid in Wohnung gelockt: Was über den Tatverdächtigen Thomas G. bekannt ist  RTL.de",
+      "date": "Fri, 18 Dec 2026 13:06:13 GMT",
       "category": "Remscheid"
     },
     {
