@@ -1,6 +1,41 @@
 {
-  "updated": "2026-12-25T23:14:05.159240+00:00",
+  "updated": "2026-12-26T03:08:30.048105+00:00",
   "articles": [
+    {
+      "title": "Chile schließt Kupfermine wegen Umweltzerstörung",
+      "uri": "https://www.tagesschau.de/ausland/amerika/chile-umweltverschmutzung-kupfermine-100.html",
+      "text": "Chile fördert ein Viertel des weltweiten Kupfers. Doch aus der Mine eines britischen Bergbaukonzerns treten seit Wochen giftige Flüssigkeiten aus. Nun wurde sie geschlossen - und die Staatsanwaltschaft ermittelt gegen den Vorstand.",
+      "date": "Sat, 26 Dec 2026 03:51:34 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Finnland meldet Luftraumverletzung durch Russland",
+      "uri": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
+      "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
+      "date": "Sat, 26 Dec 2026 03:51:00 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html",
+      "text": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
+      "date": "Sat, 26 Dec 2026 03:50:56 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
+      "uri": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.",
+      "date": "2026-12-26T01:39:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+      "uri": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+      "text": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+      "date": "Sat, 26 Dec 2026 00:53:00 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-104.html",
@@ -244,7 +279,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
       "text": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
       "date": "Fri, 25 Dec 2026 09:10:08 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Abstieg mit St. Pauli und Neubeginn in Wolfsburg: Hauke Wahls emotionales Fußball-Jahr",
@@ -261,16 +296,16 @@
       "category": "Allgemein"
     },
     {
-      "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
-      "uri": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
+      "title": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
+      "uri": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
       "date": "2026-12-25T09:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "30 Jahre „Mario Kart 64“: Liebe auf den ersten Drift",
-      "uri": "https://www.heise.de/hintergrund/30-Jahre-Mario-Kart-64-Liebe-auf-den-ersten-Drift-11565706.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "1996 ließ Nintendo einige seiner bekanntesten Figuren mit Vollgas in der 3D-Zukunft ankommen. „Mario Kart 64“ stellte Freundschaften auf eine sehr harte Probe.",
+      "title": "Neu in .NET 11.0 [3]: Support für 24 Monate, aber nicht für alle Teile",
+      "uri": "https://www.heise.de/blog/Neu-in-NET-11-0-3-Support-fuer-24-Monate-aber-nicht-fuer-alle-Teile-11569367.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": ".NET 11.0 ist eine Version mit Standard Term Support (STS) für 24 Monate. Für einige Bibliotheken ist der Support aber deutlich kürzer.",
       "date": "2026-12-25T09:00:00+01:00",
       "category": "Technik"
     },
@@ -287,13 +322,6 @@
       "text": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
       "date": "Fri, 25 Dec 2026 08:17:33 +0100",
       "category": "Allgemein"
-    },
-    {
-      "title": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen - tixio - Nachrichten",
-      "uri": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUk5zZzZLdlMydmNCZXFjQVlJNFhpdEtSUXJhYUp6YXhVdFJyUUttcml3UDlyazJ6UDhPSnFXT2FfbUVUR0pJNXZjaGxSVS1JaXgwWE12dlBZektvbVV0dXhpLXhPdkZLNGE3bnlncVVIVDBFWkpVMVNnYXpNRDBJNTZObVJ6QTRLNEM1LU91emExenRtQ3hxS25OLXNxR2U3Q19odXN4MnBGXzFOOXVDZHZVZFZ6dnFMOG9N?oc=5",
-      "text": "Für die Stadt Remscheid, die Stadt Solingen und weitere Gebiete: Warnung vor Windböen  tixio - Nachrichten",
-      "date": "Fri, 25 Dec 2026 06:55:01 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
@@ -471,32 +499,11 @@
       "category": "Technik"
     },
     {
-      "title": "Hisbollah kündigt Protestpause über Weihnachten an",
-      "uri": "https://www.tagesschau.de/ausland/asien/hisbollah-proteste-weihnachten-100.html",
-      "text": "Seit Wochen mobilisiert die Hisbollah-Miliz im Libanon ihre Anhänger für Proteste und Blockadeaktionen und sorgt vor allem in Beirut für Chaos. Hintergrund ist ein Machtkampf mit der Regierung. Jetzt soll es zwei Tage ruhig bleiben.",
-      "date": "Thu, 24 Dec 2026 13:20:31 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-      "uri": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-      "text": "Im Nordwesten Pakistans hat ein Attentäter während einer Trauerfeier in einem Dorf eine Sprengstoffweste gezündet. Noch schwanken die Angaben zu Toten und Verletzten. Auch wer für die Tat verantwortlich ist, ist noch unklar.",
-      "date": "Thu, 24 Dec 2026 12:51:01 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Jetzt handeln! Angriffe auf Starface-Telefonanlagen",
       "uri": "https://www.heise.de/news/Jetzt-handeln-Angriffe-auf-Starface-Telefonanlagen-11570389.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Admins mit Starface-Telefonanlagen müssen zügig aktiv werden und ihre Instanzen absichern. Temporär kostenlose Zusatzsoftware hilft.",
       "date": "2026-12-24T12:01:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Produzieren Rüstungsfirmen bald auf Kölner Ford-Gelände?",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-fordgelaende-koeln-ruestungsindustrie-statt-autoproduktion-100.html",
-      "text": "Die Konzerne Lockheed Martin und Rafael denken offenbar über einen Produktionsstandort in Nordrhein-Westfalen nach. Dafür könnte laut einem Medienbericht das Ford-Gelände in Köln-Niehl in Frage kommen.",
-      "date": "Thu, 24 Dec 2026 11:41:00 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
@@ -713,13 +720,6 @@
       "uri": "https://www.heise.de/news/Potenzieller-Treibhauseffekt-durch-fluorierte-Treibhausgase-gesunken-11570905.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Fluorierte Treibhausgase werden in unterschiedlichen Branchen eingesetzt. In Deutschland gibg der Einsatz 2025 zurück.",
       "date": "2026-12-23T15:53:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Berlin, Hamburg, München: Robotaxi-Pläne nehmen Fahrt auf",
-      "uri": "https://www.heise.de/hintergrund/Berlin-Hamburg-Muenchen-Robotaxi-Plaene-nehmen-Fahrt-auf-11570921.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "In den USA und China gehören Robotaxis in vielen Städten zum Alltag. In Deutschland passierte lange nicht viel – doch jetzt gibt es Bewegung.",
-      "date": "2026-12-23T15:50:00+01:00",
       "category": "Technik"
     },
     {
@@ -1031,25 +1031,11 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Spanien: Rekord für Tourismus - Rund 100 Millionen Besucher in 2026",
-      "uri": "https://www.tagesschau.de/ausland/europa/spanien-tourismus-rekord-100.html",
-      "text": "Rund 100 Millionen ausländische Besucher kamen in diesem Jahr nach Spanien. Vermutlich löst Spanien damit Frankreich als meistbesuchtes Land der Welt ab. Der Erfolg hat unterschiedliche Gründe. Von Sebastian Kisters.",
-      "date": "Tue, 22 Dec 2026 09:29:09 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Frühstartrente für Kinder: Worauf Eltern achten sollten",
       "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/fruehstartrente-aktien-sparen-100.html",
       "text": "Ab Januar zahlt der Staat Kindern zehn Euro monatlich in ein Altersvorsorge-Depot. Verbraucherschützer raten, die Kosten genau zu prüfen. Denn die sind entscheidend für den Erfolg. Von Heidi Radvilas.",
       "date": "Tue, 22 Dec 2026 09:17:52 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "EU-Asylpolitik: Italien nimmt Asylbewerber zurück - und dann?",
-      "uri": "https://www.tagesschau.de/ausland/europa/italien-ruecknahme-asylbewerber-odyssee-100.html",
-      "text": "Nach vier Jahren nimmt Italien offenbar wieder Asylbewerber aus Deutschland zurück - sogenannte Dublin-Fälle. Doch der Fall eines Syrers zeigt, dass dies der Anfang einer Odyssee durch das Land sein kann. Von Lisa Weiß.",
-      "date": "Tue, 22 Dec 2026 07:11:22 +0100",
-      "category": "Welt"
     },
     {
       "title": "WDR Retro ∙ Hier und heute - Schlittschuhfabrik Remscheid - hier anschauen - ARD Mediathek",
@@ -1211,6 +1197,13 @@
       "text": "Update Wirtschaft vom 18.12.2026",
       "date": "Fri, 18 Dec 2026 10:08:15 +0100",
       "category": "Wirtschaft"
+    },
+    {
+      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
+      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
+      "date": "Thu, 17 Dec 2026 17:38:58 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Junge in Remscheid missbraucht - WDR",
