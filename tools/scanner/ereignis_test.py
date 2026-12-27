@@ -40,6 +40,17 @@ Vorab festgelegt (vor dem Rechnen; nach dem Lauf nicht aendern):
   Signale und Trades in Jarvis' Live-Aufzeichnung 27.11.-24.12.2026 zum Abgleich mit den echten Ereignis-Trades.
   Erwartung vorab: eher negativ (Vorab-Tests: ca. -0,07 % je Trade mit Stundenkerzen und 24 Std. Halten 2021-2026,
   ca. -0,7 bis -0,8 % mit 5-Min.-Kerzen 2026, jeweils nach 0,35 % je Seite).
+  NACHTRAG 27.12.2026, nach Lauf 52083731173, aber VOR dem Ansehen seiner Ergebnisse: Der Worker verkauft jede offene
+  Position auch bei einer MA-7/25-Kreuzung nach unten auf 5-Min.-Kerzen ("if(sig==='sell'&&s.qty>0)"), also auch
+  Ereignis-Trades. Live belegt am 24.12.2026: Ereignis-Kauf 15:13 UTC, Verkauf 17:56 UTC "MA 7 kreuzt MA 25 nach unten".
+  Das stand nicht in der Regelbeschreibung. Deshalb zwei Varianten mit denselben Kriterien K1-K5 und Kosten:
+   B "wie live" (Hauptvariante): zusaetzlich Ausstieg (4) MA 7 < MA 25, nachdem eine Kerze vorher MA 7 >= MA 25 war
+     (Schlusskurse bis zur Entscheidungskerze, wie signal() im Worker), geprueft nach Stop/Ziel wie im Worker.
+   A "wie dokumentiert": ohne MA-Verkauf (= Lauf 52083731173; die Zahlen muessen sich exakt wiederholen).
+  Entscheidung (vorab): B besteht -> nichts aendern. B nicht, A besteht -> der MA-Verkauf bei Ereignis-Trades ist ein Fehler
+  mit Schaden: Worker so aendern, dass MA-Verkaeufe nur MA-Positionen schliessen (nach Simulator-Test). Beide nicht ->
+  nichts am Worker aendern (der Ereignis-Handel laeuft auf Wunsch des Nutzers, die Auto-Bremse greift live), Ergebnis und
+  Abweichung dem Nutzer berichten.
 Aufruf: python ereignis_test.py <ausgabeordner>        python ereignis_test.py --selftest   (synthetische Kurse, Programmtest)
 """
 import os, sys, json, hashlib
@@ -123,9 +134,11 @@ class Serie:
         sig[self.valid & (self.r1 > self.thr)] = 1
         sig[self.valid & (self.r1 < -self.thr)] = -1
         self.sig, self.ns = sig, dedup(sig, self.t)
+        a7, b25 = s.rolling(7).mean(), s.rolling(25).mean()             # signal() im Worker: MA 7 und MA 25 der Schlusskurse
+        self.ma_sell = ((a7.shift(1) >= b25.shift(1)) & (a7 < b25)).to_numpy()
 
-    def trade(self, e, fee, slip, prot=True):
-        t, c, o, filled, ns, N = self.t, self.c, self.o, self.filled, self.ns, self.N
+    def trade(self, e, fee, slip, prot=True, ma=False):
+        t, c, o, filled, ns, N, mas = self.t, self.c, self.o, self.filled, self.ns, self.N, self.ma_sell
         P = o[e]
         k = (1 + slip) * (1 + fee)
         lo, hi = P * k * (1 - STOP), P * k * (1 + TAKE)
@@ -147,6 +160,9 @@ class Serie:
                 if cj >= hi:
                     why = 'ziel'
                     break
+                if ma and mas[j]:
+                    why = 'ma'
+                    break
             j += 1
         if why is None or j + 1 >= N:
             return None
@@ -157,14 +173,14 @@ class Serie:
         net = X * (1 - slip) * (1 - fee) / (P * k) - 1.0
         return j, x, why, float(P), float(X), float(net), float(X / P - 1.0)
 
-    def rule(self, a, b, fee, slip, prot=True, keep_open=False):
+    def rule(self, a, b, fee, slip, prot=True, keep_open=False, ma=False):
         u0, u1 = np.searchsorted(self.t, [a, b])
         out, free = [], u0
         for u in np.flatnonzero(self.ns[u0:u1] == 1) + u0:
             if u < free:
                 continue
             e = int(self.nxt[u + 1]) if u + 1 < self.N else self.N
-            r = self.trade(e, fee, slip, prot) if e < self.N else None
+            r = self.trade(e, fee, slip, prot, ma) if e < self.N else None
             if r is None:
                 if keep_open and e < self.N:
                     out.append({'tu': int(self.t[u]), 'te': int(self.t[e]), 'tx': None, 'P': float(self.o[e]), 'X': None,
@@ -176,7 +192,7 @@ class Serie:
             free = j + 1
         return out
 
-    def pool(self, a, b, fee, slip, n, rng):
+    def pool(self, a, b, fee, slip, n, rng, ma=False):
         u0, u1 = np.searchsorted(self.t, [a, b])
         cand = np.flatnonzero(self.valid[u0:u1]) + u0
         res = []
@@ -186,7 +202,7 @@ class Serie:
             e = int(self.nxt[u + 1])
             if e >= self.N:
                 continue
-            r = self.trade(e, fee, slip)
+            r = self.trade(e, fee, slip, True, ma)
             if r is not None:
                 res.append(r[5])
         return np.array(res)
@@ -246,11 +262,32 @@ def sha(path):
     return h.hexdigest()
 
 
+VARIANTS = [('B wie live (mit MA-Verkauf)', True), ('A wie dokumentiert (ohne MA-Verkauf)', False)]
+
+
+def kriterien(g, teile, q95):
+    K = {'K1': g['n'] >= MIN_TRADES, 'K2': g['n'] > 0 and g['mean'] > 0, 'K3': 'ci95' in g and g['ci95'][0] > 0,
+         'K4': g['n'] > 0 and g['mean'] > q95,
+         'K5': sum(1 for v in teile.values() if v['n'] and v['mean'] > 0) >= 2}
+    return {k: bool(v) for k, v in K.items()}
+
+
+def show(nm, g):
+    ci = g.get('ci95', [None, None])
+    print(f"  Kosten {nm} je Seite: {g['n']} Trades, Durchschnitt {p(g.get('mean'), 3)} nach Kosten (vor Kosten {p(g.get('gross_mean'), 3)}), "
+          f"95-%-Intervall {p(ci[0], 3)} bis {p(ci[1], 3)} ({g.get('tage')} Tage), Median {p(g.get('median'), 3)}, "
+          f"Trefferquote {g.get('hit', 0) * 100:.1f} %, Profit-Faktor {g.get('pf') if g.get('pf') is None else round(g['pf'], 2)}, "
+          f"Summe bei 50 EUR {g.get('sum_eur_bei_50', 0):+.2f} EUR, Haltedauer {g.get('hold_h', 0):.1f} Std.", flush=True)
+    if g['n']:
+        print('    Ausstiege: ' + ', '.join(f"{k} {v['n']} ({p(v['mean'])})" for k, v in g['why'].items()))
+
+
 def main(out):
     os.makedirs(out, exist_ok=True)
     R = {'stand': '2026-12-27', 'hypothese': 'H6: Kauf nach Kurssprung (Jarvis v11) nach Kosten im Plus',
          'kriterien': {'K1': f'n >= {MIN_TRADES}', 'K2': 'Durchschnitt > 0', 'K3': 'untere 95-%-Grenze > 0 (Tages-Cluster)',
-                       'K4': 'Durchschnitt > 95-%-Quantil Zufall', 'K5': 'mind. 2 von 3 Teilzeitraeumen > 0'}}
+                       'K4': 'Durchschnitt > 95-%-Quantil Zufall', 'K5': 'mind. 2 von 3 Teilzeitraeumen > 0'},
+         'varianten': {}}
     files = [os.path.join(DATEN, 'binance', f'spot_5m_BTCUSDT_{y}.csv.gz') for y in range(2017, 2027)]
     R['dateien'] = {os.path.relpath(f, HERE): sha(f) for f in files}
     df, dup = read(files)
@@ -260,89 +297,85 @@ def main(out):
     R['daten'] = {'kerzen': int(len(df)), 'doppelt_nach_runden': int(dup), 'raster': int(B.N),
                   'aufgefuellt_im_test': int(B.filled[u0:u1].sum()), 'gueltig_im_test': int(B.valid[u0:u1].sum()),
                   'erste_gueltige': utc(B.t[np.argmax(B.valid)]),
-                  'spruenge_test': int(len(B.shocks(a, b, 1))), 'stuerze_test': int(len(B.shocks(a, b, -1)))}
+                  'spruenge_test': int(len(B.shocks(a, b, 1))), 'stuerze_test': int(len(B.shocks(a, b, -1))),
+                  'ma_verkaufssignale_test': int(B.ma_sell[u0:u1].sum())}
     print(f"Daten: {len(df)} Kerzen, Raster {B.N}, im TEST aufgefuellt {R['daten']['aufgefuellt_im_test']}, "
           f"erste gueltige Entscheidung {R['daten']['erste_gueltige']} UTC", flush=True)
-    print(f"Neue Kurssprung-Signale im TEST: {R['daten']['spruenge_test']}, Kurssturz-Signale: {R['daten']['stuerze_test']}", flush=True)
-
-    trades = {}
-    for nm, (fee, slip) in COST.items():
-        rng = np.random.default_rng(SEED)
-        tr = B.rule(a, b, fee, slip)
-        trades[nm] = tr
-        R[nm] = {'gesamt': summ(tr, rng), 'teile': by(tr, PARTS, rng), 'jahre': by(tr, YEARS, rng)}
-        g = R[nm]['gesamt']
-        print(f"\nKosten {nm} je Seite: {g['n']} Trades, Durchschnitt {p(g['mean'], 3)} nach Kosten (vor Kosten {p(g['gross_mean'], 3)}), "
-              f"95-%-Intervall {p(g['ci95'][0], 3)} bis {p(g['ci95'][1], 3)} ({g['tage']} Tage), Median {p(g['median'], 3)}, "
-              f"Trefferquote {g['hit'] * 100:.1f} %, Profit-Faktor {g['pf'] if g['pf'] is None else round(g['pf'], 2)}, Summe bei 50 EUR {g['sum_eur_bei_50']:+.2f} EUR, "
-              f"Haltedauer {g['hold_h']:.1f} Std.", flush=True)
-        print('  Ausstiege: ' + ', '.join(f"{k} {v['n']} ({p(v['mean'])})" for k, v in g['why'].items()))
-        print('  Teilzeitraeume: ' + ' | '.join(f"{k}: {v['n']} Trades, {p(v.get('mean'), 3)}" for k, v in R[nm]['teile'].items()))
-        print('  Jahre: ' + ' | '.join(f"{k}: {v['n']}, {p(v.get('mean'))}" for k, v in R[nm]['jahre'].items()))
-
-    # Zufall (nur 0,35 %)
+    print(f"Neue Kurssprung-Signale im TEST: {R['daten']['spruenge_test']}, Kurssturz-Signale: {R['daten']['stuerze_test']}, "
+          f"MA-7/25-Verkaufssignale: {R['daten']['ma_verkaufssignale_test']}", flush=True)
     fee, slip = COST[MAIN]
-    rng = np.random.default_rng(SEED + 1)
-    pool = B.pool(a, b, fee, slip, N_POOL, rng)
-    n = R[MAIN]['gesamt']['n']
-    means = np.array([rng.choice(pool, size=n, replace=True).mean() for _ in range(N_RAND)]) if n else np.array([np.nan])
-    R['zufall'] = {'pool_n': int(len(pool)), 'pool_mean': float(pool.mean()), 'pool_hit': float((pool > 0).mean()),
-                   'q95_mittel_n': float(np.percentile(means, 95)), 'q05_mittel_n': float(np.percentile(means, 5)),
-                   'anteil_zufall_besser': float((means >= R[MAIN]['gesamt'].get('mean', np.nan)).mean())}
-    print(f"\nZufalls-Einstiege (gleiche Ausstiege, {MAIN}): {len(pool)} Faelle, Durchschnitt {p(pool.mean(), 3)}, "
-          f"95-%-Quantil der Mittelwerte bei {n} Einstiegen {p(R['zufall']['q95_mittel_n'], 3)}", flush=True)
-
-    # Info: ohne Schutzverkauf
-    rng = np.random.default_rng(SEED)
-    R['info_ohne_schutzverkauf'] = summ(B.rule(a, b, fee, slip, prot=False), rng)
-    g = R['info_ohne_schutzverkauf']
-    print(f"Info ohne Schutzverkauf ({MAIN}): {g['n']} Trades, {p(g['mean'], 3)} (Intervall {p(g['ci95'][0], 3)} bis {p(g['ci95'][1], 3)})")
-
-    # Kriterien
-    g = R[MAIN]['gesamt']
-    K = {'K1': g['n'] >= MIN_TRADES, 'K2': g['n'] > 0 and g['mean'] > 0, 'K3': 'ci95' in g and g['ci95'][0] > 0,
-         'K4': g['n'] > 0 and g['mean'] > R['zufall']['q95_mittel_n'],
-         'K5': sum(1 for v in R[MAIN]['teile'].values() if v['n'] and v['mean'] > 0) >= 2}
-    R['urteil'] = {k: bool(v) for k, v in K.items()}
-    R['bestanden'] = bool(all(K.values()))
-    print('\nKriterien: ' + ', '.join(f"{k} {'ja' if v else 'nein'}" for k, v in K.items()) +
-          f" -> {'BESTANDEN' if R['bestanden'] else 'NICHT BESTANDEN'}", flush=True)
+    for vn, ma in VARIANTS:
+        V = R['varianten'][vn] = {}
+        print(f"\n=== Variante {vn} ===")
+        for nm, (fe, sl) in COST.items():
+            rng = np.random.default_rng(SEED)
+            tr = B.rule(a, b, fe, sl, ma=ma)
+            V[nm] = {'gesamt': summ(tr, rng), 'teile': by(tr, PARTS, rng), 'jahre': by(tr, YEARS, rng)}
+            show(nm, V[nm]['gesamt'])
+            print('    Teilzeitraeume: ' + ' | '.join(f"{k}: {v['n']} Trades, {p(v.get('mean'), 3)}" for k, v in V[nm]['teile'].items()))
+            print('    Jahre: ' + ' | '.join(f"{k}: {v['n']}, {p(v.get('mean'))}" for k, v in V[nm]['jahre'].items()))
+        rng = np.random.default_rng(SEED + 1)
+        pool = B.pool(a, b, fee, slip, N_POOL, rng, ma=ma)
+        n = V[MAIN]['gesamt']['n']
+        means = np.array([rng.choice(pool, size=n, replace=True).mean() for _ in range(N_RAND)]) if n else np.array([np.nan])
+        V['zufall'] = {'pool_n': int(len(pool)), 'pool_mean': float(pool.mean()), 'pool_hit': float((pool > 0).mean()),
+                       'q95_mittel_n': float(np.percentile(means, 95)), 'q05_mittel_n': float(np.percentile(means, 5)),
+                       'anteil_zufall_besser': float((means >= V[MAIN]['gesamt'].get('mean', np.nan)).mean())}
+        print(f"  Zufalls-Einstiege (gleiche Ausstiege, {MAIN}): {len(pool)} Faelle, Durchschnitt {p(pool.mean(), 3)}, "
+              f"95-%-Quantil der Mittelwerte bei {n} Einstiegen {p(V['zufall']['q95_mittel_n'], 3)}", flush=True)
+        rng = np.random.default_rng(SEED)
+        V['info_ohne_schutzverkauf'] = summ(B.rule(a, b, fee, slip, prot=False, ma=ma), rng)
+        g = V['info_ohne_schutzverkauf']
+        print(f"  Info ohne Schutzverkauf ({MAIN}): {g['n']} Trades, {p(g.get('mean'), 3)} (Intervall {p(g.get('ci95', [None])[0], 3)} bis {p(g.get('ci95', [None, None])[1], 3)})")
+        V['urteil'] = kriterien(V[MAIN]['gesamt'], V[MAIN]['teile'], V['zufall']['q95_mittel_n'])
+        V['bestanden'] = bool(all(V['urteil'].values()))
+        print('  Kriterien: ' + ', '.join(f"{k} {'ja' if v else 'nein'}" for k, v in V['urteil'].items()) +
+              f" -> {'BESTANDEN' if V['bestanden'] else 'NICHT BESTANDEN'}", flush=True)
+    bB, bA = (R['varianten'][vn]['bestanden'] for vn, _ in VARIANTS)
+    R['entscheidung'] = ('B besteht: nichts aendern' if bB else
+                         'B nicht, A besteht: MA-Verkauf bei Ereignis-Trades ist ein Fehler mit Schaden -> Worker anpassen' if bA else
+                         'beide nicht bestanden: Worker nicht aendern, Ergebnis und Abweichung berichten')
+    print('\nEntscheidung nach vorab festgelegter Regel: ' + R['entscheidung'], flush=True)
 
     # Gegenprobe Kraken BTC/EUR 2026 (gesehen) gegen Binance im selben Zeitraum
     kf = os.path.join(DATEN, 'kraken', 'btceur_5m_2026.csv.gz')
     dk, _ = read([kf])
     Kr = Serie(dk, 'Kraken BTC/EUR 5m 2026')
     ka, kb = int(max(Kr.t[np.argmax(Kr.valid)], B.t[np.argmax(B.valid)])), ms('2026-10-01')
-    rng = np.random.default_rng(SEED)
     sk, sb = Kr.shocks(ka, kb, 1), B.shocks(ka, kb, 1)
     tk, tb = Kr.t[sk], B.t[sb]
     match = int(sum(1 for x in tk if len(tb) and np.min(np.abs(tb - x)) <= 30 * 60000))
-    R['gegenprobe_2026'] = {'kraken': summ(Kr.rule(ka, kb, fee, slip), rng), 'binance': summ(B.rule(ka, kb, fee, slip), rng),
-                            'spruenge_kraken': int(len(sk)), 'spruenge_binance': int(len(sb)), 'kraken_mit_binance_30min': match,
-                            'fenster': [utc(ka), utc(kb)], 'datei': {os.path.relpath(kf, HERE): sha(kf)}}
-    gk, gb = R['gegenprobe_2026']['kraken'], R['gegenprobe_2026']['binance']
-    print(f"\nGegenprobe {utc(ka)} bis {utc(kb)} ({MAIN}): Kraken BTC/EUR {gk['n']} Trades, {p(gk.get('mean'), 3)} "
-          f"(Intervall {p(gk.get('ci95', [None])[0], 3)} bis {p(gk.get('ci95', [None, None])[1], 3)}); Binance {gb['n']} Trades, {p(gb.get('mean'), 3)}; "
-          f"Sprung-Signale Kraken {len(sk)}, Binance {len(sb)}, davon Kraken mit Binance-Signal binnen 30 Min.: {match}", flush=True)
+    G = R['gegenprobe_2026'] = {'fenster': [utc(ka), utc(kb)], 'datei': {os.path.relpath(kf, HERE): sha(kf)},
+                                'spruenge_kraken': int(len(sk)), 'spruenge_binance': int(len(sb)), 'kraken_mit_binance_30min': match}
+    print(f"\nGegenprobe {utc(ka)} bis {utc(kb)} ({MAIN}): Sprung-Signale Kraken {len(sk)}, Binance {len(sb)}, "
+          f"davon Kraken mit Binance-Signal binnen 30 Min.: {match}")
+    for vn, ma in VARIANTS:
+        rng = np.random.default_rng(SEED)
+        gk, gb = summ(Kr.rule(ka, kb, fee, slip, ma=ma), rng), summ(B.rule(ka, kb, fee, slip, ma=ma), rng)
+        G[vn] = {'kraken': gk, 'binance': gb}
+        print(f"  {vn}: Kraken BTC/EUR {gk['n']} Trades, {p(gk.get('mean'), 3)} (Intervall {p(gk.get('ci95', [None])[0], 3)} bis "
+              f"{p(gk.get('ci95', [None, None])[1], 3)}); Binance {gb['n']} Trades, {p(gb.get('mean'), 3)}", flush=True)
 
     # Jarvis' Live-Aufzeichnung: Signale und Trades zum Abgleich mit den echten Ereignis-Trades
     lf = os.path.join(DATEN, 'jarvis_live', 'btceur_5m_live.csv.gz')
     dl, _ = read([lf])
     L = Serie(dl, 'Jarvis live (Kraken)')
     la, lb = int(L.t[0]), int(L.t[-1]) + STEP
-    tl = L.rule(la, lb, fee, slip, keep_open=True)
     sh = [{'berlin': berlin(L.t[i]), 'richtung': 'Sprung' if L.ns[i] > 0 else 'Sturz', 'kurs': float(L.c[i]),
            'r1': float(L.r1[i]), 'schwelle': float(L.thr[i])} for i in np.flatnonzero(L.ns)]
-    R['live'] = {'datei': {os.path.relpath(lf, HERE): sha(lf)}, 'fenster': [berlin(la), berlin(lb)], 'signale': sh,
-                 'trades': [{'signal': berlin(x['tu']), 'ein': berlin(x['te']), 'kurs_ein': x['P'],
-                             'aus': berlin(x['tx']) if x['tx'] else None, 'kurs_aus': x['X'], 'grund': x['why'],
-                             'netto': x['net']} for x in tl]}
+    R['live'] = {'datei': {os.path.relpath(lf, HERE): sha(lf)}, 'fenster': [berlin(la), berlin(lb)], 'signale': sh}
     print(f"\nLive-Aufzeichnung {berlin(la)} bis {berlin(lb)} (Berliner Zeit): {len(sh)} neue Signale")
     for s_ in sh:
         print(f"  {s_['berlin']} {s_['richtung']} Kurs {s_['kurs']:.1f}, 1 Std. {p(s_['r1'])} (Schwelle {p(s_['schwelle'])})")
-    for x in R['live']['trades']:
-        print(f"  Trade: Signal {x['signal']}, Kauf {x['ein']} zu {x['kurs_ein']:.1f}, "
-              + (f"Verkauf {x['aus']} zu {x['kurs_aus']:.1f} ({x['grund']}, {p(x['netto'])})" if x['aus'] else 'noch offen am Ende der Datei'))
+    for vn, ma in VARIANTS:
+        tl = L.rule(la, lb, fee, slip, keep_open=True, ma=ma)
+        R['live'][vn] = [{'signal': berlin(x['tu']), 'ein': berlin(x['te']), 'kurs_ein': x['P'],
+                          'aus': berlin(x['tx']) if x['tx'] else None, 'kurs_aus': x['X'], 'grund': x['why'],
+                          'netto': x['net']} for x in tl]
+        print(f"  Trades {vn}:")
+        for x in R['live'][vn]:
+            print(f"    Signal {x['signal']}, Kauf {x['ein']} zu {x['kurs_ein']:.1f}, "
+                  + (f"Verkauf {x['aus']} zu {x['kurs_aus']:.1f} ({x['grund']}, {p(x['netto'])})" if x['aus'] else 'noch offen am Ende der Datei'))
 
     with open(os.path.join(out, 'ereignis.json'), 'w') as f:
         json.dump(R, f, indent=1, ensure_ascii=False)
@@ -385,16 +418,24 @@ def selftest():
     P = S.o[n0 + 6]
     j = next(i for i in range(n0 + 6, S.N) if S.c[i] <= P * k * 0.98)
     assert tr[0]['tx'] == S.t[j + 1]
+    # B2: wie live mit MA-Verkauf: der Rueckgang kreuzt MA 7 unter MA 25, bevor der Stop greift
+    trm = S.rule(a, b, fee, slip, ma=True)
+    jm = next(i for i in range(n0 + 6, S.N) if S.ma_sell[i])
+    assert len(trm) == 1 and trm[0]['why'] == 'ma' and trm[0]['tx'] == S.t[jm + 1] and trm[0]['tx'] < tr[0]['tx'], (trm, jm)
+    cc = S.c
+    assert all((np.mean(cc[i - 7:i]) >= np.mean(cc[i - 25:i])) and (np.mean(cc[i - 6:i + 1]) < np.mean(cc[i - 24:i + 1])) for i in [jm])
+    assert not S.ma_sell[n0:n0 + 12].any()            # waehrend des Sprungs kein MA-Verkauf
     # C: Schutzverkauf bei schnellem Kurssturz; ohne Schutzverkauf 24 Std.
     S, n0, base = _series([1.0324] * 24 + [1.02, 1.0066] + [1.0066] * 400)
     tr = S.rule(a, b, fee, slip)
     assert len(tr) == 1 and tr[0]['why'] == 'schutz' and tr[0]['tx'] == S.t[n0 + 12 + 25 + 1], (tr, n0)
     tr = S.rule(a, b, fee, slip, prot=False)
     assert len(tr) == 1 and tr[0]['why'] == '24h' and tr[0]['tx'] - tr[0]['te'] == H24, tr
-    # D: 24 Std. genau, danach kein weiterer Kauf ohne neues Signal
+    # D: 24 Std. genau, danach kein weiterer Kauf ohne neues Signal; flacher Verlauf loest keinen MA-Verkauf aus
     S, n0, base = _series([1.0324] * 400)
-    tr = S.rule(a, b, fee, slip)
-    assert len(tr) == 1 and tr[0]['why'] == '24h' and tr[0]['tx'] - tr[0]['te'] == H24, tr
+    for m_ in (False, True):
+        tr = S.rule(a, b, fee, slip, ma=m_)
+        assert len(tr) == 1 and tr[0]['why'] == '24h' and tr[0]['tx'] - tr[0]['te'] == H24, (m_, tr)
     # E: lastShock - dieselbe Richtung binnen 60 Min. zaehlt nicht, danach wieder
     sg = np.zeros(40, np.int8)
     sg[[0, 6, 11, 12, 20, 25]] = 1
@@ -412,7 +453,7 @@ def selftest():
     assert abs(lo - 0.01) < 1e-12 and abs(hi - 0.01) < 1e-12 and D == 3
     # H: Kostenformel
     assert abs(104 * 0.999 * 0.9975 / (100 * 1.001 * 1.0025) - 1 - 0.0327454) < 1e-6   # +4 % vor Kosten -> ca. +3,27 % nach 0,35 % je Seite
-    print('Selbsttest bestanden (A Ziel, B Stop, C Schutzverkauf/24 Std., D 24 Std., E lastShock, F Datenluecke, G Bootstrap, H Kosten)')
+    print('Selbsttest bestanden (A Ziel, B Stop, B2 MA-Verkauf, C Schutzverkauf/24 Std., D 24 Std., E lastShock, F Datenluecke, G Bootstrap, H Kosten)')
 
 
 if __name__ == '__main__':
