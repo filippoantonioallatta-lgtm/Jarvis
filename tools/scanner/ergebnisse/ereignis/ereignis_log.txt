@@ -1,0 +1,61 @@
+Selbsttest bestanden (A Ziel, B Stop, C Schutzverkauf/24 Std., D 24 Std., E lastShock, F Datenluecke, G Bootstrap, H Kosten)
+Daten: 982057 Kerzen, Raster 983760, im TEST aufgefuellt 1703, erste gueltige Entscheidung 2017-08-19 15:55 UTC
+Neue Kurssprung-Signale im TEST: 1333, Kurssturz-Signale: 1422
+
+Kosten 0,35 % je Seite: 1047 Trades, Durchschnitt -0,564 % nach Kosten (vor Kosten +0,135 %), 95-%-Intervall -0,719 % bis -0,405 % (888 Tage), Median -1,734 %, Trefferquote 34.0 %, Profit-Faktor 0.61, Summe bei 50 EUR -295.04 EUR, Haltedauer 11.7 Std.
+  Ausstiege: 24h 271 (+0,28 %), schutz 183 (-1,83 %), stop 407 (-2,65 %), ziel 186 (+4,03 %)
+  Teilzeitraeume: T1 2017-08..2019-12: 314 Trades, -0,477 % | T2 2020-01..2022-12: 426 Trades, -0,619 % | T3 2023-01..2025-12: 307 Trades, -0,576 %
+  Jahre: 2017: 77, -0,63 % | 2018: 119, -0,50 % | 2019: 118, -0,36 % | 2020: 129, -0,61 % | 2021: 169, -0,53 % | 2022: 128, -0,74 % | 2023: 93, -0,41 % | 2024: 129, -0,43 % | 2025: 85, -0,98 %
+
+Kosten 0,9 % je Seite: 1056 Trades, Durchschnitt -1,636 % nach Kosten (vor Kosten +0,151 %), 95-%-Intervall -1,776 % bis -1,494 % (890 Tage), Median -2,910 %, Trefferquote 21.8 %, Profit-Faktor 0.24, Summe bei 50 EUR -863.69 EUR, Haltedauer 9.8 Std.
+  Ausstiege: 24h 225 (-0,31 %), schutz 127 (-2,57 %), stop 571 (-3,15 %), ziel 133 (+3,53 %)
+  Teilzeitraeume: T1 2017-08..2019-12: 316 Trades, -1,568 % | T2 2020-01..2022-12: 432 Trades, -1,734 % | T3 2023-01..2025-12: 308 Trades, -1,568 %
+  Jahre: 2017: 78, -1,96 % | 2018: 121, -1,43 % | 2019: 117, -1,46 % | 2020: 134, -1,95 % | 2021: 170, -1,60 % | 2022: 128, -1,69 % | 2023: 92, -1,43 % | 2024: 131, -1,46 % | 2025: 85, -1,88 %
+
+Zufalls-Einstiege (gleiche Ausstiege, 0,35 %): 20000 Faelle, Durchschnitt -0,590 %, 95-%-Quantil der Mittelwerte bei 1047 Einstiegen -0,478 %
+Info ohne Schutzverkauf (0,35 %): 1033 Trades, -0,541 % (Intervall -0,704 % bis -0,373 %)
+
+Kriterien: K1 ja, K2 nein, K3 nein, K4 nein, K5 nein -> NICHT BESTANDEN
+
+Gegenprobe 2026-01-03 11:55 bis 2026-10-01 00:00 (0,35 %): Kraken BTC/EUR 64 Trades, -0,732 % (Intervall -1,240 % bis -0,174 %); Binance 67 Trades, -0,578 %; Sprung-Signale Kraken 79, Binance 85, davon Kraken mit Binance-Signal binnen 30 Min.: 76
+
+Live-Aufzeichnung 27.11.2026 23:00 bis 24.12.2026 04:30 (Berliner Zeit): 26 neue Signale
+  01.12.2026 03:25 Sprung Kurs 55368.0, 1 Std. +1,74 % (Schwelle +1,67 %)
+  03.12.2026 06:20 Sturz Kurs 53535.8, 1 Std. -1,88 % (Schwelle +1,54 %)
+  03.12.2026 10:35 Sturz Kurs 50053.5, 1 Std. -3,20 % (Schwelle +1,92 %)
+  03.12.2026 12:05 Sturz Kurs 48575.0, 1 Std. -2,69 % (Schwelle +2,41 %)
+  03.12.2026 13:10 Sturz Kurs 47322.4, 1 Std. -3,14 % (Schwelle +2,46 %)
+  03.12.2026 14:45 Sprung Kurs 48579.5, 1 Std. +3,10 % (Schwelle +2,54 %)
+  03.12.2026 16:40 Sprung Kurs 50194.8, 1 Std. +2,87 % (Schwelle +2,75 %)
+  03.12.2026 19:10 Sturz Kurs 48157.3, 1 Std. -3,05 % (Schwelle +3,05 %)
+  03.12.2026 21:10 Sprung Kurs 49311.8, 1 Std. +3,32 % (Schwelle +3,18 %)
+  03.12.2026 22:20 Sprung Kurs 50133.4, 1 Std. +3,49 % (Schwelle +3,28 %)
+  04.12.2026 23:45 Sturz Kurs 42552.4, 1 Std. -3,99 % (Schwelle +3,94 %)
+  05.12.2026 13:55 Sturz Kurs 38232.9, 1 Std. -4,99 % (Schwelle +4,92 %)
+  11.12.2026 16:50 Sprung Kurs 43445.9, 1 Std. +2,32 % (Schwelle +2,17 %)
+  14.12.2026 23:30 Sturz Kurs 42504.6, 1 Std. -1,66 % (Schwelle +1,50 %)
+  15.12.2026 07:50 Sturz Kurs 40708.7, 1 Std. -1,68 % (Schwelle +1,58 %)
+  15.12.2026 15:35 Sturz Kurs 41757.8, 1 Std. -1,90 % (Schwelle +1,79 %)
+  16.12.2026 00:15 Sturz Kurs 41198.2, 1 Std. -1,90 % (Schwelle +1,85 %)
+  16.12.2026 20:05 Sprung Kurs 40835.2, 1 Std. +2,17 % (Schwelle +2,17 %)
+  18.12.2026 00:35 Sturz Kurs 41500.7, 1 Std. -2,59 % (Schwelle +2,19 %)
+  18.12.2026 15:40 Sprung Kurs 42155.9, 1 Std. +2,64 % (Schwelle +2,17 %)
+  20.12.2026 14:05 Sprung Kurs 44433.1, 1 Std. +1,91 % (Schwelle +1,80 %)
+  20.12.2026 15:05 Sturz Kurs 43610.6, 1 Std. -1,85 % (Schwelle +1,76 %)
+  22.12.2026 03:35 Sprung Kurs 42586.0, 1 Std. +1,62 % (Schwelle +1,58 %)
+  22.12.2026 06:45 Sturz Kurs 41882.6, 1 Std. -1,94 % (Schwelle +1,66 %)
+  22.12.2026 21:25 Sprung Kurs 43492.3, 1 Std. +2,88 % (Schwelle +1,80 %)
+  22.12.2026 22:25 Sprung Kurs 44627.1, 1 Std. +2,61 % (Schwelle +2,27 %)
+  Trade: Signal 01.12.2026 03:25, Kauf 01.12.2026 03:30 zu 55392.1, Verkauf 02.12.2026 03:30 zu 54963.6 (24h, -1,47 %)
+  Trade: Signal 03.12.2026 14:45, Kauf 03.12.2026 14:50 zu 48596.4, Verkauf 03.12.2026 19:15 zu 48157.3 (schutz, -1,59 %)
+  Trade: Signal 03.12.2026 21:10, Kauf 03.12.2026 21:15 zu 49342.1, Verkauf 03.12.2026 21:20 zu 48504.2 (stop, -2,38 %)
+  Trade: Signal 03.12.2026 22:20, Kauf 03.12.2026 22:25 zu 50111.4, Verkauf 04.12.2026 00:25 zu 48982.7 (stop, -2,93 %)
+  Trade: Signal 11.12.2026 16:50, Kauf 11.12.2026 16:55 zu 43443.1, Verkauf 12.12.2026 16:55 zu 44663.6 (24h, +2,09 %)
+  Trade: Signal 16.12.2026 20:05, Kauf 16.12.2026 20:10 zu 40837.4, Verkauf 17.12.2026 12:10 zu 42745.5 (ziel, +3,94 %)
+  Trade: Signal 18.12.2026 15:40, Kauf 18.12.2026 15:45 zu 42144.2, Verkauf 19.12.2026 02:40 zu 44120.1 (ziel, +3,96 %)
+  Trade: Signal 20.12.2026 14:05, Kauf 20.12.2026 14:10 zu 44413.1, Verkauf 20.12.2026 15:05 zu 43618.7 (stop, -2,47 %)
+  Trade: Signal 22.12.2026 03:35, Kauf 22.12.2026 03:40 zu 42558.4, Verkauf 22.12.2026 06:50 zu 41895.4 (schutz, -2,24 %)
+  Trade: Signal 22.12.2026 21:25, Kauf 22.12.2026 21:30 zu 43500.0, Verkauf 22.12.2026 23:15 zu 45434.6 (ziel, +3,72 %)
+
+Geschrieben: res/ereignis.json
+Exitcode: 0
