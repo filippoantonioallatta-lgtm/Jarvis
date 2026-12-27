@@ -1,0 +1,45 @@
+name: Scanner-Test Ereignis-Regel (temporaer)
+
+# Prueft die live laufende Ereignis-Regel von Jarvis (Kauf nach Kurssprung, Stop 2 %, Ziel 4 %, 24 Std., Schutzverkauf)
+# auf ungesehenen Binance-5-Minuten-Kerzen 2017-2025 aus dem Datenlager (tools/scanner/daten), Kriterien vorab im Skript.
+# Nur Ergebnisse, nichts in D1, am Bot wird nichts geaendert. Das Protokoll wird auch bei einem Fehler abgelegt.
+on:
+  push:
+    branches: [scanner-test]
+    paths: ['tools/scanner/ereignis_test.py', '.github/workflows/scanner-ereignis.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ereignis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet numpy pandas
+      - name: Selbsttest und Rechnung
+        shell: bash
+        run: |
+          set +e
+          {
+            python tools/scanner/ereignis_test.py --selftest && python tools/scanner/ereignis_test.py res
+            echo "Exitcode: $?"
+          } 2>&1 | tee res_log.txt
+      - name: Ergebnis ablegen
+        if: always()
+        run: |
+          mkdir -p tools/scanner/ergebnisse/ereignis
+          cp res_log.txt tools/scanner/ergebnisse/ereignis/ereignis_log.txt
+          [ -f res/ereignis.json ] && cp res/ereignis.json tools/scanner/ergebnisse/ereignis/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add tools/scanner/ergebnisse/ereignis
+          git commit -q -m "Scanner-Test: Ereignis-Regel auf ungesehenen Daten (Lauf ${{ github.run_id }})" || exit 0
+          git fetch -q origin scanner-test
+          git rebase -q FETCH_HEAD
+          git push -q origin HEAD:scanner-test
