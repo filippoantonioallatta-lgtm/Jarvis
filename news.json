@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-27T22:41:06.969437+00:00",
+  "updated": "2026-12-28T02:25:47.885026+00:00",
   "articles": [
+    {
+      "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+      "uri": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+      "text": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
+      "date": "Mon, 28 Dec 2026 03:17:21 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+      "uri": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+      "text": "Im Oktober hatte die Studentenliste schon die Parlamentswahl in Serbien gewonnen, nun siegte ihr Kandidat Saičić bei der Präsidentschaftswahl. Nach vielen Jahren unter Machthaber Vucic hoffen viele Serben nun auf einen Neuanfang. Von Verena Fücker.",
+      "date": "Mon, 28 Dec 2026 03:05:24 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
+      "uri": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
+      "text": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
+      "date": "Mon, 28 Dec 2026 00:36:34 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Darts-WM: Greaves schreibt mit Achtelfinaleinzug Geschichte",
       "uri": "https://www.sportschau.de/darts/erste-frau-im-achtelfinale-greaves-schreibt-geschichte,darts-wm-dritte-runde-greaves-drayton-100.html",
@@ -14,13 +35,6 @@
       "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM?",
       "date": "Sun, 27 Dec 2026 23:05:43 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
-      "uri": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
-      "text": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
-      "date": "Sun, 27 Dec 2026 22:56:32 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Premier League: Rashford-Tor und Befreiungsschlag für Manchester United",
@@ -247,7 +261,7 @@
       "category": "Allgemein"
     },
     {
-      "title": "So läuft der Wintersport bis zum Jahreswechsel in der Sportschau",
+      "title": "So läuft der Wintersport bis in neue Jahr in der Sportschau",
       "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-am-wochenende-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
       "text": "Vor den Weihnachtsfeiertagen dürfen die Slalom-Asse nochmal ran. Um den Jahreswechsel steht die Vierschanzentournee an. Alle Highlights im Überblick.",
       "date": "Sun, 27 Dec 2026 14:46:05 +0100",
@@ -266,13 +280,6 @@
       "text": "Der CCC-Hackerkongress ist neu in den Hamburger Messehallen. Wie das den 40C3 verändert, erläutert CCC-Sprecherin khaleesi im Gespräch.",
       "date": "2026-12-27T13:41:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
-      "uri": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
-      "text": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahndung läuft.",
-      "date": "Sun, 27 Dec 2026 13:38:43 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "heise-Angebot: Quantenphysik-Webinar: Von Schrödingers Katze bis zum Quantencomputer",
@@ -552,7 +559,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
       "text": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
       "date": "Sat, 26 Dec 2026 12:27:32 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
@@ -763,6 +770,13 @@
       "text": "Hopfen reagiert empfindlich auf die Erderwärmung. Die Branche setzt deshalb stärker auf hitzeresistente Neuzüchtungen. Für die Brauereien bedeutet das eine Umstellung. Hat das auch Auswirkungen auf den Geschmack? Von Simon Plentinger.",
       "date": "Thu, 24 Dec 2026 15:46:07 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Heiligabend bei der Feuerwehr: OB Sven Wolf dankt den Einsatzkräften - LokalKlick",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzJKZW5TdlZxTzhxVlhWWHc5LTd5X0dmcFhXVnlyZnR5QlhKQlJWOFNRb1JUSEtTTWFRdFo2Wk12UVk4UFR3UmxNb3ZJNEVKMkxsZXV4VjJzRGRfR0Z2aUdwcUREa0JZSllZTnVBb3dXVDNCWnBoZ1R0UmdacGkzTkJqREZBbTA0YzVub2k0UFcyRFdwRm9Z?oc=5",
+      "text": "Heiligabend bei der Feuerwehr: OB Sven Wolf dankt den Einsatzkräften  LokalKlick",
+      "date": "Thu, 24 Dec 2026 14:17:39 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Gericht verbietet Verkauf von Meta-Brillen in den Niederlanden",
@@ -1015,13 +1029,6 @@
       "text": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen. Aus NRW klagten sieben von ihnen vor dem Bundesverfassungsgericht - ohne Erfolg. Von Nikolai Vack.",
       "date": "Tue, 22 Dec 2026 19:54:11 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "1.000 Menschen demonstrieren für Kinderschutz in Remscheid - Hasepost",
-      "uri": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQzY0MDVYcWNYM0VEYUlIMWI0VWVDaWR5ekNILVl5NlF0ekJBQWFSaWZFUGRFMFNXdlU5VjcwVHF2Vzd1M2I1ZGx0ZlltUDY1RTBNd29MT3N2SEFVSUVxVzlaWXh0NlhPT1plM0xpOXhabUR2azQ2aHNqWDJfZS1LQ3FHcHhtWUpmSzF0SHJ4QmU?oc=5",
-      "text": "1.000 Menschen demonstrieren für Kinderschutz in Remscheid  Hasepost",
-      "date": "Tue, 22 Dec 2026 18:54:04 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Nordrhein-Westfalen: Nach mutmaßlichem Sexualverbrechen: Demo für Kinderrechte in Remscheid - tagesschau.de",
