@@ -1,18 +1,137 @@
 {
-  "updated": "2026-12-30T00:50:44.170124+00:00",
+  "updated": "2026-12-30T08:00:25.520841+00:00",
   "articles": [
     {
-      "title": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
-      "text": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Politik für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
-      "date": "Wed, 30 Dec 2026 01:39:41 +0100",
+      "title": "Rückendeckung für Andreas Mitter: Skispringer bremsen Trainerdiskussion",
+      "uri": "https://www.sportschau.de/nicht-im-fussball-skispringer-bremsen-trainerdiskussion,mitter-108.html",
+      "text": "Trotz des schlechten Auftakts in die Vierschanzentournee bekommt Bundestrainer Andreas Mitter Rückendeckung von seinen Springern.",
+      "date": "Wed, 30 Dec 2026 08:50:20 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Rückblick auf das Motorrad-Jahr: Die Gewinner und Verlierer von 2026",
+      "uri": "https://www.heise.de/news/Rueckblick-auf-das-Motorrad-Jahr-Die-Gewinner-und-Verlierer-von-2026-11572826.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein gutes Jahr für Motorradhersteller: In Deutschland gab es bis November 2026 exakt 110.592 Neuzulassungen – ein Plus von 16,2 Prozent.",
+      "date": "2026-12-30T08:42:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Liveblog zu Leverkusen: ++ Letzte vermisste Person tot geborgen ++",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "text": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen ist die letzte vermisste Person tot geborgen worden. Somit starben acht Menschen. Die Staatsanwaltschaft ermittelt gegen einen Hausbewohner. Alle Entwicklungen im Ticker.",
+      "date": "Wed, 30 Dec 2026 08:40:00 +0100",
       "category": "Allgemein"
     },
     {
-      "title": "Liveblog: ++ Fünfte Person tot geborgen ++",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "text": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. FünfTote wurden bislang geborgen.",
-      "date": "Wed, 30 Dec 2026 01:07:00 +0100",
+      "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+      "uri": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Über Weihnachten erbeutete ein Angreifer Code zweier KI-Modelle der jüngsten Gemini-Generation. Ob auch Modellgewichte gestohlen wurden, lässt Google offen.",
+      "date": "2026-12-30T08:19:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Wirtschaftsweiser Truger erwartet höhere Steuern",
+      "uri": "https://www.tagesschau.de/wirtschaft/konjunktur/truger-steuererhoehungen-100.html",
+      "text": "Auf den Haushalt für 2027 konnte sich die Koalition nur nach langem Ringen mühsam einigen. Doch auch im Jahr darauf müssen Milliardenlücken gestopft werden. Der Wirtschaftsweise Truger hält Steuererhöhungen deshalb für kaum vermeidbar.",
+      "date": "Wed, 30 Dec 2026 08:06:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Debatte über Facharzttermine: Krankenkassen gegen \"Strafgebühren\"",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/strafgebuehren-facharzttermine-krankenkassen-100.html",
+      "text": "Wer einen Termin beim Facharzt möchte, soll erst eine Überweisung vom Hausarzt brauchen. Ohne Überweisung könnte laut Ärztevertretern eine Gebühr fällig werden. Krankenkassen und Patientenvertreter halten davon wenig.",
+      "date": "Wed, 30 Dec 2026 08:05:29 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "heise-Angebot: secIT 2027: Das ist die neue Bühne von c’t und heise security",
+      "uri": "https://www.heise.de/news/secIT-2027-Das-ist-die-neue-Buehne-von-c-t-und-heise-security-11566306.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Auf der Kongressmesse im März 2027 gibt es Vorträge aus den Redaktionen – von Security-KI bis Quantensicherheit.",
+      "date": "2026-12-30T08:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM? Der Spielplan mit den wichtigsten Partien.",
+      "date": "Wed, 30 Dec 2026 07:59:53 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
+      "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
+      "date": "Wed, 30 Dec 2026 07:34:34 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Liveblog zu US-Angriff: ++ Nordkorea verurteilt US-Angriff und will aufrüsten ++",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html",
+      "text": "Nordkoreas Machthaber Kim hat die US-Angriffe auf Kuba verurteilt und seine Pläne zum Ausbau des Atomwaffenarsenals bekräftigt. Brasiliens Präsident da Silva bekundete seinem kubanischen Kollegen seine Solidarität.",
+      "date": "Wed, 30 Dec 2026 07:33:57 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Marktbericht: Wenig Energie für den Endspurt",
+      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
+      "text": "Fast sieht es so aus, als könnte dem DAX zum Jahresende die Puste ausgehen. Die neuen US-Gesetze gegen KI-Ausfuhren nach China und der US-Angriff auf Kuba lasten auf der Stimmung.",
+      "date": "Wed, 30 Dec 2026 07:30:35 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "So könnte ein Silvester ohne Böller aussehen",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-alternativen-100.html",
+      "text": "Für manche ein buntes Spektakel, für andere gefährliche Lärm- und Umweltverschmutzung: Die Meinungen zu Silvesterfeuerwerk gehen weit auseinander. Welche Alternativen gäbe es zur Böllerei? Von Jonas Wronna.",
+      "date": "Wed, 30 Dec 2026 06:43:04 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Erstes volles Amtsjahr: OBs blicken auf das Jahr 2026 zurück - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTE2bElPNzM0czQzTVFHQjB4M2pEdzZuaEEtX25ZUXhkS0wwRnJnUFlEaHBaOF9IclZGUVhDTzR1VmxIQUhzS3BUcGEzMFdJZ2RlSjZiMEpSaEtLX0ZGVk1ZVUtSR29qeGxIVnIzSlRFeE02V2FMNm0yOVFFVEktMVpRakVkdHhaMmgzTE02TEx2MWtLLXc0bUh0RF83WGwxY2c?oc=5",
+      "text": "Erstes volles Amtsjahr: OBs blicken auf das Jahr 2026 zurück  Radio RSG",
+      "date": "Wed, 30 Dec 2026 05:19:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Bit-Rauschen, der Prozessor-Podcast: So lief das turbulente Chip-Jahr 2026",
+      "uri": "https://www.heise.de/meinung/Bit-Rauschen-der-Prozessor-Podcast-So-lief-das-turbulente-Chip-Jahr-2026-11568122.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "2026 stand im Zeichen von RAM-Krise, Nvidia-Krise und knappen Komponenten. Aber es kamen auch MacBook Neo und Core 300: Folge 2026/26 des Podcasts Bit-Rauschen.",
+      "date": "2026-12-30T06:10:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+      "uri": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+      "text": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+      "date": "Wed, 30 Dec 2026 05:10:26 +0100",
+      "category": "Wirtschaft"
+    },
+    {
+      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
+      "text": "Russland hat nach ukrainischen Angaben in der Nacht wieder Kiew aus der Luft angegriffen. Der ukrainische Präsident Selenskyj hatte zuvor vor einem russischen Großangriff vor einer zweitägigen Feuerpause zum Jahreswechsel gewarnt.",
+      "date": "Wed, 30 Dec 2026 04:59:08 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "UN-Sicherheitsrat zu Kuba: Mahnungen, Kritik und Rechtfertigungen",
+      "uri": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html",
+      "text": "Wieder einmal ging es im UN-Sicherheitsrat um einen US-Militärschlag, wieder einmal gab es Kritik am Vorgehen der Trump-Regierung - auch von Verbündeten. Der US-Vertreter gab sich unbeeindruckt. Von Martin Ganslmeier.",
+      "date": "Wed, 30 Dec 2026 03:49:12 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "text": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
+      "date": "Wed, 30 Dec 2026 02:23:57 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Warum Rubio in der Kuba-Krise viel zu verlieren hat",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+      "text": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Kurs für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
+      "date": "Wed, 30 Dec 2026 01:39:41 +0100",
       "category": "Allgemein"
     },
     {
@@ -23,9 +142,9 @@
       "category": "Allgemein"
     },
     {
-      "title": "Premier League: Donnarumma-Ersatz Rulli rettet City Punkt bei Everton",
+      "title": "Dank Donnarumma-Ersatz: Rulli rettet Man City bei Everton",
       "uri": "https://www.sportschau.de/fussball/premier-league/donnarumma-ersatz-rulli-haelt-fuer-city-die-null,spielbericht-everton-manchester-city-100.html",
-      "text": "Der Torwartwechsel zahlte sich aus, der erhoffte Sieg blieb aber aus: Manchester City kam beim FC Everton nicht über ein torloses Remis hinaus.",
+      "text": "Der Torwartwechsel zahlte sich aus, der erhoffte Sieg blieb aber aus: Man City kam beim FC Everton nicht über ein torloses Remis hinaus.",
       "date": "Tue, 29 Dec 2026 23:24:24 +0100",
       "category": "Sport"
     },
@@ -41,20 +160,6 @@
       "uri": "https://www.sportschau.de/regional/mdr/BBL-Syntainics-mbc-science-city-jena,bbl-mbc-scj-100.html",
       "text": "Science City Jena hat dank des zweiten Sieges in Folge den Anschluss ans rettende Ufer hergestellt.",
       "date": "Tue, 29 Dec 2026 23:00:21 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
-      "uri": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "text": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
-      "date": "Tue, 29 Dec 2026 22:59:03 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM? Der Spielplan mit den wichtigsten Partien.",
-      "date": "Tue, 29 Dec 2026 22:53:54 +0100",
       "category": "Sport"
     },
     {
@@ -154,13 +259,6 @@
       "text": "Maus, Tastatur und Monitor ohne Umstecken mit mehreren Computern verbinden: Wir zeigen die zehn besten KVM-Switches im Test.",
       "date": "2026-12-29T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Biathlon: Vanessa Voigt zurück im Weltcup",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Tue, 29 Dec 2026 19:44:51 +0100",
-      "category": "Sport"
     },
     {
       "title": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
@@ -265,13 +363,6 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html",
       "text": "Einst wollte Alice Weidel den thüringischen Landeschef Björn Höcke aus der AfD werfen. Inzwischen sucht sie demonstrativ seine Nähe. Wie kam es dazu, dass aus den ehemaligen Gegnern Verbündete wurden? Von Kilian Pfeffer und Julie Kurz.",
       "date": "Tue, 29 Dec 2026 17:04:43 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "In welchen Ländern privates Böllern an Silvester verboten ist",
-      "uri": "https://www.tagesschau.de/ausland/europa/silvester-boellerverbote-international-100.html",
-      "text": "Zuverlässig wie der Jahreswechsel kommt in Deutschland die Debatte über ein Böllerverbot in der Silvesternacht. Polizei, Ärzte und Rettungsdienste sind dafür - bislang ohne Erfolg. Wie sieht es in anderen Ländern aus? Ein Überblick.",
-      "date": "Tue, 29 Dec 2026 16:58:36 +0100",
       "category": "Allgemein"
     },
     {
@@ -405,7 +496,7 @@
       "uri": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
       "text": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
       "date": "Tue, 29 Dec 2026 13:03:54 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
@@ -538,14 +629,14 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/verkauf-start-feuerwerk-silvester-100.html",
       "text": "Schon in der Nacht bildeten sich Schlangen: In Deutschland hat der Verkauf von Feuerwerk begonnen. Während sich Fans von Pyrotechnik für Silvester eindecken, bleiben Forderungen nach einem Böllerverbot aktuell.",
       "date": "Tue, 29 Dec 2026 07:31:28 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Erhebliche Zweifel an Bedrohung der USA durch Kuba",
       "uri": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-einschaetzung-bedrohungslage-experten-100.html",
       "text": "Die Trump-Regierung rechtfertigt die Angriffe auf Kuba mit einer unmittelbaren Bedrohung der USA. Doch Experten können keine Gefahr erkennen, die von dem Inselstaat ausgeht. Auch die Demokraten hegen starke Zweifel. Von Samuel Jackisch.",
       "date": "Tue, 29 Dec 2026 07:23:56 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Schwerer Unfall auf der Königstraße in Remscheid - Radio RSG",
@@ -559,21 +650,21 @@
       "uri": "https://www.tagesschau.de/ausland/unicef-kinder-humanitaere-hilfe-100.html",
       "text": "Mehr als 200 Millionen Kinder und Jugendliche werden laut UNICEF-Schätzungen im kommenden Jahr auf humanitäre Hilfe angewiesen sein. Besonders in Konfliktgebieten sei die Lage dramatisch. Gleichzeitig werden Hilfsmittel gekürzt.",
       "date": "Tue, 29 Dec 2026 04:12:51 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Kein leichtes Jahr für die britische Königsfamilie",
       "uri": "https://www.tagesschau.de/ausland/europa/royals-grossbritannien-100.html",
       "text": "Der Bruder des Königs wird verhaftet, Prinz Harry und seine Familie kehren zurück, ein Buch über Prinzessin Diana enthält schwere Vorwürfe gegen König Charles - es war wahrlich kein leichtes Jahr für die britischen Royals. Von Lisa-Maria Röhling.",
       "date": "Tue, 29 Dec 2026 02:52:48 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Kubas Präsident schließt nach US-Angriffen Gespräche unter Zwang aus",
       "uri": "https://www.tagesschau.de/ausland/amerika/kuba-reaktion-auf-us-angriff-100.html",
       "text": "In Havanna haben Tausende Menschen gegen die Angriffe der USA demonstriert. In einer kämpferischen Rede wies der kubanische Präsident Vorwürfe zurück, sein Land bedrohe die USA. Gesprächen mit Washington erteilte er eine Absage.",
       "date": "Tue, 29 Dec 2026 02:33:06 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "BBL-Topspiel: Kriselnde Bayern schlagen Ludwigsburg",
@@ -583,32 +674,11 @@
       "category": "Sport"
     },
     {
-      "title": "Geheimdienstreform ist „Träume für autoritäre Regierungen“: Klagen angekündigt",
-      "uri": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
-      "date": "2026-12-28T22:17:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
-      "uri": "https://www.heise.de/news/Suchen-ohne-KI-Texte-So-einfach-koennen-Google-und-Bing-sein-11562277.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die großen Suchmaschinen stellen Suchergebnisse inzwischen hinten an, Ausgaben großer Sprachmodelle kommen zuerst. Das muss so nicht sein.",
-      "date": "2026-12-28T20:42:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "FAQ: Wieso Trump gerade jetzt Kuba angreift",
       "uri": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-angriffe-100.html",
       "text": "Seit Wochen wurde spekuliert. In der vergangenen Nacht haben die USA Ziele in Kuba angegriffen. Warum jetzt und mit welchem Ziel?",
       "date": "Mon, 28 Dec 2026 20:02:28 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Top 10: Das beste Tiefeinsteiger-E-Bike für Damen und Herren – Gazelle vor Engwe",
-      "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-das-beste-tiefeinsteiger-e-bike-fuer-damen-und-herren-gazelle-vor-engwe/4x3lw9p?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein Tiefeinsteiger-E-Bike ist für Damen und Herren bequem, denn man muss das Bein beim Aufsteigen kaum heben. Wir zeigen die zehn besten aus über 40 Tests.",
-      "date": "2026-12-28T20:00:00+01:00",
-      "category": "Technik"
+      "category": "Welt"
     },
     {
       "title": "Russischer Marschflugkörper in Finnland: Putin spricht von \"technischer Störung\"",
@@ -623,13 +693,6 @@
       "text": "Wirtschaft vor acht vom 28.12.2026",
       "date": "Mon, 28 Dec 2026 19:56:52 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Datenleck beim 40C3: Mailinglisten-Archive veröffentlicht",
-      "uri": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
-      "date": "2026-12-28T19:39:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Trump nennt Angriff auf Kuba \"vollen Erfolg\"",
@@ -695,25 +758,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-      "text": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was Iran damit zu tun hat.",
-      "date": "Mon, 28 Dec 2026 12:53:56 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Was ist beim Böllern erlaubt - und was nicht?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/boellern-feuerwerk-silvester-was-ist-erlaubt-100.html",
       "text": "Privates Feuerwerk steht zunehmend in der Kritik, ist aber weiterhin erlaubt. Wer an Silvester zünden darf, wo es verboten ist, und was passiert, wenn etwas schiefgeht: ein Überblick. Von Nikolai Vack.",
       "date": "Mon, 28 Dec 2026 12:46:10 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Fragen und Antworten zur Lage in Kuba",
-      "uri": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
-      "text": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
-      "date": "Mon, 28 Dec 2026 11:30:29 +0100",
-      "category": "Welt"
     },
     {
       "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
@@ -870,25 +919,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Silvesterpartys, Galas und Neujahrskonzerte: Das Bergische Land feiert den Jahreswechsel 2026 - RP Online",
-      "uri": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMHpweVg4OWdmVktXRG5jNzVRdWE4bERmYTM5X0dTN0hkVWYxTnQ1OTNCQW96bzhZR0x3eGIwYWNBWEYwREZvcFNaOW5VYjJpckdhV1JGR0N6eFZER1gxNndSV1g3UTdocS1Zd01vMmd1OFNGSGN2UUkzdWdicER1cTVVWkNxRUtJSjVwWXZpdkFTVnZlZ1hMSWhiMFd6REtncVNwM1JSZ1hfN2tlbDY1c3lXZGFjUGUxMXNYM3A0d0t0eENCOTNPa0ZMQlluY3RyeDZaMmVad3ppblN0SXZr?oc=5",
-      "text": "Silvesterpartys, Galas und Neujahrskonzerte: Das Bergische Land feiert den Jahreswechsel 2026  RP Online",
-      "date": "Sat, 26 Dec 2026 10:27:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
       "text": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
       "date": "Sat, 26 Dec 2026 10:18:59 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
-      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
-      "text": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
-      "date": "Sat, 26 Dec 2026 08:31:31 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
@@ -954,18 +989,18 @@
       "category": "Deutschland"
     },
     {
+      "title": "Foodsharing Remscheid lädt zur Weihnachtsverteilung - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWFViYTBHdm56Yk1NUTdlWWQxNHFwTjRfNFRKaW82NVlyVDNKdnI4UG0xSDRLZ3I5REU5ZXJuWUpITFhzM2V4WWNJMUxLdlc0M1ptWkpmaktUb3hpU0lEaFIzNG5PaWtwT0hzN091UGFvWmxINzZ3STFKQkNaTUZnMUczX2dIczRGR240VTRIQU9qWUx4X0s0?oc=5",
+      "text": "Foodsharing Remscheid lädt zur Weihnachtsverteilung  Radio RSG",
+      "date": "Fri, 25 Dec 2026 09:15:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
       "text": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
       "date": "Fri, 25 Dec 2026 09:23:47 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Harry Potter kehrt zurück - diesmal als Serie",
-      "uri": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-      "text": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
-      "date": "Fri, 25 Dec 2026 08:17:33 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "Richterbund kritisiert Personalie von AfD-Justizminister in Sachsen-Anhalt",
@@ -989,20 +1024,6 @@
       "category": "Welt"
     },
     {
-      "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
-      "uri": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
-      "text": "Der Spritpreisdeckel löst im kommenden Jahr \"Tankrabatt\" und 12-Uhr-Regel ab. Ob das den gewünschten Effekt hat, stellt die Wirtschaftsweise Schnitzer infrage.",
-      "date": "Thu, 24 Dec 2026 11:15:40 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Italien: Das Krippenspiel in der Höhlenstadt",
-      "uri": "https://www.tagesschau.de/ausland/europa/italien-matera-krippe-100.html",
-      "text": "Matera in Süditalien ist bekannt für seine Höhlen, die noch in den 1950er-Jahren bewohnt waren. Heute ist die Stadt Touristenziel und Filmkulisse - zur Weihnachtszeit wird sie zu einem großen Krippenspiel. Von T. Kleinjung.",
-      "date": "Thu, 24 Dec 2026 10:56:52 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
       "text": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
@@ -1022,13 +1043,6 @@
       "text": "Die Feiertage sind häufig auch ein Fest der Kalorien. Doch ist Weihnachten wirklich ein Dickmacher? Und was hat die kalte Jahreszeit mit Winterspeck zu tun? Antworten auf wichtige Fragen. Von Doris Tromballa.",
       "date": "Thu, 24 Dec 2026 08:56:53 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
-      "uri": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
-      "text": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
-      "date": "Thu, 24 Dec 2026 08:31:18 +0100",
-      "category": "Wirtschaft"
     },
     {
       "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
@@ -1060,9 +1074,16 @@
     },
     {
       "title": "Auch in Remscheid endet der Weihnachtstreff - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqMFRrTDFSWk90YWRIYkxOZENxbF9uLXhqbkd2SVd2dG1KM1k0Uk40YndweExSY1VIWU96MEhJWkhIUVdScGR6RzhRY1dZamExRDdKRjRYYkpMTF9BcmZkNWlodG9JV0ZRdGN0RGFB?oc=5",
+      "uri": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNVpiOGNsbHYzZHF5Um5sakVwSm9JdkIxRHFwbGRHVVlaVC1DeUVrUnMzRVI0V05UVlVPN2tOcUtWVUc2eEhsRnk4RnBFQWZpMjcwaFlRSmdTUmUwM1pnRjFIRHFaQ2lqLXFRblItaHlXLVRRRjU0OVcwLXY2UXdWRU00Y0xxWlVidkZV?oc=5",
       "text": "Auch in Remscheid endet der Weihnachtstreff  Radio RSG",
       "date": "Wed, 23 Dec 2026 15:29:00 GMT",
+      "category": "Remscheid"
+    },
+    {
+      "title": "Kinderschutz in Remscheid - Radio RSG",
+      "uri": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByaEwxOWZpeWdHdXdXdDV3VWlPYTFLbHlsaHlDTW5GTUxLS0Z5WlR0TV9IcFoxdXNUMDkyQjRGQ0ZsNzg5T3ZRRUpLOW9saVR6UjFOamZxUWdzb1NEYTFzYlJ1dGVlanR3U0ZfZWxwTDdnVHc?oc=5",
+      "text": "Kinderschutz in Remscheid  Radio RSG",
+      "date": "Wed, 23 Dec 2026 15:11:00 GMT",
       "category": "Remscheid"
     },
     {
@@ -1070,20 +1091,6 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
       "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
       "date": "Wed, 23 Dec 2026 14:11:48 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Wetter an Weihnachten wird windig und grau",
-      "uri": "https://www.tagesschau.de/inland/nass-und-grau-wetter-ueber-weihnachten-100.html",
-      "text": "Die Wetteraussichten für die kommenden Weihnachtsfeiertage laden dazu ein, es sich zuhause gemütlich zu machen: Laut Deutschem Wetterdienst wird es wechselhaft und windig. Nur in den Höhenlagen kann es schneien.",
-      "date": "Wed, 23 Dec 2026 14:06:54 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Zahl an Grippe- und Corona-Fällen nimmt deutlich zu",
-      "uri": "https://www.tagesschau.de/inland/gesellschaft/rki-grippe-corona-100.html",
-      "text": "Mit dem nassen Wetter und den niedrigeren Temperaturen nehmen in Deutschland auch die Infektionen mit Grippeviren und die Corona-Fälle zu. Laut Robert Koch-Institut ist die hohe Zahl an Ansteckungen für die Jahreszeit aber üblich.",
-      "date": "Wed, 23 Dec 2026 13:31:54 +0100",
       "category": "Deutschland"
     },
     {
@@ -1213,13 +1220,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid | Vermisster Junge soll bei Sexualstraftäter gewesen sein - Radio Bielefeld",
-      "uri": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmdEamxvVGZmV1NZcnFfY1F6TjhybHdRZGFrZm1TdVZMc2Z2aE9mZkoyRlI3dGhkQjQwaXlXOXowalJvWHdZQno5YXdqalRvUlljeUlybVFoeHFHcEF5dWF4ckZZMURoV1k4eXdMM0RfbWtiVUhNVWY2bTI5SGRBVE5NMkRkMmt5QmZXWk1hTFAwV2JlWWtBLTJhUW5lUmZPeUoyY1pmTXNxdzdFa3R4SUpfaUttWUZhdEpZQ0lwTFFXcUYxWkl2OWV3?oc=5",
-      "text": "Remscheid | Vermisster Junge soll bei Sexualstraftäter gewesen sein  Radio Bielefeld",
-      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
       "uri": "https://www.tagesschau.de/video/video-1701584.html",
       "text": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
@@ -1239,13 +1239,6 @@
       "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch - RGA",
-      "uri": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUdFVFVXN1h5dU45bnpzTVBEaDhqRHlLeFhjaVJHZkxmQjZISFhCVTJ6QmxpMWQxd0VWVGZLS1FOOXNkLUVCTThXTlJmT0ZfLVpSOFFtNjlFNF9uLVpwOFRHSi1ZazBHS3MwV3p1cE9Id1h4clktbEVLOGwyckhWWmNLU0JtQi1hMXdiaUEzQUdxNXZaU2tfOFFhbTNuQjJZNVpFbW5WQ21WVFFRcU14d1lkZHVpeTZIMUVDdHo2eHRIcXZWazBpTzBwSVZmaVhfZFh1QVdXRml6Ri1jLVBoN2pYSHRDSTlhMUhKcGhCVzdqU25qOHfSAZICQVVfeXFMTWpUQW1JQmpZUTgxWkM4UW5RN2Zpb2EzT1M2SjVjYzNmX1BCWDFucVlkWkFFNzc2VnZ1WDlJLTVaYkJiZms0Zm1sZW9neG9QOWdRLUVpNFdIX2tRYXphY2hMUTY4VEpnY1VvWktkNVlqcFFkblc1OHVjWHlva1ZBNGRwaHBUd2ZVSnpwR3Zmb0E0dGt4N0E0Rm5LUDNFOUZENGRYNEN2UUR6TlZaUUFuMDlYaUl3VVAwb2xXemhXa3lPOXF4aWc2QVRPNXhDZWhCM0RZOWE4TUhmUDBTVmluWGwyOVVHTHRlbVlDMnlxMDItaUVHQmhrbkxaVFMyU3Q5NlVvN2Y4cmhDY0NSYUJYY0JzUQ?oc=5",
-      "text": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch  RGA",
-      "date": "Mon, 14 Dec 2026 09:01:47 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Pflegereform beschlossen · Was sich jetzt ändert",
