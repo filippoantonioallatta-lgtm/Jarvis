@@ -1,19 +1,159 @@
 {
-  "updated": "2026-12-29T19:15:00.326276+00:00",
+  "updated": "2026-12-30T00:50:44.170124+00:00",
   "articles": [
+    {
+      "title": "US-Außenminister Rubios Rolle bei Trumps Kuba-Projekt",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kuba-rubio-100.html",
+      "text": "US-Außenminister Rubio ist der bekannteste Politiker des Landes mit kubanischen Wurzeln. Allerdings gilt er in Sachen Kuba als eher vorsichtig. Zumal Trumps Politik für Rubios mögliche Ambitionen schädlich sein könnte. Von Carsten Kühntopp.",
+      "date": "Wed, 30 Dec 2026 01:39:41 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Liveblog: ++ Fünfte Person tot geborgen ++",
+      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "text": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. FünfTote wurden bislang geborgen.",
+      "date": "Wed, 30 Dec 2026 01:07:00 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "NABU verleiht Negativpreis für Energiepolitik der Bundesregierung",
+      "uri": "https://www.tagesschau.de/wissen/klima/dino-des-jahres-nabu-100.html",
+      "text": "Seit 1993 verleiht der NABU einen Preis für \"rückschrittliches Engagement\" beim Umweltschutz. In diesem Jahr geht er an Wirtschaftsministerin Reiche - stellvertretend für die Energiepolitik der Bundesregierung. Von S. Henn.",
+      "date": "Wed, 30 Dec 2026 00:05:20 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Premier League: Donnarumma-Ersatz Rulli rettet City Punkt bei Everton",
+      "uri": "https://www.sportschau.de/fussball/premier-league/donnarumma-ersatz-rulli-haelt-fuer-city-die-null,spielbericht-everton-manchester-city-100.html",
+      "text": "Der Torwartwechsel zahlte sich aus, der erhoffte Sieg blieb aber aus: Manchester City kam beim FC Everton nicht über ein torloses Remis hinaus.",
+      "date": "Tue, 29 Dec 2026 23:24:24 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Beau Greaves' Darts-WM-Märchen endet im Achtelfinale",
+      "uri": "https://www.sportschau.de/darts/ueberragender-cross-beendet-greaves-darts-maerchen,darts-wm-greaves-cross-100.html",
+      "text": "Der phasenweise überragend spielende Rob Cross hat die wundersame Darts-WM-Reise von Ausnahmespielerin Beau Greaves im Achtelfinale beendet.",
+      "date": "Tue, 29 Dec 2026 23:05:19 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Science City Jena verlässt den letzten Platz",
+      "uri": "https://www.sportschau.de/regional/mdr/BBL-Syntainics-mbc-science-city-jena,bbl-mbc-scj-100.html",
+      "text": "Science City Jena hat dank des zweiten Sieges in Folge den Anschluss ans rettende Ufer hergestellt.",
+      "date": "Tue, 29 Dec 2026 23:00:21 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "text": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
+      "date": "Tue, 29 Dec 2026 22:59:03 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
+      "uri": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
+      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM? Der Spielplan mit den wichtigsten Partien.",
+      "date": "Tue, 29 Dec 2026 22:53:54 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Zeitplan mit TV-Sendern: Sport zwischen den Jahren",
+      "uri": "https://www.sportschau.de/von-darts-bis-skispringen-dieser-sport-laeuft-zwischen-jahren,sportplan-zwischen-den-jahren-100.html",
+      "text": "Die Bundesliga macht Pause. Für Sportfans gibt es bis Silvester trotzdem reichlich Programm, von der Darts-WM über die historische Vierschanzentournee bis zum Biathlon auf Schalke.",
+      "date": "Tue, 29 Dec 2026 22:45:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Haie verlieren auch Spiel zwei unter Kofler",
+      "uri": "https://www.sportschau.de/regional/wdr/wdr-haie-verlieren-auch-spiel-zwei-unter-kofler-100.html",
+      "text": "Die Kölner Haie zeigen gegen den EHC München Moral, verlieren aber erneut. Trainer Kofler wartet weiter auf seinen ersten Sieg.",
+      "date": "Tue, 29 Dec 2026 22:32:10 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Grizzyls Wolfsburg siegen nach Verlängerung bei Straubing Tigers",
+      "uri": "https://www.sportschau.de/regional/ndr/sieg-in-straubing-grizzlys-wolfsburg-beenden-schwarze-serie-gegen-tigers,del-430.html",
+      "text": "Tyler Gaudet sorgte in der Verlängerung für den Erfolg der Niedersachsen, die zuvor sechsmal in Folge gegen die Niederbayern verloren hatten.",
+      "date": "Tue, 29 Dec 2026 22:26:09 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Pinguins Bremerhaven bleibt der Auswärtsfluch weiter treu",
+      "uri": "https://www.sportschau.de/regional/rb/rb-pinguins-bremerhaven-bleibt-der-auswaertsfluch-weiter-treu-102.html",
+      "text": "Bisher gelangen dem Eishockey-Team von der Nordseeküste in dieser Saison nur zwei Auswärtssiege. In Krefeld lief wieder wenig zusammen, die Pinguins verloren mit 1:4.",
+      "date": "Tue, 29 Dec 2026 22:19:00 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "4:0 gegen Augsburg: Eisbären festigen zweiten Platz in der DEL",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-dank-dreierpacker-kirk-eisbaeren-feiern-heimsieg-gegen-augsburg-102.html",
+      "text": "Die Eisbären Berlin bleiben in der Deutschen Eishockey Liga erster Verfolger von Tabellenführer EHC Red Bull München.",
+      "date": "Tue, 29 Dec 2026 22:14:59 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Löwen Frankfurt feiern wichtigen Sieg zum Jahresabschluss",
+      "uri": "https://www.sportschau.de/regional/hr/hr-del-loewen-frankfurt-feiern-wichtigen-sieg-zum-jahresabschluss-100.html",
+      "text": "Die Löwen Frankfurt haben in der DEL ein Halbjahr zum Vergessen hinter sich. Den Jahresabschluss in Schwenningen gestalten die Hessen jedoch versöhnlich.",
+      "date": "Tue, 29 Dec 2026 22:07:57 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Darts-WM: Ryan Joyce schaltet Mitfavorit Michael van Gerwen aus",
+      "uri": "https://www.sportschau.de/darts/van-gerwen-scheitert-bei-darts-wm-in-runde-drei,darts-wm-van-gerwen-joyce-100.html",
+      "text": "Der dreimalige Weltmeister Michael van Gerwen ist nach einer schwachen Leistung in der 3. Runde der Darts-WM überraschend gescheitert.",
+      "date": "Tue, 29 Dec 2026 21:46:18 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+      "uri": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+      "text": "Kurz vor Weihnachten war an der internationalen Raumstation ISS einer der beiden Kühlkreisläufe ausgefallen. Zur Reparatur mussten sich zwei Astronauten dreimal nach draußen wagen. Jetzt ist der Schaden behoben.",
+      "date": "Tue, 29 Dec 2026 21:35:10 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Warum der FC Bayern in der Winterpause nach Kenia reist",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/warum-der-fc-bayern-in-der-winterpause-nach-kenia-reist,bayern-muenchen-testspiel-kenia-100.html",
+      "text": "Wenige Tage vor dem Bundesliga-Neustart bestreitet der FC Bayern ein Testspiel in Kenia. Hinter der ungewöhnlichen Reise nach Ostafrika stecken wirtschaftliche und politische Interessen.",
+      "date": "Tue, 29 Dec 2026 21:33:51 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+      "text": "Die USA bleiben auch bei einer Sondersitzung im UN-Sicherheitsrat bei ihrer Darstellung: Kuba habe ein für die USA gefährliches Arsenal aufgebaut. Insbesondere China und Russland üben scharfe Kritik am Vorgehen der Trump-Regierung.",
+      "date": "Tue, 29 Dec 2026 21:24:21 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Gladiators Trier überrennen den Mitteldeutschen BC",
+      "uri": "https://www.sportschau.de/regional/swr/swr-gladiators-trier-ueberrennen-den-mitteldeutschen-bc-100.html",
+      "text": "Die Gladiators Trier haben das Jahr mit einem Sieg beendet. Gegen den Mitteldeutschen BC dominierten die Trierer wieder mit ihrem fulminanten Tempo-Basketball und alter Effizienz.",
+      "date": "Tue, 29 Dec 2026 21:02:47 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Durchbruch für Balkonkraftwerke in den USA",
+      "uri": "https://www.heise.de/news/Das-Zeitalter-der-Balkonkraftwerke-bricht-auch-in-den-USA-an-11572057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ab Jahreswechsel sind Balkonkraftwerke in neun US-Staaten legal. Die Vorschriftenvarianz macht es schwierig.",
+      "date": "2026-12-29T20:31:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "So lief der Start in die Vierschanzentournee",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/so-lief-der-start-in-die-vierschanzentournee,vierschanzentournee-reportage-oberstdorf-100.html",
+      "text": "Der Start in die Vierschanzentournee hätte für das deutsche Team kaum unterschiedlicher sein können. Während die Skispringerinnen in Oberstdorf Geschichte schrieben, herrscht bei den Männern Ernüchterung.",
+      "date": "Tue, 29 Dec 2026 20:20:09 +0100",
+      "category": "Sport"
+    },
     {
       "title": "Top 10: Bester KVM-Switch im Test – Tastatur und Monitor mit mehreren PCs teilen",
       "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-bester-kvm-switch-im-test-tastatur-und-monitor-mit-mehreren-pcs-teilen/n8lkhn3?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Maus, Tastatur und Monitor ohne Umstecken mit mehreren Computern verbinden: Wir zeigen die zehn besten KVM-Switches im Test.",
       "date": "2026-12-29T20:00:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Liveblog zu US-Angriff: ++ US-Botschafter verteidigt Vorgehen vor UN-Sicherheitsrat ++",
-      "uri": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
-      "text": "Auf der Sondersitzung des Sicherheitsrats der Vereinten Nationen haben die USA ihren Militäreinsatz gegen Kuba verteidigt. Russlands Präsident Putin hat sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch erklärt.",
-      "date": "Tue, 29 Dec 2026 19:56:45 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Biathlon: Vanessa Voigt zurück im Weltcup",
@@ -23,7 +163,7 @@
       "category": "Sport"
     },
     {
-      "title": "Lindvik holt Auftaktsieg, DSV-Adler historisch schwach",
+      "title": "Vierschanzentournee: Lindvik siegt, DSV-Adler ganz schwach",
       "uri": "https://www.sportschau.de/wintersport/skispringen/vierschanzentournee-oberstdorf-maenner-bericht-karl-geiger-philipp-raimund-marius-lindvik,vierschanzentournee-weltcup-oberstdorf-auftakt-philipp-raimund-karl-geiger-100.html",
       "text": "Marius Lindvik hat das Auftaktspringen der 75. Vierschanzentournee in Oberstdorf gewonnen. Karl Geiger avancierte zum besten Deutschen.",
       "date": "Tue, 29 Dec 2026 19:42:05 +0100",
@@ -51,6 +191,13 @@
       "category": "Allgemein"
     },
     {
+      "title": "Warnung vor Dauerregen für die Stadt Essen, die Stadt Remscheid und weitere Gebiete - tixio - Nachrichten",
+      "uri": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjVMdTVyWFNDbjdDTjh6Wm1jcVBkSVEwaV83TW5XcUpoQ1lHWDE4cE9jU2RaWV9WMkt0aFN4akxXR2IxSl93Vjh0aFNQWkhrWDNBUC1RXy13TF9jaENneWxRc3hfNG5nNks1NDF0TFpHUU53dUxxa0hkclFWWUlIbDhiUW9nSnU4WTJKbjYxMkJTbkJDS2llckt0RGFkZzV0djdoU3RvQkVkalZfbzZXeHFwbFE2OGZX?oc=5",
+      "text": "Warnung vor Dauerregen für die Stadt Essen, die Stadt Remscheid und weitere Gebiete  tixio - Nachrichten",
+      "date": "Tue, 29 Dec 2026 18:16:07 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Digital Curfew: Bürgerrechtler starten Kampagne gegen den EU Kids Act",
       "uri": "https://www.heise.de/news/Digital-Curfew-Buergerrechtler-starten-Kampagne-gegen-den-EU-Kids-Act-11573157.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "CCC und Bürgerrechtler warnen vor Altersprüfungen und Zensur im Netz: Die Kampagne „Digital Curfew“ richtet sich gegen den EU Kids Act.",
@@ -60,7 +207,7 @@
     {
       "title": "Nach Pokal-Aus - Melsungens Einspruch abgewiesen",
       "uri": "https://www.sportschau.de/regional/hr/hr-protest-der-mt-melsungen-gegen-pokal-aus-gegen-thw-kiel-abgewiesen-100.html",
-      "text": "Der Protest der MT Melsungen gegen das Pokal-Aus wurde abgeschmettert. Zwar gab der deutsche Handball-Bund den Nordhessen in Teilen durchaus Recht, für eine Wiederholung des Spiels aber reichte es nicht.",
+      "text": "Der Protest der MT Melsungen gegen das Pokal-Aus gegen Kiel wurde abgeschmettert. Zwar gab der deutsche Handball-Bund den Nordhessen in Teilen durchaus Recht, für eine Wiederholung des Spiels aber reichte es nicht.",
       "date": "Tue, 29 Dec 2026 18:46:55 +0100",
       "category": "Sport"
     },
@@ -93,16 +240,16 @@
       "category": "Technik"
     },
     {
-      "title": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
-      "uri": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
+      "title": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
+      "uri": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.",
       "date": "2026-12-29T18:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Geplanter Digital Networks Act: Angriff auf Netzneutralität und Privatsphäre",
-      "uri": "https://www.heise.de/news/Dismantling-Net-Neutrality-Again-Kritik-am-geplanten-Digital-Networks-Act-11572556.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die EU verhandelt über eine Reform des Telekomrechts. Bürgerrechtler warnen vor dem Ende der Netzneutralität, „Mautstellen“ im Datenverkehr und 6G-Radar.",
+      "title": "Cyberattacke auf Dienstleister enthüllt Kontakte von Union und AfD",
+      "uri": "https://www.heise.de/news/CleverReach-Kontakte-von-unter-anderem-AfD-und-Union-ausgeleitet-11573137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Bei einem Angriff auf den Dienstleister CleverReach wurden Daten entwendet. Betroffen sind auch mehrere Fraktionen deutscher Parteien.",
       "date": "2026-12-29T18:00:00+01:00",
       "category": "Technik"
     },
@@ -111,48 +258,6 @@
       "uri": "https://www.sportschau.de/regional/hr/hr-enttaeuschung-bei-darts-wm-max-hopp-verpasst-achtelfinale-100.html",
       "text": "Max Hopp kommt in der dritten Runde bei der Darts-WM nicht an seine starken Leistung zu Turnierbeginn heran. Die logische Folge: Der Hesse scheidet aus, noch dazu ziemlich unnötig.",
       "date": "Tue, 29 Dec 2026 17:55:42 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
-      "uri": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "text": "Von Littler bis van Gerwen, von Clemens bis Schindler - wer spielt wann gegen wen bei der Darts-WM? Der Spielplan mit den wichtigsten Partien.",
-      "date": "Tue, 29 Dec 2026 17:44:31 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Liveblog: ++ Staatsanwaltschaft ermittelt gegen 56-Jährigen ++",
-      "uri": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "text": "Nach der Explosion eines Mehrfamilienhauses in Leverkusen hat die Staatsanwaltschaft Ermittlungen gegen einen 56-Jährigen aufgenommen. Es könnte sich um eine Beziehungstat handeln. Vier Tote wurden bislang geborgen.",
-      "date": "Tue, 29 Dec 2026 17:40:00 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Jetzt live - Haie empfangen Tabellenführer München",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189979/koelner-haie_ehc-muenchen/liveticker",
-      "text": "Am 31. Spieltag empfangen die kriselnden Kölner Haie den Tabellenführer aus München.",
-      "date": "Tue, 29 Dec 2026 17:33:25 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Jetzt live - Hält Berlin den Anschluss an München?",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189982/eisbaeren-berlin_augsburger-panther/liveticker",
-      "text": "Am 31. Spieltag empfangen die Eisbären Berlin die Augsburg Panther.",
-      "date": "Tue, 29 Dec 2026 17:32:40 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Live ab 21.15 Uhr: City beim FC Everton - mit oder ohne Donnarumma?",
-      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153667/everton-fc_manchester-city/liveticker",
-      "text": "Manchester City spielt am 18. Spieltag der englischen Premier League beim FC Everton. Ob Coach Maresca weiter auf Keeper Donnarumma setzt?",
-      "date": "Tue, 29 Dec 2026 17:14:14 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "So läuft der Wintersport ab Mittwoch in der Sportschau",
-      "uri": "https://www.sportschau.de/wintersport/so-laeuft-der-wintersport-ab-mittwoch-in-der-sportschau,so-laeuft-der-wintersport-in-der-sportschau-104.html",
-      "text": "Mit Biathlon auf Schalke steht das beliebte Showevent auf dem Programm. Die Skispringer ziehen um nach Garmisch - und die Langläufern starten die Tour de Ski.",
-      "date": "Tue, 29 Dec 2026 17:12:29 +0100",
       "category": "Sport"
     },
     {
@@ -254,16 +359,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot: iX-Workshop: Mehr aus Wazuh herausholen – Detection, Compliance, Response",
-      "uri": "https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Machen Sie Wazuh zur maßgeschneiderten Detection- und Response-Plattform: eigene Detections entwickeln, Compliance prüfen und Reaktionen automatisieren.",
+      "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
+      "uri": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
       "date": "2026-12-29T14:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "Eigenleben von KI-Agenten: OpenAI gab offenbar massive Nachhilfe",
-      "uri": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+      "title": "heise-Angebot: iX-Workshop: Mehr aus Wazuh herausholen – Detection, Compliance, Response",
+      "uri": "https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Machen Sie Wazuh zur maßgeschneiderten Detection- und Response-Plattform: eigene Detections entwickeln, Compliance prüfen und Reaktionen automatisieren.",
       "date": "2026-12-29T14:00:00+01:00",
       "category": "Technik"
     },
@@ -471,20 +576,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
-      "uri": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "text": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
-      "date": "Mon, 28 Dec 2026 23:12:21 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Zeitplan mit TV-Sendern: Sport zwischen den Jahren",
-      "uri": "https://www.sportschau.de/von-darts-bis-skispringen-dieser-sport-laeuft-zwischen-jahren,sportplan-zwischen-den-jahren-100.html",
-      "text": "Die Bundesliga macht Pause. Für Sportfans gibt es bis Silvester trotzdem reichlich Programm, von der Darts-WM über die historische Vierschanzentournee bis zum Biathlon auf Schalke.",
-      "date": "Mon, 28 Dec 2026 22:34:11 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "BBL-Topspiel: Kriselnde Bayern schlagen Ludwigsburg",
       "uri": "https://www.sportschau.de/basketball/bundesliga/doch-keine-krise-bayern-gewinnen-bbl-spitzenspiel,spielbericht-bbl-bayern-ludwigsburg-100.html",
       "text": "Ein wichtiger Sieg gegen die Krise: Die Basketballer von Bayern München haben die MHP Riesen Ludwigsburg im Spitzenspiel der BBL bezwungen.",
@@ -497,13 +588,6 @@
       "text": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
       "date": "2026-12-28T22:17:00+01:00",
       "category": "Technik"
-    },
-    {
-      "title": "Carlsen verspielt Schnellschach-WM-Titel - 20-jähriger Inder triumphiert",
-      "uri": "https://www.sportschau.de/schach/carlsen-verpasst-wm-titel-20-jaehriger-inder-triumphiert,schnellschach-wm-carlsen-nur-zweiter-100.html",
-      "text": "Schach-Starspieler Magnus Carlsen hatte bei der Schnellschach-WM in Istanbul den Titel vor Augen - in der letzten Partie versagten dem Norweger aber die Nerven.",
-      "date": "Mon, 28 Dec 2026 20:50:08 +0100",
-      "category": "Sport"
     },
     {
       "title": "Suchen ohne KI-Texte: So einfach können Google und Bing sein",
@@ -531,7 +615,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html",
       "text": "In der vergangenen Woche war ein russischer Marschflugkörper in den finnischen Luftraum eingedrungen. Nun hat Russlands Präsident Putin in einem Telefonat mit seinem finnischen Amtskollegen Stubb Bedauern geäußert.",
       "date": "Mon, 28 Dec 2026 19:57:36 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Wirtschaft vor acht vom 28.12.2026",
@@ -545,27 +629,6 @@
       "uri": "https://www.heise.de/news/Datenleck-beim-40C3-Mailinglisten-Archive-veroeffentlicht-11572768.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Die Daten stammen von E-Mail-Verteilern der Congress-Orga. Offenbar ursächlich: eine Sicherheitslücke in der webbasierten Archivsoftware.",
       "date": "2026-12-28T19:39:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Kommission soll sich mit Krawallen in Israel befassen",
-      "uri": "https://www.tagesschau.de/ausland/asien/israel-proteste-212.html",
-      "text": "Immer wieder schlugen zuletzt Proteste gegen die Regierung Eisenkot in Gewalt um. Nun will der Premierminister reagieren. Eine Kommission soll sich mit den Ausschreitungen befassen.",
-      "date": "Mon, 28 Dec 2026 18:22:16 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Marktbericht: DAX setzt Rally trotz US-Angriffs auf Kuba fort",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-kuba-100.html",
-      "text": "Der US-Angriff auf Kuba und neue Spannungen im Chipstreit mit China sorgen für Unsicherheit an den Börsen. Der DAX zeigte sich dennoch robust. Er stieg auf den höchsten Wert seit Mitte November.",
-      "date": "Mon, 28 Dec 2026 18:15:45 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Root-Zugriff auf Starlink: Hacker knacken Satellitenschüssel",
-      "uri": "https://www.heise.de/news/40C3-Erfolgreicher-Root-Zugriff-auf-Starlink-Nutzerterminal-demonstriert-11572662.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Beim 40C3 präsentierten Georg Felber und Johannes Berndorfer den ersten vollständigen Remote-Exploit des Starlink-Nutzerterminals.",
-      "date": "2026-12-28T17:57:00+01:00",
       "category": "Technik"
     },
     {
@@ -646,13 +709,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "US-Militär hat Ziele in Kuba angegriffen - Militärische Anlagen getroffen",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html",
-      "text": "Seit Tagen verdichteten sich die Zeichen: Nun haben die USA Kuba angegriffen. Im Hafen von Havanna seien militärische Anlagen getroffen worden. Die kubanische Regierung wirft den USA einen Bruch des Völkerrechts vor.",
-      "date": "Mon, 28 Dec 2026 12:22:49 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "Fragen und Antworten zur Lage in Kuba",
       "uri": "https://www.tagesschau.de/ausland/amerika/hintergrund-kuba-100.html",
       "text": "Eine massive Wirtschaftskrise, Versorgungs- und Energieprobleme sowie der Verlust von wichtigen Verbündeten - auch vor dem US-Angriff befand sich Kuba in einer äußerst schwierigen Lange. Die wichtigsten Fragen und Antworten.",
@@ -671,13 +727,6 @@
       "uri": "https://www.ardmediathek.de/serie/being-uli-hoeness/staffel-1/Y3JpZDovL2JyLmRlL2Jyb2FkY2FzdFNlcmllcy9TMjAyNldPMDE1NTI1QTA/1",
       "text": "\"Being Uli Hoeneß\" in der ARD Mediathek",
       "date": "Mon, 28 Dec 2026 10:47:59 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Uli Hoeneß: \"Ich wollte immer nach oben\"",
-      "uri": "https://www.sportschau.de/video/uli-hoeness-wollte-immer-nach-oben,video-being-uli-hoeness-110.html",
-      "text": "In der neuen ARD-Dokumentation \"Being Uli Hoeneß\" geht es um die Karriere der Bayern-Legende Uli Hoeneß und Einblicke in sein Leben als Fußballer sowie Funktionär.",
-      "date": "Mon, 28 Dec 2026 10:39:09 +0100",
       "category": "Sport"
     },
     {
@@ -870,13 +919,6 @@
       "category": "Welt"
     },
     {
-      "title": "Remscheider OB dankt Einsatzkräften zu den Feiertagen - Radio RSG",
-      "uri": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdnB0WFlHeUZLWHl3azUxclFzT1NWZ3lyckdYMWhDT1N1UlU5MDF4OXNlckxNc2UxTzg1ZVZoNDJBXzJZc2xRLVdxWnpmVGEtMjc4Q3pXNUJEXzFwS0VwXzR4N0tzMFByVzV2YVhrUEFOLUNtOXdUYnhlQzM4VWhrLU1xNTlEazE1LWd2alZXN0VNd0VhOTRZWnNB?oc=5",
-      "text": "Remscheider OB dankt Einsatzkräften zu den Feiertagen  Radio RSG",
-      "date": "Fri, 25 Dec 2026 20:40:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "EU: Sorgenvoller Blick auf viele Wahlen",
       "uri": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
       "text": "In drei großen EU-Ländern wird 2027 gewählt - in Frankreich, Italien und Polen. In Brüssel stellt man sich darauf ein, dass EU-kritische Stimmen in den Wahlen gestärkt werden oder sich behaupten können. Von S. Fritz.",
@@ -1024,13 +1066,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Im englischen Frauenfußball bröckelt vor Weihnachten der Lack",
-      "uri": "https://www.sportschau.de/fussball/mehr-frauenfussball/im-englischen-frauenfussball-broeckelt-vor-weihnachten-der-lack,womens-super-league-in-england-klagt-ueber-zuschauerrueckggang-100.html",
-      "text": "Sportlich war die Hinrunde in der Women’s Super League wieder ein Erfolg, aber der Zuschauerzuspruch in England geht deutlich zurück. Was sind die Gründe?",
-      "date": "Wed, 23 Dec 2026 15:10:58 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Weihnachten: Wie eine sinnvolle Spende aussehen kann",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-richtig-spenden-100.html",
       "text": "Die Spendenbereitschaft in Deutschland bleibt anhaltend hoch. Doch wie sieht eine sinnvolle Spende aus? Und wie findet man die richtige Organisation? Von Kim Lucia Ruoff.",
@@ -1052,13 +1087,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Tennis: Marvin Möller bei den Australian Open - Grand-Slam-Debüt mit 27",
-      "uri": "https://www.sportschau.de/regional/ndr/tennis-profi-marvin-moeller-grand-slam-debuet-mit-27-jahren-australian-open,tennis-marvin-moeller-102.html",
-      "text": "Der Hamburger Marvin Möller hat sich für die Australian Open qualifiziert. Am 2. Weihnachtstag fliegt der \"Spätstarter\" in sein größtes Abenteuer.",
-      "date": "Wed, 23 Dec 2026 12:11:04 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Ein Supermond zu Weihnachten",
       "uri": "https://www.tagesschau.de/wissen/weltraum/supermond-dezember-100.html",
       "text": "Schon im November gab es einen Supermond, jetzt kommt der nächste: Der Vollmond in der Nacht vom 23. auf den 24. Dezember ist der größte des ganzen Jahres. Er kommt der Erde besonders nah. Von Heike Westram.",
@@ -1071,13 +1099,6 @@
       "text": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
       "date": "Tue, 22 Dec 2026 21:55:45 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Panorama - SZ.de - SZ.de",
-      "uri": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGpXVVdIUTdPaThzU09UYnlIVktiWTVVTFBrUXRsd0l1NFYyV1V6dmRqUmV1cldFQmRkYzMxalA0YXZETlh1R2FsUVlNQmhSZWpfRVRWcjlPcXpaa2dLeFZrZFZpYm40UVVMZ2ZTM1YyQ0k1R1BxeWUzNjBhSE1ydlhsWHJxckdSVUFwOUVXY1JaYXI3TmU2bFdKV3cyekZoMjM5T0dHNmV3aU0?oc=5",
-      "text": "Nach Vorfall mit Jungen: Demo für Kinderschutz in Remscheid - Panorama - SZ.de  SZ.de",
-      "date": "Tue, 22 Dec 2026 18:55:29 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Nordrhein-Westfalen: Nach mutmaßlichem Sexualverbrechen: Demo für Kinderrechte in Remscheid - tagesschau.de",
@@ -1157,13 +1178,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Energieriese RWE wird von vier Menschen aus Peru verklagt",
-      "uri": "https://www.tagesschau.de/wissen/klima/klage-rwe-klima-100.html",
-      "text": "Vier Menschen aus Peru reichen in dieser Woche eine neue Klimaklage gegen RWE ein. Sie fordern, dass der Energiekonzern für den Schutz vor einer möglichen Flutkatastrophe durch einen Gletschersee zahlen muss. Von Janina Schreiber.",
-      "date": "Thu, 17 Dec 2026 16:12:55 +0100",
-      "category": "Wissenschaft"
-    },
-    {
       "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
       "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1lOQklfMUxWQklHUzVKRE5icWFxR0NNWWdQb3RfSmpWeWhxN3lGZjBvXzNmX05SSUFHR1ZweDdZX2JjMmpRSFR4Wk8wclhuUDV2dXZsUWE0UnpIXy0tYVRCSDgzWlJvRGZYb0ZQZ1c0SjdZa29femFzeWtYTWhMUWxGdkZFM3NQSkJzcWRTVHJualJjMm1QcjBJM3F5TDdjTEE5Y01td1YyZ2ZXR1ktX2I4dkJRRWdQazFvcnJBX3JpQ0phcXJYanFTQ0J1OVRIdHA5U0VPZTZIUlctc21Gd2RzWHV0TUhzYmFNdEllS0xvYVZvNFJBV3hlZFR2UQ?oc=5",
       "text": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus  Spiegel",
@@ -1206,25 +1220,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Nicos schwieriger Kampf um eine Sportprothese",
-      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
-      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
-      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
       "uri": "https://www.tagesschau.de/video/video-1701584.html",
       "text": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
       "date": "Tue, 15 Dec 2026 15:19:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
-      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
-      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei ARD Sounds.",
-      "date": "Tue, 15 Dec 2026 12:06:12 +0100",
-      "category": "Sport"
     },
     {
       "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
@@ -1239,13 +1239,6 @@
       "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
       "date": "Mon, 14 Dec 2026 20:15:41 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Das Radsportjahr 2026: Die größten Höhepunkte und schönsten Emotionen",
-      "uri": "https://www.sportschau.de/podcasts/tourfunk/das-radsportjahr-2026-die-groessten-hoehepunkte-und-schoensten-emotionen,audio-tourfunk-rueckblick-100.html",
-      "text": "Pechvogel Lipowitz. Königin Koch. Dominatorin Vollering. Dominator Pogacar! Das Radsportjahr 2026 hatte wieder so unglaublich viel zu bieten. Wir nehmen euch nochmal mit zu den größten Momenten. Und wir sprechen exklusiv mit Florian Lipowitz: warum fährt er im kommenden Jahr den Giro und nicht die Tour? Seid dabei: am 18. März sind wir mit dem Tourfunk beim \"ARD Sounds Festival\" in Mannheim auf der Bühne. Tickets bekommt ihr hier: https://www.swrticketservice.de/veranstaltungen/ard-sounds-festival",
-      "date": "Mon, 14 Dec 2026 20:01:50 +0100",
-      "category": "Sport"
     },
     {
       "title": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch - RGA",
@@ -1276,13 +1269,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "Fechterin Britta Heidemann: Goldmedaillen und Neuanfänge",
-      "uri": "https://www.sportschau.de/fechten/fechterin-britta-heidemann-zwischen-goldmedaillen-und-neuanfaengen,-britta-heidemann-sportschauf-100.html",
-      "text": "Britta Heidemanns Leben lässt sich nicht auf eine Rolle reduzieren. Im Podcast \"Sportschau F – Inspirierende Frauen aus dem Sport\" erzählt sie von ihrer Karriere, Krisen und der Herausforderung, immer neue Wege zu gehen.",
-      "date": "Wed, 09 Dec 2026 16:29:34 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse - Stadt Remscheid",
       "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT1dHX2RRckNpNWVxZnJ1VmdiQ1hfYmVKcXpuM3VhNDBKaU5WU3d0LU5UeWh4LUNVQ2Nlc3k0Zi0zOEdYS1VmQjhYRTVFR1h1bkl1VHlaVzJILUwtbndpRnRhUVFLM2tlQ1RveVgxSURjOXhiSnpFSElKb0ptcGFmQXJndldxRm9neDdLY04td0Zpa1U2cU9MUXg4NFBLb1BzRlpHQ3FnVWREZ3hfUUc1QlpPbw?oc=5",
       "text": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse  Stadt Remscheid",
@@ -1309,6 +1295,13 @@
       "text": "Die Masernschutzpflicht für Schulkinder ist rechtens. Das hat das Bundesverwaltungsgericht entschieden. Wenn ein Kind aus medizinischen Gründen nicht geimpft werden kann, müssen Eltern ein ausreichendes Attest vorlegen.",
       "date": "Thu, 03 Dec 2026 18:14:48 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Ambiente-Trauungen | Ab 2027 „Ja“ sagen in der Feilenfabrik - Stadt Remscheid",
+      "uri": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc1JEaEp0YWV0MlRHQjI1UnNJeTdlRkpvcG00MjZrSktualAwWXdFS2tIa1FvbGFrTzZ3Y3o2clp2NEFXeVB6c3hCRl9OcHNYS1htaEhLWjJnZDBfY0JwWkxreFlseVhDcVAxc3RNcWZsT1NPQXl0aDFHVkNOLWlPMGpYSDZ5QWc1WlI4QTJTcXczdlQ1WUw2YU9ENjVHMTcyQjU5SGpDZw?oc=5",
+      "text": "Ambiente-Trauungen | Ab 2027 „Ja“ sagen in der Feilenfabrik  Stadt Remscheid",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "In Deutschland haben sich 2025 mehr Menschen mit HIV neu infiziert",
