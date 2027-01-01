@@ -1,10 +1,24 @@
 {
-  "updated": "2026-12-31T18:53:13.799197+00:00",
+  "updated": "2027-01-01T00:47:58.276432+00:00",
   "articles": [
     {
-      "title": "„Schlitzohr“ Scharfenberg schreibt Tournee-Geschichte",
+      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+      "uri": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "text": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
+      "date": "Fri, 01 Jan 2027 01:45:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+      "uri": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+      "date": "Thu, 31 Dec 2026 20:18:26 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "\"Schlitzohr\" Scharfenberg schreibt Tournee-Geschichte",
       "uri": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
-      "text": "Anna-Fay Scharfenberg ist als erste deutsche Skispringerin bei der Vierschanzentournee aufs Podium gesprungen. Dass sie Geschichte geschrieben hat, kann sie noch nicht fassen – ihre Teamkolleginnen haben ihr das zugetraut.",
+      "text": "Anna-Fay Scharfenberg ist als erste deutsche Skispringerin bei der Vierschanzentournee aufs Podium gesprungen. Dass sie Geschichte geschrieben hat, kann sie noch nicht fassen - ihre Teamkolleginnen haben ihr das zugetraut.",
       "date": "Thu, 31 Dec 2026 18:59:52 +0100",
       "category": "Sport"
     },
@@ -72,10 +86,10 @@
       "category": "Allgemein"
     },
     {
-      "title": "Alba Berlin verliert gegen Rostock",
-      "uri": "https://www.sportschau.de/regional/rbb/rbb-alba-berlin-verliert-gegen-rostock-100.html",
-      "text": "Nach dem Ende der Siegesserie hat Alba Berlin gleich den nächsten Rückschlag kassiert. Im Silvesterduell unterlag der deutsche Basketball-Meister den Rostock Seawolves.",
-      "date": "Thu, 31 Dec 2026 16:42:52 +0100",
+      "title": "BBL: Perfekter Jahresabschluss - Rostock Seawolves siegen bei Meister Alba Berlin",
+      "uri": "https://www.sportschau.de/regional/ndr/rostock-seawolves,basketball-980.html",
+      "text": "In einer lange ausgeglichenen Partie drehten die Mecklenburger nach einem Einbruch im dritten Viertel zum Ende auf und feierten einen verdienten Auswärtssieg.",
+      "date": "Thu, 31 Dec 2026 16:39:36 +0100",
       "category": "Sport"
     },
     {
@@ -98,13 +112,6 @@
       "text": "Die Kölner Haie haben ihre Negativserie in der Deutschen Eishockey Liga (DEL) fortgesetzt und das vierte Spiel in Folge verloren.",
       "date": "Thu, 31 Dec 2026 16:07:13 +0100",
       "category": "Sport"
-    },
-    {
-      "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "uri": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-      "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-      "date": "Thu, 31 Dec 2026 16:05:58 +0100",
-      "category": "Allgemein"
     },
     {
       "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
@@ -202,13 +209,6 @@
       "uri": "https://www.sportschau.de/regional/hr/hr-eintracht-frankfurt-frauen-holen-lea-schueller-zurueck-in-die-bundesliga-100.html",
       "text": "Die Eintracht Frankfurt Frauen haben auf dem Transfermarkt zugeschlagen und einen echten Coup gelandet: Nationalstürmerin Lea Schüller wird in der Rückrunde für die Hessinnen auflaufen.",
       "date": "Thu, 31 Dec 2026 12:46:39 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "DFB-Frauen vor großen Aufgaben 2027",
-      "uri": "https://www.sportschau.de/regional/ndr/hoffen-auf-unvergessliche-wm-dfb-frauen-vor-grossen-aufgaben-2027,dfb-frauen-378.html",
-      "text": "2026 war für das DFB-Team ein Übergangsjahr. Deutschlands Fußballerinnen haben Selbstvertrauen getankt, aber auch viel Arbeit vor sich. Neben der WM steht 2027 die Olympia-Qualifikation im Fokus.",
-      "date": "Thu, 31 Dec 2026 12:36:46 +0100",
       "category": "Sport"
     },
     {
@@ -380,13 +380,6 @@
       "category": "Sport"
     },
     {
-      "title": "Zverev, Hockey und Fußball-WM - Das war das Sportjahr 2026",
-      "uri": "https://www.sportschau.de/zverev-hockey-und-fussball-wm-das-war-sportjahr-2026,jrb-sport-2026-100.html",
-      "text": "Alexander Zverev, die Hockey-Nationalmannschaft oder das frühe Aus der DFB-Elf bei der Fußball-WM - das Sportjahr 2026 hatte Höhen und Tiefen.",
-      "date": "Wed, 30 Dec 2026 20:53:47 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "In der Weltspitze etabliert - WM-Titel garantiert?",
       "uri": "https://www.sportschau.de/handball/nationalmannschaft/in-der-weltspitze-etabliert-wm-titel-garantiert,kurzkommentar-handball-florian-nass-100.html",
       "text": "Hinter den deutschen Handball-Nationalmannschaften der Frauen und Männer liegt ein sehr erfolgreiches Jahr. 2027 stehen für beide Teams Weltmeisterschaften an. Beide Mannschaften hätten den Titel verdient, findet ARD-Handballreporter Florian Nass.",
@@ -475,7 +468,7 @@
       "uri": "https://www.tagesschau.de/ausland/europa/eu-erweiterung-erwartungen-kos-100.html",
       "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickhofen.",
       "date": "Wed, 30 Dec 2026 18:13:37 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
@@ -646,16 +639,16 @@
       "category": "Technik"
     },
     {
-      "title": "heise-Angebot:  iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
-      "uri": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.",
+      "title": "OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT",
+      "uri": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Ein Forscher manipulierte das Qualcomm-Modem seines OnePlus 15: Neben Mobilfunk beherrscht das Smartphone nun auch LoRa, DECT und FM.",
       "date": "2026-12-30T14:00:00+01:00",
       "category": "Technik"
     },
     {
-      "title": "OnePlus 15 wird zum Funklabor: Qualcomm-Modem funkt auch mit LoRa und DECT",
-      "uri": "https://www.heise.de/news/OnePlus-15-wird-zum-Funklabor-Qualcomm-Modem-funkt-auch-mit-LoRa-und-DECT-11573459.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Ein Forscher manipulierte das Qualcomm-Modem seines OnePlus 15: Neben Mobilfunk beherrscht das Smartphone nun auch LoRa, DECT und FM.",
+      "title": "heise-Angebot:  iX-Workshop: Wireshark Deep Dive – Netzwerkprobleme gezielt lösen",
+      "uri": "https://www.heise.de/news/iX-Workshop-Wireshark-Deep-Dive-Netzwerkprobleme-gezielt-loesen-11550499.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Erweitern Sie Ihre Wireshark-Kenntnisse, indem Sie reale Netzwerkprobleme analysieren und Sicherheitsbedrohungen aufdecken.",
       "date": "2026-12-30T14:00:00+01:00",
       "category": "Technik"
     },
@@ -912,13 +905,6 @@
       "category": "Welt"
     },
     {
-      "title": "2,5 von 8 - die Abrechnung der Sportschau-Prognosen für 2026",
-      "uri": "https://www.sportschau.de/acht-gewagte-sportschau-prognosen-fuer-2026-die-abrechnung,sportjahr-2026-predictions-100.html",
-      "text": "Zu Beginn des Jahres 2026 hatte die Sportschau acht mutige Prognosen für die Sportevents des Jahres gemacht. Nun ist die Zeit für den Check: Was war richtig? Was war falsch?",
-      "date": "Mon, 28 Dec 2026 17:32:33 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Tournee der Frauen - die Gesamtwertung",
       "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co20509/vierschanzentournee/ma12107146/ergebnisse",
       "text": "Die erste Vierschanzentournee der Frauen - hier gibt es die Gesamtwertung im Überblick.",
@@ -994,13 +980,6 @@
       "text": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
       "date": "Mon, 28 Dec 2026 08:04:18 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Remscheid: Straßensperrung auf Stollen in Lüttringhausen ab 11.01.2027 - News.de",
-      "uri": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQdjhGemZSQjg1ZjRZSXZqcWhQZkRpdWxDbE1hV09Kdm41Ny1SV0ZQdFFvaEl1N2EzcVFFNzhzYTdKZURsVTJmU1gwN3Y2c0pUUm5NdTdZZTV0a0FLdHhhSklJRG42UVVYVjh6bm1MVVFsVXVtd3VCdEFqYTkxTGY3bDVmd3dqSHNFUFo1Nmo1M0tYS3ZUV2xSaDgxeEZfR2FJc0xpdW90R0Nib0dGdHBrWnluYzVrQjF6Tmk0aGlqcnlMbUs5bEFoS214ZU1iODFDLUhjV1ZyOWlZdndWWE5TLWZSMVFnQVNFTi1zekFxLXBQQ2VxZW1Ea0xaSFVnU2lPdlVxVFpKZlhwS2dIaklvX0VNVVM2RVNudEVFWlBCajJpdHZzeHdOYkVNeWthU21wem1iNjYtQWtvQQ?oc=5",
-      "text": "Remscheid: Straßensperrung auf Stollen in Lüttringhausen ab 11.01.2027  News.de",
-      "date": "Mon, 28 Dec 2026 05:36:02 GMT",
-      "category": "Remscheid"
     },
     {
       "title": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community",
@@ -1087,13 +1066,6 @@
       "category": "Welt"
     },
     {
-      "title": "Diese Änderungen kommen 2027 auf Versicherte zu",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html",
-      "text": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
-      "date": "Sat, 26 Dec 2026 17:33:47 +0100",
-      "category": "Deutschland"
-    },
-    {
       "title": "Finnland meldet Luftraumverletzung durch Russland",
       "uri": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html",
       "text": "Erst vor zwei Tagen hat die finnische Luftwaffe offenbar einen russischen Marschflugkörper abgeschossen. Nun drang ein russisches Flugzeug in den Luftraum des NATO-Staates ein. Der Vorfall werde untersucht, erklärte das Außenministerium.",
@@ -1120,6 +1092,20 @@
       "text": "Remscheid und Solingen: geänderte Öffnungszeiten  Radio RSG",
       "date": "Wed, 23 Dec 2026 16:34:00 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Im englischen Frauenfußball bröckelt vor Weihnachten der Lack",
+      "uri": "https://www.sportschau.de/fussball/mehr-frauenfussball/im-englischen-frauenfussball-broeckelt-vor-weihnachten-der-lack,womens-super-league-in-england-klagt-ueber-zuschauerrueckggang-100.html",
+      "text": "Sportlich war die Hinrunde in der Women’s Super League wieder ein Erfolg, aber der Zuschauerzuspruch in England geht deutlich zurück. Was sind die Gründe?",
+      "date": "Wed, 23 Dec 2026 15:10:58 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Tennis: Marvin Möller bei den Australian Open - Grand-Slam-Debüt mit 27",
+      "uri": "https://www.sportschau.de/regional/ndr/tennis-profi-marvin-moeller-grand-slam-debuet-mit-27-jahren-australian-open,tennis-marvin-moeller-102.html",
+      "text": "Der Hamburger Marvin Möller hat sich für die Australian Open qualifiziert. Am 2. Weihnachtstag fliegt der \"Spätstarter\" in sein größtes Abenteuer.",
+      "date": "Wed, 23 Dec 2026 12:11:04 +0100",
+      "category": "Sport"
     },
     {
       "title": "Ein Supermond zu Weihnachten",
@@ -1206,6 +1192,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft - STERN.de",
+      "uri": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaE9SMEVfMHhBVUpFNy00ZjVYUkdSblVqNXJqNENtRFduYTBKazJRcU1oVERkSFEyZDRjME9nNDNkeVhwUHdCMlZGRmJvaTUxUm5uN21Eb2pXZlpDUVBldy0zbDAzeFZ6TlpKZ3BWOWJ0bnNJbjFmR3FhRXdXYll2eXA4N3R0MExDejJhTlRtS3Y4MFQ2UlRKa3B3MVlFdmw4ekVBcnB2ZTVuRnRjMFRMUm9zWQ?oc=5",
+      "text": "Remscheid: Verdächtiger Sexualstraftäter kommt in U-Haft  STERN.de",
+      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "category": "Remscheid"
+    },
+    {
       "title": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus - Spiegel",
       "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1lOQklfMUxWQklHUzVKRE5icWFxR0NNWWdQb3RfSmpWeWhxN3lGZjBvXzNmX05SSUFHR1ZweDdZX2JjMmpRSFR4Wk8wclhuUDV2dXZsUWE0UnpIXy0tYVRCSDgzWlJvRGZYb0ZQZ1c0SjdZa29femFzeWtYTWhMUWxGdkZFM3NQSkJzcWRTVHJualJjMm1QcjBJM3F5TDdjTEE5Y01td1YyZ2ZXR1ktX2I4dkJRRWdQazFvcnJBX3JpQ0phcXJYanFTQ0J1OVRIdHA5U0VPZTZIUlctc21Gd2RzWHV0TUhzYmFNdEllS0xvYVZvNFJBV3hlZFR2UQ?oc=5",
       "text": "Remscheid: Ermittler gehen im Fall des vermissten Zehnjährigen von sexuellem Missbrauch aus  Spiegel",
@@ -1220,16 +1213,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3F0Q0Nyd3kwS2dMQ09MTEUyS0pSSFYzLVlvTDk2Y2RwXzJOeFVhYzJCNzEwMHZlTEJ4djlzV2RSOVBabk9lQktxRTRiSnJfX0lpSUphRjN6NDBWUUlSQWlsOWdpMExEMGw3dHREaUhrMUlwVWg1dVZ2QVlEcFZHZ1NFeHhaX2ZiaXdtYmFuXzhtODQ?oc=5",
-      "text": "Aufatmen! Vermisster Junge (10) wieder da  RTL.de",
+      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
+      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVDZaT0xvWTRHZ2dycFQ4emhiVExOazEwVFlldm5DclZRX1NqWkNsbVhkdDVJc1U2OURJTzZLNWNqNy1HdXRHOWZabnBaM1IzSVoteGl2aTlOUnY2WlZ5dmRzeWlac2tZUUVTSElxcWhNd0NGcUdqcWRMMEJfSkdfTFlBTzV4YTcwZ05ORWlhd1VISWFpeFZCU21ZRlg1SVBrYjJVVDQyOWVVdUpXQl9wMEduNjRtZzMwZlk5eEtMNTRpWndoeUVoRTZfZzFRMzljYVRDUnF6SXpwWHdCWTRmMERSRGthdGtCOVNzeU1HVjUxSFZUQ25RYU51UERqUQ?oc=5",
-      "text": "Remscheid: Vorbestrafter Sexualstraftäter soll Kind in Wohnung gelockt haben – Polizei geht von Missbrauch aus  RTL.de",
+      "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3F0Q0Nyd3kwS2dMQ09MTEUyS0pSSFYzLVlvTDk2Y2RwXzJOeFVhYzJCNzEwMHZlTEJ4djlzV2RSOVBabk9lQktxRTRiSnJfX0lpSUphRjN6NDBWUUlSQWlsOWdpMExEMGw3dHREaUhrMUlwVWg1dVZ2QVlEcFZHZ1NFeHhaX2ZiaXdtYmFuXzhtODQ?oc=5",
+      "text": "Aufatmen! Vermisster Junge (10) wieder da  RTL.de",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
@@ -1239,6 +1232,13 @@
       "text": "Remscheid | Vermisster Junge soll bei Sexualstraftäter gewesen sein  Radio Bielefeld",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
+    },
+    {
+      "title": "Nicos schwieriger Kampf um eine Sportprothese",
+      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
+      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
+      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
+      "category": "Sport"
     },
     {
       "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
