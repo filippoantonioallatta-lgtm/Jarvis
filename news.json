@@ -1,6 +1,20 @@
 {
-  "updated": "2027-01-01T22:47:46.931729+00:00",
+  "updated": "2027-01-02T03:32:00.952060+00:00",
   "articles": [
+    {
+      "title": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+      "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. Bei den Angriffen auf Iran war auch der Oberste Führer Modschtaba Chamenei das Ziel.",
+      "date": "Sat, 02 Jan 2027 04:24:32 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "USA und Israel greifen Iran an",
+      "uri": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
+      "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
+      "date": "Sat, 02 Jan 2027 02:58:28 +0100",
+      "category": "Allgemein"
+    },
     {
       "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
       "uri": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
@@ -380,13 +394,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
-      "uri": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
-      "text": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
-      "date": "Thu, 31 Dec 2026 20:18:26 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "\"Schlitzohr\" Scharfenberg schreibt Tournee-Geschichte",
       "uri": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
       "text": "Anna-Fay Scharfenberg ist als erste deutsche Skispringerin bei der Vierschanzentournee aufs Podium gesprungen. Dass sie Geschichte geschrieben hat, kann sie noch nicht fassen - ihre Teamkolleginnen haben ihr das zugetraut.",
@@ -471,13 +478,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Biathlon-Traumpaar Preuß und Schempp hat geheiratet",
-      "uri": "https://www.sportschau.de/regional/br/br-biathlon-traumpaar-preuss-und-schempp-hat-geheiratet-102.html",
-      "text": "Erst die Baby-News, jetzt die Hochzeit: Die ehemaligen deutschen Biathlon-Stars Franziska Preuß und Simon Schempp haben sich das Jawort gegeben. Bilder auf Instagram geben Einblicke in die offenbar bereits im November gefeierte Hochzeit.",
-      "date": "Thu, 31 Dec 2026 15:20:53 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Klassische Musik mit neuen Beats - Experiment im Gewandhaus Leipzig",
       "uri": "https://www.tagesschau.de/kultur/techno-und-klassik-im-konzert-100.html",
       "text": "Techno trifft 280 Jahre Orchestertradition: Das Gewandhaus zu Leipzig verbindet Sinfonik mit elektronischer Musik. Das Experiment soll jüngeres Publikum anlocken. Schon Bach hat Altes mit Neuem vermischt. Von P. Lakomy und B. Hänchen.",
@@ -496,7 +496,7 @@
       "uri": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html",
       "text": "Ein Bericht der CIA widerlegt offenbar die Argumentation von US-Präsident Trump für den Angriff auf Kuba. Demnach habe keine unmittelbare Gefahr durch kubanische Drohnen bestanden, berichten US-Medien.",
       "date": "Thu, 31 Dec 2026 14:55:17 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "US-Jugendschutz: Richter stellt sich gegen Tech-Konzerne",
@@ -770,13 +770,6 @@
       "text": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
       "date": "Wed, 30 Dec 2026 16:38:25 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
-      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html",
-      "text": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten.",
-      "date": "Wed, 30 Dec 2026 16:37:06 +0100",
-      "category": "Welt"
     },
     {
       "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
@@ -1234,16 +1227,16 @@
       "category": "Remscheid"
     },
     {
-      "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3F0Q0Nyd3kwS2dMQ09MTEUyS0pSSFYzLVlvTDk2Y2RwXzJOeFVhYzJCNzEwMHZlTEJ4djlzV2RSOVBabk9lQktxRTRiSnJfX0lpSUphRjN6NDBWUUlSQWlsOWdpMExEMGw3dHREaUhrMUlwVWg1dVZ2QVlEcFZHZ1NFeHhaX2ZiaXdtYmFuXzhtODQ?oc=5",
-      "text": "Aufatmen! Vermisster Junge (10) wieder da  RTL.de",
+      "title": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen - ZDFheute",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZFNPd2JkZzVMbmt5cEdDRE9ORm5SWHI4SDlGVTBCa011TXNYaU8yTWYtSENoQUtqdC1EQTU5NnNBOXlCYUswWE00ekUtYURsVkx3TTFIRWItQVdvbERWU0hfaUFOdmpJYk11aW1zOVZUZ1J2QlkyYktNYVphYjczOWlONXJuSkllZS1JbjhzRnVQYmc?oc=5",
+      "text": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen  ZDFheute",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen - ZDFheute",
-      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZFNPd2JkZzVMbmt5cEdDRE9ORm5SWHI4SDlGVTBCa011TXNYaU8yTWYtSENoQUtqdC1EQTU5NnNBOXlCYUswWE00ekUtYURsVkx3TTFIRWItQVdvbERWU0hfaUFOdmpJYk11aW1zOVZUZ1J2QlkyYktNYVphYjczOWlONXJuSkllZS1JbjhzRnVQYmc?oc=5",
-      "text": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen  ZDFheute",
+      "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3F0Q0Nyd3kwS2dMQ09MTEUyS0pSSFYzLVlvTDk2Y2RwXzJOeFVhYzJCNzEwMHZlTEJ4djlzV2RSOVBabk9lQktxRTRiSnJfX0lpSUphRjN6NDBWUUlSQWlsOWdpMExEMGw3dHREaUhrMUlwVWg1dVZ2QVlEcFZHZ1NFeHhaX2ZiaXdtYmFuXzhtODQ?oc=5",
+      "text": "Aufatmen! Vermisster Junge (10) wieder da  RTL.de",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
@@ -1491,6 +1484,13 @@
       "text": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
       "date": "Wed, 19 Nov 2025 08:40:19 +0100",
       "category": "Wissenschaft"
+    },
+    {
+      "title": "Sport-Themen aus der Region",
+      "uri": "https://www.sportschau.de/regional",
+      "text": "Die Landesrundfunkanstalten der ARD sind nah an den Sportvereinen. Sie blicken auf aktuelle Ereignisse und beleuchten Hintergründe vor Ort.",
+      "date": "Fri, 17 Jun 2022 15:58:56 +0200",
+      "category": "Sport"
     }
   ]
 }
