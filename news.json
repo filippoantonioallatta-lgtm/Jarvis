@@ -1,19 +1,173 @@
 {
-  "updated": "2027-01-02T03:32:00.952060+00:00",
+  "updated": "2027-01-02T10:54:07.619797+00:00",
   "articles": [
     {
-      "title": "Liveblog: ++ Israel meldet Raketenbeschuss aus Iran",
-      "uri": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
-      "text": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. Bei den Angriffen auf Iran war auch der Oberste Führer Modschtaba Chamenei das Ziel.",
-      "date": "Sat, 02 Jan 2027 04:24:32 +0100",
+      "title": "Liveblog: ++ Viele Flugausfälle wegen Lage im Nahen Osten ++",
+      "uri": "https://www.tagesschau.de/newsticker/liveblog-iran-108.html",
+      "text": "Lufthansa und andere Airlines haben zahlreiche Flüge in die Region annulliert. Die US-Botschaft in Riad ist laut Diplomaten von Drohnen getroffen worden. Demnach ist im Gebäude ein Brand ausgebrochen.",
+      "date": "Sat, 02 Jan 2027 11:49:48 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+      "uri": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+      "text": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen, das dortige Regime reagierte mit Gegenschlägen. US-Präsident Trump sagte, er sei nicht mehr an Verhandlungen interessiert.",
+      "date": "Sat, 02 Jan 2027 11:48:12 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Tour de Ski - Carl stürmt aufs Podest",
+      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
+      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
+      "date": "Sat, 02 Jan 2027 11:37:03 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "D-You-Wallet der Bundesregierung offiziell gestartet",
+      "uri": "https://www.heise.de/news/D-You-Wallet-der-Bundesregierung-offiziell-gestartet-11574342.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Die umstrittene offizielle digitale Brieftasche der Bundesregierung ist seit dem Morgen in den iOS- und Android-App Stores verfügbar.",
+      "date": "2027-01-02T11:22:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Unwetter im Süden - Schwerer Sturm und Schnee zu Jahresbeginn",
+      "uri": "https://www.tagesschau.de/wetter/deutschland/unwetter-schnee-sueddeutschland-100.html",
+      "text": "Umgestürzte Bäume, blockierte Straßen, gestörter Bahnverkehr - im Süden Deutschlands stürmte es. Feuerwehr und Polizei rückten zu Hunderten Einsätzen aus.",
+      "date": "Sat, 02 Jan 2027 11:02:22 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ab 16 Uhr live - Liverpool empfängt Aufsteiger Coventry",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153706/liverpool-fc_coventry-city/liveticker",
+      "text": "Liverpool kann im engen Rennen um die Champions League-Plätze nachlegen. Ein Sieg an der Anfield Road gegen das abstiegsbedrohte Coventry City ist Pflicht.",
+      "date": "Sat, 02 Jan 2027 10:21:23 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 21 Uhr live - Yamal-Comeback im Barcelona-Derby",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/spanien-primera-division/ma12188308/espanyol-barcelona_fc-barcelona/liveticker",
+      "text": "Barcelonas Trainer Hansi Flick kann im ersten Spiel im neuen Jahr wieder auf den genesenen Lamine Yamal setzen. Im Stadt-Derby gegen Espanyol soll die Tabellenführung ausgebaut werden.",
+      "date": "Sat, 02 Jan 2027 10:08:19 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+      "uri": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+      "text": "Der \"Tankrabatt\" ist Geschichte, stattdessen kommt am 6. Januar der Spritpreisdeckel. Aber Koalitionspolitiker warnen schon, Autofahrer sollten sich aber nicht zu viele Hoffnungen machen.",
+      "date": "Sat, 02 Jan 2027 10:05:07 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ab 13.30 Uhr live - Manchester United als Underdog in Brighton",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/fussball/england-premier-league/ma12153697/brighton--hove-albion_manchester-united/liveticker",
+      "text": "Manchester United hat sich mit zwei Siegen in Folge zuletzt etwas Luft im Abstiegskampf verschafft. Gegen den Tabellendritten Brighton & Hove Albion steht der Aufwärtstrend vor einer Bewährungsprobe.",
+      "date": "Sat, 02 Jan 2027 10:04:37 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "heise-Angebot: iX-Workshop: IT-Umgebungen mit Microsoft Defender XDR vor Angriffen schützen",
+      "uri": "https://www.heise.de/news/iX-Workshop-IT-Umgebungen-mit-Microsoft-Defender-XDR-vor-Angriffen-schuetzen-11550541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "XDR ist ein unverzichtbarer Bestandteil moderner Sicherheitsstrategien ‒ Prävention, Erkennung und Abwehr von Cyberangriffen mit Microsoft Defender XDR.",
+      "date": "2027-01-02T10:00:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "Live ab 13 Uhr - Riesenslalom der Männer 2. Lauf",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/ski-alpin/co803/kranjska-gora/ma12539511/liveticker-list",
+      "text": "Der alpine Ski-Weltcup macht Station in Kranjska Gora. Wird der Riesenslalom zur nächsten Show von Lucas Pinheiro Braathen?",
+      "date": "Sat, 02 Jan 2027 09:53:27 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Interview: Clemens Riedel will mit Espanyol den FC Barcelona schlagen",
+      "uri": "https://www.sportschau.de/regional/hr/hr-frueherer-lilien-kapitaen-clemens-riedel-im-interview-so-ist-das-leben-in-barcelona-100.html",
+      "text": "Der ehemalige Darmstadt-Kapitän Clemens Riedel ist 2025 zu Espanyol Barcelona gewechselt. Im Interview spricht er über Duelle mit Kylian Mbappé, Tage am Strand und das anstehende Derby gegen Barca.",
+      "date": "Sat, 02 Jan 2027 09:41:16 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Neue Führung im US-Kongress - Hakeem Jeffries schreibt Geschichte",
+      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kongress-jeffries-100.html",
+      "text": "Der neue US-Kongress tritt morgen zusammen - und schreibt gleich Geschichte. Das Repräsentantenhaus wählt Hakeem Jeffries zum Sprecher. Er ist dann einer der mächtigsten US-Politiker - und der erste Schwarze in diesem Amt. Von Carsten Kühntopp.",
+      "date": "Sat, 02 Jan 2027 09:26:12 +0100",
       "category": "Allgemein"
     },
     {
       "title": "USA und Israel greifen Iran an",
       "uri": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
-      "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel.",
-      "date": "Sat, 02 Jan 2027 02:58:28 +0100",
+      "text": "Die USA und Israel haben Ziele in Iran angegriffen. Aus mehreren Großstädten in dem Land wurden Explosionen gemeldet. Iran reagierte mit Raketenbeschuss auf Israel und Angriffen auf viele andere Länder der Region.",
+      "date": "Sat, 02 Jan 2027 09:24:55 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Bundesliga-Wechselbörse - die Übersicht der Wintertransfers",
+      "uri": "https://www.sportschau.de/fussball/bundesliga/wechselboerse-die-transfers-der-bundesliga,wechselboerse-fussball-bundesliga-114.html",
+      "text": "Die Wintertransfers der Fußball-Bundesliga in der Saison 2026/27: Wer kommt, wer geht? Ein Überblick über alle Transfers.",
+      "date": "Sat, 02 Jan 2027 09:05:04 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Robotersteuer: Sinnvoller Ausgleich oder Innovationsbremse?",
+      "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/robotersteuer-fuer-wider-100.html",
+      "text": "Bundeswirtschaftsministerin Reiche will Deutschland bis 2030 zum führenden KI-Standort machen. Während die Branche auf Wachstum hofft, debattieren Fachleute über eine mögliche Automatisierungs- und Robotersteuer. Von Laura Bisch.",
+      "date": "Sat, 02 Jan 2027 08:59:46 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Altersarmut bedroht Millionen ältere Menschen in der Türkei",
+      "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/tuerkei-altersarmut-inflation-100.html",
+      "text": "Mehr als zwei Millionen ältere Menschen in der Türkei sind von Armut oder sozialer Ausgrenzung bedroht. Die Rente reicht oft nicht für die Grundbedürfnisse. Von Gabriele Dunkel und Yasemin Öymen.",
+      "date": "Sat, 02 Jan 2027 08:02:27 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Livestream: Aktuelle Informationen und Hintergründe zu den Angriffen",
+      "uri": "https://www.tagesschau.de/tagesschau-live-phoenix-livestream-100.html",
+      "text": "Die USA und Israel haben erneut Iran angegriffen - das Land antwortet mit Gegenangriffen in der ganzen Region. Tagesschau live sendet bei Phoenix aktuelle Informationen, Hintergründe und Analysen.",
+      "date": "Sat, 02 Jan 2027 08:00:19 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Pfeile für die Seele",
+      "uri": "https://www.sportschau.de/regional/rbb/rbb-liebeserklaerung-an-die-darts-wm-pfeile-fuer-die-seele-100.html",
+      "text": "Zwischen Weihnachten und Neujahr gibt es kaum etwas Schöneres als die Darts-WM. Eine Liebeserklärung an fliegende Pfeile, absurde Typen und die perfekte Weltflucht.",
+      "date": "Sat, 02 Jan 2027 07:37:07 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Wahljahr in Frankreich: Starke Vorbehalte gegen Deutschland und die EU",
+      "uri": "https://www.tagesschau.de/ausland/europa/frankreich-wahljahr-deutschland-eu-100.html",
+      "text": "Wenn Frankreich im Frühjahr einen neuen Präsidenten wählt, müssen sich Deutschland und die EU auf schwierige Zeiten einstellen. Die führenden Kandidaten Le Pen und Mélenchon setzen auf strikte Distanz zu Berlin und Brüssel. Von J. Borutta.",
+      "date": "Sat, 02 Jan 2027 07:19:38 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Das ändert sich 2027 in der Klimapolitik",
+      "uri": "https://www.tagesschau.de/inland/innenpolitik/klimapolitik-ausblick-2027-100.html",
+      "text": "Nach langem Streit hat die Bundesregierung wichtige Entscheidungen für 2027 getroffen: Die Stromsteuer soll sinken, Solaranlagen werden doch weiter gefördert. Wer seine Heizung austauschen möchte, muss einiges beachten. Von Lara Shehada.",
+      "date": "Sat, 02 Jan 2027 07:15:52 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Krieg gegen die Ukraine: Waffenruhe endet - Raketenalarm ausgelöst",
+      "uri": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-164.html",
+      "text": "Die Feuerpause war brüchig - seit heute Nacht ist die Waffenruhe zwischen Russland und der Ukraine auch offiziell beendet. Die ukrainische Flugabwehr löste umgehend Raketenalarm aus.",
+      "date": "Sat, 02 Jan 2027 06:47:44 +0100",
+      "category": "Allgemein"
+    },
+    {
+      "title": "Ein Jahr Digital Independence Day – live vom 40C3 | c’t uplink",
+      "uri": "https://www.heise.de/news/Ein-Jahr-Digital-Independence-Day-live-vom-40C3-c-t-uplink-11574185.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "text": "Seit einem Jahr helfen Freiwillige beim Umstieg auf unabhängige Software und Dienste. Im c’t uplink live vom 40C3 berichten sie von ihren Erfahrungen.",
+      "date": "2027-01-02T06:30:00+01:00",
+      "category": "Technik"
+    },
+    {
+      "title": "heise+ | Speed Racer im 4K-Heimkinotest: Wie eine neue KI den Farbenrausch aufbrezelte",
+      "uri": "https://www.heise.de/tests/Speed-Racer-im-4K-Heimkinotest-Wie-eine-neue-KI-den-Farbenrausch-aufbrezelte-11551437.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
+      "text": "Digital gedrehte Filme aus den 2000er-Jahren sind nur schwer zu restaurieren. Wie gut schlägt sich die KI SamurAI bei diesem trashigen Manga-Spektakel?",
+      "date": "2027-01-02T06:02:00+01:00",
+      "category": "Technik"
     },
     {
       "title": "Spielplan der Darts-WM 2027: Wer spielt wann gegen wen?",
@@ -58,10 +212,17 @@
       "category": "Technik"
     },
     {
-      "title": "Skispringen: Youngster Deimel ersetzt Paschke",
-      "uri": "https://www.sportschau.de/wintersport/aktuelles-zum-wintersport,liveblog-wintersport-100.html",
-      "text": "Die wichtigsten Meldungen, die neuesten Ergebnisse, Rennberichte und alle News zur Wintersport-Saison 2026/27.",
-      "date": "Fri, 01 Jan 2027 19:51:20 +0100",
+      "title": "Ab 13.30 Uhr live - Quali der Frauen in Innsbruck",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/skispringen/co20509/vierschanzentournee/ma12107137/liveticker-list",
+      "text": "Die Vierschanzentournee der Frauen ist in Innsbruck angekommen - hier gibt es die Qualifikation im Ticker.",
+      "date": "Fri, 01 Jan 2027 18:50:28 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 14.15 Uhr live - Langlauf-Massenstart der Männer",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/langlauf/co837/tour-de-ski/ma12540120/liveticker-list",
+      "text": "Massenstart bei der Tour de Ski der Langläufer. Kann Friedrich Moch in Les Rousses ein Ausrufezeichen setzen?",
+      "date": "Fri, 01 Jan 2027 18:50:12 +0100",
       "category": "Sport"
     },
     {
@@ -77,6 +238,13 @@
       "text": "41 Menschen starben vor einem Jahr, als bei einer Silvesterparty in Crans-Montana ein Feuer ausbrach. Vor der Bar und bei einer bewegenden Trauerfeier erinnerten nun Überlebende und Angehörige an die Opfer. Von P. Verne, S. Dodt und A. Knake",
       "date": "Fri, 01 Jan 2027 18:45:53 +0100",
       "category": "Allgemein"
+    },
+    {
+      "title": "Wintersport im ZDF",
+      "uri": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/livestream-live-biathlon-ski-alpin-langlauf-2-januar-2027-100",
+      "text": "Sehen Sie hier den Biathlon der Männer und Frauen in Pokljuka, den Riesenslalom der Männer in Kranjska Gora und den Langlauf der Frauen in Les Rousses live im ZDF-Livestream.",
+      "date": "Fri, 01 Jan 2027 18:44:30 +0100",
+      "category": "Sport"
     },
     {
       "title": "Debatte über Böllerverbot auch zu Neujahr",
@@ -135,13 +303,6 @@
       "category": "Allgemein"
     },
     {
-      "title": "Jeremy Arévalo und der VfB Stuttgart - bislang ein großes Missverständnis",
-      "uri": "https://www.sportschau.de/regional/swr/swr-jeremy-arvalo-und-der-vfb-stuttgart-bislang-ein-grosses-missverstaendnis-100.html",
-      "text": "Jeremy Arévalo kehrt früher als geplant von seiner Leihstation Estrela Amadora zum VfB Stuttgart zurück. Der ecuadorianische Angreifer hat ein Jahr zum Vergessen hinter sich. Sein Wechsel zu den Schwaben vor zwölf Monaten wirft Fragen auf.",
-      "date": "Fri, 01 Jan 2027 15:47:39 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Bei Ferrari könnte ein Deutscher Teamchef werden",
       "uri": "https://www.sportschau.de/motorsport/formel1/bei-ferrari-koennte-ein-deutscher-teamchef-werden,ferrari-teamchef-suche-modlinger-100.html",
       "text": "Nach der Trennung von Fred Vasseur sucht Formel-1-Ikone Ferrari einen neuen Teamchef. Sogar ein Deutscher ist unter den Kandidaten, auch wenn er nicht der Top-Favorit ist.",
@@ -167,7 +328,7 @@
       "uri": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
       "text": "Millionen Menschen haben um Mitternacht das Jahr 2027 begrüßt - die größte Silvesterfeier gab es in Berlin. Die Feiern fanden meist friedlich statt, aber es gab auch Zwischenfälle und Festnahmen. Zwei Menschen starben.",
       "date": "Fri, 01 Jan 2027 15:06:00 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "tagesschau live: So finden Sie unsere Live-Nachrichten",
@@ -363,21 +524,14 @@
       "uri": "https://www.tagesschau.de/wirtschaft/finanzen/25-jahre-euro-bargeld-100.html",
       "text": "In der Nacht zum 1. Januar 2002 wurde in Deutschland und elf weiteren Staaten erstmals Euro-Bargeld ausgegeben. Heute ist die Gemeinschaftswährung nicht mehr wegzudenken. Von Klaus-Rainer Jackisch.",
       "date": "Fri, 01 Jan 2027 07:42:01 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Instrument des Jahres 2027: Wie der Synthesizer die Musik revolutionierte",
-      "uri": "https://www.tagesschau.de/kultur/synthesizer-instrument-des-jahres-100.html",
-      "text": "Vom Hip-Hop bis zur zeitgenössischen Klassik: Kaum ein Instrument hat die musikalische Welt in den vergangenen Jahrzehnten so grundlegend verändert wie der Synthesizer. Ein deutscher Komponist hat daran Anteil. Von Christoph Ohrem.",
-      "date": "Fri, 01 Jan 2027 07:40:14 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "USA erhöhen im Handelsstreit mit Kanada die Zölle auf Autos und Autoteile",
       "uri": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-kanada-zoelle-autos-100.html",
       "text": "Im Handelsstreit mit Kanada will die US-Regierung die Einfuhrzölle auf Autos und Autoteile von bisher 25 auf 35 Prozent erhöhen. Kanadas Premier Carney spricht von einemVerstoß gegen Handelsabkommen und droht Maßnahmen an.",
       "date": "Fri, 01 Jan 2027 07:02:13 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Brand: Feuerwehr holt Menschen aus brennendem Haus in Remscheid - DIE ZEIT",
@@ -392,13 +546,6 @@
       "text": "\"Arbeit Remscheid\" fast zahlungsunfähig  tagesschau.de",
       "date": "Fri, 01 Jan 2027 03:12:34 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "\"Schlitzohr\" Scharfenberg schreibt Tournee-Geschichte",
-      "uri": "https://www.sportschau.de/wintersport/skispringen/schlitzohr-scharfenberg-schreibt-tournee-geschichte,vst-garmisch-partenkirchen-nachklapp-scharfenberg-100.html",
-      "text": "Anna-Fay Scharfenberg ist als erste deutsche Skispringerin bei der Vierschanzentournee aufs Podium gesprungen. Dass sie Geschichte geschrieben hat, kann sie noch nicht fassen - ihre Teamkolleginnen haben ihr das zugetraut.",
-      "date": "Thu, 31 Dec 2026 18:59:52 +0100",
-      "category": "Sport"
     },
     {
       "title": "heise wünscht einen guten Rutsch und ein gesundes neues Jahr 2027!",
@@ -422,18 +569,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "Willkommen in 2027 - erste Länder begrüßen das neue Jahr",
-      "uri": "https://www.tagesschau.de/ausland/ozeanien/silvester-weltweit-138.html",
-      "text": "Im Atoll Kiritimati begann 2027 bereits um 11 Uhr deutscher Zeit, wenig später folgten weitere Inseln. In Neuseeland, Australien und anderen Ländern wurde das neue Jahr mit gigantischen Feuerwerk-Shows begrüßt.",
-      "date": "Thu, 31 Dec 2026 18:03:11 +0100",
-      "category": "Allgemein"
-    },
-    {
       "title": "Wiener Neujahrskonzert: Sender-Boykott aus Solidarität mit Ukraine",
       "uri": "https://www.tagesschau.de/ausland/europa/wien-neujahrskonzert-boykott-100.html",
       "text": "Weil diesmal ein Russe die Wiener Philharmoniker dirigiert, hat der ukrainische Sender die Übertragung des Neujahrskonzerts abgesagt. Die baltischen Länder schließen sich an. Beim Orchester selbst reagiert man irritiert.",
       "date": "Thu, 31 Dec 2026 17:49:39 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Auch Daten abgegriffen: Webseite der französischen Nationalversammlung gekapert",
@@ -447,21 +587,21 @@
       "uri": "https://www.tagesschau.de/ausland/europa/ukraine-silvester-waffenruhe-kriegsgefangene-100.html",
       "text": "Viele sind gezeichnet von Gewalt und Mangel, doch jetzt überwiegt die Freude: Zum Jahreswechsel wurden weitere Kriegsgefangene ausgetauscht. In Kiew hoffen die Menschen auf eine Nacht ohne Angriffe. Doch die Waffenruhe hält nur bedingt. Von R. Barth.",
       "date": "Thu, 31 Dec 2026 17:26:13 +0100",
-      "category": "Allgemein"
+      "category": "Welt"
     },
     {
       "title": "Chinesische Anbieter setzen deutsche Autobauer weiter unter Druck",
       "uri": "https://www.tagesschau.de/wirtschaft/unternehmen/autobranche-herausforderungen-china-konkurrenz-standort-innovation-100.html",
       "text": "Für deutsche Autobauer war es kein gutes Jahr. Hohe Kosten, sinkende Umsätze, und chinesische Hersteller gewannen Marktanteile. Eigene Fehler verschärfen die Krise - bis 2030 droht weiterer Stellenabbau. Von Heidi Radvilas.",
       "date": "Thu, 31 Dec 2026 16:47:30 +0100",
-      "category": "Allgemein"
+      "category": "Wirtschaft"
     },
     {
       "title": "Diese positiven Trends brachte 2026",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/trends-2026-jahresrueckblick-100.html",
       "text": "Neben Krieg und Krisen in Deutschland und der Welt gibt es sie: die guten Nachrichten - und das in fast allen Bereichen unseres Lebens. Trendforscher Eike Wenzel ist sich sogar sicher: Einige positive Kipppunkte sind erreicht. Von Laura Bisch.",
       "date": "Thu, 31 Dec 2026 16:29:34 +0100",
-      "category": "Allgemein"
+      "category": "Deutschland"
     },
     {
       "title": "Das sind die Sport-Highlights 2027",
@@ -476,20 +616,6 @@
       "text": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Was bringt der Spritpreisdeckel? Und wie kann man Sprit sparen?",
       "date": "Thu, 31 Dec 2026 15:25:33 +0100",
       "category": "Wirtschaft"
-    },
-    {
-      "title": "Klassische Musik mit neuen Beats - Experiment im Gewandhaus Leipzig",
-      "uri": "https://www.tagesschau.de/kultur/techno-und-klassik-im-konzert-100.html",
-      "text": "Techno trifft 280 Jahre Orchestertradition: Das Gewandhaus zu Leipzig verbindet Sinfonik mit elektronischer Musik. Das Experiment soll jüngeres Publikum anlocken. Schon Bach hat Altes mit Neuem vermischt. Von P. Lakomy und B. Hänchen.",
-      "date": "Thu, 31 Dec 2026 14:59:40 +0100",
-      "category": "Allgemein"
-    },
-    {
-      "title": "Hallenfußball-Liga von Toni Kroos - Icon League vor dem Aus",
-      "uri": "https://www.sportschau.de/fussball/ende-des-hypes-icon-league-vor-dem-aus,icon-league-vor-dem-aus-100.html",
-      "text": "Nach der Baller League und der Kings League steht die Icon League von Toni Kroos und Elias Nerlich in Deutschland in der bisherigen Form vor dem Aus. Das geht aus einer internen Nachricht hervor, die der Sportschau vorliegt.",
-      "date": "Thu, 31 Dec 2026 14:56:42 +0100",
-      "category": "Sport"
     },
     {
       "title": "CIA-Bericht widerspricht Trumps Gründen für Kuba-Angriff",
@@ -653,13 +779,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Die meistgeklickten Sportschau-Beiträge 2026",
-      "uri": "https://www.sportschau.de/die-meistgeklickten-sportschau-beitraege-2026,jahresrueckblick-highlights-meist-geklickt-100.html",
-      "text": "Welche Beiträge von sportschau.de sind 2026 besonders oft geklickt worden? Die Liste lässt ein dramatisches Sportjahr noch einmal aufleben.",
-      "date": "Wed, 30 Dec 2026 20:54:41 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Top 10: Der beste Smart Ring im Test – Oura Ring ist Testsieger vor Ringconn",
       "uri": "https://www.heise.de/bestenlisten/testsieger/top-10-der-beste-smart-ring-im-test-oura-ring-ist-testsieger-vor-ringconn/rgglr38?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Ein Smart Ring ist die diskrete Alternative zur Smartwatch für Fitness-Tracking und Schlafanalyse. Wir zeigen die besten Modelle – mit und ohne Abo.",
@@ -709,17 +828,24 @@
       "category": "Deutschland"
     },
     {
+      "title": "Jetzt live - DSV-Staffel führt nach erstem Wechsel",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co5812/pokljuka/ma11978525/liveticker-list",
+      "text": "Der Biathlon-Weltcup startet früh ins neue Jahr. Auf der Pokljuka steht zunächst die Staffel der Männer auf dem Programm.",
+      "date": "Wed, 30 Dec 2026 18:58:06 +0100",
+      "category": "Sport"
+    },
+    {
+      "title": "Ab 14.10 Uhr live - Biathlon-Staffel der Frauen",
+      "uri": "https://www.sportschau.de/live-und-ergebnisse/biathlon/co5813/pokljuka/ma11978528/liveticker-list",
+      "text": "Das neue Jahr beginnt für die Biathletinnen mit einer Staffel auf der Pokljuka.",
+      "date": "Wed, 30 Dec 2026 18:58:06 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Trump-Beiträge in Echtzeit: Richter hält API-Zugang für wohl verfassungswidrig",
       "uri": "https://www.heise.de/news/Trump-Beitraege-in-Echtzeit-Richter-haelt-API-Zugang-fuer-wohl-verfassungswidrig-11573649.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "text": "Seit dem Sommer kann man für viel Geld schneller erfahren, was Donald Trump auf Truth Social schreibt. Ein Richter hält das für wohl verfassungswidrig.",
       "date": "2026-12-30T18:51:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
-      "uri": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
-      "date": "2026-12-30T18:33:00+01:00",
       "category": "Technik"
     },
     {
@@ -728,20 +854,6 @@
       "text": "Montenegro, Albanien, Serbien: Die EU-Erweiterung wird auch 2027 eines der Brüsseler Top-Themen. Dabei geht es um die Frage, ob die Staaten reif für den Beitritt sind - und inwieweit die EU selbst überhaupt aufnahmebereit ist. Von T. Spickhofen.",
       "date": "Wed, 30 Dec 2026 18:13:37 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "Facebook sperrt „Aktivistmuss“ mit 267.000 Followern",
-      "uri": "https://www.heise.de/news/Facebook-sperrt-Aktivistmuss-mit-267-000-Followern-11573789.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Hunderttausende Follower, mehr als zwölf Jahre gegen Hass im Netz – dann sperrt Facebook „Aktivistmuss“. Die Begründung sorgt bei den Initiatoren für Empörung.",
-      "date": "2026-12-30T17:48:00+01:00",
-      "category": "Technik"
-    },
-    {
-      "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
-      "uri": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
-      "date": "2026-12-30T17:28:00+01:00",
-      "category": "Technik"
     },
     {
       "title": "Daran muss die Agrarpolitik 2027 arbeiten",
@@ -772,25 +884,11 @@
       "category": "Deutschland"
     },
     {
-      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
-      "uri": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "text": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
-      "date": "2026-12-30T16:30:00+01:00",
-      "category": "Technik"
-    },
-    {
       "title": "Mindestlohn und seine Folgen für Solingen und Remscheid - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUzV2dDVIaUVSejFuTjlVNGNHVFNKVk4yVkFaZlpaZFdzWV9lUFBnTVE2TlJUcWZOdE9XX2NMci00a0VFR3c1YXdoWU9aN2FpR1NvcThWYzQ2TTRfbWd5WkdaVHFkZVNwRi1va2xENDVVaEc5Rk1vSFBkYzBSVFZrX2R0NFFiN2pWN1hpOFNjalppdkxoQmx3RmdTU1g?oc=5",
       "text": "Mindestlohn und seine Folgen für Solingen und Remscheid  Radio RSG",
       "date": "Wed, 30 Dec 2026 15:04:00 GMT",
       "category": "Remscheid"
-    },
-    {
-      "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-      "uri": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-      "text": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
-      "date": "Wed, 30 Dec 2026 15:29:43 +0100",
-      "category": "Welt"
     },
     {
       "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
@@ -826,13 +924,6 @@
       "text": "2026 zeigte extremes Wetter: Rekordwärme mit mehr als 35 Grad und außergewöhnlich viele Sonnenstunden, aber auch ein schneereicher Winter. Insgesamt lag der Niederschlag deutlich unter dem Durchschnitt.",
       "date": "Wed, 30 Dec 2026 14:49:22 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Nadine Nurasyid - eine deutsche Trainerin lebt ihren NFL-Traum",
-      "uri": "https://www.sportschau.de/american-football/nfl/wie-sich-nadine-nurasyid-in-der-nfl-behauptet,erste-deutsche-in-nfl-100.html",
-      "text": "Als erste deutsche Trainerin in der besten Football-Liga der Welt hat sie Sportgeschichte geschrieben: Nadine Nurasyid. Ihre erste Saison - ein Halbjahr voller Freude, Aufregung und auch Enttäuschung.",
-      "date": "Wed, 30 Dec 2026 14:19:52 +0100",
-      "category": "Sport"
     },
     {
       "title": "Bundesverfassungsgericht sieht Rechte zweier Asylbewerberinnen verletzt",
@@ -891,13 +982,6 @@
       "category": "Deutschland"
     },
     {
-      "title": "Nach US-Militärschlag in Kuba: Machtwechsel - aber \"keine Vorherrschaft\"?",
-      "uri": "https://www.tagesschau.de/ausland/amerika/usa-kuba-gespraeche-104.html",
-      "text": "Trump hat wiederholt klar gemacht, dass er den Sturz der kubanischen Führung will. Nun versichert US-Außenminister Rubio: \"Wir wollen keine Vorherrschaft.\" Offenbar gibt es Gespräche mit Kuba - doch wer könnte an die Spitze rücken?",
-      "date": "Wed, 30 Dec 2026 07:34:34 +0100",
-      "category": "Welt"
-    },
-    {
       "title": "So könnte ein Silvester ohne Böller aussehen",
       "uri": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-alternativen-100.html",
       "text": "Für manche ein buntes Spektakel, für andere gefährliche Lärm- und Umweltverschmutzung: Die Meinungen zu Silvesterfeuerwerk gehen weit auseinander. Welche Alternativen gäbe es zur Böllerei? Von Jonas Wronna.",
@@ -938,13 +1022,6 @@
       "text": "In Spanien steht ein Machtwechsel bevor: König Felipe VI. hat den Konservativen Feijóo mit der Bildung einer Regierung beauftragt. Offen ist, ob die rechtsnationale Partei Vox ihn nur unterstützt oder sogar mitregiert.",
       "date": "Tue, 29 Dec 2026 16:38:52 +0100",
       "category": "Welt"
-    },
-    {
-      "title": "\"Being Uli Hoeneß\": Der Mensch hinter dem Bayern-Macher",
-      "uri": "https://www.sportschau.de/fussball/bundesliga/being-uli-hoeness-der-mensch-hinter-dem-bayern-macher,being-uli-hoeness-mensch-hinter-bayern-macher-100.html",
-      "text": "Weltmeister, Bayern-Macher, verurteilter Steuersünder: \"Being Uli Hoeneß\" erzählt in fünf Folgen die bewegte Lebensgeschichte eines Mannes, der den Fußball geprägt hat wie kaum ein anderer.",
-      "date": "Tue, 29 Dec 2026 16:01:51 +0100",
-      "category": "Sport"
     },
     {
       "title": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
@@ -1059,13 +1136,6 @@
       "category": "Wirtschaft"
     },
     {
-      "title": "Als die DDR-Faustballer kurz vor der Wiedervereinigung Geschichte schrieben",
-      "uri": "https://www.sportschau.de/video/faustball-wm-1990-die-vergessenen-fuenften,faustball-ddr-nationalmannschaft-100.html",
-      "text": "Jahrezehnte lang durften die DDR-Faustballer nicht an internationalen Turnieren teilnehmen. Als der Staat schon zerfallen ist, treten sie 1990 mit einer Nationalmannschaft bei der WM an - zum ersten und letzten Mal.",
-      "date": "Mon, 28 Dec 2026 09:20:57 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Rüstungsexporte 2026: Deutschland genehmigt Rekordsumme",
       "uri": "https://www.tagesschau.de/inland/innenpolitik/rekordjahr-deutsche-ruestungsindustrie-100.html",
       "text": "Die Bundesregierung hat 2026 Rüstungsexporte für 20,71 Milliarden Euro genehmigt - so viele wie nie zuvor. Größter Empfänger bleibt die Ukraine. Umstritten sind die Ausfuhren nach Israel.",
@@ -1078,20 +1148,6 @@
       "text": "Seit Jahren wird an einer Reform für die Krankenhäuser gearbeitet. Sie soll die Versorgung dort besser und effizienter machen. Aber das verheerende Urteil der Krankenkassen lautet: \"Es ändert sich genau: nichts.\"",
       "date": "Mon, 28 Dec 2026 08:04:18 +0100",
       "category": "Deutschland"
-    },
-    {
-      "title": "Schutzstatus für Syrer: Verunsicherung in der syrischen Community",
-      "uri": "https://www.tagesschau.de/inland/innenpolitik/schutzstatus-syrer-100.html",
-      "text": "Der Schutzstatus von Syrern soll verstärkt widerrufen werden - gestützt auf die veränderte Lage in ihrem Heimatland. Ähnliche Ankündigungen gab es bereits in der Vergangenheit. Von C. Kornmeier.",
-      "date": "Mon, 28 Dec 2026 06:29:22 +0100",
-      "category": "Deutschland"
-    },
-    {
-      "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
-      "uri": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
-      "text": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
-      "date": "Mon, 28 Dec 2026 03:05:24 +0100",
-      "category": "Welt"
     },
     {
       "title": "Weihnachtsgeschenke: Was tun, wenn das Präsent nicht gefällt?",
@@ -1120,20 +1176,6 @@
       "text": "Die Feiertage sind häufig auch ein Fest der Kalorien. Doch ist Weihnachten wirklich ein Dickmacher? Und was hat die kalte Jahreszeit mit Winterspeck zu tun? Antworten auf wichtige Fragen. Von Doris Tromballa.",
       "date": "Thu, 24 Dec 2026 08:56:53 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Im englischen Frauenfußball bröckelt vor Weihnachten der Lack",
-      "uri": "https://www.sportschau.de/fussball/mehr-frauenfussball/im-englischen-frauenfussball-broeckelt-vor-weihnachten-der-lack,womens-super-league-in-england-klagt-ueber-zuschauerrueckggang-100.html",
-      "text": "Sportlich war die Hinrunde in der Women’s Super League wieder ein Erfolg, aber der Zuschauerzuspruch in England geht deutlich zurück. Was sind die Gründe?",
-      "date": "Wed, 23 Dec 2026 15:10:58 +0100",
-      "category": "Sport"
-    },
-    {
-      "title": "Tennis: Marvin Möller bei den Australian Open - Grand-Slam-Debüt mit 27",
-      "uri": "https://www.sportschau.de/regional/ndr/tennis-profi-marvin-moeller-grand-slam-debuet-mit-27-jahren-australian-open,tennis-marvin-moeller-102.html",
-      "text": "Der Hamburger Marvin Möller hat sich für die Australian Open qualifiziert. Am 2. Weihnachtstag fliegt der \"Spätstarter\" in sein größtes Abenteuer.",
-      "date": "Wed, 23 Dec 2026 12:11:04 +0100",
-      "category": "Sport"
     },
     {
       "title": "Ein Supermond zu Weihnachten",
@@ -1178,6 +1220,13 @@
       "category": "Remscheid"
     },
     {
+      "title": "Wintersport im Ersten",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/springen-der-frauen-und-qualifikation-der-maenner-in-innsbruck,livestream-skispringen-frauen-maenner-innsbruck-100.html",
+      "text": "Der Wintersport im Ersten mit Biathlon, Langlauf und Skispringen der Frauen und die Qualifikation der Männer in Innsbruck.",
+      "date": "Fri, 18 Dec 2026 16:36:55 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Update Wirtschaft vom 18.12.2026",
       "uri": "https://www.tagesschau.de/multimedia/sendung/tagesschau24/boerselive/video-1703448.html",
       "text": "Update Wirtschaft vom 18.12.2026",
@@ -1185,16 +1234,16 @@
       "category": "Wirtschaft"
     },
     {
+      "title": "Skispringen der Frauen",
+      "uri": "https://www.sportschau.de/wintersport/skispringen/skispringen-der-frauen,livestream-quali-frauen-vst-102.html",
+      "text": "In Innsbruck steht die Qualifikation der Frauen auf dem Programm. Philipp Sohmer kommentiert.",
+      "date": "Fri, 18 Dec 2026 09:44:27 +0100",
+      "category": "Sport"
+    },
+    {
       "title": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen - FAZ",
       "uri": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWkt6YmZLdWJkYlNrVVhMcVd6b3VFUUxqMEt2YWRqU1ZhYjJlTFYweEdFUmM3eTVIeTZSanA2dWNCZXI0MURwS2JLRkRDclAxa3lPWm5LVHZGaDhzeWI1LWFyRkxHSUZxUFBpSThTWEQyaTFiWWdEMjJpLXZHd0dmU29uX2RvcER4M1ZiY210alRIZEJLUnJGNUJiVVNkSThsMHVaeGJvdmJDNWFlTjItUHFURnhfdzRxcDZJblZ5Q0VUWUp1dl84dE5pTUtZdE1YdUI0cTFQaU5DNURBLVV3MkZfMUlkRDAxbWRYU01XSV94cG1NQWpRMFVpY0lCOUx1TGc?oc=5",
       "text": "Remscheid: Zehnjähriger nach Vermisstensuche gefunden, verurteilter Sexualstraftäter festgenommen  FAZ",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
-      "title": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit - RTL.de",
-      "uri": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaGZJR0p3RkJGQVpTdlhjbk5jLTA4TlZTNW05SjBkcWlxdk9jNmdJLTJNRFp0SnFTeHRyNWtwdDd3WmNYU01KQ2dSX2NxZWZtNHl3YzBKV0JPR1dYR2pxb2MySTNtZk5hTjZKREtLNGdTcXJOaTV2ejdXTmw0NnlaVFlmcmM5SlRYdlhUZ21oNGdKY3RBai10cGdwY0xGLUJJNjk0YnlyRTBsT3lrUHhnUUFkWTVpaWZwM1V0S0NZWG42aG4wSjZfVnB6VHVEOHowbWtvb0Nn?oc=5",
-      "text": "„Er wirkte verängstigt und verunsichert“ – Nachbarin erlebt das Auftauchen des vermissten Jungen (10) mit  RTL.de",
       "date": "Fri, 18 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
@@ -1227,13 +1276,6 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen - ZDFheute",
-      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZFNPd2JkZzVMbmt5cEdDRE9ORm5SWHI4SDlGVTBCa011TXNYaU8yTWYtSENoQUtqdC1EQTU5NnNBOXlCYUswWE00ekUtYURsVkx3TTFIRWItQVdvbERWU0hfaUFOdmpJYk11aW1zOVZUZ1J2QlkyYktNYVphYjczOWlONXJuSkllZS1JbjhzRnVQYmc?oc=5",
-      "text": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen  ZDFheute",
-      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
-      "category": "Remscheid"
-    },
-    {
       "title": "Aufatmen! Vermisster Junge (10) wieder da - RTL.de",
       "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX3F0Q0Nyd3kwS2dMQ09MTEUyS0pSSFYzLVlvTDk2Y2RwXzJOeFVhYzJCNzEwMHZlTEJ4djlzV2RSOVBabk9lQktxRTRiSnJfX0lpSUphRjN6NDBWUUlSQWlsOWdpMExEMGw3dHREaUhrMUlwVWg1dVZ2QVlEcFZHZ1NFeHhaX2ZiaXdtYmFuXzhtODQ?oc=5",
       "text": "Aufatmen! Vermisster Junge (10) wieder da  RTL.de",
@@ -1241,9 +1283,9 @@
       "category": "Remscheid"
     },
     {
-      "title": "Remscheid | Vermisster Junge soll bei Sexualstraftäter gewesen sein - Radio Bielefeld",
-      "uri": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmdEamxvVGZmV1NZcnFfY1F6TjhybHdRZGFrZm1TdVZMc2Z2aE9mZkoyRlI3dGhkQjQwaXlXOXowalJvWHdZQno5YXdqalRvUlljeUlybVFoeHFHcEF5dWF4ckZZMURoV1k4eXdMM0RfbWtiVUhNVWY2bTI5SGRBVE5NMkRkMmt5QmZXWk1hTFAwV2JlWWtBLTJhUW5lUmZPeUoyY1pmTXNxdzdFa3R4SUpfaUttWUZhdEpZQ0lwTFFXcUYxWkl2OWV3?oc=5",
-      "text": "Remscheid | Vermisster Junge soll bei Sexualstraftäter gewesen sein  Radio Bielefeld",
+      "title": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen - ZDFheute",
+      "uri": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZFNPd2JkZzVMbmt5cEdDRE9ORm5SWHI4SDlGVTBCa011TXNYaU8yTWYtSENoQUtqdC1EQTU5NnNBOXlCYUswWE00ekUtYURsVkx3TTFIRWItQVdvbERWU0hfaUFOdmpJYk11aW1zOVZUZ1J2QlkyYktNYVphYjczOWlONXJuSkllZS1JbjhzRnVQYmc?oc=5",
+      "text": "Remscheid: Missbrauchsverdacht nach Vermisstenfall eines Jungen  ZDFheute",
       "date": "Thu, 17 Dec 2026 08:00:00 GMT",
       "category": "Remscheid"
     },
@@ -1255,11 +1297,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Nicos schwieriger Kampf um eine Sportprothese",
-      "uri": "https://www.sportschau.de/parasport/nicos-schwieriger-kampf-um-eine-sportprothese,parasport-sportprothesen-100.html",
-      "text": "Der sieben Jahre alte Nico liebt Sport. Doch die Krankenkasse verweigert ihm die Zahlung einer Sportprothese. Ein neues Gutachten zu Hilfsmitteln im Sport nennt die Gesetzeslage diskriminierend.",
-      "date": "Wed, 16 Dec 2026 11:20:45 +0100",
-      "category": "Sport"
+      "title": "Remscheid | Vermisster Junge soll bei Sexualstraftäter gewesen sein - Radio Bielefeld",
+      "uri": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmdEamxvVGZmV1NZcnFfY1F6TjhybHdRZGFrZm1TdVZMc2Z2aE9mZkoyRlI3dGhkQjQwaXlXOXowalJvWHdZQno5YXdqalRvUlljeUlybVFoeHFHcEF5dWF4ckZZMURoV1k4eXdMM0RfbWtiVUhNVWY2bTI5SGRBVE5NMkRkMmt5QmZXWk1hTFAwV2JlWWtBLTJhUW5lUmZPeUoyY1pmTXNxdzdFa3R4SUpfaUttWUZhdEpZQ0lwTFFXcUYxWkl2OWV3?oc=5",
+      "text": "Remscheid | Vermisster Junge soll bei Sexualstraftäter gewesen sein  Radio Bielefeld",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Expertenkommission sieht Milliardendefizit trotz Reform des Gesundheitssystems",
@@ -1269,13 +1311,6 @@
       "category": "Wissenschaft"
     },
     {
-      "title": "\"Being Uli Hoeneß\" -  So offen spricht seine Familie",
-      "uri": "https://www.sportschau.de/regional/br/br-being-uli-hoeness-so-offen-spricht-seine-familie-102.html",
-      "text": "In der neuen ARD-Dokuserie \"Being Uli Hoeneß\" spricht seine Familie über Erfolge, den FC Bayern, Haft und die dunklen Kapitel im Leben des deutschen Fußball-Managers. Ab 27. Dezember in der ARD Mediathek und ab 26. Dezember im Podcast bei ARD Sounds.",
-      "date": "Tue, 15 Dec 2026 12:06:12 +0100",
-      "category": "Sport"
-    },
-    {
       "title": "Bus- und Bahnfahren wird in Remscheid und Solingen teurer - Radio RSG",
       "uri": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ0dmdlVfY0JuU01UZmc3MTFfSVNONXMxRGFjd3oyT3VwV29fUHhrcVVLY3ZGS3I0XzA3NEFoekt6Um5XQ3YtMEx4dXVMM25ncDc1UEtuT2VTWnRKNW5oX3lLMUFlMUFLZldtUThiRDFZMXNNczUyYjlWUVNfMFZIY0VxNFFYbEJxeEpYVVZRT2l4eDFfazdHaGdBNC0?oc=5",
       "text": "Bus- und Bahnfahren wird in Remscheid und Solingen teurer  Radio RSG",
@@ -1283,25 +1318,11 @@
       "category": "Remscheid"
     },
     {
-      "title": "Bilderstrecke: Die neuen Euro-Geldscheine mit Vögeln im Überblick",
-      "uri": "https://www.tagesschau.de/wirtschaft/finanzen/euroscheine-dritte-serie-100.html",
-      "text": "Im Wettbewerb um das Design der dritten Euro-Banknotenserie hat sich der Entwurf des deutschen Ateliers Goppel-Toperngpong zum Thema \"Flüsse und Vögel\" durchgesetzt. Die neuen Scheine im Überblick.",
-      "date": "Mon, 14 Dec 2026 20:15:41 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
-      "uri": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
-      "text": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt.",
-      "date": "Mon, 14 Dec 2026 20:15:41 +0100",
-      "category": "Wirtschaft"
-    },
-    {
-      "title": "Das Radsportjahr 2026: Die größten Höhepunkte und schönsten Emotionen",
-      "uri": "https://www.sportschau.de/podcasts/tourfunk/das-radsportjahr-2026-die-groessten-hoehepunkte-und-schoensten-emotionen,audio-tourfunk-rueckblick-100.html",
-      "text": "Pechvogel Lipowitz. Königin Koch. Dominatorin Vollering. Dominator Pogacar! Das Radsportjahr 2026 hatte wieder so unglaublich viel zu bieten. Wir nehmen euch nochmal mit zu den größten Momenten. Und wir sprechen exklusiv mit Florian Lipowitz: warum fährt er im kommenden Jahr den Giro und nicht die Tour? Seid dabei: am 18. März sind wir mit dem Tourfunk beim \"ARD Sounds Festival\" in Mannheim auf der Bühne. Tickets bekommt ihr hier: https://www.swrticketservice.de/veranstaltungen/ard-sounds-festival",
-      "date": "Mon, 14 Dec 2026 20:01:50 +0100",
-      "category": "Sport"
+      "title": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch - RGA",
+      "uri": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWUdFVFVXN1h5dU45bnpzTVBEaDhqRHlLeFhjaVJHZkxmQjZISFhCVTJ6QmxpMWQxd0VWVGZLS1FOOXNkLUVCTThXTlJmT0ZfLVpSOFFtNjlFNF9uLVpwOFRHSi1ZazBHS3MwV3p1cE9Id1h4clktbEVLOGwyckhWWmNLU0JtQi1hMXdiaUEzQUdxNXZaU2tfOFFhbTNuQjJZNVpFbW5WQ21WVFFRcU14d1lkZHVpeTZIMUVDdHo2eHRIcXZWazBpTzBwSVZmaVhfZFh1QVdXRml6Ri1jLVBoN2pYSHRDSTlhMUhKcGhCVzdqU25qOHfSAZICQVVfeXFMTWpUQW1JQmpZUTgxWkM4UW5RN2Zpb2EzT1M2SjVjYzNmX1BCWDFucVlkWkFFNzc2VnZ1WDlJLTVaYkJiZms0Zm1sZW9neG9QOWdRLUVpNFdIX2tRYXphY2hMUTY4VEpnY1VvWktkNVlqcFFkblc1OHVjWHlva1ZBNGRwaHBUd2ZVSnpwR3Zmb0E0dGt4N0E0Rm5LUDNFOUZENGRYNEN2UUR6TlZaUUFuMDlYaUl3VVAwb2xXemhXa3lPOXF4aWc2QVRPNXhDZWhCM0RZOWE4TUhmUDBTVmluWGwyOVVHTHRlbVlDMnlxMDItaUVHQmhrbkxaVFMyU3Q5NlVvN2Y4cmhDY0NSYUJYY0JzUQ?oc=5",
+      "text": "180 Euro fürs Anwohnerparken: Stadt Remscheid hat ihr Einnahmeziel verfehlt - die Gebühr bleibt dennoch  RGA",
+      "date": "Mon, 14 Dec 2026 09:01:47 GMT",
+      "category": "Remscheid"
     },
     {
       "title": "Pflegereform beschlossen · Was sich jetzt ändert",
@@ -1323,13 +1344,6 @@
       "text": "Medizin-Nobelpreis geht auch an zwei deutsche Wissenschaftler",
       "date": "Thu, 10 Dec 2026 17:36:33 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Fechterin Britta Heidemann: Goldmedaillen und Neuanfänge",
-      "uri": "https://www.sportschau.de/fechten/fechterin-britta-heidemann-zwischen-goldmedaillen-und-neuanfaengen,-britta-heidemann-sportschauf-100.html",
-      "text": "Britta Heidemanns Leben lässt sich nicht auf eine Rolle reduzieren. Im Podcast \"Sportschau F – Inspirierende Frauen aus dem Sport\" erzählt sie von ihrer Karriere, Krisen und der Herausforderung, immer neue Wege zu gehen.",
-      "date": "Wed, 09 Dec 2026 16:29:34 +0100",
-      "category": "Sport"
     },
     {
       "title": "Naturschutz und Landschaftspflege | Neues zur Asiatischen Hornisse - Stadt Remscheid",
@@ -1484,13 +1498,6 @@
       "text": "Nina Warken, CDU, Bundesgesundheitsministerin, zur \"Allianz Postinfektiöse Erkrankungen\"",
       "date": "Wed, 19 Nov 2025 08:40:19 +0100",
       "category": "Wissenschaft"
-    },
-    {
-      "title": "Sport-Themen aus der Region",
-      "uri": "https://www.sportschau.de/regional",
-      "text": "Die Landesrundfunkanstalten der ARD sind nah an den Sportvereinen. Sie blicken auf aktuelle Ereignisse und beleuchten Hintergründe vor Ort.",
-      "date": "Fri, 17 Jun 2022 15:58:56 +0200",
-      "category": "Sport"
     }
   ]
 }
